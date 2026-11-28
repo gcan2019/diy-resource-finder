@@ -25574,6 +25574,215 @@
       "variant_type": "technical_drawing",
       "reason": "İkinci görsel, yakıt hücresi sisteminin temel bir bileşeni olan bipolar plaka akış kanallarını detaylandıran teknik bir çizim olup, kullanıcının talep ettiği teknik dokümantasyon gereksinimleri ile doğrudan örtüşmektedir.",
       "discovered_at": "2026-11-28 09:53:12"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Fuel Cell Flow Field Design for Uniform Gas Distribution",
+      "page_url": "https://eureka.patsnap.com/blog/triz-case/fuel-cell-flow-field-gas-distribution/",
+      "candidate_image_url": "https://eureka.patsnap.com/blog/wp-content/uploads/2026/05/us08293424-d00002.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi sistemlerinde kullanılan gaz akış kanalları ve manifold düzenine ait teknik bir patent çizimi olup, kullanıcı gereksinimlerinde belirtilen bipolar plaka ve akış kanalları kapsamı ile doğrudan ilişkilidir.",
+      "discovered_at": "2026-11-28 17:56:20"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Mastering Machining Graphite: CNC Tools, Techniques, and Dust ...",
+      "page_url": "https://ms-machining.com/machining-graphite/",
+      "candidate_image_url": "https://ms-machining.com/wp-content/uploads/2026/01/CNC-Machining-Techniques-for-Graphite.webp",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi sistemlerinde kullanılan bipolar plaka akış kanallarının işlenme sürecini gösteren teknik bir üretim aşamasıdır ve kullanıcı gereksinimleriyle doğrudan uyumludur.",
+      "discovered_at": "2026-11-28 17:56:36"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "CNC Machining of a Graphite Mold - YouTube",
+      "page_url": "https://www.youtube.com/watch?v=kuxSxn3Vwyw",
+      "candidate_image_url": "https://i.ytimg.com/vi/kuxSxn3Vwyw/maxresdefault.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Referans görsel bir yakıt hücresi sistemi evrimini gösterirken, aday görsel bu tür sistemlerin temel bileşeni olan bipolar plakaların CNC ile işlenme sürecini temsil eden teknik bir üretim aşamasıdır.",
+      "discovered_at": "2026-11-28 17:56:40"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Fuel Cell Assembly - Dymax",
+      "page_url": "https://dymax.com/markets/energy/fuel-cell-assembly",
+      "candidate_image_url": "https://dymax.com/var/site/storage/images/_aliases/team_bio_card/6/2/4/9/89426-1-eng-GB/566666345aac-Markets_Energy_Solid-Oxide-and-PEM-Fuel-Cell-Assembly_Promo_450x310.jpg",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "working_variation",
+      "reason": "İkinci görsel, yakıt hücresi sisteminin donanımını ve sıkıştırma plakalarını gösteren endüstriyel bir prototip veya montaj CAD modelidir.",
+      "discovered_at": "2026-11-28 17:57:15"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "EOL - END OF LINE TEST BENCH FOR SOLID OXIDE FUEL CELLS STACK ASSEMBLY ...",
+      "page_url": "https://www.marposs.com/fre/product/solid-oxide-fuel-cells-stack-assembly",
+      "candidate_image_url": "https://www.marposs.com/media/20595/w-1100/End-Of-Line-Bench-for-Solid-Oxide-Fuel-Cells-Stack-Assembly.png",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "working_variation",
+      "reason": "İkinci görsel, yakıt hücresi sistemleri ve stack donanımlarının testi için kullanılan endüstriyel bir test ünitesini (EOL) göstermektedir.",
+      "discovered_at": "2026-11-28 17:57:33"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Cell and Stack Configuration",
+      "page_url": "https://ebrary.net/203885/engineering/cell_stack_configuration",
+      "candidate_image_url": "https://ebrary.net/htm/img/39/2252/207.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 1 ticari bir yakıt hücresi sisteminin evrimsel tasarım şemasını gösterirken, Görsel 2 bu tür sistemlerin temelini oluşturan bipolar plaka ve akış kanalı konfigürasyonlarını gösteren teknik bir şemadır; her ikisi de yakıt hücresi teknolojisi kapsamındadır.",
+      "discovered_at": "2026-11-28 17:58:03"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Stainless Steel Fuel Cell Bipolar Plates Photo Chemical Etching ...",
+      "page_url": "https://www.alibaba.com/product-detail/Photo-Chemical-Etching-Fuel-Cell-Plates_1601424453591.html",
+      "candidate_image_url": "https://sc04.alicdn.com/kf/H67fa7e71e2184fbdb24e8d8fe36a7ecem/220859652/H67fa7e71e2184fbdb24e8d8fe36a7ecem.png",
+      "score": 90,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görüntü, yakıt hücresi yığınlarının iç bileşenleri olan bipolar plaka akış kanalları ve termal yönetim mekanizmasının teknik tasarımını detaylandırmaktadır ve kullanıcı gereksinimleri ile tam uyumludur.",
+      "discovered_at": "2026-11-28 17:58:06"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Figure 1 from Fabrication and Performance Analysis of Pem Fuel Cells ...",
+      "page_url": "https://www.semanticscholar.org/paper/Fabrication-and-Performance-Analysis-of-Pem-Fuel-Prakash-Kumar/574f0bce1ac4c94af5fe421638cc575c4842d100/figure/0",
+      "candidate_image_url": "https://ai2-s2-public.s3.amazonaws.com/figures/2017-08-08/574f0bce1ac4c94af5fe421638cc575c4842d100/3-Figure1-1.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, yakıt hücresi sisteminin temel bir bileşeni olan grafit bipolar plakanın teknik çizimini ve fiziksel örneğini içermekte olup, kullanıcı gereksinimlerindeki teknik dokümantasyon kapsamı ile doğrudan örtüşmektedir.",
+      "discovered_at": "2026-11-28 17:58:21"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "World's Largest PEM Fuel Cell Stack Unveiled",
+      "page_url": "https://www.all-about-industries.com/worlds-largest-pem-fuel-cell-stack-unveiled-a-255f8e2c090b5207c754cadc404db7d4/",
+      "candidate_image_url": "https://cdn1.vogel.de/1XNY2tO3_pT41zx_FZqUZR0VXWw=/fit-in/1000x0/p7i.vogel.de/wcms/57/91/5791642fe8d636f04bea28e12b713bd2/zsw-ee-250-nxpowerlite-kopie-2048x1365v1v1.jpeg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 1 ticari bir yakıt hücresi sisteminin evrimsel tasarımını gösterirken, Görsel 2 bu sistemlerin temel bileşeni olan bipolar plakayı ve yakıt hücresi yığın donanımını göstermektedir; her iki görsel de endüstriyel PEM yakıt hücresi teknolojisi gereksinimlerini karşılamaktadır.",
+      "discovered_at": "2026-11-28 17:58:56"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Chemical Etching Technology: Driving Innovation in Metal Bipolar Plate ...",
+      "page_url": "https://www.szjetch.com.cn/news/chemical-etching-technology-driving-innovation-in-metal-bipolar-plate-manufacturing.html",
+      "candidate_image_url": "https://www.szjetch.com.cn/data/watermark/main/ueditor/20250910/68c0cfea5c833.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "working_variation",
+      "reason": "Görsel 2, yakıt hücresi sistemlerinde kullanılan bipolar plakaların lazerle işlenmesi sürecini gösterdiği için referans ürünün bileşen üretim aşamasıyla teknik olarak ilişkilidir.",
+      "discovered_at": "2026-11-28 17:59:00"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Efficient production line for bipolar plates | Weil Technology ...",
+      "page_url": "https://weil-technology.com/en/stories/efficient-production-line-for-bipolar-plates",
+      "candidate_image_url": "https://weil-technology.com/media/pages/stories/blechonline-schneiden-und-schweissen/7db7f10b19-1665043204/laserschneiden-und-schweissen-in-einer-anlage-400x500-crop.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, bir yakıt hücresi sistemi olan GenCore'un tasarım evrimini ve teknik parametrelerini içeren bir diyagramdır, bu nedenle endüstriyel yakıt hücresi sistemleri gereksinimleriyle doğrudan örtüşmektedir.",
+      "discovered_at": "2026-11-28 17:59:02"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Bipolar Plates Manufacturer for Fuel Cells & Electrolysers",
+      "page_url": "https://www.precisionmicro.com/components/bipolar-plates/",
+      "candidate_image_url": "https://www.precisionmicro.com/wp-content/uploads/2023/06/background-process-header-2048x857.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, yakıt hücresi sistemlerinde kullanılan bipolar plaka ve akış kanalı üretim sürecini göstermekte olup, sistemin teknik bileşen gereksinimleriyle doğrudan uyumludur.",
+      "discovered_at": "2026-11-28 17:59:06"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "10um Titanium Anode PTL GDL For PEM/PEMFC Customized Suppliers ...",
+      "page_url": "https://www.toptitech.com/microporous-filter-components/10um-titanium-anode-ptl-gdl-for-pem-pemfc.html",
+      "candidate_image_url": "https://www.toptitech.com/Content/uploads/2023887840/20230609144633648fbca431884a61b6afc8ed85f54627.png?size=893x0",
+      "score": 75,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Referans görsel bir yakıt hücresi sisteminin genel yapısını ve evrimini gösterirken, aday görsel bu tür sistemlerin temel bileşeni olan PEMFC membran elektrot takımı ve montaj katmanlarının teknik şemasını detaylandırmaktadır.",
+      "discovered_at": "2026-11-28 17:59:34"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Solid oxide fuel cell and electrochemical cell - Eureka | Patsnap",
+      "page_url": "https://eureka.patsnap.com/patent-US20200044263A1",
+      "candidate_image_url": "https://images-eureka.patsnap.com/patent_img/1ed5dddc-3e6d-4763-ae1e-b29d42026e38/US20200044263A1-D00001.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, PEM yakıt hücresi yığınlarının temel bileşeni olan bipolar plaka ve membran elektrot takımı istifleme yapısını gösteren teknik bir çizimdir ve kullanıcı gereksinimleriyle doğrudan uyumludur.",
+      "discovered_at": "2026-11-28 18:00:06"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Ballard (Fcvelocity HD Family of Products Low Res) PDF | PDF | Fuel ...",
+      "page_url": "https://www.scribd.com/document/435134339/Ballard-fcvelocity-hd-family-of-products-low-res-pdf",
+      "candidate_image_url": "https://imgv2-2-f.scribdassets.com/img/document/435134339/original/886b7d0dc6/1687357320?v=1",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Her iki görsel de endüstriyel standartlarda PEM yakıt hücresi sistemlerini ve bu sistemlerin teknik yapılandırmalarını temsil eden dokümantasyonel içeriklerdir.",
+      "discovered_at": "2026-11-28 18:00:37"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Ballard Granted Industry-First Type Approval By DNV For The FCwaveTM ...",
+      "page_url": "https://fuelcellsworks.com/news/ballard-granted-industry-first-type-approval-by-dnv-for-the-fcwavetm-marine-fuel-cell-module/",
+      "candidate_image_url": "https://img.fuelcellsworks.com/wp-content/uploads/2022/04/unnamed-3-2.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, Ballard Power Systems tarafından üretilen endüstriyel ölçekli bir yakıt hücresi sisteminin denizcilik uygulaması için teknik şemasını ve donanım bileşenlerini içermektedir.",
+      "discovered_at": "2026-11-28 18:00:42"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Research | Department of Advanced Powertrains | IAF | Mechanical ...",
+      "page_url": "https://www.tu-chemnitz.de/projekt/alf/content.php?view=page&page_id=7&lang=en",
+      "candidate_image_url": "https://www.tu-chemnitz.de/projekt/alf/bilder/startseite/tucal_5.1/BZ_zum_Stack.jpg",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, yakıt hücresi sisteminin temelini oluşturan bipolar plakalar, membran elektrot takımları ve yığın donanımının detaylı teknik CAD modelini göstermektedir; bu, talep edilen yakıt hücresi sistemi bileşenleri ile doğrudan örtüşmektedir.",
+      "discovered_at": "2026-11-28 18:01:08"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Accelerated Durability Testing of Fuel Cell Stacks for Commercial ...",
+      "page_url": "https://iopscience.iop.org/article/10.1149/1945-7111/ac662d",
+      "candidate_image_url": "https://content.cld.iop.org/journals/1945-7111/169/4/044523/revision2/jesac662df1_hr.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görseller, yakıt hücresi sistem mimarisi, stack bileşenleri, bipolar plakalar ve MEA yapısını içeren endüstriyel teknik belgelerle uyumludur.",
+      "discovered_at": "2026-11-28 18:01:29"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Precision Metal Etching Bipolar Plate for Hydrogen Fuel Cells | High ...",
+      "page_url": "https://www.hysonetch.com/sale-53219976-precision-metal-etching-bipolar-plates-fuel-cell-for-hydrogen.html",
+      "candidate_image_url": "https://www.hysonetch.com/photo/pl205747668-precision_metal_etching_bipolar_plates_fuel_cell_for_hydrogen.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "working_variation",
+      "reason": "Aday görsel, yakıt hücresi sistemleri için gerekli olan akış kanallarına sahip bipolar plaka bileşenini göstermektedir ve kullanıcı gereksinimleriyle doğrudan uyumludur.",
+      "discovered_at": "2026-11-28 18:01:46"
     }
   ]
 }
