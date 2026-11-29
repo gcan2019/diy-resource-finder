@@ -26014,6 +26014,226 @@
       "variant_type": "working_variation",
       "reason": "İkinci görsel, yakıt hücresi sisteminin iç bileşenlerini ve akış hatlarını gösteren 3 boyutlu bir CAD/render modelidir.",
       "discovered_at": "2026-11-28 23:28:13"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Bipolar Plates | EKPO Fuel Cell Technologies",
+      "page_url": "https://www.ekpo-fuelcell.com/products-technology/bipolar-plate",
+      "candidate_image_url": "https://www.ekpo-fuelcell.com/fileadmin/ekpo/images/01-produkte-technologie/01-brennstoffzellenstacks/ekpo-product-technologies-fuel-cell-stack-module.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görüntü, yakıt hücresi yığınlarının (PEMFC) tipik bir donanım örneği olan endüstriyel bir bipolar plaka ve yakıt hücresi modülü mekanizmasını teknik detaylarıyla göstermektedir.",
+      "discovered_at": "2026-11-29 05:31:48"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Solid Oxide Fuel Cell, SOFC, Cooling System, CFD Simulation - MR CFD",
+      "page_url": "https://www.mr-cfd.com/shop/solid-oxide-fuel-cell-sofc-cooling-system-cfd-simulation/",
+      "candidate_image_url": "https://www.mr-cfd.com/wp-content/uploads/2023/10/Solid-Oxide-Fuel-Cell-SOFC-Cooling-System-CFD-Simulation-1-2048x1330.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, yakıt hücresi sistemleri için temel bir bileşen olan katı oksit yakıt hücresi (SOFC) yığınının yapısal montajını ve sıkıştırma plakalarını detaylandıran teknik bir simülasyon modelini temsil etmektedir.",
+      "discovered_at": "2026-11-29 05:31:53"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Horizon Educational - How Do Hydrogen Fuel Cells Work?",
+      "page_url": "https://www.horizoneducational.com/how-do-hydrogen-fuel-cells-work/t1639?currency=usd",
+      "candidate_image_url": "https://static.viaaurea.eu/t/fuelcellshop.com/images/2034.png/o-w:1920|h:1920/s-fe9384747653?_ts=1707916848",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, proton değişim membranlı (PEM) yakıt hücresi sisteminin temel çalışma prensibini ve membran elektrot takımının (MEA) yapısını teknik düzeyde başarıyla temsil etmektedir.",
+      "discovered_at": "2026-11-29 05:31:57"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "A Multi-Field Coupled PEMFC Model with Force-Temperature-Humidity and ...",
+      "page_url": "https://www.mdpi.com/2071-1050/15/16/12436",
+      "candidate_image_url": "https://pub.mdpi-res.com/sustainability/sustainability-15-12436/article_deploy/html/images/sustainability-15-12436-g007.png?1692172387",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, yakıt hücresi sisteminin temel bileşeni olan bipolar plaka ve membran elektrot takımı (MEA) yapısını detaylandıran teknik bir analiz modelidir ve kullanıcı gereksinimlerinde belirtilen teknik çizim tanımına uygundur.",
+      "discovered_at": "2026-11-29 05:32:12"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Design of a New Single-Cell Flow Field Based on the Multi-Physical ...",
+      "page_url": "https://www.mdpi.com/1996-1073/16/16/5932",
+      "candidate_image_url": "https://pub.mdpi-res.com/energies/energies-16-05932/article_deploy/html/images/energies-16-05932-g001-550.jpg?1691681799",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, PEM yakıt hücresi sistemlerinin çalışma prensibini ve bipolar plakalar ile membran yapısını detaylı gösteren teknik bir şemadır.",
+      "discovered_at": "2026-11-29 05:32:29"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Ensemble membrane-électrode (MEA) dans les piles à combustible ...",
+      "page_url": "https://tmnetch.com/fr/membrane-electrode-assembly-mea-in-fuel-cells/",
+      "candidate_image_url": "https://tmnetch.com/wp-content/uploads/2026/04/CFM262D2-Membrane-Electrode-Assembly-MEA-Electrolyzer-9cm2-structure-1-1024x603-2.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görseller, yakıt hücresi sisteminin hem genel paketleme (sistem seviyesi) hem de membran elektrot takımı (bileşen seviyesi) gibi teknik gereksinimlerini karşılayan, birbirini tamamlayıcı teknik dokümantasyon niteliğindedir.",
+      "discovered_at": "2026-11-29 05:32:57"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "How Hydrogen Fuel Cell Structure Affects Performance？ - HYCIRCLE",
+      "page_url": "https://www.hycircle-tek.com/how-hydrogen-fuel-cell-structure-affects-performance.html",
+      "candidate_image_url": "https://yunpan.cdn.site.joinf.com/5472936345795943/ZM45r7ayRs.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, talep edilen yakıt hücresi sisteminin temel bir bileşeni olan membran elektrot takımı (MEA) ve bipolar plaka konfigürasyonunu teknik bir çizim düzeyinde başarıyla göstermektedir.",
+      "discovered_at": "2026-11-29 05:33:21"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Design and Manufacturing Challenges in PEMFC Flow Fields—A Review",
+      "page_url": "https://www.mdpi.com/1996-1073/17/14/3499",
+      "candidate_image_url": "https://pub.mdpi-res.com/energies/energies-17-03499/article_deploy/html/images/energies-17-03499-g015.png?1721204571",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, bir yakıt hücresi sistemi içindeki bipolar plaka akış kanalları için yapılmış teknik bir CFD (hesaplamalı akışkanlar dinamiği) analiz çizimini göstermektedir.",
+      "discovered_at": "2026-11-29 05:33:27"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "The Building Blocks of Proton Exchange Membrane Fuel Cells | Electric ...",
+      "page_url": "https://www.electricvehiclesresearch.com/articles/34036/the-building-blocks-of-proton-exchange-membrane-fuel-cells",
+      "candidate_image_url": "https://idtxs3.imgix.net/si/50000/0C/03.png?w=5000",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi yığınına ait membran elektrot takımı, bipolar plaka ve sıkıştırma plakalarını içeren teknik bir patlatılmış montaj çizimidir.",
+      "discovered_at": "2026-11-29 05:34:16"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Hydrogen Fuel Cell Stack at ₹ 1200000/set in New Delhi | ID: 2857909355088",
+      "page_url": "https://www.indiamart.com/proddetail/hydrogen-fuel-cell-stack-2857909355088.html",
+      "candidate_image_url": "https://5.imimg.com/data5/NO/RS/QM/SELLER-78568585/fired-heater-design-and-drawings-500x500.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görüntü, yakıt hücresi sisteminin iç yapısını, montaj detaylarını ve akış kanalları ile sıkıştırma bileşenlerini içeren teknik bir çizim olduğu için gereksinimleri karşılamaktadır.",
+      "discovered_at": "2026-11-29 05:34:45"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Modeling Fuel Cells - Digital Engineering 24/7",
+      "page_url": "https://www.digitalengineering247.com/article/modeling-fuel-cells/",
+      "candidate_image_url": "https://www.digitalengineering247.com/de/img/modeling-fuel-cells_3.jpg",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, yakıt hücresi yığınları için kritik bir bileşen olan bipolar plaka üzerindeki akış kanallarının CFD (Hesaplamalı Akışkanlar Dinamiği) analizini ve teknik tasarımını temsil etmektedir.",
+      "discovered_at": "2026-11-29 05:35:05"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Proton Exchange Membrane Fuel Cell Archives - MR CFD",
+      "page_url": "https://www.mr-cfd.com/product-tag/proton-exchange-membrane-fuel-cell/",
+      "candidate_image_url": "https://www.mr-cfd.com/wp-content/uploads/2023/11/Proton-Exchange-Membrane-Fuel-Cell-PEMFC-Stack-Fuel-Cell-System-3.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, istenen PEM yakıt hücresi yığını (stack) montajı, sıkıştırma plakaları ve akış kanalları analizini içeren teknik bir simülasyon ve donanım tasarım modelidir.",
+      "discovered_at": "2026-11-29 05:35:20"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "(PDF) Challenges in Biohydrogen Technologies for Fuel Cell Application",
+      "page_url": "https://www.academia.edu/86303364/Challenges_in_Biohydrogen_Technologies_for_Fuel_Cell_Application",
+      "candidate_image_url": "https://figures.academia-assets.com/90785605/figure_002.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, PEM yakıt hücresi sisteminin temel çalışma prensibini ve membran elektrot takımı (MEA) bileşenlerini gösteren teknik bir şemadır; kullanıcı gereksinimlerindeki teknik dokümantasyon kapsamı ile tam uyumludur.",
+      "discovered_at": "2026-11-29 05:35:39"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "PEM FUEL CELL - Greenlight Innovation Corp. - PDF Catalogs | Technical ...",
+      "page_url": "https://pdf.directindustry.com/pdf/greenlight-innovation-corp/pem-fuel-cell/57513-827147.html",
+      "candidate_image_url": "https://img.directindustry.com/pdf/repository_di/57513/stack-assembly-pem-fuel-cell-assembly-press-821671_1mg.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görüntü 2, PEM yakıt hücresi yığınlarının montajı ve sıkıştırma plakalarının hassas şekilde hizalanması için kullanılan endüstriyel bir montaj presini göstermektedir, bu da kullanıcı gereksinimlerindeki yakıt hücresi montaj donanımı tanımıyla doğrudan örtüşmektedir.",
+      "discovered_at": "2026-11-29 05:35:51"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Effect of Terminal Design and Bipolar Plate Material on PEM Fuel Cell ...",
+      "page_url": "https://file.scirp.org/Html/6-6401220_28123.htm",
+      "candidate_image_url": "https://file.scirp.org/Html/6-6401220/4519c342-7b2f-4b48-99b9-d3549622cf61.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "working_variation",
+      "reason": "Aday görsel, yakıt hücresi yığını donanımını (bipolar plakalar, sıkıştırma plakaları ve terminaller) kullanıcı gereksinimlerine uygun olarak detaylı bir şekilde göstermektedir.",
+      "discovered_at": "2026-11-29 05:36:10"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "A Finite Element Analysis Model-Based Study on the Effect of the Frame ...",
+      "page_url": "https://www.mdpi.com/1996-1073/16/20/7044",
+      "candidate_image_url": "https://pub.mdpi-res.com/energies/energies-16-07044/article_deploy/html/images/energies-16-07044-g001.png?1697022726",
+      "score": 90,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, yakıt hücresi sistemlerinin temel bileşenleri olan bipolar plaka (BPP), membran elektrot takımı (MEA) ve akış kanallarını detaylı bir teknik kesit çizimi ile doğru bir şekilde tanımlamaktadır.",
+      "discovered_at": "2026-11-29 05:36:14"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Customized Air-Cooled Fuel Cell MEA Module for Forklifts 25-200cm² ...",
+      "page_url": "https://winwonchips.com/products/air-cooled-forklift-fuel-cell-mea-module/",
+      "candidate_image_url": "https://site.cdnfile.io/www.winwonchips.com/a9936791e2e000872ac6385f74bdf70e.webp",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 1 sistem seviyesinde bir yakıt hücresi ünitesini, Görsel 2 ise bu sistemin temelini oluşturan PEM yakıt hücresi membran elektrot takımı (MEA) ve bipolar plaka bileşenlerini teknik çizim detaylarıyla doğru şekilde göstermektedir.",
+      "discovered_at": "2026-11-29 05:36:35"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Fuel Cell & Electrolyzer Module Updates - COMSOL® 6.0 Release Highlights",
+      "page_url": "https://www.comsol.com/release/6.0/fuel-cell-and-electrolyzer-module",
+      "candidate_image_url": "https://cdn.comsol.com/release/60/fuel-cell-and-electrolyzer-module/fuel-cells-electrolyzers-material-model.jpg",
+      "score": 90,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, yakıt hücresi sisteminin temelini oluşturan bipolar plaka akış kanalları ve membran elektrot takımı yapısının teknik akışkanlar dinamiği (CFD) modellemesini temsil etmektedir.",
+      "discovered_at": "2026-11-29 05:37:10"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Frontiers | Effects of a cooling channel on the creep damage and ...",
+      "page_url": "https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2023.1238559/full",
+      "candidate_image_url": "https://www.frontiersin.org/files/Articles/1238559/fmats-10-1238559-HTML/image_m/fmats-10-1238559-g001.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Her iki görsel de yakıt hücresi sistemi bileşenlerini ve mimarisini; biri sistem seviyesi entegrasyonu, diğeri ise SOFC yığın içi akış kanalları ve membran yapısı düzeyinde teknik olarak tanımlamaktadır.",
+      "discovered_at": "2026-11-29 05:37:15"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "How Do You Prepare CAD Files for Laser Cutting? - Profile Laser",
+      "page_url": "https://roymfg.com/cad-files-for-laser-cutting/",
+      "candidate_image_url": "https://roymfg.com/wp-content/uploads/2026/03/2024-08-Profile-Laser-20240612_124531-scaled.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, yakıt hücresi sistemi bileşenleri olan bipolar plaka veya membran elektrot takımı üretim sürecini temsil eden teknik bir lazer kesim çalışmasını göstermektedir.",
+      "discovered_at": "2026-11-29 05:37:26"
     }
   ]
 }
