@@ -26718,6 +26718,39 @@
       "variant_type": "technical_drawing",
       "reason": "Görsel, yakıt hücresi sisteminin temel bir bileşeni olan bipolar plaka akış kanallarının teknik çizimini göstermektedir ve kullanıcı gereksinimleri ile tam uyumludur.",
       "discovered_at": "2026-11-29 22:38:18"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Free CAD Designs, Files & 3D Models | The GrabCAD Community Library",
+      "page_url": "https://grabcad.com/library/-6393",
+      "candidate_image_url": "https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/acb7e3e74c4c2f4c9486e89f17a25fbb/large.png",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, yakıt hücresi sisteminin montajı ve mekanik yapısı ile ilgili SolidWorks ortamında hazırlanmış teknik bir CAD modelidir ve talep edilen yakıt hücresi sistem bileşenleri ile uyumludur.",
+      "discovered_at": "2026-11-30 06:06:42"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Solid oxide fuel cell hi-res stock photography and images - Alamy",
+      "page_url": "https://www.alamy.com/stock-photo/solid-oxide-fuel-cell.html",
+      "candidate_image_url": "https://c8.alamy.com/comp/M7E699/solid-oxide-fuel-cell-structure-education-technology-info-graphic-M7E699.jpg",
+      "score": 75,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, referans edilen yakıt hücresi sistemlerinin temel çalışma prensibini açıklayan didaktik bir teknik şemadır.",
+      "discovered_at": "2026-11-30 06:07:59"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Solid oxide fuel cells (SOFCs)",
+      "page_url": "https://www.doitpoms.ac.uk/tlplib/fuel-cells/high_temp_sofc.php",
+      "candidate_image_url": "https://www.doitpoms.ac.uk/tlplib/fuel-cells/figures/sofc_schematic_sml.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, katı oksit yakıt hücresi (SOFC) bileşenlerini ve hücre katmanlarını gösteren teknik bir şema içermektedir.",
+      "discovered_at": "2026-11-30 06:08:05"
     }
   ]
 }
