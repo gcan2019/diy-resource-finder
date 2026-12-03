@@ -27312,6 +27312,105 @@
       "variant_type": "technical_drawing",
       "reason": "İkinci görsel, yakıt hücresi sistemlerinin temel bileşeni olan bipolar plaka ve akış kanallarını gösteren detaylı bir teknik çizimdir ve kullanıcı gereksinimleriyle doğrudan örtüşmektedir.",
       "discovered_at": "2026-12-02 10:16:54"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Proton exchange membrane fuel cell - YouTube",
+      "page_url": "https://www.youtube.com/watch?v=1jR1_6lV7Zo",
+      "candidate_image_url": "https://i.ytimg.com/vi/1jR1_6lV7Zo/hqdefault.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, proton değişim membranlı yakıt hücresi (PEMFC) çalışma prensibini gösteren teknik bir şema içermektedir ve yakıt hücresi sistemi gereksinimlerini karşılamaktadır.",
+      "discovered_at": "2026-12-03 14:28:17"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Recent Advanced Synthesis Strategies for the Nanomaterial-Modified Proton Exchange Membrane in ...",
+      "page_url": "https://www.mdpi.com/2077-0375/13/6/590",
+      "candidate_image_url": "https://pub.mdpi-res.com/membranes/membranes-13-00590/article_deploy/html/images/membranes-13-00590-g001.png?1686302875",
+      "score": 95,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Aday görsel, yakıt hücresi sisteminin bileşenlerini (MEA, bipolar plakalar, akış kanalları ve uç plakaları) gösteren detaylı bir teknik şematik diyagramdır.",
+      "discovered_at": "2026-12-03 14:28:28"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "A Diagram of a Proton Exchange Membrane (PEM) Fuel Cell. it Shows Stock Illustration ...",
+      "page_url": "https://www.dreamstime.com/diagram-proton-exchange-membrane-pem-fuel-cell-shows-diagram-proton-exchange-membrane-pem-fuel-cell-shows-image447146025",
+      "candidate_image_url": "https://thumbs.dreamstime.com/b/diagram-proton-exchange-membrane-pem-fuel-cell-shows-diagram-proton-exchange-membrane-pem-fuel-cell-shows-447146025.jpg?w=992",
+      "score": 95,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, Proton Değişim Membranlı Yakıt Hücresi (PEMFC) bileşenlerini ve katmanlarını gösteren detaylı bir teknik kesit modelidir.",
+      "discovered_at": "2026-12-03 14:28:37"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Table 1 from Design and development of proton exchange membrane fuel cell using open pore ...",
+      "page_url": "https://www.semanticscholar.org/paper/Design-and-development-of-proton-exchange-membrane-Baroutaji-Carton/a3bd7cdad2683d501b98df761e14c0f4734c8c43/figure/1",
+      "candidate_image_url": "https://d3i71xaburhd42.cloudfront.net/a3bd7cdad2683d501b98df761e14c0f4734c8c43/2-Figure1-1.png",
+      "score": 90,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi sisteminin CAD ortamında patlatılmış montaj çizimini ve bileşenlerini (MEA, akış plakaları, sıkıştırma elemanları) açıkça göstermektedir.",
+      "discovered_at": "2026-12-03 14:28:58"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Ballard Power Systems Inc -- KnowBC - the leading source of BC information",
+      "page_url": "https://www.knowbc.com/limited/Books/Encyclopedia-of-BC/B/Ballard-Power-Systems-Inc",
+      "candidate_image_url": "https://www.knowbc.com/var/knowbc/storage/images/books/encyclopedia-of-bc/b/ballard-power-systems-inc/gallery/ballard1/34800-1-eng-GB/ballard1.jpg",
+      "score": 90,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, PEM yakıt hücresi stack bileşenlerini ve akış kanallarını gösteren teknik bir şema olup kullanıcı gereksinimlerini doğrudan karşılamaktadır.",
+      "discovered_at": "2026-12-03 14:31:24"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Ballard Launches Industry-Leading High-Power Density Fuel Cell Stack for Vehicle Propulsion | Nasdaq",
+      "page_url": "https://www.nasdaq.com/press-release/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle",
+      "candidate_image_url": "https://mma.prnewswire.com/media/1273927/Ballard_Power_Systems_Inc__Ballard_Launches_Industry_Leading_Hig.jpg",
+      "score": 92,
+      "category": "cad_model",
+      "variant_type": "working_variation",
+      "reason": "İkinci görsel, Ballard markasına ait endüstriyel standartlarda bir PEM yakıt hücresi yığını ve sıkıştırma bantlarının 3D CAD modelini göstermektedir.",
+      "discovered_at": "2026-12-03 14:36:19"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Hydrogen Fuel Cells | Clean Energy Transforms Shipping & Aircraft",
+      "page_url": "https://www.emobility-engineering.com/hydrogen/",
+      "candidate_image_url": "https://www.emobility-engineering.com/content/uploads/2024/07/HYDROGEN-CELLS-Ballard-FCmove-XD02-2048x1422.jpg",
+      "score": 90,
+      "category": "cad_model",
+      "variant_type": "working_variation",
+      "reason": "İkinci görsel, endüstriyel standartlara uygun bir PEM yakıt hücresi sisteminin detaylı CAD modelini ve bileşenlerini göstermektedir.",
+      "discovered_at": "2026-12-03 14:38:14"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Figure 1 - from Effect of flow and temperature distribution",
+      "page_url": "https://www.academia.edu/figures/8883191/figure-1-schematic-of-polymer-electrolyte-membrane-fuel-cell",
+      "candidate_image_url": "https://figures.academia-assets.com/47439500/figure_001.jpg",
+      "score": 90,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.",
+      "discovered_at": "2026-12-03 14:40:09"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "MEMBRANE-ELECTRODE ASSEMBLY CAPABLE OF SATISFYING BOTH OF TWO REQUIREMENTS OF EXCELLENT ...",
+      "page_url": "https://data.epo.org/publication-server/rest/v1.0/publication-dates/20230823/patents/EP4231395NWA1/document.html",
+      "candidate_image_url": "https://data.epo.org/publication-server/image?imagePath=2023/34/DOC/EPNWA1/EP21880322NWA1/imgaf001",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi sistemlerinin temel bileşenlerinden biri olan membran elektrot takımı (MEA) ve katmanlarının teknik çizimini göstermektedir.",
+      "discovered_at": "2026-12-03 14:40:36"
     }
   ]
 }
