@@ -27664,6 +27664,116 @@
       "variant_type": "technical_drawing",
       "reason": "Her iki görsel de yakıt hücresi sistemi bileşenlerini ve mimarisini temsil etmektedir; birinci görsel sistem düzeyindeki evrimi, ikinci görsel ise PEM yakıt hücresi yığınına ait detaylı kesit teknik çizimini göstermektedir.",
       "discovered_at": "2026-12-04 08:55:46"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Impermeable Graphite Bipolar Plates for PEM Fuel Cells",
+      "page_url": "https://www.alibaba.com/product-detail/Impermeable-Graphite-Bipolar-Plates-for-PEM_62501301654.html",
+      "candidate_image_url": "https://sc04.alicdn.com/kf/Hafb8f56ddb1d4ebe977cbae116b5fa807/205843720/Hafb8f56ddb1d4ebe977cbae116b5fa807.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, yakıt hücresi sisteminin temel bileşeni olan bipolar plaka akış kanallarını göstermekte olup, kullanıcı gereksinimlerindeki teknik özelliklerle doğrudan örtüşmektedir.",
+      "discovered_at": "2026-12-04 18:42:23"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "SOFC stack development - Fraunhofer IKTS",
+      "page_url": "https://www.ikts.fraunhofer.de/en/departments/energy_systems/materials_and_components/ceramic_energy_converters/sofc_stack_development.html",
+      "candidate_image_url": "https://www.ikts.fraunhofer.de/en/departments/energy_systems/materials_and_components/ceramic_energy_converters/sofc_stack_development/jcr:content/contentPar/sectioncomponent/sectionParsys/textblockwithpics/imageComponent3/image.img.jpg/1767606608473/SOFC-Stackentwicklung2tcm185-67130.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "working_variation",
+      "reason": "Görseller, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi sistem bileşenlerini (bipolar plakalar ve yığın montajı) ve bu sistemlerin endüstriyel gelişim aşamalarını teknik olarak doğru bir şekilde temsil etmektedir.",
+      "discovered_at": "2026-12-04 18:42:26"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Automated Mass Production of SOC Stacks | HORIZON | CORDIS | Komisja ...",
+      "page_url": "https://cordis.europa.eu/project/id/101111882/reporting/pl",
+      "candidate_image_url": "https://cordis.europa.eu/docs/results/horizon/101111/101111882_PS/amps-picture-1.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, katı oksit yakıt hücresi (SOFC) yığınını ve montaj sıkıştırma plakası mekanizmasını detaylı bir şekilde göstererek teknik gereksinimlerle tam uyum sağlamaktadır.",
+      "discovered_at": "2026-12-04 18:42:31"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "An Overview on the Novel Core-Shell Electrodes for Solid Oxide Fuel ...",
+      "page_url": "https://www.mdpi.com/2073-4360/13/16/2774",
+      "candidate_image_url": "https://pub.mdpi-res.com/polymers/polymers-13-02774/article_deploy/html/images/polymers-13-02774-g002.png?1629282049",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 1 ticari bir yakıt hücresi sistemi muhafazasını (GenCore) gösterirken, Görsel 2 yakıt hücresi yığınını oluşturan membran elektrot takımı (MEA) ve bipolar plaka bileşenlerinin teknik şemasını temsil etmektedir; her iki görsel de aynı yakıt hücresi sistemi teknolojisi ile ilgilidir.",
+      "discovered_at": "2026-12-04 18:42:49"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Fuel Cell Buses - Ballard",
+      "page_url": "https://www.ballard.com/fuel-cell-buses/",
+      "candidate_image_url": "https://www.ballard.com/wp-content/uploads/2024/08/FCmove_XD.png",
+      "score": 90,
+      "category": "cad_model",
+      "variant_type": "working_variation",
+      "reason": "Her iki görsel de endüstriyel standartlara uygun PEM yakıt hücresi sistem teknolojisini ve Ballard Power Systems gibi öncü markaların ticari ürün mimarisini temsil etmektedir.",
+      "discovered_at": "2026-12-04 18:42:52"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Hydrogen storage and integrated fuel cell assembly - Eureka | Patsnap",
+      "page_url": "https://eureka.patsnap.com/patent-US20060051638A1",
+      "candidate_image_url": "https://images-eureka.patsnap.com/patent_img/d915df58-b1f0-4853-ad55-b5ebd094c894/US20060051638A1-20060309-D00000.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, yakıt hücresi sistemleri için tanımlanan teknik gereksinimlere (bipolar plakalar, akış kanalları ve montaj yapısı) tam olarak uyan patent tabanlı bir teknik şematiktir.",
+      "discovered_at": "2026-12-04 18:43:52"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Solid Oxide Cells : Modeling Solid Oxide Fuel Cells – ISTB",
+      "page_url": "https://cyd.instrumentaler-unterricht.de/solid-oxide-cells-modeling-solid-oxide-fuel-cells/",
+      "candidate_image_url": "https://www.mr-cfd.com/wp-content/uploads/2022/11/Solid-Oxide-Fuel-Cell-SOFC.png",
+      "score": 75,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Referans görsel bir sistemin evrimsel tasarımını gösterirken, aday görsel teknik gereksinimlerde belirtilen SOFC yığınının yapısal bileşenlerini ve akış kanallarını teknik şematik olarak başarıyla tanımlamaktadır.",
+      "discovered_at": "2026-12-04 18:44:28"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Membrane (PEM) Fuel Cell. Central Components Include Bipolar Stock ...",
+      "page_url": "https://www.dreamstime.com/membrane-pem-fuel-cell-central-components-include-bipolar-cross-sectional-diagram-proton-exchange-plates-gas-diffusion-layers-image444326177",
+      "candidate_image_url": "https://thumbs.dreamstime.com/b/membrane-pem-fuel-cell-central-components-include-bipolar-cross-sectional-diagram-proton-exchange-plates-gas-diffusion-layers-444326177.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Referans görsel bir yakıt hücresi sisteminin genel yapısal evrimini gösterirken, aday görsel bu sistemlerin temelini oluşturan membran elektrot takımı ve bipolar plaka bileşenlerinin teknik şemasını detaylı bir şekilde temsil etmektedir.",
+      "discovered_at": "2026-12-04 18:44:32"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Single- and Double-Sided Coated Gas Diffusion Layers Used in Polymer ...",
+      "page_url": "https://www.mdpi.com/1996-1073/16/11/4363",
+      "candidate_image_url": "https://pub.mdpi-res.com/energies/energies-16-04363/article_deploy/html/images/energies-16-04363-g002.png?1685171557",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, PEM yakıt hücresi sisteminin temelini oluşturan membran elektrot takımı ve akış kanallarının teknik şematik kesitini göstermektedir, bu da kullanıcı gereksinimlerindeki teknik dokümantasyon tanımıyla tam uyumludur.",
+      "discovered_at": "2026-12-04 18:44:36"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Unsteady 3D-CFD Simulation of a Large Active Area PEM Fuel Cell under ...",
+      "page_url": "https://www.mdpi.com/2227-9717/10/8/1605",
+      "candidate_image_url": "https://pub.mdpi-res.com/processes/processes-10-01605/article_deploy/html/images/processes-10-01605-g002.png?1661327997",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, yakıt hücresi sistemlerinin temel bileşenleri olan bipolar plakalar ve membran elektrot takımının teknik analizini ve modellemesini detaylı bir şekilde göstermektedir.",
+      "discovered_at": "2026-12-04 18:46:04"
     }
   ]
 }
