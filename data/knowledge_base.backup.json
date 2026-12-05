@@ -27895,6 +27895,28 @@
       "variant_type": "technical_drawing",
       "reason": "Görsel, yakıt hücresi yığınının temel bileşeni olan bir bipolar plakanın teknik tasarımını ve akış kanalı yapısını göstermektedir; bu, talep edilen PEM yakıt hücresi sistemi bileşenleri gereksinimleriyle tam olarak örtüşmektedir.",
       "discovered_at": "2026-12-05 02:21:13"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Technological deep dives – bipolar plate and membrane electrode unit of ...",
+      "page_url": "https://www.now-gmbh.de/en/news/pressreleases/technological-deep-dives-bipolar-plate-and-membrane-electrode-unit-of-the-pem-fuel-cell-examined-in-detail/",
+      "candidate_image_url": "https://www.now-gmbh.de/wp-content/uploads/2022/10/848_VA_Metastudie-BZ-2.jpg",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, yakıt hücresi sisteminin temelini oluşturan bipolar plaka ve membran elektrot takımı (MEA) bileşenlerinin teknik çizimini/patlatılmış görünümünü başarılı bir şekilde temsil etmektedir.",
+      "discovered_at": "2026-12-05 12:56:24"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Ballard Power unveils new fuel cell module for city buses",
+      "page_url": "https://news.busworld.org/article/297331/ballard-power-unveils-new-fuel-cell-module-for-city-buses",
+      "candidate_image_url": "https://media.caboodleai.net/busworldorg/19a/6acafc2d-a89e-4065-bb05-e49665236c47.webp",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "working_variation",
+      "reason": "Her iki görsel de endüstriyel standartlara sahip yakıt hücresi sistemlerini temsil etmektedir; referans görsel sistem seviyesinde bir tasarım evrimini, aday görsel ise Ballard Power Systems'a ait ticari bir PEM yakıt hücresi modülünü göstermektedir.",
+      "discovered_at": "2026-12-05 13:03:11"
     }
   ]
 }

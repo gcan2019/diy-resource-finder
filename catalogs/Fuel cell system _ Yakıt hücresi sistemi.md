@@ -2,8 +2,8 @@
 > Bu katalog, Otonom Görsel Araştırma Ajanı tarafından taranmış ve **Gemini Vision** ile doğrulanmış kaynakları içerir.
 
 **Hedef Ürün:** `Fuel cell system / Yakıt hücresi sistemi`
-**Doğrulanmış Kaynak Sayısı:** 906 adet
-**Son Güncelleme:** 2026-12-05 02:21:19
+**Doğrulanmış Kaynak Sayısı:** 908 adet
+**Son Güncelleme:** 2026-12-05 13:05:54
 > 💡 **Ürün Tanımı / Notlar:** PEM ve katı oksit yakıt hücresi sistemleri, bipolar plaka akış kanalları, membran elektrot takımı ve montaj sıkıştırma plakaları teknik çizimleri.
 
 ---
@@ -6941,10 +6941,32 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-## 🖨️ 3D CAD Modelleri & 3D Yazıcı Dosyaları (GrabCAD / STL) (246 adet)
+## 🖨️ 3D CAD Modelleri & 3D Yazıcı Dosyaları (GrabCAD / STL) (248 adet)
 _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
-### 1. [Solutions for fuel cells for E-Mobility | PRECITEC](https://www.precitec.com/e-mobility/fuelcell/)
+### 1. [Ballard Power unveils new fuel cell module for city buses](https://news.busworld.org/article/297331/ballard-power-unveils-new-fuel-cell-module-for-city-buses)
+- **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
+- **Doğrulama Skoru:** `% 85` (working_variation)
+- **AI Teknik İncelemesi:** Her iki görsel de endüstriyel standartlara sahip yakıt hücresi sistemlerini temsil etmektedir; referans görsel sistem seviyesinde bir tasarım evrimini, aday görsel ise Ballard Power Systems'a ait ticari bir PEM yakıt hücresi modülünü göstermektedir.
+- **Tarih:** 2026-12-05 13:03:11
+
+![Önizleme](https://media.caboodleai.net/busworldorg/19a/6acafc2d-a89e-4065-bb05-e49665236c47.webp)
+
+
+---
+
+### 2. [Technological deep dives – bipolar plate and membrane electrode unit of ...](https://www.now-gmbh.de/en/news/pressreleases/technological-deep-dives-bipolar-plate-and-membrane-electrode-unit-of-the-pem-fuel-cell-examined-in-detail/)
+- **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
+- **Doğrulama Skoru:** `% 85` (technical_drawing)
+- **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan bipolar plaka ve membran elektrot takımı (MEA) bileşenlerinin teknik çizimini/patlatılmış görünümünü başarılı bir şekilde temsil etmektedir.
+- **Tarih:** 2026-12-05 12:56:24
+
+![Önizleme](https://www.now-gmbh.de/wp-content/uploads/2022/10/848_VA_Metastudie-BZ-2.jpg)
+
+
+---
+
+### 3. [Solutions for fuel cells for E-Mobility | PRECITEC](https://www.precitec.com/e-mobility/fuelcell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel yakıt hücresi sisteminin genel evrimini gösterirken, aday görsel bu sistemin temelini oluşturan kritik bir bileşen olan metal bipolar plakayı (akış alanı) detaylandırmaktadır.
@@ -6955,7 +6977,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 2. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/plate-234)
+### 4. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/plate-234)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sistemi genel tasarımını gösterirken, aday görsel bu tür sistemlerin montajında kullanılan temel bir sıkıştırma plakası (end plate) CAD modelini temsil etmektedir.
@@ -6966,7 +6988,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 3. [Fiaxell SOFC Technologies - Home](https://www.fiaxell.com/)
+### 5. [Fiaxell SOFC Technologies - Home](https://www.fiaxell.com/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM ve SOFC sistemlerinde kullanılan standart bir membran elektrot takımı ve bipolar plaka montajı ile ilgili teknik bir montaj şemasını temsil etmektedir.
@@ -6977,7 +6999,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 4. [Cell Build Guide - Electrolyzer Research Hardware | Nernst Solution LLC](https://www.nernstsolution.com/resources/cell-build-guide)
+### 6. [Cell Build Guide - Electrolyzer Research Hardware | Nernst Solution LLC](https://www.nernstsolution.com/resources/cell-build-guide)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve montaj yapısını teknik dokümantasyon ve bileşen katmanları seviyesinde doğru bir şekilde temsil etmektedir.
@@ -6988,7 +7010,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 5. [Fuel Cell Buses - Ballard](https://www.ballard.com/fuel-cell-buses/)
+### 7. [Fuel Cell Buses - Ballard](https://www.ballard.com/fuel-cell-buses/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel standartlara uygun PEM yakıt hücresi sistem teknolojisini ve Ballard Power Systems gibi öncü markaların ticari ürün mimarisini temsil etmektedir.
@@ -6999,7 +7021,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 6. [1kW Air Cooling Hydrogen Fuel Cell Stack fuel cell system](https://www.vet-china.com/1kw-air-cooling-hydrogen-fuel-cell-stack-fuel-cell-system.html/)
+### 8. [1kW Air Cooling Hydrogen Fuel Cell Stack fuel cell system](https://www.vet-china.com/1kw-air-cooling-hydrogen-fuel-cell-stack-fuel-cell-system.html/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi yığını, güç elektroniği ve kontrol rölelerini içeren fonksiyonel bir prototip montajını göstermektedir; bu, talep edilen yakıt hücresi sistemi ve donanım gereksinimleriyle teknik olarak örtüşmektedir.
@@ -7010,7 +7032,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 7. [Effective Process and Fixture Design for CNC Machining Thin-Walled Parts](https://sendottech.com/blogs/effective-process-and-fixture-design-for-cnc-machining-thin-walled-parts)
+### 9. [Effective Process and Fixture Design for CNC Machining Thin-Walled Parts](https://sendottech.com/blogs/effective-process-and-fixture-design-for-cnc-machining-thin-walled-parts)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görseldeki yakıt hücresi sistemi evriminin bir parçası olan montaj ve sıkıştırma bileşenleri, aday görseldeki CAD modeliyle teknik gereksinimler (bipolar plaka ve yığın sıkıştırma) açısından uyumludur.
@@ -7021,7 +7043,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 8. [Improving CNC Machining Efficiency with Multi-Part Clamping – SINCO](https://sinco.eu/2025/02/11/improving-cnc-machining-efficiency-with-multi-part-clamping/)
+### 10. [Improving CNC Machining Efficiency with Multi-Part Clamping – SINCO](https://sinco.eu/2025/02/11/improving-cnc-machining-efficiency-with-multi-part-clamping/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, bir yakıt hücresi sistemi için gerekli olan bipolar plaka veya montaj sıkıştırma parçalarının CNC işleme aşamasını ve teknik üretim hazırlığını temsil etmektedir.
@@ -7032,7 +7054,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 9. [Fuel Cell Graphite Bipolar Plate Moulding Press Production Line ...](https://dlcntn.com/products/fuel-cell-graphite-bipolar-plate-moulding-press-production-line)
+### 11. [Fuel Cell Graphite Bipolar Plate Moulding Press Production Line ...](https://dlcntn.com/products/fuel-cell-graphite-bipolar-plate-moulding-press-production-line)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sistemlerine ait endüstriyel bir montaj hattını veya çoklu istasyonlu bir tasarım CAD modelini göstermektedir; teknik gereksinimlerle ve endüstriyel sistem yapılandırmasıyla uyumludur.
@@ -7043,7 +7065,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 10. [Graphitische Bipolarplatten für Brennstoffzellen | Ensinger](https://www.ensingerplastics.com/de-de/wasserstoff/bipolarplatten)
+### 12. [Graphitische Bipolarplatten für Brennstoffzellen | Ensinger](https://www.ensingerplastics.com/de-de/wasserstoff/bipolarplatten)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sisteminin temelini oluşturan bipolar plakalar, membran elektrot takımı ve montaj sıkıştırma plakalarını içeren detaylı bir teknik CAD modelidir.
@@ -7054,7 +7076,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 11. [Comparative Numerical Study on Flow Characteristics of 4 × 1 kW SOFC ...](https://www.mdpi.com/2313-0105/12/1/28)
+### 13. [Comparative Numerical Study on Flow Characteristics of 4 × 1 kW SOFC ...](https://www.mdpi.com/2313-0105/12/1/28)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem bileşenlerini ve stack konfigürasyonlarını teknik dokümantasyon kapsamında ele almaktadır; birincisi sistem evrimini gösterirken, ikincisi yakıt hücresi yığınlarının akış şemalarını ve montajını teknik olarak detaylandırmaktadır.
@@ -7065,7 +7087,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 12. [Building an App to Optimize the Design of an SOFC Stack | COMSOL Blog](https://www.comsol.it/blogs/building-an-app-to-optimize-the-design-of-an-sofc-stack)
+### 14. [Building an App to Optimize the Design of an SOFC Stack | COMSOL Blog](https://www.comsol.it/blogs/building-an-app-to-optimize-the-design-of-an-sofc-stack)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, COMSOL Multiphysics yazılımı içerisinde bir yakıt hücresi yığını (fuel cell stack) için geliştirilmiş teknik bir simülasyon ve CAD arayüzünü temsil etmektedir, bu da kullanıcı gereksinimlerindeki teknik tasarım ve analiz beklentisiyle uyumludur.
@@ -7076,7 +7098,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 13. [Figure 1 from Optimization of SOFC stack gas distribution structure ...](https://www.semanticscholar.org/paper/Optimization-of-SOFC-stack-gas-distribution-based-Zhang-Xiong/5fb619eafe92376a3ac7c5a40cfe142648fea4e8/figure/0)
+### 15. [Figure 1 from Optimization of SOFC stack gas distribution structure ...](https://www.semanticscholar.org/paper/Optimization-of-SOFC-stack-gas-distribution-based-Zhang-Xiong/5fb619eafe92376a3ac7c5a40cfe142648fea4e8/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik tasarımını ve yapısal bileşenlerini (stack yapısı ve akış kanalları) temsil etmekte olup, referans ürünün teknik gereksinimleriyle uyumlu mühendislik çizimleridir.
@@ -7087,7 +7109,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 14. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hho-generator-by-bk-1)
+### 16. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hho-generator-by-bk-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sistemleri için gerekli olan montaj sıkıştırma plakaları ve hücre yığını bileşenlerini içeren detaylı bir CAD modelini temsil etmektedir.
@@ -7098,7 +7120,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 15. [Reference stack assembly – Exploring the impact of manufacturing ...](https://www.now-gmbh.de/en/projectfinder/refstackmeas/)
+### 17. [Reference stack assembly – Exploring the impact of manufacturing ...](https://www.now-gmbh.de/en/projectfinder/refstackmeas/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinin temel yapıtaşı olan bir bipolar plaka CAD tasarımıdır ve kullanıcı gereksinimlerinde belirtilen teknik detaylarla (akış kanalları/bipolar plaka) tam uyumluluk göstermektedir.
@@ -7109,7 +7131,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 16. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/pcb-assembly-jig-board-1)
+### 18. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/pcb-assembly-jig-board-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığını montajı için gerekli olan mekanik sıkıştırma ve hizalama düzeneğini temsil eden bir CAD modelidir ve belirtilen teknik gereksinimlerle uyumludur.
@@ -7120,7 +7142,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 17. [3D cell/3D model ng hydrogen fuel cell stack | Shopee Philippines](https://shopee.ph/3D-cell-3D-model-ng-hydrogen-fuel-cell-stack-i.1614509721.41067475365)
+### 19. [3D cell/3D model ng hydrogen fuel cell stack | Shopee Philippines](https://shopee.ph/3D-cell-3D-model-ng-hydrogen-fuel-cell-stack-i.1614509721.41067475365)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen yakıt hücresi yığınına (stack) ait detaylı bir CAD modelidir ve bipolar plaka ile hücre yapısı tasarım gereksinimlerini teknik olarak tam karşılamaktadır.
@@ -7131,7 +7153,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 18. [Hydrogen Fuel Cells | Clean Energy Transforms Shipping & Aircraft](https://www.emobility-engineering.com/hydrogen/)
+### 20. [Hydrogen Fuel Cells | Clean Energy Transforms Shipping & Aircraft](https://www.emobility-engineering.com/hydrogen/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun bir PEM yakıt hücresi sisteminin detaylı CAD modelini ve bileşenlerini göstermektedir.
@@ -7142,7 +7164,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 19. [Ballard Launches Industry-Leading High-Power Density Fuel Cell Stack for Vehicle Propulsion | Nasdaq](https://www.nasdaq.com/press-release/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle)
+### 21. [Ballard Launches Industry-Leading High-Power Density Fuel Cell Stack for Vehicle Propulsion | Nasdaq](https://www.nasdaq.com/press-release/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 92` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, Ballard markasına ait endüstriyel standartlarda bir PEM yakıt hücresi yığını ve sıkıştırma bantlarının 3D CAD modelini göstermektedir.
@@ -7153,7 +7175,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 20. [Table 1 from Design and development of proton exchange membrane fuel cell using open pore ...](https://www.semanticscholar.org/paper/Design-and-development-of-proton-exchange-membrane-Baroutaji-Carton/a3bd7cdad2683d501b98df761e14c0f4734c8c43/figure/1)
+### 22. [Table 1 from Design and development of proton exchange membrane fuel cell using open pore ...](https://www.semanticscholar.org/paper/Design-and-development-of-proton-exchange-membrane-Baroutaji-Carton/a3bd7cdad2683d501b98df761e14c0f4734c8c43/figure/1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin CAD ortamında patlatılmış montaj çizimini ve bileşenlerini (MEA, akış plakaları, sıkıştırma elemanları) açıkça göstermektedir.
@@ -7164,7 +7186,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 21. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/tag/electrolysis)
+### 23. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/tag/electrolysis)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem teknolojisini temsil etmekte olup; birinci görsel sistem düzeyinde bir evrimi, ikinci görsel ise teknik gereksinimlerde belirtilen montaj sıkıştırma plakaları ve hücre yığını yapısını içeren bir CAD modelini göstermektedir.
@@ -7175,7 +7197,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 22. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/aluminium-fixture-plate-1)
+### 24. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/aluminium-fixture-plate-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi yığını montajında kullanılan bir sıkıştırma veya bağlantı plakası bileşeninin CAD modelini temsil etmektedir.
@@ -7186,7 +7208,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 23. [Ballard Power Systems Hydrogen Fuel Cell at Jennifer Bos blog](https://storage.googleapis.com/dtulaxeqsmfwre/ballard-power-systems-hydrogen-fuel-cell.html)
+### 25. [Ballard Power Systems Hydrogen Fuel Cell at Jennifer Bos blog](https://storage.googleapis.com/dtulaxeqsmfwre/ballard-power-systems-hydrogen-fuel-cell.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlarda bir yakıt hücresi sistemi olan Ballard FCmove-XD yığın donanımını göstermektedir ve hedef gereksinimleriyle tam uyumludur.
@@ -7197,7 +7219,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 24. [PEMFC MEA Test Hardware - Graphite – ElectroHy: the Decarbonization ...](https://electrohy.com/products/pemfc-single-cell-mea-test-hardware-graphite)
+### 26. [PEMFC MEA Test Hardware - Graphite – ElectroHy: the Decarbonization ...](https://electrohy.com/products/pemfc-single-cell-mea-test-hardware-graphite)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, bir yakıt hücresi yığınının temel bileşenleri olan bipolar plaka, membran elektrot takımı ve montaj plakalarını içeren teknik bir CAD montaj şemasını temsil etmektedir.
@@ -7208,7 +7230,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 25. [Development of Integrally Molded Bipolar Plates for All-Vanadium Redox ...](https://www.mdpi.com/1996-1073/9/5/350)
+### 27. [Development of Integrally Molded Bipolar Plates for All-Vanadium Redox ...](https://www.mdpi.com/1996-1073/9/5/350)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan bipolar plaka akış kanallarını gösteren teknik bir CAD modelidir ve kullanıcı gereksinimlerinde belirtilen teknik tasarım standartları ile örtüşmektedir.
@@ -7219,7 +7241,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 26. [3D Hydrogen Fuel Cell Stack 4 KW - TurboSquid 2252728](https://www.turbosquid.com/zh_cn/3d-models/3d-hydrogen-fuel-cell-stack-4-kw-2252728)
+### 28. [3D Hydrogen Fuel Cell Stack 4 KW - TurboSquid 2252728](https://www.turbosquid.com/zh_cn/3d-models/3d-hydrogen-fuel-cell-stack-4-kw-2252728)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi yığını donanımı için kritik bir bileşen olan montaj sıkıştırma plakalarını ve hücre istifini temsil eden teknik bir CAD modelidir.
@@ -7230,7 +7252,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 27. [An Open-Source Toolbox for PEM Fuel Cell Simulation](https://www.mdpi.com/2079-3197/6/2/38)
+### 29. [An Open-Source Toolbox for PEM Fuel Cell Simulation](https://www.mdpi.com/2079-3197/6/2/38)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik bileşenlerini (bipolar plakalar, MEA ve akış kanalları) ve sistem mimarisi evrimini içeren endüstriyel tasarımları temsil etmektedir.
@@ -7241,7 +7263,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 28. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/-6393)
+### 30. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/-6393)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin montajı ve mekanik yapısı ile ilgili SolidWorks ortamında hazırlanmış teknik bir CAD modelidir ve talep edilen yakıt hücresi sistem bileşenleri ile uyumludur.
@@ -7252,7 +7274,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 29. [Retrofitted mine haul trucks tapping Ballard fuel cells - Coast Reporter](https://www.coastreporter.net/resources-agriculture/retrofitted-mine-haul-trucks-tapping-ballard-fuel-cells-7083887)
+### 31. [Retrofitted mine haul trucks tapping Ballard fuel cells - Coast Reporter](https://www.coastreporter.net/resources-agriculture/retrofitted-mine-haul-trucks-tapping-ballard-fuel-cells-7083887)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü 2, Ballard Power Systems tarafından üretilen endüstriyel bir PEM yakıt hücresi yığını (stack) modülünü temsil etmektedir; bu ürün, Görüntü 1'de belirtilen yakıt hücresi sistemi gereksinimleriyle doğrudan uyumlu, yüksek teknolojili bir endüstriyel çözümdür.
@@ -7263,7 +7285,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 30. [Figure 1 from Multiphysics Field Distribution Characteristics within ...](https://www.semanticscholar.org/paper/Multiphysics-Field-Distribution-Characteristics-the-Xu-Kukolin/269aee4a96d7906974bf6455763aebeab547e8cb/figure/0)
+### 32. [Figure 1 from Multiphysics Field Distribution Characteristics within ...](https://www.semanticscholar.org/paper/Multiphysics-Field-Distribution-Characteristics-the-Xu-Kukolin/269aee4a96d7906974bf6455763aebeab547e8cb/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 1 genel bir yakıt hücresi sistem tasarım evrimini gösterirken, Görüntü 2 bu sistemlerin temel bileşeni olan bipolar plaka akış kanallarının teknik CAD modelini temsil etmektedir.
@@ -7274,7 +7296,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 31. [Experimental Power System Expands Flight Capabilities | AFCEA International](https://www.afcea.org/signal-media/experimental-power-system-expands-flight-capabilities)
+### 33. [Experimental Power System Expands Flight Capabilities | AFCEA International](https://www.afcea.org/signal-media/experimental-power-system-expands-flight-capabilities)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi sisteminin temel bileşeni olan yığın (stack) donanımını, montaj plakaları ve sıkıştırma mekanizmalarıyla teknik bir ürün olarak başarıyla temsil etmektedir.
@@ -7285,7 +7307,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 32. [MSE PRO MA-L-2B PEM Water Electrolyzer Stack, Max. Flow Rate 2.0 Nm3/h ...](https://www.msesupplies.com/products/mse-pro-ma-l-2b-pem-water-electrolyzer-stack-max-flow-rate-2-0-nm3-h)
+### 34. [MSE PRO MA-L-2B PEM Water Electrolyzer Stack, Max. Flow Rate 2.0 Nm3/h ...](https://www.msesupplies.com/products/mse-pro-ma-l-2b-pem-water-electrolyzer-stack-max-flow-rate-2-0-nm3-h)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi sistemlerinin temelini oluşturan bipolar plakalı istif (stack) donanımını ve montaj sıkıştırma plakalarını teknik bir doğrulukla temsil etmektedir.
@@ -7296,7 +7318,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 33. [SOFC fuel cell at ₹ 1565000/one unit | T Nagar | Chennai | ID: 22628412030](https://www.indiamart.com/proddetail/sofc-fuel-cell-22628412030.html)
+### 35. [SOFC fuel cell at ₹ 1565000/one unit | T Nagar | Chennai | ID: 22628412030](https://www.indiamart.com/proddetail/sofc-fuel-cell-22628412030.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan PEM yakıt hücresi yığınını (stack) göstermektedir; bu bileşen, Görsel 1'deki sistemin teknik gereksinimleri ve endüstriyel uygulama standartları ile tam uyumludur.
@@ -7307,7 +7329,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 34. [Materials Used In Solid Oxide Fuel Cell at Skye Zepps blog](https://storage.googleapis.com/dhxuufncjxqnae/materials-used-in-solid-oxide-fuel-cell.html)
+### 36. [Materials Used In Solid Oxide Fuel Cell at Skye Zepps blog](https://storage.googleapis.com/dhxuufncjxqnae/materials-used-in-solid-oxide-fuel-cell.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri için bipolar akış plakaları ve membran katmanlarını gösteren teknik bir şema veya modeldir.
@@ -7318,7 +7340,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 35. [Retrofitted mine haul trucks tapping Ballard fuel cells - Delta Optimist](https://www.delta-optimist.com/resources-agriculture/retrofitted-mine-haul-trucks-tapping-ballard-fuel-cells-7083887)
+### 37. [Retrofitted mine haul trucks tapping Ballard fuel cells - Delta Optimist](https://www.delta-optimist.com/resources-agriculture/retrofitted-mine-haul-trucks-tapping-ballard-fuel-cells-7083887)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, Ballard Power Systems markasına ait bir yakıt hücresi yığını (stack) modülünü temsil etmektedir; bu, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi sistemleri ve donanım standartlarıyla doğrudan uyumludur.
@@ -7329,7 +7351,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 36. [Rehlko Hydrogen Fuel Cell System: Zero-Emission Hydrogen Power | Power Systems | Rehlko | NA](https://www.powersystems.rehlko.com/hydrogen-fuel-cell-systems)
+### 38. [Rehlko Hydrogen Fuel Cell System: Zero-Emission Hydrogen Power | Power Systems | Rehlko | NA](https://www.powersystems.rehlko.com/hydrogen-fuel-cell-systems)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip yakıt hücresi sistemlerinin teknik tasarımını, montaj şemalarını ve temel bileşen entegrasyonlarını temsil eden CAD çizimleridir.
@@ -7340,7 +7362,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 37. [Understanding Solid Oxide Fuel Cell (SOFC) | Advantages, Disadvantages, Applications](https://lilys.ai/ko/notes/909968)
+### 39. [Understanding Solid Oxide Fuel Cell (SOFC) | Advantages, Disadvantages, Applications](https://lilys.ai/ko/notes/909968)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, katı oksit yakıt hücresi (SOFC) bileşenlerini ve istifleme mekanizmasını detaylı bir şekilde gösteren eşdeğer bir sistemdir.
@@ -7351,7 +7373,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 38. [Laser Cutting](https://fab.cba.mit.edu/classes/863.24/people/KyleJHorn/week01/week01_laser.html)
+### 40. [Laser Cutting](https://fab.cba.mit.edu/classes/863.24/people/KyleJHorn/week01/week01_laser.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinde kullanılan bileşenlerin (bipolar plaka veya conta desteği) bir parçası olan mekanik bir CAD modelini temsil etmektedir.
@@ -7362,7 +7384,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 39. [Visual Membrane Electrode Reaction Cell, Model: MEA-visualized](https://www.soeasyeco.com/products/visual-membrane-electrode-reaction-cell-model-mea-visualized)
+### 41. [Visual Membrane Electrode Reaction Cell, Model: MEA-visualized](https://www.soeasyeco.com/products/visual-membrane-electrode-reaction-cell-model-mea-visualized)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi stack donanımına, akış kanallarına ve sıkıştırma plakalarına ait CAD modelini göstermektedir.
@@ -7373,7 +7395,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 40. [Fuel Cell & Electrolyzer Module Updates - COMSOL® 6.0 Release Highlights](https://www.comsol.com/release/6.0/fuel-cell-and-electrolyzer-module)
+### 42. [Fuel Cell & Electrolyzer Module Updates - COMSOL® 6.0 Release Highlights](https://www.comsol.com/release/6.0/fuel-cell-and-electrolyzer-module)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temelini oluşturan bipolar plaka akış kanalları ve membran elektrot takımı yapısının teknik akışkanlar dinamiği (CFD) modellemesini temsil etmektedir.
@@ -7384,7 +7406,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 41. [Modeling Fuel Cells - Digital Engineering 24/7](https://www.digitalengineering247.com/article/modeling-fuel-cells/)
+### 43. [Modeling Fuel Cells - Digital Engineering 24/7](https://www.digitalengineering247.com/article/modeling-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınları için kritik bir bileşen olan bipolar plaka üzerindeki akış kanallarının CFD (Hesaplamalı Akışkanlar Dinamiği) analizini ve teknik tasarımını temsil etmektedir.
@@ -7395,7 +7417,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 42. [This Breakthrough in Hydrogen Fuel Cells Could Transform Commercial ...](https://www.eurosolar.com.au/emerging-energy-technologies/this-breakthrough-in-hydrogen-fuel-cells-could-transform-commercial-power/)
+### 44. [This Breakthrough in Hydrogen Fuel Cells Could Transform Commercial ...](https://www.eurosolar.com.au/emerging-energy-technologies/this-breakthrough-in-hydrogen-fuel-cells-could-transform-commercial-power/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin iç bileşenlerini ve akış hatlarını gösteren 3 boyutlu bir CAD/render modelidir.
@@ -7406,7 +7428,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 43. [Good Perfoemance 3000W Hydrogen Fuel Stack Air-Cooled Hydrogen Fuel ...](https://hfsinopower.en.made-in-china.com/product/hxzYBotVqJUW/China-Good-Perfoemance-3000W-Hydrogen-Fuel-Stack-Air-Cooled-Hydrogen-Fuel-Cell-Stack.html)
+### 45. [Good Perfoemance 3000W Hydrogen Fuel Stack Air-Cooled Hydrogen Fuel ...](https://hfsinopower.en.made-in-china.com/product/hxzYBotVqJUW/China-Good-Perfoemance-3000W-Hydrogen-Fuel-Stack-Air-Cooled-Hydrogen-Fuel-Cell-Stack.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, PEM yakıt hücresi sistemleri için gereken sıkıştırma plakaları, montaj donanımı ve akış bileşenlerini içeren profesyonel bir endüstriyel CAD modelidir.
@@ -7417,7 +7439,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 44. [Hydrogen Membrane Stock Illustrations – 345 Hydrogen Membrane Stock ...](https://www.dreamstime.com/illustration/hydrogen-membrane.html)
+### 46. [Hydrogen Membrane Stock Illustrations – 345 Hydrogen Membrane Stock ...](https://www.dreamstime.com/illustration/hydrogen-membrane.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel montajını gösterirken, Görsel 2 bu sistemin temelini oluşturan PEM yakıt hücresi yığını ve bipolar plaka bileşenlerinin teknik bir 3D modelini sunmaktadır.
@@ -7428,7 +7450,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 45. [GAC Group rolls off first self-developed 140kW hydrogen fuel cell stack ...](https://autonews.gasgoo.com/articles/news/gac-group-rolls-off-first-self-developed-140kw-hydrogen-fuel-cell-stack-70036467)
+### 47. [GAC Group rolls off first self-developed 140kW hydrogen fuel cell stack ...](https://autonews.gasgoo.com/articles/news/gac-group-rolls-off-first-self-developed-140kw-hydrogen-fuel-cell-stack-70036467)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, PEM yakıt hücresi yığınına ait montaj ve sıkıştırma plakalarını gösteren teknik bir donanım bileşenidir; ilk görseldeki sistemin temelini oluşturan fiziksel stack yapısı ile doğrudan uyumludur.
@@ -7439,7 +7461,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 46. [Fuel Cell System Development For Heavy Duty Application – AHPTFH](https://threeminutepoetry.de/fuel-cell-system-development-for-heavy-duty-application/)
+### 48. [Fuel Cell System Development For Heavy Duty Application – AHPTFH](https://threeminutepoetry.de/fuel-cell-system-development-for-heavy-duty-application/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip yakıt hücresi sistemlerinin teknik bileşenlerini, stack yapısını ve alt sistem entegrasyonunu gösteren teknik dokümantasyon ve tasarım modelleridir.
@@ -7450,7 +7472,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 47. [Fuel Cell Stack 3D - TurboSquid 1725840](https://www.turbosquid.com/3d-models/fuel-cell-stack-3d-1725840)
+### 49. [Fuel Cell Stack 3D - TurboSquid 1725840](https://www.turbosquid.com/3d-models/fuel-cell-stack-3d-1725840)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan PEM veya katı oksit yakıt hücresi yığınının (stack) teknik CAD modelini temsil etmektedir.
@@ -7461,7 +7483,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 48. [Research | Department of Advanced Powertrains | IAF | Mechanical ...](https://www.tu-chemnitz.de/projekt/alf/content.php?view=page&page_id=7&lang=en)
+### 50. [Research | Department of Advanced Powertrains | IAF | Mechanical ...](https://www.tu-chemnitz.de/projekt/alf/content.php?view=page&page_id=7&lang=en)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan bipolar plakalar, membran elektrot takımları ve yığın donanımının detaylı teknik CAD modelini göstermektedir; bu, talep edilen yakıt hücresi sistemi bileşenleri ile doğrudan örtüşmektedir.
@@ -7472,7 +7494,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 49. [EOL - END OF LINE TEST BENCH FOR SOLID OXIDE FUEL CELLS STACK ASSEMBLY ...](https://www.marposs.com/fre/product/solid-oxide-fuel-cells-stack-assembly)
+### 51. [EOL - END OF LINE TEST BENCH FOR SOLID OXIDE FUEL CELLS STACK ASSEMBLY ...](https://www.marposs.com/fre/product/solid-oxide-fuel-cells-stack-assembly)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri ve stack donanımlarının testi için kullanılan endüstriyel bir test ünitesini (EOL) göstermektedir.
@@ -7483,7 +7505,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 50. [Fuel Cell Assembly - Dymax](https://dymax.com/markets/energy/fuel-cell-assembly)
+### 52. [Fuel Cell Assembly - Dymax](https://dymax.com/markets/energy/fuel-cell-assembly)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin donanımını ve sıkıştırma plakalarını gösteren endüstriyel bir prototip veya montaj CAD modelidir.
@@ -7494,7 +7516,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 51. [Fuel Cell Graphite Bipolar Plate Moulding Hydraulic Press Production Line - Press Machine and ...](https://bdf36fb09f912c76.en.made-in-china.com/product/yxiUCowdPOkc/China-Fuel-Cell-Graphite-Bipolar-Plate-Moulding-Hydraulic-Press-Production-Line.html)
+### 53. [Fuel Cell Graphite Bipolar Plate Moulding Hydraulic Press Production Line - Press Machine and ...](https://bdf36fb09f912c76.en.made-in-china.com/product/yxiUCowdPOkc/China-Fuel-Cell-Graphite-Bipolar-Plate-Moulding-Hydraulic-Press-Production-Line.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip yakıt hücresi sistem mimarilerini, bileşen entegrasyonlarını ve sistem montaj şemalarını yansıtan teknik dokümantasyon ve CAD tabanlı tasarım verileridir.
@@ -7505,7 +7527,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 52. [Graphite Bipolar-Plate MEA Cell | ScienceGears](https://www.sciencegears.com.au/bipolar-plate-membrane-electrode-electrolytic-cell)
+### 54. [Graphite Bipolar-Plate MEA Cell | ScienceGears](https://www.sciencegears.com.au/bipolar-plate-membrane-electrode-electrolytic-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel yapı taşı olan bir test hücresi veya yığın donanımının CAD modelini temsil etmektedir ve kullanıcı gereksinimlerinde belirtilen montaj sıkıştırma plakaları ile yapısal uyum içindedir.
@@ -7516,7 +7538,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 53. [Fuel Cell Manufacturing | Laserax](https://www.laserax.com/fuel-cell-manufacturing)
+### 55. [Fuel Cell Manufacturing | Laserax](https://www.laserax.com/fuel-cell-manufacturing)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bir bileşeni olan bipolar plaka akış kanalının detaylı bir CAD modelini temsil etmektedir ve kullanıcı gereksinimleriyle doğrudan örtüşmektedir.
@@ -7527,7 +7549,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 54. [Exploded view of power stack figure 9 shows an exploded view](https://www.academia.edu/figures/26511766/figure-9-exploded-view-of-power-stack-shows-an-exploded-view)
+### 56. [Exploded view of power stack figure 9 shows an exploded view](https://www.academia.edu/figures/26511766/figure-9-exploded-view-of-power-stack-shows-an-exploded-view)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik tasarım aşamalarını ve istif donanım detaylarını (sıkıştırma plakaları, soğutma modülleri) gösteren endüstriyel yakıt hücresi mimarileri ile uyumludur.
@@ -7538,7 +7560,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 55. [Ballard Power Aktie Prognose 2026: Kommt jetzt der Durchbruch?](https://finment.com/boerse-aktien/wasserstoff-aktien/ballard-power-aktie-prognose/)
+### 57. [Ballard Power Aktie Prognose 2026: Kommt jetzt der Durchbruch?](https://finment.com/boerse-aktien/wasserstoff-aktien/ballard-power-aktie-prognose/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2'deki Ballard Power Systems'e ait yakıt hücresi yığını, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi donanımı ve montaj sıkıştırma plakaları ile tam uyumluluk göstermektedir.
@@ -7549,7 +7571,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 56. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/single-part-compliant-flexure-plate-locking-mechanism-1)
+### 58. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/single-part-compliant-flexure-plate-locking-mechanism-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığınlarının (stack) montajı için kullanılan bir sıkıştırma mekanizmasının teknik CAD modelini göstermektedir, bu da sistemin alt montaj gereksinimleri ile doğrudan uyumludur.
@@ -7560,7 +7582,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 57. [3D Hydrogen Fuel Cell Car Chassis - TurboSquid 2052897](https://www.turbosquid.com/3d-models/3d-hydrogen-fuel-cell-car-chassis-2052897)
+### 59. [3D Hydrogen Fuel Cell Car Chassis - TurboSquid 2052897](https://www.turbosquid.com/3d-models/3d-hydrogen-fuel-cell-car-chassis-2052897)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, hidrojen yakıt hücreli bir otomotiv şasisini ve entegre hidrojen depolama sistemini göstermektedir; bu, talep edilen yakıt hücresi sistem teknolojisinin (PEMFC) mobil bir uygulama üzerindeki teknik karşılığıdır.
@@ -7571,7 +7593,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 58. [Hydrogen Fuel Cell SUV Chassis X-Ray 3D Model - TurboSquid 2052892](https://www.turbosquid.com/3d-models/hydrogen-fuel-cell-suv-chassis-xray-3d-model-2052892)
+### 60. [Hydrogen Fuel Cell SUV Chassis X-Ray 3D Model - TurboSquid 2052892](https://www.turbosquid.com/3d-models/hydrogen-fuel-cell-suv-chassis-xray-3d-model-2052892)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Referans görseldeki sabit yakıt hücresi sistemi ile aday görseldeki hidrojen yakıt hücreli araç şasi platformu, aynı teknolojik temel olan PEM yakıt hücresi teknolojisini ve genel mühendislik prensiplerini temsil etmektedir.
@@ -7582,7 +7604,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 59. [Figure 3 - from CFD modeling and simulation of PEM fuel cell](https://www.academia.edu/figures/10891302/figure-3-membrane-cathode-interface-showing-the-distribution)
+### 61. [Figure 3 - from CFD modeling and simulation of PEM fuel cell](https://www.academia.edu/figures/10891302/figure-3-membrane-cathode-interface-showing-the-distribution)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sisteminin temel bileşenlerini oluşturan bipolar plaka (BP), membran elektrot takımı (MEA) ve gaz akış kanallarının (GFC) teknik bir CAD modelini detaylı şekilde göstermektedir.
@@ -7593,7 +7615,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 60. [Titanium Bipolar Plates: The Ideal Choice for Eco-Friendly Fuel Cell ...](https://www.sintered-mesh.com/technology/titanium-bipolar-plate-hydrogen-pem-fuel-cell.html)
+### 62. [Titanium Bipolar Plates: The Ideal Choice for Eco-Friendly Fuel Cell ...](https://www.sintered-mesh.com/technology/titanium-bipolar-plate-hydrogen-pem-fuel-cell.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi bileşenlerini ve titanyum bipolar plakaların patlatılmış montaj CAD modelini açıkça göstermektedir.
@@ -7604,7 +7626,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 61. [Hydrogen fuel cell - Free 3D Print Model - MakerWorld](https://makerworld.com/en/models/1146422-hydrogen-fuel-cell)
+### 63. [Hydrogen fuel cell - Free 3D Print Model - MakerWorld](https://makerworld.com/en/models/1146422-hydrogen-fuel-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel bileşeni olan PEM yakıt hücresi yığınının (stack) tipik bir CAD modelini temsil etmektedir.
@@ -7615,7 +7637,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 62. [Fuel Cell Bipolarplate 3D Model $39 - .c4d .3ds .obj .fbx - Free3D](https://free3d.com/3d-model/fuel-cell-bipolarplate-7542.html)
+### 64. [Fuel Cell Bipolarplate 3D Model $39 - .c4d .3ds .obj .fbx - Free3D](https://free3d.com/3d-model/fuel-cell-bipolarplate-7542.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bir bileşeni olan bipolar plakanın teknik CAD modelini göstermektedir; bu, talep edilen teknik çizim gereksinimleri ile tam uyumludur.
@@ -7626,7 +7648,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 63. [Benefits of Fuel Cells in Energy Efficient Power Generation](https://www.fuelcellenergy.com/blog/benefits-of-fuel-cells)
+### 65. [Benefits of Fuel Cells in Energy Efficient Power Generation](https://www.fuelcellenergy.com/blog/benefits-of-fuel-cells)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, FuelCell Energy markasına ait endüstriyel ölçekli bir yakıt hücresi sistemini temsil etmekte olup, referans ile aynı endüstriyel teknoloji kategorisinde yer alan ticari bir üründür.
@@ -7637,7 +7659,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 64. [fuel cell 3D Models | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/fuel-cell/)
+### 66. [fuel cell 3D Models | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temel bileşeni olan membran elektrot takımı (MEA) ve bipolar plaka montajının teknik bir CAD modelini temsil etmektedir.
@@ -7648,7 +7670,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 65. [The Future of Fuel Cell Stacks: Why Metallic Bipolar Plates are ...](https://www.nbyichou.com/news/the-future-of-fuel-cell-stacks-why-metallic-bipolar-plates-are-replacing-graphite.html)
+### 67. [The Future of Fuel Cell Stacks: Why Metallic Bipolar Plates are ...](https://www.nbyichou.com/news/the-future-of-fuel-cell-stacks-why-metallic-bipolar-plates-are-replacing-graphite.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücreleri için bipolar plaka akış kanalları ve üretim hattını gösteren CAD tabanlı bir sistem sunmaktadır.
@@ -7659,7 +7681,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 66. [Download Low Impact Fixed-Force Manual Clamp & Soft-Touch Fixture ...](https://www.mechstream.com/low-impact-drawing/)
+### 68. [Download Low Impact Fixed-Force Manual Clamp & Soft-Touch Fixture ...](https://www.mechstream.com/low-impact-drawing/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için tanımlanan membran elektrot takımı veya plaka sıkıştırma mekanizmasına ait bir teknik CAD modeli temsil etmektedir.
@@ -7670,7 +7692,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 67. [Download Reliable Simple Clamping Fixture Drawing - MechStream](https://www.mechstream.com/pt/simple-clamping-fixture-drawing/)
+### 69. [Download Reliable Simple Clamping Fixture Drawing - MechStream](https://www.mechstream.com/pt/simple-clamping-fixture-drawing/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığını montajı için kullanılan bir sıkıştırma plakası veya tutucu düzeneğinin teknik CAD modelini temsil etmektedir ve kullanıcı gereksinimlerindeki montaj donanımı tanımıyla örtüşmektedir.
@@ -7681,7 +7703,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 68. [Efficient Manufacturing Techniques for Bipolar Plates: Advances in Fuel ...](https://www.iws.fraunhofer.de/en/newsandmedia/press_releases/2025/press-release_2025-02_Bipolar_Plates_Fuel_Cell_Production.html)
+### 70. [Efficient Manufacturing Techniques for Bipolar Plates: Advances in Fuel ...](https://www.iws.fraunhofer.de/en/newsandmedia/press_releases/2025/press-release_2025-02_Bipolar_Plates_Fuel_Cell_Production.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartlara uygun bir yakıt hücresi sisteminin test veya montaj aşamasındaki donanımını göstermektedir.
@@ -7692,7 +7714,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 69. [#mechanicalengineering #hydrogen #fuelcell #solidworks #caddesign # ...](https://www.linkedin.com/feed/update/urn:li:activity:7320193719796744195/)
+### 71. [#mechanicalengineering #hydrogen #fuelcell #solidworks #caddesign # ...](https://www.linkedin.com/feed/update/urn:li:activity:7320193719796744195/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, hidrojen yakıt hücresi sisteminin bileşenlerini (yığın, soğutma devresi ve hidrojen depolama) içeren mühendislik tasarım modellerini temsil etmektedir.
@@ -7703,7 +7725,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 70. [Channel Flow Field Plates | Switzer](https://www.switzermfg.com/products/flow-field-plates/)
+### 72. [Channel Flow Field Plates | Switzer](https://www.switzermfg.com/products/flow-field-plates/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel bileşeni olan bipolar plaka akış kanallarını net bir şekilde göstermektedir.
@@ -7714,7 +7736,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 71. [Figure 4 from Multiphysics Field Distribution Characteristics within the One-Cell Solid Oxide ...](https://www.semanticscholar.org/paper/Multiphysics-Field-Distribution-Characteristics-the-Xu-Kukolin/269aee4a96d7906974bf6455763aebeab547e8cb/figure/1)
+### 73. [Figure 4 from Multiphysics Field Distribution Characteristics within the One-Cell Solid Oxide ...](https://www.semanticscholar.org/paper/Multiphysics-Field-Distribution-Characteristics-the-Xu-Kukolin/269aee4a96d7906974bf6455763aebeab547e8cb/figure/1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi bipolar plaka akış kanalları ve akış simülasyonunu gösteren bir CAD ve CFD analiz modelidir.
@@ -7725,7 +7747,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 72. [Extruded graphite bipolar plates, carbon plate, customized carbon ...](https://www.yuhacreate.com/products/extruded-graphite-bipolar-plates.html)
+### 74. [Extruded graphite bipolar plates, carbon plate, customized carbon ...](https://www.yuhacreate.com/products/extruded-graphite-bipolar-plates.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi sistemleri için gerekli olan bipolar plaka akış kanalları ve membran elemanlarının 3D CAD modellerini göstermektedir.
@@ -7736,7 +7758,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 73. [Fuel Cell Technology: Powering the Future](https://www.ballard.com/)
+### 75. [Fuel Cell Technology: Powering the Future](https://www.ballard.com/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun bir yakıt hücresi stack donanımını (Ballard benzeri PEMFC) göstermektedir.
@@ -7747,7 +7769,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 74. [Membrane Electrode Assembly Gas Diffusion Flow Cell – Franklab](https://franklab.shop/products/membrane-electrode-assembly-gas-diffusion-electrolysis-cell)
+### 76. [Membrane Electrode Assembly Gas Diffusion Flow Cell – Franklab](https://franklab.shop/products/membrane-electrode-assembly-gas-diffusion-electrolysis-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin genel mimarisini gösterirken, aday görsel bu sistemin temel bileşeni olan PEM yakıt hücresi yığınının (stack) teknik CAD modelini temsil etmektedir.
@@ -7758,7 +7780,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 75. [Ballard Announces Launch Of FCmoveTM-HD+ That Is 40% More Compact And ...](https://fuelcellsworks.com/news/ballard-announces-launch-of-fcmovetm-hd-that-is-40-more-compact-and-over-30-lighter/)
+### 77. [Ballard Announces Launch Of FCmoveTM-HD+ That Is 40% More Compact And ...](https://fuelcellsworks.com/news/ballard-announces-launch-of-fcmovetm-hd-that-is-40-more-compact-and-over-30-lighter/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, Ballard Power Systems markasına ait bir PEM yakıt hücresi sistemi (FCmove-HD+) gösterdiği için hedef sistem gereksinimlerini başarıyla karşılamaktadır.
@@ -7769,7 +7791,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 76. [Eco Tech: New SOFC Seal can provide more energy at less cost - Ecofriend](https://ecofriend.com/eco-tech-eco-tech-new-sofc-seal-can-provide-more-energy-at-less-cost.html)
+### 78. [Eco Tech: New SOFC Seal can provide more energy at less cost - Ecofriend](https://ecofriend.com/eco-tech-eco-tech-new-sofc-seal-can-provide-more-energy-at-less-cost.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, katı oksit yakıt hücresi (SOFC) bileşenlerinin ve katmanlarının teknik CAD modelini göstermektedir ve kullanıcı gereksinimleriyle tam olarak eşleşmektedir.
@@ -7780,7 +7802,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 77. [Enhancing Battery Performance: HHGRAPHITE Graphite Bipolar Plates Power ...](https://www.hhgraphite.com/enhancing-battery-performance-hhgraphite-graphite-bipolar-plates-power-fuel-cells-and-flow-batteries.html)
+### 79. [Enhancing Battery Performance: HHGRAPHITE Graphite Bipolar Plates Power ...](https://www.hhgraphite.com/enhancing-battery-performance-hhgraphite-graphite-bipolar-plates-power-fuel-cells-and-flow-batteries.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2'de yer alan grafit bipolar plakalar, yakıt hücresi sistemlerinin (PEMFC) temel teknik bileşenleri olup, görsel 1'de belirtilen yakıt hücresi yığını (stack) donanım gereksinimleri ile doğrudan uyumludur.
@@ -7791,7 +7813,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 78. [Pressurized SOFC test stand arrives | Clean Energy Lab Site ...](https://labs.wsu.edu/cleanenergy/2016/07/08/pressurized-sofc-test-stand-arrives/)
+### 80. [Pressurized SOFC test stand arrives | Clean Energy Lab Site ...](https://labs.wsu.edu/cleanenergy/2016/07/08/pressurized-sofc-test-stand-arrives/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin bipolar plakalar, membran elektrot takımı ve montaj sıkıştırma plakalarını içeren detaylı bir CAD montaj patlatılmış görünümünü göstermektedir.
@@ -7802,7 +7824,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 79. [Solid Oxide Fuel Cell Battery - Defender/Performer Builds - download ...](https://www.cadcrowd.com/3d-models/adaptive-energy-llc-sofc-battery-prototype-build)
+### 81. [Solid Oxide Fuel Cell Battery - Defender/Performer Builds - download ...](https://www.cadcrowd.com/3d-models/adaptive-energy-llc-sofc-battery-prototype-build)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun bir yakıt hücresi stack donanımının CAD modelini göstermektedir ve talep edilen yakıt hücresi sistemi kriterlerini karşılamaktadır.
@@ -7813,7 +7835,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 80. [Next Generation Fuel Cell Stack Development in Project NEWBORN](https://powercellgroup.com/next-generation-fuel-cell-stack-development-in-project-newborn/)
+### 82. [Next Generation Fuel Cell Stack Development in Project NEWBORN](https://powercellgroup.com/next-generation-fuel-cell-stack-development-in-project-newborn/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel yakıt hücresi sistemlerinin teknik bileşenlerini, gaz yönetimi, termal kontrol ve montaj mimarisi açısından benzer şekilde temsil etmektedir.
@@ -7824,7 +7846,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 81. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/mechanical-housing-2)
+### 83. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/mechanical-housing-2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinde kullanılan soğutma/ısı emici blok veya montaj çerçevesi gibi stack donanımı bileşenlerini temsil eden teknik bir CAD modelidir.
@@ -7835,7 +7857,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 82. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/box-172)
+### 84. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/box-172)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bir bileşeni olan montaj sıkıştırma plakaları ve istif yapısını (stack assembly) içeren bir CAD modelini temsil etmektedir.
@@ -7846,7 +7868,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 83. [Ballard Announces Orders For 31 Fuel Cell Engines To A Leading Global ...](https://fuelcellsworks.com/news/ballard-announces-orders-for-31-fuel-cell-engines-to-a-leading-global-construction-electric-power-off-road-equipment-manufacturer/)
+### 85. [Ballard Announces Orders For 31 Fuel Cell Engines To A Leading Global ...](https://fuelcellsworks.com/news/ballard-announces-orders-for-31-fuel-cell-engines-to-a-leading-global-construction-electric-power-off-road-equipment-manufacturer/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, Ballard Power Systems tarafından üretilen endüstriyel bir PEM yakıt hücresi sisteminin teknik montaj ve yapısal CAD modelini göstermektedir, bu da sistemin gereksinimlerini karşılamaktadır.
@@ -7857,7 +7879,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 84. [Buy Membrane Electrode Assembly MEA Electrolyzer 4c㎡ 2x2cm channel ...](https://www.dekresearch.com/membrane-electrode-assembly-mea-electrolyzer-4c㎡-2x2cm-channel-width-1mm-4022.html)
+### 86. [Buy Membrane Electrode Assembly MEA Electrolyzer 4c㎡ 2x2cm channel ...](https://www.dekresearch.com/membrane-electrode-assembly-mea-electrolyzer-4c㎡-2x2cm-channel-width-1mm-4022.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temel bileşeni olan PEM yakıt hücresi yığın donanımını (bipolar plakalar ve montaj düzeneği) doğrudan temsil etmektedir.
@@ -7868,7 +7890,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 85. [3D design Hydrogen Fuel Cell - Tinkercad](https://www.tinkercad.com/things/1GhWWUOPEaR)
+### 87. [3D design Hydrogen Fuel Cell - Tinkercad](https://www.tinkercad.com/things/1GhWWUOPEaR)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, bir yakıt hücresi yığınının (stack) katmanlı yapısını, bipolar plakaları ve membran elektrot takımı bileşenlerini teknik çizim/CAD model formatında detaylandırmaktadır, bu da sistemin temel çalışma mekanizmasını teknik gereksinimlere uygun olarak göstermektedir.
@@ -7879,7 +7901,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 86. [Graphite for Hydrogen Fuel Cells - Carbin Grafit Karbon San. Tic. Ltd. Şti](https://www.carbinltd.com/en/graphite-for-hydrogen-fuel-cells/)
+### 88. [Graphite for Hydrogen Fuel Cells - Carbin Grafit Karbon San. Tic. Ltd. Şti](https://www.carbinltd.com/en/graphite-for-hydrogen-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, bir yakıt hücresi yığınının (stack) bileşenlerini ve katmanlı yapısını detaylı bir şekilde temsil eden teknik bir model olup, belirtilen PEM/SOFC sistemlerinin tasarım gereksinimleriyle uyumludur.
@@ -7890,7 +7912,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 87. [Packaging structure of integrated fuel cell stack and assembling method ...](https://eureka.patsnap.com/patent-CN111785999A)
+### 89. [Packaging structure of integrated fuel cell stack and assembling method ...](https://eureka.patsnap.com/patent-CN111785999A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi yığını ve montaj donanımlarının teknik montaj çizimini detaylı bir şekilde göstermektedir.
@@ -7901,7 +7923,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 88. [ZSW: Generic fuel cell stack: open development platform for industry](https://www.zsw-bw.de/en/projects/brennstoffzellen/generic-fuel-cell-stack-open-development-platform-for-industry.html)
+### 90. [ZSW: Generic fuel cell stack: open development platform for industry](https://www.zsw-bw.de/en/projects/brennstoffzellen/generic-fuel-cell-stack-open-development-platform-for-industry.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel yakıt hücresi istiflerini (fuel cell stack) temsil etmektedir; biri sistem seviyesinde bir tasarım evrimini, diğeri ise bileşen seviyesinde bir yakıt hücresi yığını CAD modelini göstermektedir.
@@ -7912,7 +7934,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 89. [Ballard Fuel Systems , Ballard’s Commitment to Fuel Cell Technology – SSMSR](https://tour.qiqtek.com/ballard-fuel-systems-ballard-s-commitment-to-fuel-cell-technology/)
+### 91. [Ballard Fuel Systems , Ballard’s Commitment to Fuel Cell Technology – SSMSR](https://tour.qiqtek.com/ballard-fuel-systems-ballard-s-commitment-to-fuel-cell-technology/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartlarda bir PEM yakıt hücresi yığını olan Ballard FCmove-HD+ modelinin teknik CAD tasarımını içermektedir ve gereksinimlerde belirtilen yakıt hücresi sistemi tanımıyla tam uyumludur.
@@ -7923,7 +7945,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 90. [SOFC Cell Power Generation System Manufacturer | Gelan](https://gelanpetro.com/solutions/solid-oxide-fuel-cell-system/)
+### 92. [SOFC Cell Power Generation System Manufacturer | Gelan](https://gelanpetro.com/solutions/solid-oxide-fuel-cell-system/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, hidrojen yakıt hücresi sisteminin şematik ve CAD tabanlı tasarımını sunarak, kullanıcı gereksinimlerinde belirtilen yakıt hücresi sistem mimarisi ile teknik işlevsellik açısından uyumluluk göstermektedir.
@@ -7934,7 +7956,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 91. [Fuel Cell Stack 3D, Incl. battery & cell - Envato](https://elements.envato.com/fuel-cell-stack-QRA6VLJ)
+### 93. [Fuel Cell Stack 3D, Incl. battery & cell - Envato](https://elements.envato.com/fuel-cell-stack-QRA6VLJ)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınının temel donanım bileşenlerini (bipolar plakalar, sıkıştırma uç plakaları ve montaj donanımı) temsil eden teknik bir CAD modelidir.
@@ -7945,7 +7967,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 92. [Figure 1 from Open-source computational model of a solid oxide fuel ...](https://www.semanticscholar.org/paper/Open-source-computational-model-of-a-solid-oxide-Beale-Choi/cf816c5dbcaa552fc1f2bcb4e4ddceb6babc26a3/figure/0)
+### 94. [Figure 1 from Open-source computational model of a solid oxide fuel ...](https://www.semanticscholar.org/paper/Open-source-computational-model-of-a-solid-oxide-Beale-Choi/cf816c5dbcaa552fc1f2bcb4e4ddceb6babc26a3/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sisteminin temel yapı taşı olan bipolar plaka ve akış kanallarını detaylandıran teknik bir CAD modelidir, kullanıcı gereksinimlerindeki yakıt hücresi donanımı tanımıyla teknik olarak örtüşmektedir.
@@ -7956,7 +7978,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 93. [Membrane Electrode Assembly Cells Manufacturer | MEA Cells – SEMOKIM](https://www.semokim.com/membrane-electrode-assembly-cells/)
+### 95. [Membrane Electrode Assembly Cells Manufacturer | MEA Cells – SEMOKIM](https://www.semokim.com/membrane-electrode-assembly-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel konfigürasyonunu gösterirken, görsel 2 bu sistemlerin temelini oluşturan bir PEM yakıt hücresi yığınının (stack) teknik CAD modelini temsil etmektedir.
@@ -7967,7 +7989,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 94. [High stability graphite bipolar plates for fuel cells factory ...](https://www.china-vet.com/high-stability-graphite-bipolar-plates-for-fuel-cells.html)
+### 96. [High stability graphite bipolar plates for fuel cells factory ...](https://www.china-vet.com/high-stability-graphite-bipolar-plates-for-fuel-cells.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri için kritik bir bileşen olan serpantin akış kanallarına sahip bipolar plaka göstermektedir.
@@ -7978,7 +8000,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 95. [Flexible Graphite Bipolar Plate Molding Hydraulic Press Production Line ...](https://bdf36fb09f912c76.en.made-in-china.com/product/qxcrlCGAYOVf/China-Flexible-Graphite-Bipolar-Plate-Molding-Hydraulic-Press-Production-Line.html)
+### 97. [Flexible Graphite Bipolar Plate Molding Hydraulic Press Production Line ...](https://bdf36fb09f912c76.en.made-in-china.com/product/qxcrlCGAYOVf/China-Flexible-Graphite-Bipolar-Plate-Molding-Hydraulic-Press-Production-Line.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, yakıt hücresi sistem bileşenlerini ve stack modüllerini içeren bir CAD modelini temsil etmekte olup, endüstriyel yakıt hücresi montaj gereksinimleri ile uyumludur.
@@ -7989,7 +8011,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 96. [Resource Hub - Ballard](https://www.ballard.com/publication/fcgen-hps/)
+### 98. [Resource Hub - Ballard](https://www.ballard.com/publication/fcgen-hps/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlarda bir yakıt hücresi sistemi yığını (Ballard FCgen-HPS) göstermektedir ve yakıt hücresi sistemi gereksinimleriyle doğrudan uyumludur.
@@ -8000,7 +8022,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 97. [Ballard Unveils Next Generation Zero-Emission Fuel Cell Stack for Heavy ...](https://www.newswire.ca/news-releases/ballard-unveils-next-generation-zero-emission-fuel-cell-stack-for-heavy-duty-motive-market-693675661.html)
+### 99. [Ballard Unveils Next Generation Zero-Emission Fuel Cell Stack for Heavy ...](https://www.newswire.ca/news-releases/ballard-unveils-next-generation-zero-emission-fuel-cell-stack-for-heavy-duty-motive-market-693675661.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, Ballard Power Systems markasına ait bir PEM yakıt hücresi yığını (stack) donanımını göstermekte olup, sistem gereksinimleri ile tam uyumludur.
@@ -8011,7 +8033,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 98. [Ballard presents 120 kW fuel cell module for heavy-duty vehicles ...](https://www.evearly.news/en/ballard-presents-120-kw-fuel-cell-module-for-heavy-duty-vehicles/)
+### 100. [Ballard presents 120 kW fuel cell module for heavy-duty vehicles ...](https://www.evearly.news/en/ballard-presents-120-kw-fuel-cell-module-for-heavy-duty-vehicles/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun ticari bir yakıt hücresi sistemini (Ballard FCmove) göstermektedir ve hedef sistem gereksinimlerini tam olarak karşılamaktadır.
@@ -8022,7 +8044,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 99. [Ballard Power unveils new fuel cell module for city buses - electrive.com](https://www.electrive.com/2025/09/23/ballard-power-unveils-new-fuel-cell-module-for-city-buses/)
+### 101. [Ballard Power unveils new fuel cell module for city buses - electrive.com](https://www.electrive.com/2025/09/23/ballard-power-unveils-new-fuel-cell-module-for-city-buses/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun bir Ballard yakıt hücresi sistemini göstermektedir ve hedef sistemle işlevsel olarak eşdeğerdir.
@@ -8033,7 +8055,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 100. [FCmove® - Heavy Duty Motive Modules - Ballard](https://www.ballard.com/fcmove/)
+### 102. [FCmove® - Heavy Duty Motive Modules - Ballard](https://www.ballard.com/fcmove/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun ticari bir Ballard PEM yakıt hücresi sistemi stack donanımını göstermektedir.
@@ -8044,7 +8066,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 101. [PEMFC stack for heavy-duty applications based on a modular bipolar ...](https://www.dlr.de/en/tt/research-transfer/expertise/research-area-fuel-cells/low-temperature-pem-fuel-cells/pemfc-stack-for-heavy-duty-applications-based-on-a-modular-bipolar-plate-design)
+### 103. [PEMFC stack for heavy-duty applications based on a modular bipolar ...](https://www.dlr.de/en/tt/research-transfer/expertise/research-area-fuel-cells/low-temperature-pem-fuel-cells/pemfc-stack-for-heavy-duty-applications-based-on-a-modular-bipolar-plate-design)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temelini oluşturan bir PEM yığınına ait (stack) teknik bir CAD modelidir ve belirtilen teknik gereksinimlerle doğrudan uyumludur.
@@ -8055,7 +8077,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 102. [Ballard will launch heavy-duty fuel cell modules for public transport ...](https://www.sustainable-bus.com/components/ballard-uitp-summit-2023-fuel-cell/)
+### 104. [Ballard will launch heavy-duty fuel cell modules for public transport ...](https://www.sustainable-bus.com/components/ballard-uitp-summit-2023-fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, Ballard Power Systems markasına ait endüstriyel bir PEM yakıt hücresi sistemi stack donanımını göstermektedir ve sistem gereksinimleriyle uyumludur.
@@ -8066,7 +8088,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 103. [3D Model: fuel cell stack machine with metallic silver chassis blue ...](https://studio.tripo3d.ai/3d-model/fuel-cell-stack-machine-with-metallic-silver-chassis-blue-highlights-8d63795e-8b78-4910-84f0-d880f5c317cf)
+### 105. [3D Model: fuel cell stack machine with metallic silver chassis blue ...](https://studio.tripo3d.ai/3d-model/fuel-cell-stack-machine-with-metallic-silver-chassis-blue-highlights-8d63795e-8b78-4910-84f0-d880f5c317cf)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun bir yakıt hücresi yığını ve yardımcı sistem donanımını (PEMFC stack hardware) göstermektedir.
@@ -8077,7 +8099,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 104. [Optimization Design of a Parallel Flow Field for PEMFC with Bosses in ...](https://www.mdpi.com/1996-1073/16/14/5492)
+### 106. [Optimization Design of a Parallel Flow Field for PEMFC with Bosses in ...](https://www.mdpi.com/1996-1073/16/14/5492)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri için kritik bir bileşen olan bipolar plaka akış kanallarının CAD modelini göstermektedir ve kullanıcı gereksinimleriyle doğrudan uyumludur.
@@ -8088,7 +8110,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 105. [High-Purity Titanium Bipolar Plates MEA Electrolysis Cell | StonyLab](https://stonylab.com/products/5cm2-flow-electrochemical-cell)
+### 107. [High-Purity Titanium Bipolar Plates MEA Electrolysis Cell | StonyLab](https://stonylab.com/products/5cm2-flow-electrochemical-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi sisteminin temel bileşenleri olan membran elektrot takımı, bipolar plakalar ve montaj donanımının patlatılmış teknik montaj çizimini temsil etmektedir.
@@ -8099,7 +8121,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 106. [Electric Vehicles Drive the Need for Advancement in Laser Welding ...](https://www.photonics.com/Articles/Electric-Vehicles-Drive-the-Need-for-Advancement/a70274)
+### 108. [Electric Vehicles Drive the Need for Advancement in Laser Welding ...](https://www.photonics.com/Articles/Electric-Vehicles-Drive-the-Need-for-Advancement/a70274)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip yakıt hücresi sistemi bileşenlerini ve stack montaj teknolojilerini yansıtmakta olup, teknik gereksinimlerle tam uyumludur.
@@ -8110,7 +8132,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 107. [North American Clean Energy - Ballard Launches Industry-Leading High ...](https://www.nacleanenergy.com/articles/38995/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle-propulsion)
+### 109. [North American Clean Energy - Ballard Launches Industry-Leading High ...](https://www.nacleanenergy.com/articles/38995/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle-propulsion)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel standartlardaki yakıt hücresi sistemlerini (PEMFC) ve bu sistemlerin temel bileşenlerini teknik ve operasyonel bağlamda temsil etmektedir.
@@ -8121,7 +8143,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 108. [Video: Showcasing Ballard's class-leading stack technology](https://blog.ballard.com/showcasing-ballard-class-leading-stack-technology)
+### 110. [Video: Showcasing Ballard's class-leading stack technology](https://blog.ballard.com/showcasing-ballard-class-leading-stack-technology)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki yakıt hücresi sisteminin endüstriyel standartlarına uygun gerçek bir PEM yakıt hücresi yığını ve sıkıştırma plakası donanımını göstermektedir.
@@ -8132,7 +8154,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 109. [Membrane electrode reactor and electrochemical reaction cell Model：MEA](https://www.soeasyeco.com/products/membrane-electrolyzer-cell-model-mea-ti-x)
+### 111. [Membrane electrode reactor and electrochemical reaction cell Model：MEA](https://www.soeasyeco.com/products/membrane-electrolyzer-cell-model-mea-ti-x)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temelini oluşturan PEM yakıt hücresi yığınının (stack) tipik bir CAD modelini temsil etmektedir.
@@ -8143,7 +8165,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 110. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/stiffener-frame-1)
+### 112. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/stiffener-frame-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığını için gerekli olan montaj sıkıştırma plakası ve destek şasisine ait bir CAD tasarımıdır ve teknik gereksinimlerle tam uyumludur.
@@ -8154,7 +8176,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 111. [COMSOL 6.4 - High Temperature PEM Fuel Cell with Serpentine Flow Field](https://doc.comsol.com/6.4/doc/com.comsol.help.models.fce.ht_pem_flow_field/ht_pem_flow_field.html)
+### 113. [COMSOL 6.4 - High Temperature PEM Fuel Cell with Serpentine Flow Field](https://doc.comsol.com/6.4/doc/com.comsol.help.models.fce.ht_pem_flow_field/ht_pem_flow_field.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temel bileşenlerinden biri olan bipolar plaka üzerindeki akış kanallarının teknik bir CAD modelidir ve belirtilen teknik gereksinimlerle doğrudan uyumludur.
@@ -8165,7 +8187,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 112. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-assembly-56)
+### 114. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-assembly-56)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi yığını için gerekli olan montaj ve sıkıştırma plakası mekanizmasının temel bir CAD modelini göstermektedir ve kullanıcı gereksinimleriyle uyumludur.
@@ -8176,7 +8198,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 113. [Ballard Launches Industry-Leading High-Power Density Fuel Cell Stack ...](https://fuelcellsworks.com/news/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle-propulsion/)
+### 115. [Ballard Launches Industry-Leading High-Power Density Fuel Cell Stack ...](https://fuelcellsworks.com/news/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle-propulsion/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, Ballard Power Systems tarafından üretilen endüstriyel bir PEM yakıt hücresi yığını (stack) CAD modelini temsil etmekte olup, talep edilen teknik gereksinimlerle tam uyumludur.
@@ -8187,7 +8209,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 114. [PEMFC Stack Assembly | Marposs](https://www.marposs.com/eng/application/pemfc-stack-assembly)
+### 116. [PEMFC Stack Assembly | Marposs](https://www.marposs.com/eng/application/pemfc-stack-assembly)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temelini oluşturan bir PEM yakıt hücresi yığını (stack) CAD modelidir ve belirtilen teknik gereksinimlerle doğrudan uyumludur.
@@ -8198,7 +8220,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 115. [Figure 2 from A predictive model of solid oxide fuel cell stacks for ...](https://www.semanticscholar.org/paper/A-predictive-model-of-solid-oxide-fuel-cell-stacks-Zhang-Zhang/bb7d6f46dae9b032942506da55fcddd14093769a/figure/1)
+### 117. [Figure 2 from A predictive model of solid oxide fuel cell stacks for ...](https://www.semanticscholar.org/paper/A-predictive-model-of-solid-oxide-fuel-cell-stacks-Zhang-Zhang/bb7d6f46dae9b032942506da55fcddd14093769a/figure/1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik tasarımını ve katı oksit yakıt hücresi (SOFC) yığını bileşenlerini temsil eden standart endüstriyel şemalardır.
@@ -8209,7 +8231,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 116. [Optimization, Design, and Manufacturing of New Steel-FRP Automotive ...](https://www.mdpi.com/2624-8921/6/2/41)
+### 118. [Optimization, Design, and Manufacturing of New Steel-FRP Automotive ...](https://www.mdpi.com/2624-8921/6/2/41)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Birinci görsel yakıt hücresi sisteminin genel yapısını gösterirken, ikinci görsel bu sistemlerin üretimi veya montajı için kullanılan kalıp/fikstür (die/holder) bileşenlerinin teknik çizimini yansıtmaktadır; her ikisi de yakıt hücresi sistem donanımı kategorisindedir.
@@ -8220,7 +8242,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 117. [Titanium Bipolar Plate Machining: Flatness and Channel Accuracy Achieved](https://sendottech.com/case-studies/titanium-bipolar-plate-machining)
+### 119. [Titanium Bipolar Plate Machining: Flatness and Channel Accuracy Achieved](https://sendottech.com/case-studies/titanium-bipolar-plate-machining)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel yapı taşı olan bipolar plaka akış kanallarını ve montaj detaylarını gösteren teknik bir CAD modelidir.
@@ -8231,7 +8253,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 118. [Alkaline Electrolyser Stacks - Stargate Hydrogen](https://stargatehydrogen.com/alkaline-electrolyser-stacks/)
+### 120. [Alkaline Electrolyser Stacks - Stargate Hydrogen](https://stargatehydrogen.com/alkaline-electrolyser-stacks/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sistem tasarım evrimini, Görsel 2 ise bu sistemlerin temelini oluşturan PEM veya SOFC yakıt hücresi yığın donanımını (stack hardware) temsil ederek teknik gereksinimleri karşılamaktadır.
@@ -8242,7 +8264,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 119. ['The successful scale-up of hydrogen hinges on process safety'](https://ispt.eu/news/the-successful-scale-up-of-hydrogen-hinges-on-process-safety/)
+### 121. ['The successful scale-up of hydrogen hinges on process safety'](https://ispt.eu/news/the-successful-scale-up-of-hydrogen-hinges-on-process-safety/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel ölçekte bir yakıt hücresi yığınını (stack) ve buna bağlı yardımcı sistem donanımlarını tasvir eden bir 3D CAD modelidir, kullanıcı gereksinimlerinde belirtilen bipolar plaka ve yakıt hücresi sistemleri ile teknik olarak örtüşmektedir.
@@ -8253,7 +8275,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 120. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-5-1)
+### 122. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-5-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel mimarisini gösterirken, görsel 2 bu tür sistemlerin montajı veya test edilmesi için kullanılan mekanik bir sıkıştırma düzeneğinin CAD modelini temsil etmektedir.
@@ -8264,7 +8286,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 121. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-120)
+### 123. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-120)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınlarının üretimi veya test aşamasında kullanılan bir montaj fikstürü ve sıkıştırma mekanizmasının CAD modelini temsil etmektedir.
@@ -8275,7 +8297,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 122. [Fuel cell and bipolar plate and bipolar plate assembly for fuel cell ...](https://eureka.patsnap.com/patent-CN111293325A)
+### 124. [Fuel cell and bipolar plate and bipolar plate assembly for fuel cell ...](https://eureka.patsnap.com/patent-CN111293325A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin bipolar plakaları ve montaj elemanlarını gösteren detaylı bir teknik CAD montaj çizimidir.
@@ -8286,7 +8308,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 123. [Figure 4 from Manufacturing Process of Laboratory Bipolar Plates ...](https://www.semanticscholar.org/paper/Manufacturing-Process-of-Laboratory-Bipolar-Plates-Varga-Kelemen/c921f238eb2da0a7acf56c95a820e2f877efa8d9/figure/6)
+### 125. [Figure 4 from Manufacturing Process of Laboratory Bipolar Plates ...](https://www.semanticscholar.org/paper/Manufacturing-Process-of-Laboratory-Bipolar-Plates-Varga-Kelemen/c921f238eb2da0a7acf56c95a820e2f877efa8d9/figure/6)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin evrimini gösterirken, aday görsel bu tür sistemlerin temel bileşeni olan bipolar plaka akış kanal yapısının sonlu elemanlar analizi (FEA) için oluşturulmuş teknik bir CAD modelidir.
@@ -8297,7 +8319,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 124. [fuel cell 3d model | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/fuel-cell-3d-model/)
+### 126. [fuel cell 3d model | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/fuel-cell-3d-model/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem bileşenlerini ve yığın (stack) donanım mimarisini temsil etmektedir; birinci görsel sistem düzeyinde bir evrimi, ikinci görsel ise teknik gereksinimlerde belirtilen montaj sıkıştırma plakaları ve hücre yapısını içeren bir CAD tasarımını göstermektedir.
@@ -8308,7 +8330,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 125. [Fichier STL Petit système de pile à combustible avec raccords 👽 ・Objet ...](https://cults3d.com/fr/modèle-3d/divers/small-fuel-cell-system-with-fittings)
+### 127. [Fichier STL Petit système de pile à combustible avec raccords 👽 ・Objet ...](https://cults3d.com/fr/modèle-3d/divers/small-fuel-cell-system-with-fittings)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için gerekli olan teknik montaj parçalarını, bağlantı donanımlarını ve yakıt tankı bileşenlerini içeren 3D CAD modelini temsil etmektedir.
@@ -8319,7 +8341,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 126. [Solutions & Services - Ballard](https://www.ballard.com/solutions-services/)
+### 128. [Solutions & Services - Ballard](https://www.ballard.com/solutions-services/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülerdeki her iki sistem de endüstriyel standartlarda hidrojen yakıt hücresi teknolojilerini temsil etmekte olup, Ballard Power Systems tarafından geliştirilen güncel bir PEM yakıt hücresi motorunu göstermektedir.
@@ -8330,7 +8352,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 127. [Ballard Unveils Next Generation Zero-Emission Fuel Cell Stack for Heavy ...](https://www.prnewswire.com/news-releases/ballard-unveils-next-generation-zero-emission-fuel-cell-stack-for-heavy-duty-motive-market-300715165.html)
+### 129. [Ballard Unveils Next Generation Zero-Emission Fuel Cell Stack for Heavy ...](https://www.prnewswire.com/news-releases/ballard-unveils-next-generation-zero-emission-fuel-cell-stack-for-heavy-duty-motive-market-300715165.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü, endüstriyel standartlarda bir Ballard Power Systems PEM yakıt hücresi yığınını göstermektedir; bu, talep edilen yakıt hücresi sisteminin temel enerji dönüştürücü donanımıyla teknik olarak uyumludur.
@@ -8341,7 +8363,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 128. [Retrofitted mine haul trucks tapping Ballard fuel cells - Victoria ...](https://www.timescolonist.com/resources-agriculture/retrofitted-mine-haul-trucks-tapping-ballard-fuel-cells-7083887)
+### 130. [Retrofitted mine haul trucks tapping Ballard fuel cells - Victoria ...](https://www.timescolonist.com/resources-agriculture/retrofitted-mine-haul-trucks-tapping-ballard-fuel-cells-7083887)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel standartlarda bir Ballard PEM yakıt hücresi yığınını temsil etmekte olup, talep edilen yakıt hücresi sistemi gereksinimleriyle doğrudan uyumludur.
@@ -8352,7 +8374,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 129. [Ballard Launches Industry-Leading High-Power Density Fuel Cell Stack ...](https://www.newswire.ca/news-releases/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle-propulsion-870915484.html)
+### 131. [Ballard Launches Industry-Leading High-Power Density Fuel Cell Stack ...](https://www.newswire.ca/news-releases/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle-propulsion-870915484.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, Ballard Power Systems markasına ait endüstriyel bir yakıt hücresi yığını (fuel cell stack) CAD modelidir ve belirtilen yakıt hücresi sistemi gereksinimleriyle tam teknik uyumluluk göstermektedir.
@@ -8363,7 +8385,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 130. [3D Fuel Cell Stack With Rated Power Of 10 KW - TurboSquid 2253092](https://www.turbosquid.com/3d-models/3d-fuel-cell-stack-with-rated-power-of-10-kw-2253092)
+### 132. [3D Fuel Cell Stack With Rated Power Of 10 KW - TurboSquid 2253092](https://www.turbosquid.com/3d-models/3d-fuel-cell-stack-with-rated-power-of-10-kw-2253092)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığınının (fuel cell stack) montaj sıkıştırma plakaları ve hücresel yapısını gösteren teknik bir CAD modelidir; Görsel 1'deki sistemin temel bileşenlerinden biri olan yığın donanımı ile teknik uyumluluk göstermektedir.
@@ -8374,7 +8396,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 131. [Graphite bipolar plates LAB / IAG pilotline | IAG](https://www.iag.at/en/graphite-bipolar-plates-lab)
+### 133. [Graphite bipolar plates LAB / IAG pilotline | IAG](https://www.iag.at/en/graphite-bipolar-plates-lab)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sistemleri için gerekli olan montaj sıkıştırma plakalarını ve istifleme mekanizmasını detaylandıran teknik bir CAD modelidir.
@@ -8385,7 +8407,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 132. [Ballard and Adani to develop hydrogen fuel cell truck](https://www.miningmagazine.com/fleets/news/1446672/ballard-adani-develop-hydrogen-fuel-cell-truck)
+### 134. [Ballard and Adani to develop hydrogen fuel cell truck](https://www.miningmagazine.com/fleets/news/1446672/ballard-adani-develop-hydrogen-fuel-cell-truck)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip yakıt hücresi sistemlerinin teknik tasarımını, montaj şemalarını ve yapısal bileşenlerini içeren PEM yakıt hücresi istif donanımları ile uyumludur.
@@ -8396,7 +8418,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 133. [Future Clean Energy Power Source Fuel Cell Stack Diagram Stock ...](https://www.dreamstime.com/d-technical-illustration-hydrogen-fuel-cell-stack-exploded-view-educational-diagram-proton-exchange-membrane-pem-image425398496)
+### 135. [Future Clean Energy Power Source Fuel Cell Stack Diagram Stock ...](https://www.dreamstime.com/d-technical-illustration-hydrogen-fuel-cell-stack-exploded-view-educational-diagram-proton-exchange-membrane-pem-image425398496)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel yakıt hücresi sisteminin genel paketleme ve tasarım evrimini gösterirken, aday görsel bu sistemlerin temelini oluşturan PEM yakıt hücresi yığınına (stack) ait teknik bir CAD modelidir.
@@ -8407,7 +8429,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 134. [COMSOL 6.3 - High Temperature PEM Fuel Cell with Serpentine Flow Field](https://doc.comsol.com/6.3/doc/com.comsol.help.models.fce.ht_pem_flow_field/ht_pem_flow_field.html)
+### 136. [COMSOL 6.3 - High Temperature PEM Fuel Cell with Serpentine Flow Field](https://doc.comsol.com/6.3/doc/com.comsol.help.models.fce.ht_pem_flow_field/ht_pem_flow_field.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri için temel bir bileşen olan bipolar plaka akış kanallarının teknik bir CAD modelini temsil ederek kullanıcı gereksinimleriyle doğrudan örtüşmektedir.
@@ -8418,7 +8440,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 135. [COMSOL 6.3 - Low-Temperature PEM Fuel Cell with Serpentine Flow Field](https://doc.comsol.com/6.3/doc/com.comsol.help.models.fce.pemfc_serpentine_flow_field/pemfc_serpentine_flow_field.html)
+### 137. [COMSOL 6.3 - Low-Temperature PEM Fuel Cell with Serpentine Flow Field](https://doc.comsol.com/6.3/doc/com.comsol.help.models.fce.pemfc_serpentine_flow_field/pemfc_serpentine_flow_field.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sisteminin evrimini gösterirken, Görsel 2 bu sistemlerin temel bileşenlerinden biri olan bipolar plaka akış kanallarının teknik bir CAD analiz modelini temsil etmektedir.
@@ -8429,7 +8451,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 136. [Ballard Launches Industry-Leading High-Power Density Fuel Cell Stack ...](https://fuelcellsworks.com/news/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle-propulsion)
+### 138. [Ballard Launches Industry-Leading High-Power Density Fuel Cell Stack ...](https://fuelcellsworks.com/news/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle-propulsion)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, Ballard Power Systems markasına ait bir PEM yakıt hücresi yığını (stack) CAD modelini göstermektedir ve yakıt hücresi sistemleri gereksinimini doğrudan karşılamaktadır.
@@ -8440,7 +8462,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 137. [High-Quality Hydrogen Fuel Cell Stack Assembly and Disassembly ...](https://taijipower.en.made-in-china.com/product/AtnphNLKOxcB/China-High-Quality-Hydrogen-Fuel-Cell-Stack-Assembly-and-Disassembly-Workstation.html)
+### 139. [High-Quality Hydrogen Fuel Cell Stack Assembly and Disassembly ...](https://taijipower.en.made-in-china.com/product/AtnphNLKOxcB/China-High-Quality-Hydrogen-Fuel-Cell-Stack-Assembly-and-Disassembly-Workstation.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun bir yakıt hücresi sisteminin 3 boyutlu CAD modelini göstermektedir ve sistem bileşenleri (soğutma, borulama ve üniteler) hedef gereksinimlerle uyumludur.
@@ -8451,7 +8473,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 138. [hydrogen-fuel-cell-stack-diagram](https://senzahydrogen.com/products/hydrogen-fuel-cell/hydrogen-fuel-cell-stack-diagram/)
+### 140. [hydrogen-fuel-cell-stack-diagram](https://senzahydrogen.com/products/hydrogen-fuel-cell/hydrogen-fuel-cell-stack-diagram/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, hidrojen yakıt hücresi yığını, soğutma fanları ve kontrol ünitelerini içeren bir PEM yakıt hücresi sisteminin teknik bileşenlerini tanımlamaktadır ve kullanıcı gereksinimlerindeki sistem donanımı tanımıyla uyumludur.
@@ -8462,7 +8484,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 139. [Ballard trailer, new details about Bosch: Legacy spin-off](https://cartermatt.com/692144/ballard-trailer-new-details-about-bosch-legacy-spin-off/)
+### 141. [Ballard trailer, new details about Bosch: Legacy spin-off](https://cartermatt.com/692144/ballard-trailer-new-details-about-bosch-legacy-spin-off/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, Ballard Power Systems tarafından geliştirilen ve yakıt hücresi sistemi evrimini gösteren teknik bir tasarım ve endüstriyel referans sistemi ile tam uyumludur.
@@ -8473,7 +8495,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 140. [Large Hydrogen Fuel Cell Stack 21 KW Model - TurboSquid 2253093](https://www.turbosquid.com/3d-models/large-hydrogen-fuel-cell-stack-21-kw-model-2253093)
+### 142. [Large Hydrogen Fuel Cell Stack 21 KW Model - TurboSquid 2253093](https://www.turbosquid.com/3d-models/large-hydrogen-fuel-cell-stack-21-kw-model-2253093)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınlarının (stack) temel bileşeni olan montaj ve sıkıştırma plakalarına sahip bir yakıt hücresi modülünün CAD modelini göstermektedir; bu, talep edilen teknik gereksinimlerle tam uyumludur.
@@ -8484,7 +8506,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 141. [Ballard Wants To Build New Fuel Cell Plant In Texas – YWOJ](https://churfranken-lauf.de/ballard-wants-to-build-new-fuel-cell-plant-in-texas/)
+### 143. [Ballard Wants To Build New Fuel Cell Plant In Texas – YWOJ](https://churfranken-lauf.de/ballard-wants-to-build-new-fuel-cell-plant-in-texas/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, Ballard Power Systems tarafından üretilen endüstriyel bir PEM yakıt hücresi sisteminin detaylı teknik CAD modelini ve montaj konfigürasyonunu göstermektedir.
@@ -8495,7 +8517,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 142. [Ballard will build a new plant in Texas for manufacturing of 3 GWh of ...](https://www.sustainable-bus.com/components/ballard-plant-texas-fuel-cell-investment/)
+### 144. [Ballard will build a new plant in Texas for manufacturing of 3 GWh of ...](https://www.sustainable-bus.com/components/ballard-plant-texas-fuel-cell-investment/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel sınıf yakıt hücresi sistemlerinin teknik tasarımını ve entegre modüler mimarisini temsil eden profesyonel mühendislik çıktılarıdır.
@@ -8506,7 +8528,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 143. [Numerical Analysis of Flow in U-Type Solid Oxide Fuel Cell Stacks](https://www.mdpi.com/1996-1073/17/22/5764)
+### 145. [Numerical Analysis of Flow in U-Type Solid Oxide Fuel Cell Stacks](https://www.mdpi.com/1996-1073/17/22/5764)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığını montajı ve sıkıştırma plakaları için teknik bir CAD tasarımı sunmakta olup, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi donanımı teknik çizim standartlarıyla doğrudan örtüşmektedir.
@@ -8517,7 +8539,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 144. [Three dimensional data model of hydrogen fuel cell stack model. CATIA ...](https://www.youtube.com/watch?v=8y1x7XE7NNU)
+### 146. [Three dimensional data model of hydrogen fuel cell stack model. CATIA ...](https://www.youtube.com/watch?v=8y1x7XE7NNU)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sistemleri için gereksinimlerde belirtilen bipolar plaka ve montaj sıkıştırma düzeneğini gösteren detaylı bir CAD tasarımıdır.
@@ -8528,7 +8550,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 145. [Figure 1 from A Digital Twin Approach for Assembly Design of Proton ...](https://www.semanticscholar.org/paper/A-Digital-Twin-Approach-for-Assembly-Design-of-Fuel-Liao-Qiu/c57074396a382d1596d5f46249d2d995669b2358/figure/0)
+### 147. [Figure 1 from A Digital Twin Approach for Assembly Design of Proton ...](https://www.semanticscholar.org/paper/A-Digital-Twin-Approach-for-Assembly-Design-of-Fuel-Liao-Qiu/c57074396a382d1596d5f46249d2d995669b2358/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi yığını (stack) bileşenlerini ve bunların montaj plakaları ile membran elektrot takımlarını (MEA) içeren teknik modelleme ve mühendislik tasarım aşamalarını doğru şekilde temsil etmektedir.
@@ -8539,7 +8561,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 146. [MODULAR FUEL CELL STACK - prohpluss Webseite!](https://www.prohplus.de/home-english-1/stacks-and-testsystems/fuel-cell-test-systems/)
+### 148. [MODULAR FUEL CELL STACK - prohpluss Webseite!](https://www.prohplus.de/home-english-1/stacks-and-testsystems/fuel-cell-test-systems/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem mimarisini ve PEMFC/SOFC yığını bileşenlerini teknik düzeyde temsil eden endüstriyel tasarımları içermektedir.
@@ -8550,7 +8572,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 147. [Jig and Fixture Design Services in Coimbatore | ID: 2852597217773](https://www.indiamart.com/proddetail/jig-and-fixture-design-services-2852597217773.html)
+### 149. [Jig and Fixture Design Services in Coimbatore | ID: 2852597217773](https://www.indiamart.com/proddetail/jig-and-fixture-design-services-2852597217773.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sistemlerinde kullanılan montaj sıkıştırma plakası ve mekanik donanım bileşenlerini içeren teknik bir CAD modelidir.
@@ -8561,7 +8583,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 148. [Hydrogen Fuel Cell Stack - Download Free 3D model by Mukilan2200 ...](https://sketchfab.com/3d-models/hydrogen-fuel-cell-stack-23be3b9ddfd047aca79065b784acea04)
+### 150. [Hydrogen Fuel Cell Stack - Download Free 3D model by Mukilan2200 ...](https://sketchfab.com/3d-models/hydrogen-fuel-cell-stack-23be3b9ddfd047aca79065b784acea04)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınlarının (stack) sıkıştırılması ve montajı için kullanılan bir uç plaka CAD modelini temsil etmektedir, bu da kullanıcı gereksinimlerindeki teknik tasarım kriterleri ile doğrudan örtüşmektedir.
@@ -8572,7 +8594,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 149. [Multiphysics Field Distribution Characteristics within the One-Cell ...](https://www.mdpi.com/2076-3417/9/6/1190)
+### 151. [Multiphysics Field Distribution Characteristics within the One-Cell ...](https://www.mdpi.com/2076-3417/9/6/1190)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bir bileşeni olan bipolar plaka akış kanallarının teknik CAD modelini içermekte olup, sistemin teknik gereksinimleri ile tam uyumludur.
@@ -8583,7 +8605,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 150. [Solid Oxide Fuel Cells Stack | Marposs](https://www.marposs.com/eng/application/solid-oxide-fuel-cells-stack)
+### 152. [Solid Oxide Fuel Cells Stack | Marposs](https://www.marposs.com/eng/application/solid-oxide-fuel-cells-stack)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki yakıt hücresi sisteminin temelini oluşturan PEM yakıt hücresi yığınının (stack) teknik bir 3B CAD modelidir.
@@ -8594,7 +8616,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 151. [3D Model: Generate a high fidelity industrial 3D model of a Solid Oxide ...](https://studio.tripo3d.ai/3d-model/generate-a-high-fidelity-industrial-3D-model-of-a-Solid-Oxide-Fuel-Cel-a0853140-ef1b-41a3-9f30-d054b580eefd)
+### 153. [3D Model: Generate a high fidelity industrial 3D model of a Solid Oxide ...](https://studio.tripo3d.ai/3d-model/generate-a-high-fidelity-industrial-3D-model-of-a-Solid-Oxide-Fuel-Cel-a0853140-ef1b-41a3-9f30-d054b580eefd)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sistem bileşenlerini ve modüler yapılandırmayı içeren endüstriyel bir yakıt hücresi tesisinin teknik CAD modelini temsil etmektedir.
@@ -8605,7 +8627,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 152. [Figure 4 from Design and Analysis of Bipolar Plate for 500w Pem Fuel ...](https://www.semanticscholar.org/paper/Design-and-Analysis-of-Bipolar-Plate-for-500w-Pem-Kalaiyarasan-Srinivasan/74d8c2aad77f72794c8524cca20b5ede48d6a958/figure/3)
+### 154. [Figure 4 from Design and Analysis of Bipolar Plate for 500w Pem Fuel ...](https://www.semanticscholar.org/paper/Design-and-Analysis-of-Bipolar-Plate-for-500w-Pem-Kalaiyarasan-Srinivasan/74d8c2aad77f72794c8524cca20b5ede48d6a958/figure/3)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temel bileşenlerinden olan bipolar plaka akış kanallarını gösteren bir CAD tasarımıdır ve teknik gereksinimlerle doğrudan uyumludur.
@@ -8616,7 +8638,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 153. [PEM Fuel cell materials and components | Ensinger](https://www.ensingerplastics.com/en/hydrogen/fuell-cell-components)
+### 155. [PEM Fuel cell materials and components | Ensinger](https://www.ensingerplastics.com/en/hydrogen/fuell-cell-components)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi yığınlarında kullanılan bir bipolar plaka veya akış alanı bileşeninin teknik CAD modelini temsil etmektedir ve kullanıcı gereksinimlerinde belirtilen teknik bileşenlerle uyumludur.
@@ -8627,7 +8649,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 154. [Solid oxide fuel cell at Colorado Fuel Cell Center now helping to power ...](https://www.minesnewsroom.com/news/solid-oxide-fuel-cell-colorado-fuel-cell-center-now-helping-power-mines-campus)
+### 156. [Solid oxide fuel cell at Colorado Fuel Cell Center now helping to power ...](https://www.minesnewsroom.com/news/solid-oxide-fuel-cell-colorado-fuel-cell-center-now-helping-power-mines-campus)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip yakıt hücresi sistem mimarilerini, stack dizilimlerini ve montaj bileşenlerini gösteren teknik dokümantasyon ve CAD modelleme içerikleriyle uyumludur.
@@ -8638,7 +8660,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 155. [Fuel Cell – CBBP](https://cbbpuoft.com/fuel-cell-auto/)
+### 157. [Fuel Cell – CBBP](https://cbbpuoft.com/fuel-cell-auto/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi bipolar plaka yüzeyindeki akış kanallarını temsil eden teknik bir CFD (akışkanlar dinamiği) analiz modelidir ve kullanıcı gereksinimlerindeki teknik tasarım bileşeni ile örtüşmektedir.
@@ -8649,7 +8671,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 156. [Visual Membrane Electrode Assembly Electrolytic Cell | Ossila](https://www.ossila.com/products/visual-membrane-electrode-assembly-electrolytic-cell)
+### 158. [Visual Membrane Electrode Assembly Electrolytic Cell | Ossila](https://www.ossila.com/products/visual-membrane-electrode-assembly-electrolytic-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan PEM yığınını (stack) detaylı bir CAD modeli olarak göstermekte olup, teknik gereksinimlerde belirtilen montaj sıkıştırma plakaları ve akış kanalları yapısı ile uyumludur.
@@ -8660,7 +8682,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 157. [Fiaxell SOFC Technologies - Short stack kit](https://fiaxell.com/products/test-set-up-short-stack-and-other-kits/short-stack-setup-cell-test-bench-rig-stand-fixture-station-equipment-manufacturer-interconnect-crofer-protective-coating-sealing-glass-mica-solid-oxide-fuel-button-single-large-cell-testing-sofc-soec-electrolysis-steamer-hydrogen-methane-ammonia-h2-ch4-nh3-h2o-co2-alcohol-steam-reforming-pox-gas-processing-iv-curve-eis-analysis-impedance-fuelcell-material-store-greenlight-fuelcon-probostat)
+### 159. [Fiaxell SOFC Technologies - Short stack kit](https://fiaxell.com/products/test-set-up-short-stack-and-other-kits/short-stack-setup-cell-test-bench-rig-stand-fixture-station-equipment-manufacturer-interconnect-crofer-protective-coating-sealing-glass-mica-solid-oxide-fuel-button-single-large-cell-testing-sofc-soec-electrolysis-steamer-hydrogen-methane-ammonia-h2-ch4-nh3-h2o-co2-alcohol-steam-reforming-pox-gas-processing-iv-curve-eis-analysis-impedance-fuelcell-material-store-greenlight-fuelcon-probostat)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan membran elektrot takımı (MEA) ve bipolar plaka montajının teknik CAD modelini göstermekte olup kullanıcı gereksinimleri ile tam uyumludur.
@@ -8671,7 +8693,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 158. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-assembly-48)
+### 160. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-assembly-48)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, bir yakıt hücresi yığını montajı için temel olan sıkıştırma plakalarını ve bağlantı elemanlarını temsil eden bir CAD modelidir; bu, kullanıcı gereksinimlerinde belirtilen montaj sıkıştırma plakaları teknik çizimleri tanımıyla örtüşmektedir.
@@ -8682,7 +8704,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 159. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-29)
+### 161. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-29)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için belirtilen montaj sıkıştırma plakası veya bileşen fikstürü gereksinimleri ile uyumlu teknik bir CAD modelini temsil etmektedir.
@@ -8693,7 +8715,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 160. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fuel-cell-bracket-20gal-1977-chevy-k10-short-bed-step-side-1)
+### 162. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fuel-cell-bracket-20gal-1977-chevy-k10-short-bed-step-side-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınlarının mekanik tasarımında kullanılan montaj sıkıştırma plakası ve çerçeve yapısının teknik bir CAD modelini temsil etmektedir.
@@ -8704,7 +8726,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 161. [Tooling and fixture design | Siemens](https://www.siemens.com/en-us/products/nx-manufacturing/tooling-fixture-design/)
+### 163. [Tooling and fixture design | Siemens](https://www.siemens.com/en-us/products/nx-manufacturing/tooling-fixture-design/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için kritik olan montaj ve mekanik bileşenlerin teknik CAD modelini temsil etmektedir.
@@ -8715,7 +8737,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 162. [H2Gatech 100W Hydrogen Fuel Cell Stack|Hydrogen Fuel Cell Stacks ...](https://www.h2gatech.com/hydrogen-fuel-cell-stacks/h2gatech-100w-hydrogen-fuel-cell-stack.html)
+### 164. [H2Gatech 100W Hydrogen Fuel Cell Stack|Hydrogen Fuel Cell Stacks ...](https://www.h2gatech.com/hydrogen-fuel-cell-stacks/h2gatech-100w-hydrogen-fuel-cell-stack.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinde kullanılan soğutma fanı ve montaj bloğuna ait teknik bir CAD modelidir; bu da sistem bileşenlerinin teknik çizim gereksinimi ile uyumludur.
@@ -8726,7 +8748,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 163. [Reverse data model of 80kW fuel cell system assembly/solidworks - YouTube](https://www.youtube.com/watch?v=Yhhta0jWfyc)
+### 165. [Reverse data model of 80kW fuel cell system assembly/solidworks - YouTube](https://www.youtube.com/watch?v=Yhhta0jWfyc)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, bir yakıt hücresi sistemine ait detaylı bir teknik CAD modelini temsil etmekte olup, PEM yakıt hücresi yığını donanımı ve yardımcı bileşenleri (valfler, borulama, soğutma hattı) ile gereksinimlere tam uyumluluk göstermektedir.
@@ -8737,7 +8759,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 164. [Assembly – The Open Fuel Cell Project](https://openfuelcell.org/overview/)
+### 166. [Assembly – The Open Fuel Cell Project](https://openfuelcell.org/overview/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi stack bileşenlerinin (bipolar plakalar, sıkıştırma elemanları ve montaj donanımı) patlatılmış montaj görünümü (exploded view) şeklinde detaylı bir teknik çizimini yansıtmaktadır.
@@ -8748,7 +8770,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 165. [How to create model of FUEL CELL in SOLIDWORKS? | GrabCAD Questions](https://grabcad.com/questions/how-to-create-model-of-fuel-cell-in-solidworks)
+### 167. [How to create model of FUEL CELL in SOLIDWORKS? | GrabCAD Questions](https://grabcad.com/questions/how-to-create-model-of-fuel-cell-in-solidworks)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinin temel bileşenlerinden biri olan bipolar plaka akış kanallarının SolidWorks ortamında oluşturulmuş teknik CAD modelini temsil etmektedir.
@@ -8759,7 +8781,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 166. [3D design guide for laser cut with bending | LaserBoost](https://www.laserboost.com/metal-sheet-bending-design-guideline/)
+### 168. [3D design guide for laser cut with bending | LaserBoost](https://www.laserboost.com/metal-sheet-bending-design-guideline/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinde kullanılan bir montaj veya sıkıştırma plakası bileşeninin CAD modelini temsil etmektedir ve kullanıcı gereksinimlerinde belirtilen teknik parça spesifikasyonlarıyla uyumludur.
@@ -8770,7 +8792,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 167. [Hydrogen Fuel Cell Stack Isolated on Clean White Background with ...](https://www.freepik.com/premium-ai-image/hydrogen-fuel-cell-stack-isolated-clean-white-background-with-visible-detailed-parts_257917841.htm)
+### 169. [Hydrogen Fuel Cell Stack Isolated on Clean White Background with ...](https://www.freepik.com/premium-ai-image/hydrogen-fuel-cell-stack-isolated-clean-white-background-with-visible-detailed-parts_257917841.htm)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığını donanımını, montaj sıkıştırma plakaları ve soğutma/akış bileşenleri ile temsil eden yüksek kaliteli bir CAD modelidir ve endüstriyel standarttaki yakıt hücresi sistemleri ile teknik olarak örtüşmektedir.
@@ -8781,7 +8803,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 168. [PEM stacks with hydrogen fuel cells Products from Zhuzhou Zenpon ...](https://www.machineryoffers.com/offer/51140-PEM-stacks-with-hydrogen-fuel-cells.html)
+### 170. [PEM stacks with hydrogen fuel cells Products from Zhuzhou Zenpon ...](https://www.machineryoffers.com/offer/51140-PEM-stacks-with-hydrogen-fuel-cells.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel konfigürasyonunu (GenCore) gösterirken, Görsel 2 bu sistemlerin temelini oluşturan PEM yakıt hücresi yığınının (stack) teknik CAD modelini temsil etmektedir.
@@ -8792,7 +8814,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 169. [Novel Sealants to Significantly Improve the Lifetime and Performance of ...](https://mo-sci.com/novel-sealants-Improve-solid-oxide-fuel-cells/)
+### 171. [Novel Sealants to Significantly Improve the Lifetime and Performance of ...](https://mo-sci.com/novel-sealants-Improve-solid-oxide-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, katı oksit yakıt hücresi (SOFC) bileşenlerinin patlatılmış montaj diyagramını göstererek hedef sistem gereksinimlerini doğrudan karşılamaktadır.
@@ -8803,7 +8825,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 170. [Membrane Electrode Assembly (MEA) Electrochemical Cell with Graphite ...](https://mtimalaysia.com/products/mea-mfc)
+### 172. [Membrane Electrode Assembly (MEA) Electrochemical Cell with Graphite ...](https://mtimalaysia.com/products/mea-mfc)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi yığınının (stack) bileşenlerini, bipolar plakaları ve membran elektrot takımı (MEA) montajını gösteren teknik bir CAD patlatılmış görünüm modelidir.
@@ -8814,7 +8836,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 171. [Design and construction of 0.5 – 3 kW high temperature PEM fuel cell ...](https://www.iceht.forth.gr/en/iceht_achievements/design-and-construction-of-0-5-3-kw-high-temperature-pem-fuel-cell-stacks/)
+### 173. [Design and construction of 0.5 – 3 kW high temperature PEM fuel cell ...](https://www.iceht.forth.gr/en/iceht_achievements/design-and-construction-of-0-5-3-kw-high-temperature-pem-fuel-cell-stacks/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görseldeki düzenek, yakıt hücresi yığınına ait montaj sıkıştırma plakalarını ve test düzeneğini içermekte olup, referans verilen yakıt hücresi sistem bileşenlerinin teknik gereksinimleri ile doğrudan uyumludur.
@@ -8825,7 +8847,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 172. [Unlocking the Value of End-of-Life JÜLICH Solid Oxide Cell Stack ...](https://www.mdpi.com/2075-4701/14/4/406)
+### 174. [Unlocking the Value of End-of-Life JÜLICH Solid Oxide Cell Stack ...](https://www.mdpi.com/2075-4701/14/4/406)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, katı oksit yakıt hücresi (SOFC) yığını için teknik bir patlatılmış montaj çizimidir ve kullanıcı gereksinimlerinde belirtilen membran elektrot takımı ve montaj plakaları bileşenlerini doğrudan temsil etmektedir.
@@ -8836,7 +8858,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 173. [PEM Stack Components for Large-Scale Projects | OEM Supply](https://heletitaniumhydrogen.com/pem-stack-components-large-scale-hydrogen/)
+### 175. [PEM Stack Components for Large-Scale Projects | OEM Supply](https://heletitaniumhydrogen.com/pem-stack-components-large-scale-hydrogen/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel konfigürasyonunu gösterirken, Görsel 2 bu sistemin temel bileşeni olan membran elektrot takımı ve bipolar plaka yapısının teknik bir patlatılmış montaj çizimini detaylandırmaktadır.
@@ -8847,7 +8869,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 174. [Bipolar plates | Ensinger](https://www.ensingerplastics.com/en/hydrogen/bipolar-plates)
+### 176. [Bipolar plates | Ensinger](https://www.ensingerplastics.com/en/hydrogen/bipolar-plates)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, PEM yakıt hücresi yığınının (stack) patlatılmış montaj diyagramını ve sıkıştırma plakası yapısını teknik olarak doğru bir şekilde temsil etmektedir.
@@ -8858,7 +8880,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 175. [PEMFC Stack Cell - 3D model by j1p2 [11f66da] - Sketchfab](https://sketchfab.com/3d-models/pemfc-stack-cell-11f66dab951d4cf9b8ae06dd3ccba798)
+### 177. [PEMFC Stack Cell - 3D model by j1p2 [11f66da] - Sketchfab](https://sketchfab.com/3d-models/pemfc-stack-cell-11f66dab951d4cf9b8ae06dd3ccba798)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temelini oluşturan PEM stack donanımının teknik bir CAD modelini temsil etmektedir ve kullanıcı gereksinimlerindeki yakıt hücresi bileşenleri tanımıyla uyumludur.
@@ -8869,7 +8891,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 176. [Help Design Our Next-Generation Solid Oxide Fuel Cell - Freelance ...](https://www.cadcrowd.com/contest/2643-help-design-our-next-generation-solid-oxide-fuel)
+### 178. [Help Design Our Next-Generation Solid Oxide Fuel Cell - Freelance ...](https://www.cadcrowd.com/contest/2643-help-design-our-next-generation-solid-oxide-fuel)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de bir yakıt hücresi sisteminin endüstriyel tasarım ve montaj aşamalarını (SolidWorks CAD ortamı üzerinden) teknik olarak temsil etmektedir.
@@ -8880,7 +8902,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 177. [What Is A Fuel Cell Stack at Rene Neal blog](https://storage.googleapis.com/dwapxxmfgdlwue/what-is-a-fuel-cell-stack.html)
+### 179. [What Is A Fuel Cell Stack at Rene Neal blog](https://storage.googleapis.com/dwapxxmfgdlwue/what-is-a-fuel-cell-stack.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi yığını donanımını ve sıkıştırma plakalarını gösteren detaylı bir CAD modelidir ve hedef gereksinimleri karşılamaktadır.
@@ -8891,7 +8913,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 178. [Free 3D file Terminator Fuel Cell Base for Laser Diode ⛽・3D print object to download・Cults](https://cults3d.com/en/3d-model/tool/terminator-fuel-cell-base-for-laser-diode)
+### 180. [Free 3D file Terminator Fuel Cell Base for Laser Diode ⛽・3D print object to download・Cults](https://cults3d.com/en/3d-model/tool/terminator-fuel-cell-base-for-laser-diode)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin evrimini ve sistem düzeyindeki tasarımını gösterirken, aday görsel bu sistemlerin temelini oluşturan PEM yakıt hücresi yığınına ait 3D bir CAD modelini temsil etmektedir.
@@ -8902,7 +8924,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 179. [Membrane Electrode Assembly Price | Supplier & Manufacturer - Shanghai Metal Corporation](https://www.shanghaimetal.com/membrane_electrode_assembly-15725.htm)
+### 181. [Membrane Electrode Assembly Price | Supplier & Manufacturer - Shanghai Metal Corporation](https://www.shanghaimetal.com/membrane_electrode_assembly-15725.htm)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi yığını bileşenlerini (bipolar plakalar ve sıkıştırma plakaları) detaylı bir CAD montaj modeli olarak göstermektedir.
@@ -8913,7 +8935,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 180. [Ballard Unveils 8th Generation Zero-Emission Fuel Cell Module for Heavy Duty Motive Market](https://fuelcellsworks.com/news/ballard-unveils-8th-generation-zero-emission-fuel-cell-module-for-heavy-duty-motive-market)
+### 182. [Ballard Unveils 8th Generation Zero-Emission Fuel Cell Module for Heavy Duty Motive Market](https://fuelcellsworks.com/news/ballard-unveils-8th-generation-zero-emission-fuel-cell-module-for-heavy-duty-motive-market)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, endüstri standardı bir yakıt hücresi üreticisi olan Ballard Power Systems'a ait bir PEM yakıt hücresi yığını (stack) montajını ve teknik bileşenlerini göstermektedir.
@@ -8924,7 +8946,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 181. [SERA Orders More Ballard Fuel Cell Modules - Railway Age](https://www.railwayage.com/mechanical/locomotives/sera-orders-more-ballard-fuel-cell-modules/)
+### 183. [SERA Orders More Ballard Fuel Cell Modules - Railway Age](https://www.railwayage.com/mechanical/locomotives/sera-orders-more-ballard-fuel-cell-modules/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, Ballard Power Systems markasına ait endüstriyel bir yakıt hücresi yığını (fuel cell stack) donanımını göstermekte olup, referans dokümanda belirtilen PEM yakıt hücresi sistemleri gereksinimleri ile teknik olarak tam uyumludur.
@@ -8935,7 +8957,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 182. [FCgen® - Fuel Cell Stacks](https://www.ballard.com/fcgen/)
+### 184. [FCgen® - Fuel Cell Stacks](https://www.ballard.com/fcgen/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, Ballard Power Systems tarafından üretilen endüstriyel standartta bir PEM yakıt hücresi yığını (stack) CAD modelidir ve hedef gereksinimlerde belirtilen yakıt hücresi sistemi bileşenleri ile teknik olarak tam uyumludur.
@@ -8946,7 +8968,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 183. [Fuel cell makers for more than 40 years, Ballard is at the forefront of the truck revolution ...](https://www.sustainabletruckvan.com/ballard-fuel-cell-interview-nicolas-pocard/)
+### 185. [Fuel cell makers for more than 40 years, Ballard is at the forefront of the truck revolution ...](https://www.sustainabletruckvan.com/ballard-fuel-cell-interview-nicolas-pocard/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip bir yakıt hücresi sisteminin (PEMFC) teknik yapılandırmasını, gaz yönetim üniteleri, soğutma hatları ve yığın (stack) bileşenleri ile birlikte temsil etmektedir.
@@ -8957,7 +8979,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 184. [Membrane Electrode Assembly Electrolytic Cell | Ossila](https://www.ossila.com/products/membrane-electrode-assembly-electrolyzer)
+### 186. [Membrane Electrode Assembly Electrolytic Cell | Ossila](https://www.ossila.com/products/membrane-electrode-assembly-electrolyzer)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 1 genel bir yakıt hücresi sisteminin tasarım evrimini gösterirken, Görüntü 2 yakıt hücresi yığını için kritik olan bipolar plaka akış kanalı detayını göstermektedir; her ikisi de yakıt hücresi sistemleri teknik gereksinimleri ile uyumludur.
@@ -8968,7 +8990,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 185. [Membrane Electrode Assembly (MEA) Electrolyzer with Ti Bipolar Plates for Water Splitting and ...](https://mtimalaysia.com/products/membrane-electrode-assembly-mea-electrolyzer-with-ti-bipolar-plates-for-water-splitting-and-co2-reduction-eq-mea-e-tibp)
+### 187. [Membrane Electrode Assembly (MEA) Electrolyzer with Ti Bipolar Plates for Water Splitting and ...](https://mtimalaysia.com/products/membrane-electrode-assembly-mea-electrolyzer-with-ti-bipolar-plates-for-water-splitting-and-co2-reduction-eq-mea-e-tibp)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için gerekli olan bipolar plakalar, akış kanalları ve montaj donanımlarını içeren teknik bir CAD modelidir ve belirtilen yakıt hücresi sistemi gereksinimleriyle uyumludur.
@@ -8979,7 +9001,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 186. [Membrane Electrode Assembly (MEA) Electrolyzer with Ti Bipolar Plates – MTI Online Store](https://mtixtl.com/en-internon/products/membrane-electrode-assembly-mea-electrolyzer-with-ti-bipolar-plates-for-water-splitting-and-co2-reduction-eq-mea-e-tibp)
+### 188. [Membrane Electrode Assembly (MEA) Electrolyzer with Ti Bipolar Plates – MTI Online Store](https://mtixtl.com/en-internon/products/membrane-electrode-assembly-mea-electrolyzer-with-ti-bipolar-plates-for-water-splitting-and-co2-reduction-eq-mea-e-tibp)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi yığını montajı için bipolar plakaları, membran elektrot takımını ve sıkıştırma bileşenlerini gösteren teknik bir CAD modelidir; bu da kullanıcı gereksinimlerinde belirtilen teknik detaylarla doğrudan örtüşmektedir.
@@ -8990,7 +9012,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 187. [3D model Solid oxide fuel cell SOFC VR / AR / low-poly | CGTrader](https://www.cgtrader.com/3d-models/electronics/other/solid-oxide-fuel-cell-sofc)
+### 189. [3D model Solid oxide fuel cell SOFC VR / AR / low-poly | CGTrader](https://www.cgtrader.com/3d-models/electronics/other/solid-oxide-fuel-cell-sofc)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, katı oksit yakıt hücresi (SOFC) sistem mimarisini temsil eden 3D bir CAD modelidir ve belirtilen endüstriyel yakıt hücresi sistemi gereksinimleriyle uyumludur.
@@ -9001,7 +9023,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 188. [Fuel assembly - 3D Printing - Free Downloads - Energy Encyclopedia](https://www.energyencyclopedia.com/en/free-downloads/3d-printing/fuel-assembly-38)
+### 190. [Fuel assembly - 3D Printing - Free Downloads - Energy Encyclopedia](https://www.energyencyclopedia.com/en/free-downloads/3d-printing/fuel-assembly-38)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için gerekli olan teknik detayları, bipolar plaka ve istif montaj yapısını içeren standart bir CAD modelini temsil etmektedir.
@@ -9012,7 +9034,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 189. [Fuel Cell Stack 10 Model - TurboSquid 2243145](https://www.turbosquid.com/3d-models/fuel-cell-stack-10-model-2243145)
+### 191. [Fuel Cell Stack 10 Model - TurboSquid 2243145](https://www.turbosquid.com/3d-models/fuel-cell-stack-10-model-2243145)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan PEMFC yığın yapısını (stack) ve montaj sıkıştırma plakalarını teknik CAD modeli düzeyinde doğru bir şekilde temsil etmektedir.
@@ -9023,7 +9045,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 190. [Figure 1 from Manufacturing Process of Laboratory Bipolar Plates Designed with Gas Flow ...](https://www.semanticscholar.org/paper/Manufacturing-Process-of-Laboratory-Bipolar-Plates-Varga-Kelemen/c921f238eb2da0a7acf56c95a820e2f877efa8d9/figure/0)
+### 192. [Figure 1 from Manufacturing Process of Laboratory Bipolar Plates Designed with Gas Flow ...](https://www.semanticscholar.org/paper/Manufacturing-Process-of-Laboratory-Bipolar-Plates-Varga-Kelemen/c921f238eb2da0a7acf56c95a820e2f877efa8d9/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi bipolar plakalarının akış kanallarını ve su molekülü fraksiyonunu gösteren teknik bir analiz modelidir; bu, kullanıcı gereksinimlerinde belirtilen teknik tasarım içeriğiyle doğrudan örtüşmektedir.
@@ -9034,7 +9056,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 191. [Energies | Free Full-Text | Thermal Stress in Full-Size Solid Oxide Fuel Cell Stacks by Multi ...](https://www.mdpi.com/1996-1073/17/9/2025/xml)
+### 193. [Energies | Free Full-Text | Thermal Stress in Full-Size Solid Oxide Fuel Cell Stacks by Multi ...](https://www.mdpi.com/1996-1073/17/9/2025/xml)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, katı oksit yakıt hücresi (SOFC) stack bileşenlerini ve akış kanallarını gösteren detaylı bir CAD/tasarım şemasıdır.
@@ -9045,7 +9067,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 192. [3D Hydrogen Fuel Cell Stack 4 KW - TurboSquid 2252728](https://www.turbosquid.com/3d-models/3d-hydrogen-fuel-cell-stack-4-kw-2252728)
+### 194. [3D Hydrogen Fuel Cell Stack 4 KW - TurboSquid 2252728](https://www.turbosquid.com/3d-models/3d-hydrogen-fuel-cell-stack-4-kw-2252728)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinde kullanılan bipolar plaka ve soğutma kanalları yapısını temsil eden 3D CAD modelidir, kullanıcı gereksinimlerindeki teknik tasarım kriterleri ile uyumludur.
@@ -9056,7 +9078,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 193. [Assembly Process of a Hydrogen Fuel Cell Stack Design Stock Illustration - Illustration of ...](https://www.dreamstime.com/assembly-process-hydrogen-fuel-cell-stack-design-image-showcases-intricate-highlighting-its-clean-energy-technology-image368587030)
+### 195. [Assembly Process of a Hydrogen Fuel Cell Stack Design Stock Illustration - Illustration of ...](https://www.dreamstime.com/assembly-process-hydrogen-fuel-cell-stack-design-image-showcases-intricate-highlighting-its-clean-energy-technology-image368587030)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sistemleri için gereksinimleri karşılayan, gelişmiş bir yakıt hücresi yığını (stack) montajının teknik CAD modelini temsil etmektedir.
@@ -9067,7 +9089,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 194. [Research and Development Trend of Fuel Cell Injection Molding Integrated End Plate Technology ...](https://inf.news/en/news/ab4815a4196af2fe49c1d2a03ea410ff.html)
+### 196. [Research and Development Trend of Fuel Cell Injection Molding Integrated End Plate Technology ...](https://inf.news/en/news/ab4815a4196af2fe49c1d2a03ea410ff.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen PEM yakıt hücresi sisteminin temel bileşenleri olan bipolar plaka, membran elektrot takımı ve montaj sıkıştırma plakalarının teknik montaj yapısını ve katmanlı tasarımını detaylı olarak göstermektedir.
@@ -9078,7 +9100,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 195. [Membrane Electrode Assembly (MEA) Electrolyzer with Ti Bipolar Plates – MTI Online Store](https://mtixtl.com/products/membrane-electrode-assembly-mea-electrolyzer-with-ti-bipolar-plates-for-water-splitting-and-co2-reduction-eq-mea-e-tibp)
+### 197. [Membrane Electrode Assembly (MEA) Electrolyzer with Ti Bipolar Plates – MTI Online Store](https://mtixtl.com/products/membrane-electrode-assembly-mea-electrolyzer-with-ti-bipolar-plates-for-water-splitting-and-co2-reduction-eq-mea-e-tibp)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temelini oluşturan PEM yakıt hücresi yığını (stack) montajının 3D CAD modelidir ve belirtilen teknik gereksinimlerle tam uyumludur.
@@ -9089,7 +9111,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 196. [Planar diagram of a pem fuel cell](https://www.academia.edu/figures/7711438/figure-2-planar-diagram-of-pem-fuel-cell)
+### 198. [Planar diagram of a pem fuel cell](https://www.academia.edu/figures/7711438/figure-2-planar-diagram-of-pem-fuel-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi yığınının teknik patlatılmış görünümünü ve montaj bileşenlerini (bipolar plakalar, MEA, sıkıştırma plakaları) detaylandıran teknik bir çizimdir; Görsel 1'deki yakıt hücresi sisteminin temel çalışma prensibiyle tam uyumludur.
@@ -9100,7 +9122,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 197. [Fuel Cell Design Parameters at Isabella Embry blog](https://storage.googleapis.com/dhqtiujcrqalae/fuel-cell-design-parameters.html)
+### 199. [Fuel Cell Design Parameters at Isabella Embry blog](https://storage.googleapis.com/dhqtiujcrqalae/fuel-cell-design-parameters.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin iç bileşenlerini ve katmanlarını gösteren açıklayıcı bir CAD modelidir.
@@ -9111,7 +9133,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 198. [Plates](https://www.fuelcellstore.com/plates)
+### 200. [Plates](https://www.fuelcellstore.com/plates)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel bileşenlerinden biri olan bipolar akışkan plakalarını göstermektedir.
@@ -9122,7 +9144,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 199. [Innovation launched to enhance hydrogen fuel cell efficiency - Electric ...](https://www.electrichybridvehicletechnology.com/news/fuel-cell-technology/innovation-launched-to-enhance-hydrogen-fuel-cell-efficiency.html)
+### 201. [Innovation launched to enhance hydrogen fuel cell efficiency - Electric ...](https://www.electrichybridvehicletechnology.com/news/fuel-cell-technology/innovation-launched-to-enhance-hydrogen-fuel-cell-efficiency.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görselde yer alan bileşen, yakıt hücresi sisteminin temelini oluşturan bir bipolar plaka olup, sistemin alt seviye mekanik bir parçasını temsil etmektedir.
@@ -9133,7 +9155,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 200. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/green-hydrogen-from-space-1)
+### 202. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/green-hydrogen-from-space-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sistemlerinde kullanılan yardımcı bileşenlerin (pompa, valf, tank ve hatlar) teknik bir CAD modelini temsil etmektedir.
@@ -9144,7 +9166,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 201. [Three-dimensional Rendering of a Compact Hydrogen Energy Generator ...](https://www.dreamstime.com/three-dimensional-rendering-compact-hydrogen-energy-generator-three-dimensional-rendering-compact-hydrogen-energy-image444312823)
+### 203. [Three-dimensional Rendering of a Compact Hydrogen Energy Generator ...](https://www.dreamstime.com/three-dimensional-rendering-compact-hydrogen-energy-generator-three-dimensional-rendering-compact-hydrogen-energy-image444312823)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de hidrojen yakıt hücresi sistemlerinin teknik bileşenlerini ve çalışma prensiplerini gösteren endüstriyel tasarımlardır.
@@ -9155,7 +9177,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 202. [3D Hydrogen Generator - TurboSquid 1280110](https://www.turbosquid.com/3d-models/3d-hydrogen-generator-1280110)
+### 204. [3D Hydrogen Generator - TurboSquid 1280110](https://www.turbosquid.com/3d-models/3d-hydrogen-generator-1280110)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Referans görseldeki yakıt hücresi sistemi ile aday görseldeki bileşenler, hidrojen yakıt hücresi teknolojisinin temel çalışma prensibini ve mekanik yapısını temsil etmektedir.
@@ -9166,7 +9188,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 203. [Robotic Technologies for Proton Exchange Membrane Fuel Cell Assembly ...](https://www.intechopen.com/chapters/57505)
+### 205. [Robotic Technologies for Proton Exchange Membrane Fuel Cell Assembly ...](https://www.intechopen.com/chapters/57505)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel paketleme tasarımını ve gelişimini gösterirken, görsel 2 bu sistemin temelini oluşturan yakıt hücresi yığınının (stack) teknik CAD modelini göstermektedir.
@@ -9177,7 +9199,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 204. [3D model Proton Exchange Membrane Fuel Cell Stack - TurboSquid 1848618](https://www.turbosquid.com/3d-models/3d-model-proton-exchange-membrane-fuel-cell-stack-1848618)
+### 206. [3D model Proton Exchange Membrane Fuel Cell Stack - TurboSquid 1848618](https://www.turbosquid.com/3d-models/3d-model-proton-exchange-membrane-fuel-cell-stack-1848618)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan ve Görsel 1'deki sistemin içinde kullanılan hidrojen yakıt hücresi yığını bileşenini (stack) temsil etmektedir.
@@ -9188,7 +9210,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 205. [Hydrogen Fuel Cell Engine](https://ar.inspiredpencil.com/pictures-2023/hydrogen-fuel-cell-engine)
+### 207. [Hydrogen Fuel Cell Engine](https://ar.inspiredpencil.com/pictures-2023/hydrogen-fuel-cell-engine)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de hidrojen yakıt hücresi sisteminin temel bileşenlerini ve teknik tasarım yapısını sergileyen profesyonel mühendislik modelleridir.
@@ -9199,7 +9221,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 206. [Precision Chemical Machining for Bipolar Plate Manufacturing](https://www.photofabrication.com/why-photochemical-etching-is-ideal-for-bipolar-plates/)
+### 208. [Precision Chemical Machining for Bipolar Plate Manufacturing](https://www.photofabrication.com/why-photochemical-etching-is-ideal-for-bipolar-plates/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntüdeki parça, yakıt hücresi sisteminin temel bileşeni olan çift kutuplu plakayı (bipolar plate) temsil etmektedir.
@@ -9210,7 +9232,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 207. [3D model Pragma Industries PEM Fuel Cell Stack - TurboSquid 1848559](https://www.turbosquid.com/3d-models/3d-model-pragma-industries-pem-fuel-cell-stack-1848559)
+### 209. [3D model Pragma Industries PEM Fuel Cell Stack - TurboSquid 1848559](https://www.turbosquid.com/3d-models/3d-model-pragma-industries-pem-fuel-cell-stack-1848559)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel bir yakıt hücresi sisteminin temel çalışma prensibini gösteren modüler bir yakıt hücresi yığını (stack) tasarımını temsil etmektedir.
@@ -9221,7 +9243,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 208. [Proton Exchange Membrane Fuel Cell Stack 3D Model $33 - .3ds .blend ...](https://free3d.com/3d-model/proton-exchange-membrane-fuel-cell-stack-9167.html)
+### 210. [Proton Exchange Membrane Fuel Cell Stack 3D Model $33 - .3ds .blend ...](https://free3d.com/3d-model/proton-exchange-membrane-fuel-cell-stack-9167.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, referans sistemindeki yakıt hücresi yığınının (stack) tek bir modüler prototip bileşenini temsil eden teknik bir 3D modeldir.
@@ -9232,7 +9254,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 209. [Homemade Hydrogen Fuel Cell Horizon DIY Fuel Cell Science Classroom](https://fity.club/lists/suggestions/homemade-hydrogen-fuel-cell/)
+### 211. [Homemade Hydrogen Fuel Cell Horizon DIY Fuel Cell Science Classroom](https://fity.club/lists/suggestions/homemade-hydrogen-fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, though the reference shows the GenCore design evolution while the candidate displays a generic hydrogen fuel cell power generator cart with CAD and physical build views.
@@ -9243,7 +9265,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 210. [Hydrogen Fuel Cell 3D Model - TurboSquid 2269715](https://www.turbosquid.com/3d-models/hydrogen-fuel-cell-3d-model-2269715)
+### 212. [Hydrogen Fuel Cell 3D Model - TurboSquid 2269715](https://www.turbosquid.com/3d-models/hydrogen-fuel-cell-3d-model-2269715)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 depicts a detailed CAD model of a multi-stack fuel cell core, which represents the core internal component of the fuel cell system shown in Image 1.
@@ -9254,7 +9276,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 211. [Hydrogen Energy Fuel Cell Stack - Gas Diffusion and Energy Storage](https://ssiconveyer.en.made-in-china.com/product/bwgtixIUYCYL/China-Hydrogen-Energy-Fuel-Cell-Stack.html)
+### 213. [Hydrogen Energy Fuel Cell Stack - Gas Diffusion and Energy Storage](https://ssiconveyer.en.made-in-china.com/product/bwgtixIUYCYL/China-Hydrogen-Energy-Fuel-Cell-Stack.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, though Image 1 shows the GenCore design evolution while Image 2 illustrates a modular fuel cell stack assembly breakdown.
@@ -9265,7 +9287,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 212. [What Is Toyota Hydrogen Fuel Cell](https://storage.googleapis.com/rzkjpr79v3bc/what-is-toyota-hydrogen-fuel-cell.html)
+### 214. [What Is Toyota Hydrogen Fuel Cell](https://storage.googleapis.com/rzkjpr79v3bc/what-is-toyota-hydrogen-fuel-cell.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, though Image 2 focuses on an internal automotive FC stack assembly rather than the GenCore stationary cabinet design in Image 1.
@@ -9276,7 +9298,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 213. [3D Fuel Cell Bipolarplate2 - TurboSquid 1727041](https://www.turbosquid.com/3d-models/3d-fuel-cell-bipolarplate2-1727041)
+### 215. [3D Fuel Cell Bipolarplate2 - TurboSquid 1727041](https://www.turbosquid.com/3d-models/3d-fuel-cell-bipolarplate2-1727041)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 shows a CAD model of a fuel cell bipolar plate stack, which is a key internal component of the fuel cell system shown in Image 1.
@@ -9287,7 +9309,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 214. [The Status of On-Board Hydrogen Storage in Fuel Cell Electric Vehicles](https://www.mdpi.com/2411-9660/7/4/97)
+### 216. [The Status of On-Board Hydrogen Storage in Fuel Cell Electric Vehicles](https://www.mdpi.com/2411-9660/7/4/97)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed exploded CAD assembly of a PEM fuel cell stack component which is functionally related to the GenCore fuel cell system shown in the reference image.
@@ -9298,7 +9320,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 215. [Efficient Fuel Cell Flow Field Design Guide](https://tmnetch.com/efficient-fuel-cell-flow-field-design-guide/)
+### 217. [Efficient Fuel Cell Flow Field Design Guide](https://tmnetch.com/efficient-fuel-cell-flow-field-design-guide/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Although Image 1 depicts a complete GenCore fuel cell cabinet system and Image 2 shows detailed fuel cell flow field bipolar plates, both pertain directly to the core technology of fuel cell systems.
@@ -9309,7 +9331,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 216. [Optimization of Cooling Channel Structure of Bipolar Plate for Proton ...](https://www.mdpi.com/1996-1073/16/16/5858)
+### 218. [Optimization of Cooling Channel Structure of Bipolar Plate for Proton ...](https://www.mdpi.com/1996-1073/16/16/5858)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 shows an exploded CAD model of a fuel cell component layer which is functionally related to the fuel cell system shown in Image 1.
@@ -9320,7 +9342,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 217. [Fuel Cells Bipolar Plate - Interplex](https://interplex.com/fuel-cell-bipolar-plate/)
+### 219. [Fuel Cells Bipolar Plate - Interplex](https://interplex.com/fuel-cell-bipolar-plate/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing the complete GenCore fuel cell system assembly and Image 2 detailing its internal components like the bipolar plates and flow channels.
@@ -9331,7 +9353,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 218. [Recent Development of Fuel Cell Core Components and Key Materials: A Review](https://www.mdpi.com/1996-1073/16/5/2099)
+### 220. [Recent Development of Fuel Cell Core Components and Key Materials: A Review](https://www.mdpi.com/1996-1073/16/5/2099)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Although Image 1 shows a complete GenCore fuel cell system cabinet design and Image 2 shows an exploded CAD view of a fuel cell stack core component, they both clearly represent parts of the same overarching fuel cell system technology.
@@ -9342,7 +9364,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 219. [(PDF) Study of PEM Fuel Cell End Plate Design by Structural Analysis ...](https://www.academia.edu/71211899/Study_of_PEM_Fuel_Cell_End_Plate_Design_by_Structural_Analysis_Based_on_Contact_Pressure)
+### 221. [(PDF) Study of PEM Fuel Cell End Plate Design by Structural Analysis ...](https://www.academia.edu/71211899/Study_of_PEM_Fuel_Cell_End_Plate_Design_by_Structural_Analysis_Based_on_Contact_Pressure)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 1 shows a complete GenCore fuel cell system cabinet overview, whereas Image 2 illustrates a detailed exploded CAD model schematic of the internal PEMFC stack component.
@@ -9353,7 +9375,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 220. [Endplate Design and Topology Optimization of Fuel Cell Stack Clamped ...](https://www.mdpi.com/2071-1050/14/8/4730)
+### 222. [Endplate Design and Topology Optimization of Fuel Cell Stack Clamped ...](https://www.mdpi.com/2071-1050/14/8/4730)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 shows an exploded CAD model of a fuel cell component (PEM fuel cell single cell stack layers), which is intrinsically related to the GenCore fuel cell system in Image 1.
@@ -9364,7 +9386,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 221. [Water Management Strategies for Proton Exchange Membrane Fuel Cells: A ...](https://www.mdpi.com/2673-3293/6/4/38)
+### 223. [Water Management Strategies for Proton Exchange Membrane Fuel Cells: A ...](https://www.mdpi.com/2673-3293/6/4/38)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing a full commercial system design evolution and Image 2 showing a detailed CAD exploded view of a component fuel cell stack.
@@ -9375,7 +9397,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 222. [Toyota Hydrogen Fuel Cell Diagram](https://www.animalia-life.club/qa/pictures/toyota-hydrogen-fuel-cell-diagram.html)
+### 224. [Toyota Hydrogen Fuel Cell Diagram](https://www.animalia-life.club/qa/pictures/toyota-hydrogen-fuel-cell-diagram.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems and related hardware architectures, though Image 2 focuses on a specific internal core stack assembly rather than the full enclosure shown in Image 1.
@@ -9386,7 +9408,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 223. [Green Energy Hydrogen Technology with Exploded Parts View Stock ...](https://www.dreamstime.com/d-technical-illustration-hydrogen-fuel-cell-stack-exploded-view-educational-diagram-proton-exchange-membrane-pem-image425398497)
+### 225. [Green Energy Hydrogen Technology with Exploded Parts View Stock ...](https://www.dreamstime.com/d-technical-illustration-hydrogen-fuel-cell-stack-exploded-view-educational-diagram-proton-exchange-membrane-pem-image425398497)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 shows an exploded CAD rendering of a fuel cell stack core component, which is a key subsystem of the overall fuel cell system shown in Image 1.
@@ -9397,7 +9419,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 224. [PRODUKTE - Hydrogen Innovation GmbH](https://hydrogen-innovation.de/en/produkte/)
+### 226. [PRODUKTE - Hydrogen Innovation GmbH](https://hydrogen-innovation.de/en/produkte/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** While Image 1 depicts an entire GenCore fuel cell system cabinet and Image 2 shows a specific internal fuel cell stack CAD model, both represent the same fundamental technology domain of hydrogen fuel cell systems.
@@ -9408,7 +9430,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 225. [Graebener Bipolar Plate Technologies – ZPUFG](https://energy.otoko-diet.com/graebener-bipolar-plate-technologies/)
+### 227. [Graebener Bipolar Plate Technologies – ZPUFG](https://energy.otoko-diet.com/graebener-bipolar-plate-technologies/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** While image 1 shows the complete GenCore fuel cell system housing and image 2 shows an individual metallic bipolar plate component, both are fundamentally related as components within the same hydrogen fuel cell stack architecture.
@@ -9419,7 +9441,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 226. [[FreeCAD Showcase] Simulating a hydrogen fuel cell bipolar plate gasket ...](https://grabcad.com/groups/freecad-help-showcase/discussions/freecad-showcase-simulating-a-hydrogen-fuel-cell-bipolar-plate-gasket-using-open-source-software)
+### 228. [[FreeCAD Showcase] Simulating a hydrogen fuel cell bipolar plate gasket ...](https://grabcad.com/groups/freecad-help-showcase/discussions/freecad-showcase-simulating-a-hydrogen-fuel-cell-bipolar-plate-gasket-using-open-source-software)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image shows a CAD model of a fuel cell bipolar plate, which is a core internal component of the fuel cell system shown in the reference.
@@ -9430,7 +9452,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 227. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hydrogen-fuel-cell-bipolar-plate-with-gasket-and-collector-1)
+### 229. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hydrogen-fuel-cell-bipolar-plate-with-gasket-and-collector-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 displays a CAD model of a bipolar plate, which is an internal component of the fuel cell stack referenced in Image 1.
@@ -9441,7 +9463,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 228. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/bipolar-plate-1)
+### 230. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/bipolar-plate-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 displays a fuel cell bipolar plate CAD model which is an essential internal component of the fuel cell system shown in Image 1.
@@ -9452,7 +9474,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 229. [Bipolar plates and stack components - Components for the hydrogen ...](https://www.hoerbiger.com/en/products-and-services/components-for-the-hydrogen-industry/bipolar-plates-and-stack-components.html)
+### 231. [Bipolar plates and stack components - Components for the hydrogen ...](https://www.hoerbiger.com/en/products-and-services/components-for-the-hydrogen-industry/bipolar-plates-and-stack-components.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 1 shows a complete GenCore fuel cell system assembly while Image 2 displays a detailed CAD model of an internal component (bipolar plate with flow channels and manifold seals) belonging to the same fuel cell technology.
@@ -9463,7 +9485,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 230. [Hydrogen Fuel Cell Stack System Electricity Power Supply Battery Energy ...](https://taijipower.en.made-in-china.com/product/MQhROVCdQyck/China-Hydrogen-Fuel-Cell-Stack-System-Electricity-Power-Supply-Battery-Energy-Storage.html)
+### 232. [Hydrogen Fuel Cell Stack System Electricity Power Supply Battery Energy ...](https://taijipower.en.made-in-china.com/product/MQhROVCdQyck/China-Hydrogen-Fuel-Cell-Stack-System-Electricity-Power-Supply-Battery-Energy-Storage.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems with internal components, stack modules, and auxiliary plumbing housed in an enclosure or frame.
@@ -9474,7 +9496,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 231. [Graphite Bipolar Plate – An Important Part in Hydrogen Fuel Cell](https://www.xrgraphite.com/graphite-products/graphite-special-shaped-parts/graphite-bipolar-plates.html)
+### 233. [Graphite Bipolar Plate – An Important Part in Hydrogen Fuel Cell](https://www.xrgraphite.com/graphite-products/graphite-special-shaped-parts/graphite-bipolar-plates.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 1 shows an assembled fuel cell system enclosure, while Image 2 shows individual bipolar flow field plates which are core internal components of the same fuel cell technology.
@@ -9485,7 +9507,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 232. [How Does PEM Technology Work? 2025 Electrolysis & Fuel Cell Guide](https://heletitaniumhydrogen.com/how-pem-technology-works-hydrogen-electrolysis-guide/)
+### 234. [How Does PEM Technology Work? 2025 Electrolysis & Fuel Cell Guide](https://heletitaniumhydrogen.com/how-pem-technology-works-hydrogen-electrolysis-guide/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing the complete GenCore design evolution and Image 2 illustrating the internal membrane electrode assembly (MEA) stack components.
@@ -9496,7 +9518,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 233. [Hydrogen Fuel Cell Powertrains](https://www.schoolcraft.edu/workforce/training-programs/electrified-mobility/hydrogen-fuel-cell-powertrains/)
+### 235. [Hydrogen Fuel Cell Powertrains](https://www.schoolcraft.edu/workforce/training-programs/electrified-mobility/hydrogen-fuel-cell-powertrains/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 1 shows a complete GenCore fuel cell system design evolution, while Image 2 shows a detailed exploded CAD model of the specific internal fuel cell stack components used within such systems.
@@ -9507,7 +9529,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 234. [Portable Prototype of Hydrogen Fuel Cells for Educational Training](https://www.mdpi.com/2076-3417/13/1/608)
+### 236. [Portable Prototype of Hydrogen Fuel Cells for Educational Training](https://www.mdpi.com/2076-3417/13/1/608)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, though Image 1 shows a complete GenCore cabinet enclosure design while Image 2 illustrates the internal component breakdown and assembly of a fuel cell stack.
@@ -9518,7 +9540,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 235. [1.5W Air Cooled Pem Hydrogen Fuel Cell Stack - China Stack and Hydrogen](https://edeb8150fe8a868d.en.made-in-china.com/product/QxIURkCHJLWK/China-1-5W-Air-Cooled-Pem-Hydrogen-Fuel-Cell-Stack.html)
+### 237. [1.5W Air Cooled Pem Hydrogen Fuel Cell Stack - China Stack and Hydrogen](https://edeb8150fe8a868d.en.made-in-china.com/product/QxIURkCHJLWK/China-1-5W-Air-Cooled-Pem-Hydrogen-Fuel-Cell-Stack.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 displays a PEM fuel cell stack core which is the internal functional component of the GenCore fuel cell system shown in Image 1.
@@ -9529,7 +9551,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 236. [GAC Group rolls off first self-developed 140kW hydrogen fuel cell stack ...](https://hydrogen-central.com/gac-group-rolls-off-first-self-developed-140kw-hydrogen-fuel-cell-stack/)
+### 238. [GAC Group rolls off first self-developed 140kW hydrogen fuel cell stack ...](https://hydrogen-central.com/gac-group-rolls-off-first-self-developed-140kw-hydrogen-fuel-cell-stack/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 1 shows an evolutionary overview of a complete GenCore fuel cell system, while Image 2 shows a detailed physical fuel cell stack core component belonging to a similar hydrogen power system.
@@ -9540,7 +9562,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 237. [Do you understand the power principle of hydrogen fuel cell vehicles ...](https://tmnetch.com/understanding-how-hydrogen-fuel-cell-vehicles-work/)
+### 239. [Do you understand the power principle of hydrogen fuel cell vehicles ...](https://tmnetch.com/understanding-how-hydrogen-fuel-cell-vehicles-work/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing a cabinet-enclosed GenCore design and Image 2 displaying a detailed CAD assembly of internal fuel cell components.
@@ -9551,7 +9573,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 238. [Pragma Industries PEM Fuel Cell Stack 3D Model $39 - .3ds .blend .c4d ...](https://free3d.com/3d-model/pragma-industries-pem-fuel-cell-stack-6279.html)
+### 240. [Pragma Industries PEM Fuel Cell Stack 3D Model $39 - .3ds .blend .c4d ...](https://free3d.com/3d-model/pragma-industries-pem-fuel-cell-stack-6279.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 1 shows an entire GenCore fuel cell system housing and evolution chart, while Image 2 shows a detailed CAD model of a fuel cell stack component which is functionally part of the same technology family.
@@ -9562,7 +9584,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 239. [HTPEM Fuel Cell Stack - 3D model by 2D3DYESD [550b850] - Sketchfab](https://sketchfab.com/3d-models/htpem-fuel-cell-stack-550b850180624a7091d3e375c38977a3)
+### 241. [HTPEM Fuel Cell Stack - 3D model by 2D3DYESD [550b850] - Sketchfab](https://sketchfab.com/3d-models/htpem-fuel-cell-stack-550b850180624a7091d3e375c38977a3)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 depicts a detailed CAD model of a fuel cell stack, which is the core internal mechanism of the fuel cell system shown in the reference image.
@@ -9573,7 +9595,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 240. [PEM Electrolyzer Stack](https://www.pfsamembrane.com/photo/PEM-Electrolyzer-Stack.html)
+### 242. [PEM Electrolyzer Stack](https://www.pfsamembrane.com/photo/PEM-Electrolyzer-Stack.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing the complete GenCore cabinet assembly and Image 2 showing a detailed CAD model of the internal fuel cell stack.
@@ -9584,7 +9606,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 241. [Fuel Cell Bipolar Plate Design at Alexis Whitaker blog](https://storage.googleapis.com/duhjhswxihtbwe/fuel-cell-bipolar-plate-design.html)
+### 243. [Fuel Cell Bipolar Plate Design at Alexis Whitaker blog](https://storage.googleapis.com/duhjhswxihtbwe/fuel-cell-bipolar-plate-design.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 illustrates an exploded CAD model of a fuel cell stack (membrane electrode assembly and bipolar plates), which directly relates to the internal components of the fuel cell system shown in Image 1.
@@ -9595,7 +9617,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 242. [ZSW: Stack technology](https://www.zsw-bw.de/en/research/fuel-cells/topics/stack-technology.html)
+### 244. [ZSW: Stack technology](https://www.zsw-bw.de/en/research/fuel-cells/topics/stack-technology.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 presents an exploded CAD assembly of internal fuel cell components which corresponds to the fuel cell system architecture referenced in Image 1.
@@ -9606,7 +9628,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 243. [PEM Hydrogen Fuel Cell Stack - Efficient Energy Solution](https://www.alibaba.com/product-detail/PEM-Hydrogen-Fuel-Cell-stack_1600444682621.html)
+### 245. [PEM Hydrogen Fuel Cell Stack - Efficient Energy Solution](https://www.alibaba.com/product-detail/PEM-Hydrogen-Fuel-Cell-stack_1600444682621.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** The reference image shows the overall GenCore fuel cell system housing and evolution, while the candidate image depicts a detailed CAD model of a fuel cell core/stack with fluid manifolds, representing a core internal component of the same technology family.
@@ -9617,7 +9639,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 244. [5-150kw Water-Cooled High-Power Fuel Cell Stack Customization ...](https://h2etech.en.made-in-china.com/product/knmUhXIcsERC/China-5-150kw-Water-Cooled-High-Power-Fuel-Cell-Stack-Customization.html)
+### 246. [5-150kw Water-Cooled High-Power Fuel Cell Stack Customization ...](https://h2etech.en.made-in-china.com/product/knmUhXIcsERC/China-5-150kw-Water-Cooled-High-Power-Fuel-Cell-Stack-Customization.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 displays a generic fuel cell stack assembly which is a core component contained within the larger GenCore system enclosures depicted in Image 1.
@@ -9628,7 +9650,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 245. [10-150kw Custom High-Power Hydrogen Fuel Cell Stack Liquid-Cooled ...](https://h2etech.en.made-in-china.com/product/LFkGwVnOMdpo/China-10-150kw-Custom-High-Power-Hydrogen-Fuel-Cell-Stack-Liquid-Cooled.html)
+### 247. [10-150kw Custom High-Power Hydrogen Fuel Cell Stack Liquid-Cooled ...](https://h2etech.en.made-in-china.com/product/LFkGwVnOMdpo/China-10-150kw-Custom-High-Power-Hydrogen-Fuel-Cell-Stack-Liquid-Cooled.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 1 shows the complete GenCore fuel cell system cabinet, while Image 2 provides a detailed CAD representation of the fuel cell stack core component used within such systems.
@@ -9639,7 +9661,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 246. [Fuel Cell Stack 3D Model $29 - .3ds .obj .c4d .ma .max - Free3D](https://free3d.com/3d-model/fuel-cell-stack-3756.html)
+### 248. [Fuel Cell Stack 3D Model $29 - .3ds .obj .c4d .ma .max - Free3D](https://free3d.com/3d-model/fuel-cell-stack-3756.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 displays a 3D CAD model of a fuel cell stack, which is the core functional component housed within the GenCore fuel cell system depicted in the reference image.
