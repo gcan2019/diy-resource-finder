@@ -27917,6 +27917,116 @@
       "variant_type": "working_variation",
       "reason": "Her iki görsel de endüstriyel standartlara sahip yakıt hücresi sistemlerini temsil etmektedir; referans görsel sistem seviyesinde bir tasarım evrimini, aday görsel ise Ballard Power Systems'a ait ticari bir PEM yakıt hücresi modülünü göstermektedir.",
       "discovered_at": "2026-12-05 13:03:11"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "A bipolar plate with high-performance complex bionic structure flow ...",
+      "page_url": "https://eureka.patsnap.com/patent-CN111261894B",
+      "candidate_image_url": "https://images-eureka.patsnap.com/patent_img/2aaef363-0329-42f3-924c-4a7d29373e2c/HDA0002375911790000011.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, yakıt hücresi sistemleri için gereksinimlerde belirtilen bipolar plaka akış kanalları tasarımını gösteren teknik bir çizim olup, sistemin temel komponentiyle tam uyumludur.",
+      "discovered_at": "2026-12-06 21:37:04"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Bipolar Graphite Plate for Hydrogen Fuel Cell Reinforced Sheet ...",
+      "page_url": "https://ouzhengtansu.en.made-in-china.com/product/LOlanbUrqqRf/China-Bipolar-Graphite-Plate-for-Hydrogen-Fuel-Cell-Reinforced-Sheet.html",
+      "candidate_image_url": "https://image.made-in-china.com/2f0j00dOpWghYBniuM/Bipolar-Graphite-Plate-for-Hydrogen-Fuel-Cell-Reinforced-Sheet.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, PEM yakıt hücresi yığınlarının temel bileşeni olan grafit bipolar plaka akış kanallarını göstermektedir ve kullanıcı gereksinimlerinde belirtilen teknik donanım ile doğrudan eşleşmektedir.",
+      "discovered_at": "2026-12-06 21:37:22"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Essential Design Principles of Jigs and Fixtures for Enhanced ...",
+      "page_url": "https://www.ascend-tech.com/blog/essential-design-principles-of-jigs-and-fixtures-for-enhanced-manufacturing-efficiency-and-quality",
+      "candidate_image_url": "http://static1.squarespace.com/static/6180c7691217f33cc1502b9a/618472a09de14f698d2a982e/667242348dcc7d5151a6ea24/1720409976490/Jig+and+Fixture+Design+Problems+and+Solutions.jpeg?format=1500w",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, yakıt hücresi yığını montajı için kullanılan sıkıştırma düzeneğini gösteren teknik bir CAD modelidir ve belirtilen montaj sıkıştırma plakaları gereksinimleri ile uyumludur.",
+      "discovered_at": "2026-12-06 21:37:38"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Effect of Metallic Bipolar Plates Fillet Radii on Fuel Cell Performance",
+      "page_url": "https://www.mdpi.com/1996-1073/14/21/7109",
+      "candidate_image_url": "https://pub.mdpi-res.com/energies/energies-14-07109/article_deploy/html/images/energies-14-07109-g004.png?1635731613",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görseller, yakıt hücresi sistemlerinin endüstriyel tasarım evrimini, bipolar plaka modüllerini ve MEA (membran elektrot takımı) montaj süreçlerini içeren teknik dokümantasyonel içeriklerdir.",
+      "discovered_at": "2026-12-06 21:38:06"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "24v Fuel Cell Stack Uav Hydrogen Fuel Cell",
+      "page_url": "https://www.vet-china.com/24v-fuel-cell-stack-uav-hydrogen-fuel-cell.html/",
+      "candidate_image_url": "https://www.vet-china.com/uploads/6_495781.jpg",
+      "score": 75,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Birinci görsel ticari bir yakıt hücresi sisteminin evrimini ve entegrasyonunu gösterirken, ikinci görsel bu sistemlerin temelini oluşturan PEM yakıt hücresi istifinin ve membran elektrot takımının (MEA) teknik yapısını detaylandıran bir teknik çizimdir; her ikisi de aynı endüstriyel teknoloji kümesine aittir.",
+      "discovered_at": "2026-12-06 21:39:08"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Figure 1 - from Fluid dynamics performance of different",
+      "page_url": "https://www.academia.edu/figures/17992186/figure-1-sketch-and-pictures-of-the-bipolar-plates-used-in",
+      "candidate_image_url": "https://figures.academia-assets.com/107042481/figure_001.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, yakıt hücresi yığınları için kritik bir bileşen olan bipolar plaka akış kanalı tasarımlarını (paralel, serpantin ve kesikli) teknik olarak doğrulamaktadır.",
+      "discovered_at": "2026-12-06 21:39:12"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Figure 1 from EXPERIMENTAL EVALUATION OF THE CLAMPING PRESSURE ...",
+      "page_url": "https://www.semanticscholar.org/paper/EXPERIMENTAL-EVALUATION-OF-THE-CLAMPING-PRESSURE-IN-Montanini-Squadrito/446bd7d8dd638a402bf180bfae195aa612eaa632/figure/0",
+      "candidate_image_url": "https://ai2-s2-public.s3.amazonaws.com/figures/2017-08-08/446bd7d8dd638a402bf180bfae195aa612eaa632/2-Figure1-1.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "working_variation",
+      "reason": "Görüntü, PEM yakıt hücresi yığını montajı, paslanmaz çelik sıkıştırma plakaları ve sızdırmazlık bileşenlerini içeren teknik bir test düzeneğini temsil etmektedir.",
+      "discovered_at": "2026-12-06 21:39:27"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Bipolarplatten und Stack-Komponenten - Komponenten für die ...",
+      "page_url": "https://www.hoerbiger.com/de/produkte-and-services/komponenten-fuer-die-wasserstoffwirtschaft/bipolarplatten-und-stack-komponenten.html",
+      "candidate_image_url": "https://www.hoerbiger.com/_Resources/Persistent/8/3/a/7/83a7e449e60d85ceb6124c6c070637a29970faa0/BiPolarPlate-1228x1228.jpg",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi sisteminin temel bir bileşeni olan bipolar plaka akış kanal tasarımını teknik CAD detaylarıyla doğrulamaktadır.",
+      "discovered_at": "2026-12-06 21:39:45"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Design Considerations for Jig and Fixture",
+      "page_url": "https://www.enggarena.net/design-considerations-for-jig-and-fixture/",
+      "candidate_image_url": "https://1.bp.blogspot.com/-jLlxWnlV-VM/Xdl93aOVCnI/AAAAAAAAAs0/ofMJJEdyZdAWTXV4DbvdWB1BTlSVpEVTACLcBGAsYHQ/s1600/A.PNG",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, yakıt hücresi yığını montajı için kullanılan sıkıştırma plakası ve test düzeneğinin tipik bir CAD modelini temsil ederek gereksinimleri teknik olarak karşılamaktadır.",
+      "discovered_at": "2026-12-06 21:39:57"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Understanding Jig & Fixture Design, Construction, and Equipment",
+      "page_url": "https://www.carrlane.com/engineering-resources/technical-information/design-standards-engineering-information/understanding-jig-fixture-construction",
+      "candidate_image_url": "https://www.carrlane.com/portals/0/Images/4.8.JPG?ver=2019-06-17-154002-423",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Her iki görsel de yakıt hücresi sistemlerinin teknik bileşenlerini ve montaj mekanizmalarını detaylandıran, endüstriyel standartlara uygun teknik çizim ve tasarım dokümantasyonudur.",
+      "discovered_at": "2026-12-06 21:40:04"
     }
   ]
 }
