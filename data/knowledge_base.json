@@ -28302,6 +28302,248 @@
       "variant_type": "technical_drawing",
       "reason": "Görsel, PEM yakıt hücresi yığınının bileşenlerini (bipolar plaka, GDL, CCM) detaylandıran teknik bir şema olup, sistemin iç yapısını kullanıcı gereksinimlerine uygun şekilde doğrulamaktadır.",
       "discovered_at": "2026-12-07 03:04:11"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Pt-Based Oxygen Reduction Reaction Catalysts in Proton Exchange ...",
+      "page_url": "https://www.mdpi.com/2079-4991/12/23/4173",
+      "candidate_image_url": "https://pub.mdpi-res.com/nanomaterials/nanomaterials-12-04173/article_deploy/html/images/nanomaterials-12-04173-g009.png?1669298518",
+      "score": 95,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Aday görsel, yakıt hücresi bileşenlerini (bipolar plakalar, membran elektrot takımı) net bir şekilde gösteren teknik bir şema sunmaktadır.",
+      "discovered_at": "2026-12-08 04:48:02"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Fuel Cell Modeling at the Core of Proton Exchange Membrane Fuel Cell ...",
+      "page_url": "https://www.youtube.com/watch?v=4yKwhWOlOEs",
+      "candidate_image_url": "https://i.ytimg.com/vi/4yKwhWOlOEs/maxresdefault.jpg",
+      "score": 90,
+      "category": "technical_drawing",
+      "variant_type": "working_variation",
+      "reason": "Görsel 2, endüstriyel bir PEM yakıt hücresi yığını (PEMFC stack) donanımını göstermekte olup kullanıcı gereksinimlerini ve kıyaslama markalarını (Plug Power) tam olarak karşılamaktadır.",
+      "discovered_at": "2026-12-08 04:48:06"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Proton Exchange Membrane Fuel Cell Schematic Representation – FNQMNE",
+      "page_url": "https://corner.soest-goes-veggie.de/proton-exchange-membrane-fuel-cell-schematic-representation/",
+      "candidate_image_url": "https://img.favpng.com/24/8/22/proton-exchange-membrane-fuel-cell-fuel-cells-polymer-png-favpng-F8qHJK2DaKii0ysgHkxP3xiHt.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi sistemlerinin temel bileşeni olan bir proton değişim membranlı (PEM) yakıt hücresi çalışma prensibini ve kesitini göstermektedir.",
+      "discovered_at": "2026-12-08 04:48:10"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Proton exchange membrane hi-res stock photography and images - Alamy",
+      "page_url": "https://www.alamy.com/stock-photo/proton-exchange-membrane.html",
+      "candidate_image_url": "https://c8.alamy.com/comp/PCR7E7/fuel-cell-diagram-vector-device-that-converts-chemical-potential-energy-into-electrical-energy-a-pem-proton-exchange-membrane-cell-uses-hydrogen-gas-and-oxygen-gas-as-fuel-PCR7E7.jpg",
+      "score": 88,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, PEM yakıt hücresinin bipolar plakalarını, akış kanallarını ve membran elektrot yapısını detaylandıran teknik bir izometrik şematik çizimdir.",
+      "discovered_at": "2026-12-08 04:48:22"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Proton Exchange Membrane Fuel Cell as an Alternative to the Internal ...",
+      "page_url": "https://www.mdpi.com/2073-4433/14/3/439",
+      "candidate_image_url": "https://pub.mdpi-res.com/atmosphere/atmosphere-14-00439/article_deploy/html/images/atmosphere-14-00439-g001.png?1677137300",
+      "score": 90,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, PEM yakıt hücresi sistemlerinin temel bileşenleri olan membran elektrot takımı ve bipolar plakaları detaylı bir CAD/teknik çizim şeması olarak göstermektedir.",
+      "discovered_at": "2026-12-08 04:48:26"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "High-temperature proton exchange membrane fuel cell · openFuelCell2",
+      "page_url": "https://openfuelcell2.github.io/tutorials/HTPEMFC.html",
+      "candidate_image_url": "https://openfuelcell2.github.io/images/HTPEMFC.png",
+      "score": 95,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi bileşenlerini ve montaj şemasını (bipolar plakalar, MEA ve uç plakalar) detaylı bir şekilde gösteren teknik bir çizim ve CAD modelidir.",
+      "discovered_at": "2026-12-08 04:48:31"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "80+ SolidWorks Shortcuts: Keyboard And Mouse Cheat Sheet",
+      "page_url": "https://innovation.world/solidworks-shortcuts/",
+      "candidate_image_url": "https://innovation.world/wp-content/uploads/2025/12/proton-exchange-membrane-1024x717.jpg",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "working_variation",
+      "reason": "İkinci görsel, birinci görseldeki sistemin temel teknolojisi olan proton değişim membranlı (PEM) yakıt hücresi yığınını göstermektedir.",
+      "discovered_at": "2026-12-08 04:48:42"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Novel Trends in Proton Exchange Membrane Fuel Cells",
+      "page_url": "https://www.mdpi.com/1996-1073/15/14/4949",
+      "candidate_image_url": "https://pub.mdpi-res.com/energies/energies-15-04949/article_deploy/html/images/energies-15-04949-g002.png?1657106692",
+      "score": 90,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, PEM yakıt hücresi yığınının (stack) bileşenlerini ve montaj yapısını detaylı bir şekilde gösteren patlatılmış CAD modelidir.",
+      "discovered_at": "2026-12-08 04:48:50"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Influence of Cathode Channel Parameters and Fan Duty Ratio on Low Power ...",
+      "page_url": "https://www.mdpi.com/2072-666X/14/2/286",
+      "candidate_image_url": "https://www.mdpi.com/micromachines/micromachines-14-00286/article_deploy/html/images/micromachines-14-00286-g001-550.jpg",
+      "score": 95,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi yığını bileşenlerini, bipolar plakaları ve akış kanallarını detaylı olarak gösteren teknik bir CAD çizimidir.",
+      "discovered_at": "2026-12-08 04:49:11"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Application and development of solid oxide fuel cell - TYCORUN ENERGY",
+      "page_url": "https://www.takomabattery.com/solid-oxide-fuel-cell/",
+      "candidate_image_url": "https://www.takomabattery.com/wp-content/uploads/2022/12/Advantages-and-characteristics-of-solid-oxide-fuel-cell-768x512.jpg",
+      "score": 90,
+      "category": "technical_drawing",
+      "variant_type": "working_variation",
+      "reason": "Aday görsel, katı oksit yakıt hücresi (SOFC) stack montajını ve bileşenlerini açıkça gösterdiği için hedef gereksinimleri karşılamaktadır.",
+      "discovered_at": "2026-12-08 04:49:23"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Grappling With Graphite: A Machining Guide - In The Loupe",
+      "page_url": "https://www.harveyperformance.com/in-the-loupe/grappling-with-graphite/",
+      "candidate_image_url": "https://www.harveyperformance.com/wp-content/uploads/2020/04/Depositphotos_156198494_xl-2015-1400x769.jpg",
+      "score": 85,
+      "category": "diy_video",
+      "variant_type": "working_variation",
+      "reason": "Aday görsel, yakıt hücresi sistemleri için kritik bir bileşen olan bipolar plaka akış kanallarının işlenmesini göstermektedir.",
+      "discovered_at": "2026-12-08 04:49:36"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Membrane Configuration , Membrane Modules and Process Design – YKFGZG",
+      "page_url": "https://natural-funk.de/membrane-configuration-membrane-modules-and-process-design/",
+      "candidate_image_url": "https://www.mdpi.com/molecules/molecules-28-00773/article_deploy/html/images/molecules-28-00773-g001.png",
+      "score": 95,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Aday görsel, yakıt hücresi sistemleri için gerekli olan membran elektrot takımı (MEA) ve bipolar plaka bileşenlerini detaylı teknik şema olarak göstermektedir.",
+      "discovered_at": "2026-12-08 04:50:21"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "A Review of Proton Exchange Membrane Degradation Pathways, Mechanisms ...",
+      "page_url": "https://www.mdpi.com/1996-1073/17/5/998",
+      "candidate_image_url": "https://www.mdpi.com/energies/energies-17-00998/article_deploy/html/images/energies-17-00998-g001.png",
+      "score": 95,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, PEM yakıt hücresi bileşenlerini ve katman yapısını detaylı teknik çizimlerle tam olarak açıklamaktadır.",
+      "discovered_at": "2026-12-08 04:50:26"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "FCgen®-1020ACS - Ballard",
+      "page_url": "https://www.ballard.com/product/fcgen-1020acs/",
+      "candidate_image_url": "https://www.ballard.com/wp-content/uploads/2024/08/FCgen-1020-ACS-2.png",
+      "score": 90,
+      "category": "cad_model",
+      "variant_type": "working_variation",
+      "reason": "İkinci görsel, yakıt hücresi yığını (fuel cell stack) donanımını ve sıkıştırma plakalarını göstermektedir.",
+      "discovered_at": "2026-12-08 04:51:02"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Bjorn’s Corner: The challenges of hydrogen. Part 27. Fuel cell APU ...",
+      "page_url": "https://leehamnews.com/2021/03/05/bjorns-corner-the-challenges-of-hydrogen-part-27-fuel-cell-apu-gains/",
+      "candidate_image_url": "https://leehamnews.com/wp-content/uploads/2021/02/20-Sept-Ballard-Fuel-Cell-400.png",
+      "score": 90,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, endüstriyel standartlara uygun bir Ballard PEM yakıt hücresi yığını CAD modelini göstermektedir ve yakıt hücresi sistemi gereksinimlerini tam olarak karşılamaktadır.",
+      "discovered_at": "2026-12-08 04:51:05"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Chapter 10: Fuel Cell Stack, Bipolar Plate, and Gas Flow Channel (8/10 ...",
+      "page_url": "https://www.oreilly.com/library/view/fuel-cells/9781420089684/chapter-102.html",
+      "candidate_image_url": "https://www.oreilly.com/api/v2/epubs/urn:orm:book:9781420089684/files/bg1dc.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi sistemleri için bipolar plaka akış kanalları ve akış simülasyonlarına ait teknik analiz çizimlerini göstermektedir.",
+      "discovered_at": "2026-12-08 04:51:59"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Application of Machine Learning in Fuel Cell Research",
+      "page_url": "https://www.mdpi.com/1996-1073/16/11/4390",
+      "candidate_image_url": "https://www.mdpi.com/energies/energies-16-04390/article_deploy/html/images/energies-16-04390-g001-550.jpg",
+      "score": 90,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi sistemleri için gerekli olan bipolar plakalar, membran elektrot takımı ve yakıt hücresi yığını (stack) bileşenlerini detaylı bir teknik şema olarak göstermektedir.",
+      "discovered_at": "2026-12-08 04:52:06"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Sensors and Materials",
+      "page_url": "https://sensors.myu-group.co.jp/index.php?vol=36&no=12&sub_no=2",
+      "candidate_image_url": "https://sensors.myu-group.co.jp/image/SM3860.jpg",
+      "score": 90,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Aday görsel, yakıt hücresi bileşeni olan bipolar plakaların akış kanalları üzerindeki deformasyon analizini gösteren teknik bir çizim/mühendislik verisidir.",
+      "discovered_at": "2026-12-08 04:53:13"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Resource Hub - Ballard",
+      "page_url": "https://www.ballard.com/publication/fcmove-md/",
+      "candidate_image_url": "https://www.ballard.com/wp-content/uploads/2024/11/FC-Power-Module-for-LD-motive.jpg",
+      "score": 90,
+      "category": "cad_model",
+      "variant_type": "working_variation",
+      "reason": "İkinci görsel, endüstriyel standartlarda bir yakıt hücresi sistemi olan Ballard FCmove-MD PEMFC modülünü göstermektedir ve hedef sistem gereksinimlerini tam olarak karşılamaktadır.",
+      "discovered_at": "2026-12-08 04:53:35"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Stationary Power Generation - Ballard",
+      "page_url": "https://www.ballard.com/stationary-power-generation/",
+      "candidate_image_url": "https://www.ballard.com/wp-content/uploads/2024/10/FCwave-1.png",
+      "score": 88,
+      "category": "cad_model",
+      "variant_type": "working_variation",
+      "reason": "Görsel 2, Ballard Power Systems markasına ait ticari bir yakıt hücresi modülünü/kabinini temsil etmekte olup referans görseldeki sistemle endüstriyel olarak eşdeğer bir yakıt hücresi sistemidir.",
+      "discovered_at": "2026-12-08 04:53:42"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Ballard will BZ-Module für Schiffe in Hobro produzieren - electrive.net",
+      "page_url": "https://www.electrive.net/2019/04/04/ballard-will-bz-module-fuer-schiffe-in-hobro-produzieren/",
+      "candidate_image_url": "https://www.electrive.net/media/2018/09/ballard-power-systems-fcgen-lcs-fuel-cell-stack-brennstoffzellen-stack-iaa-nutzfahrzeuge-2018.jpg",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "working_variation",
+      "reason": "İkinci görsel, endüstriyel standartlara uygun bir Ballard Power Systems PEM yakıt hücresi yığınını göstermektedir.",
+      "discovered_at": "2026-12-08 04:54:06"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Graphite as a Catalyst in Fuel Cells | MWI, Inc.",
+      "page_url": "https://mwi-inc.com/blog-post/graphite-as-a-catalyst-in-fuel-cells/",
+      "candidate_image_url": "https://mwi-inc.com/wp-content/uploads/2024/01/bipolar-plate-structure.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi sisteminin iç bileşenlerini ve akış kanallarını gösteren teknik bir şema olup kullanıcı gereksinimlerini doğrulamaktadır.",
+      "discovered_at": "2026-12-08 04:55:00"
     }
   ]
 }
