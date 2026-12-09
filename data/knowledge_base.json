@@ -28544,6 +28544,204 @@
       "variant_type": "technical_drawing",
       "reason": "İkinci görsel, yakıt hücresi sisteminin iç bileşenlerini ve akış kanallarını gösteren teknik bir şema olup kullanıcı gereksinimlerini doğrulamaktadır.",
       "discovered_at": "2026-12-08 04:55:00"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Developing a Novel Design for a Tubular Solid Oxide Fuel Cell Current ...",
+      "page_url": "https://www.mdpi.com/2076-3417/12/12/6003",
+      "candidate_image_url": "https://www.mdpi.com/applsci/applsci-12-06003/article_deploy/html/images/applsci-12-06003-g002-550.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, katı oksit yakıt hücresi (SOFC) sistemlerinde kullanılan tübüler membran elektrot yapısının teknik detaylarını ve akış şemasını başarıyla temsil etmektedir.",
+      "discovered_at": "2026-12-09 03:12:06"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Development of Large-Scale and Quasi Multi-Physics Model for Whole ...",
+      "page_url": "https://www.mdpi.com/2071-1050/10/9/3094",
+      "candidate_image_url": "https://www.mdpi.com/sustainability/sustainability-10-03094/article_deploy/html/images/sustainability-10-03094-g002.png",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Her iki görsel de yakıt hücresi sistemlerinin teknik tasarımını ve yapısal mimarisini, birinde sistem entegrasyonu diğerinde ise hücre yığını bileşenleri (bipolar plakalar ve akış kanalları) düzeyinde yansıtmaktadır.",
+      "discovered_at": "2026-12-09 03:12:09"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Innovative Approaches to Enhance the Performance and Durability of ...",
+      "page_url": "https://www.mdpi.com/1996-1073/16/14/5572",
+      "candidate_image_url": "https://www.mdpi.com/energies/energies-16-05572/article_deploy/html/images/energies-16-05572-g005.png",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Aday görsel, yakıt hücresi sistemi için kullanıcı gereksinimlerinde belirtilen bipolar plaka akış kanalları ve montaj sıkıştırma plakalarının CAD modelini göstermektedir.",
+      "discovered_at": "2026-12-09 03:12:28"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "A New Approach to Modeling Solid Oxide Cell Reactors with Multiple ...",
+      "page_url": "https://iopscience.iop.org/article/10.1149/1945-7111/ac7009",
+      "candidate_image_url": "https://content.cld.iop.org/journals/1945-7111/169/5/054530/revision2/jesac7009f3_hr.jpg?Expires=1701637562&Signature=ESJfXyt1ycjV6mMk~GOfJRyazbS67HJEoMA7yr-m4CGIK2kMqRX3ZUJCTTNVj73SXOmC-y~EHCWN7iERn-fS8~DYwObLp8l-pyDP3ASK2sCrhB-uPklFM1dXGVaZq0M0jvqNusLMfvuelsf2OyY~ohNBpFzJdlSrAKbJcTL7X1~iVAN~qMojULnb0GL6WemOVBiYTd1-jM7dUrhTmTBhH-Ew4bofVnK7yPF4y02CUN1i1MeRbt~YpVQtbqqtiFrNRviitvPUm54NZ34bdpHrTpkNrDBiHiml7vIa6ka4zuc1mV89G8HyAQ~U1n7g~Lal5sAqs0XusYxqm7-BZAm21A__&Key-Pair-Id=KL1D8TIY3N7T8",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, PEM ve katı oksit yakıt hücresi sistemlerinin iç mimarisini ve yakıt hücresi yığın düzenini gösteren teknik bir şematik çizimdir.",
+      "discovered_at": "2026-12-09 03:12:44"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "RAISED FEED CHANNELS TO MAINTAIN PLANAR BIPOLAR PLATE - Patent 4258392",
+      "page_url": "https://data.epo.org/publication-server/rest/v1.0/publication-dates/20231011/patents/EP4258392NWA1/document.html",
+      "candidate_image_url": "https://data.epo.org/publication-server/image?imagePath=2023/41/DOC/EPNWA1/EP23165665NWA1/imgf0011",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Her iki görsel de yakıt hücresi sistemi bileşenlerine ait teknik dokümantasyon ve tasarım detaylarını içermekte olup, referans dokümandaki PEM yakıt hücresi sistem geliştirme süreci ile uyumlu teknik şemaları temsil etmektedir.",
+      "discovered_at": "2026-12-09 03:12:48"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Thermo-Electro-Chemo-Mechanical Modeling of Solid Oxide Fuel Cell for ...",
+      "page_url": "https://iopscience.iop.org/article/10.1149/1945-7111/abf4ef",
+      "candidate_image_url": "https://content.cld.iop.org/journals/1945-7111/168/4/044511/revision4/jesabf4eff1_lr.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 1 ticari bir yakıt hücresi sisteminin evrimsel tasarımını gösterirken, Görsel 2 bir yakıt hücresi yığınının (SOFC) bileşen katmanlarını ve termal-elektrokimyasal analiz modelini teknik detaylarıyla sunarak kullanıcı gereksinimindeki teknik çizim ihtiyacını karşılamaktadır.",
+      "discovered_at": "2026-12-09 03:15:19"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "PPT - High Temperature Solid Oxide Fuel Cells PowerPoint Presentation ...",
+      "page_url": "https://www.slideserve.com/melissa-french/high-temperature-solid-oxide-fuel-cells",
+      "candidate_image_url": "https://image3.slideserve.com/6602063/schematic-drawing-of-single-tubular-sofc-l.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Her iki görsel de yakıt hücresi sistemi bileşenlerine ve teknolojisine ait teknik detayları (biri sistem seviyesi tasarım gelişimi, diğeri katı oksit yakıt hücresi hücre yapısı) içermektedir.",
+      "discovered_at": "2026-12-09 03:15:59"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Fuel Cell Technology AEM and Use of Hydrogen - Hydrolite - Advanced AEM ...",
+      "page_url": "https://www.hydrolite-h2.com/fuel-cell-technology-aem-and-use-of-hydrogen-new/",
+      "candidate_image_url": "https://www.hydrolite-h2.com/wp-content/uploads/2021/02/LEFT.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi sistemlerinin temel bileşenleri olan bipolar plakalar, anot, katot ve MEA (membran elektrot takımı) yapısını gösteren teknik bir şema içermektedir.",
+      "discovered_at": "2026-12-09 03:16:19"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "PEM Fuel Cell Test Fixture - Graphite/metal Bipolar Plates",
+      "page_url": "https://www.alibaba.com/product-detail/Fuel-Cell-Test-Fixture-Hydrogen-Fuel_1601320055535.html",
+      "candidate_image_url": "https://s.alicdn.com/@sc04/kf/H607cd5db52cb49919899755f9e297ed3H.jpg_720x720q50.jpg",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "working_variation",
+      "reason": "Görsel 2, PEM yakıt hücresi stack donanımının (bipolar plakalar ve montaj sıkıştırma plakaları dahil) tipik bir laboratuvar ölçekli örneğidir ve kullanıcının belirttiği teknik gereksinimlerle doğrudan uyumludur.",
+      "discovered_at": "2026-12-09 03:16:39"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Bipolar Plate In Fuel Cell: Functions & Benefits",
+      "page_url": "https://tmnetch.com/bipolar-plate-in-fuel-cell-functions-and-benefits/",
+      "candidate_image_url": "https://tmnetch.com/wp-content/uploads/2025/11/Function-of-Bipolar-Plate-in-Fuel-Cell.png",
+      "score": 90,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Aday görsel, yakıt hücresi sistemleri için gerekli olan MEA, bipolar plakalar ve akışkan kanalları gibi iç bileşenlerin teknik şemasını ve montaj yapısını net bir şekilde göstermektedir.",
+      "discovered_at": "2026-12-09 03:16:58"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Numerical Study on Effects of Flow Channel Length on Solid Oxide Fuel ...",
+      "page_url": "https://www.mdpi.com/2071-1050/16/4/1643",
+      "candidate_image_url": "https://www.mdpi.com/sustainability/sustainability-16-01643/article_deploy/html/images/sustainability-16-01643-g002.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, PEM ve katı oksit yakıt hücresi yığınlarının (SOFC stack) iç yapısını, akış kanallarını ve membran-elektrot düzenini gösteren teknik bir şema olduğu için gereksinimleri karşılamaktadır.",
+      "discovered_at": "2026-12-09 03:17:19"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Figure 1 from Status of the Sulzer Hexis Solid Oxide Fuel Cell (SOFC ...",
+      "page_url": "https://www.semanticscholar.org/paper/Status-of-the-Sulzer-Hexis-Solid-Oxide-Fuel-Cell-Diethelm/d70fa952f7ad358ffaa3d26c95bb72a32d67b913/figure/0",
+      "candidate_image_url": "https://ai2-s2-public.s3.amazonaws.com/figures/2017-08-08/d883f247c0ed66855c89a394d140a3782eb77474/5-Figure1-1.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Her iki görsel de yakıt hücresi sistemlerinin teknik tasarımını ve temel bileşenlerini (katmanlı yapı, anot, katot, elektrolit) temsil eden teknik dokümantasyon niteliğindedir.",
+      "discovered_at": "2026-12-09 03:17:22"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Sealing arrangement for a fuel cell stack and process for the ...",
+      "page_url": "https://eureka.patsnap.com/patent-US20070003811A1",
+      "candidate_image_url": "https://images-eureka.patsnap.com/patent_img/d7e870d6-9649-4bcb-97f1-34f5475718fc/US20070003811A1-20070104-D00001.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, birinci görseldeki yakıt hücresi sisteminin temelini oluşturan membran elektrot takımı (MEA) ve bipolar plaka bileşenlerini gösteren teknik bir patent çizimidir.",
+      "discovered_at": "2026-12-09 03:17:25"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "CAD Exploded view of Jig Assembly - MTD Precision Engineering",
+      "page_url": "https://tooling.ie/portfolio-items/cad-exploded-view-of-jig-assembly/",
+      "candidate_image_url": "https://www.tooling.ie/wp-content/uploads/2022/05/Exploded-1200x675.jpg",
+      "score": 90,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, yakıt hücresi yığını montajı için gerekli olan sıkıştırma plakaları, bağlantı elemanları ve yapısal bileşenlerin detaylı bir CAD patlatılmış görünümüdür.",
+      "discovered_at": "2026-12-09 03:17:44"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "The Stacks – Cape Stack",
+      "page_url": "https://capestack.co.za/the-stacks/",
+      "candidate_image_url": "https://capestack.co.za/wp-content/uploads/2021/07/cape-stack-Fuel-cell-components-graphic.png",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Her iki görsel de yakıt hücresi sistemi bileşenlerini ve montaj yapısını temsil etmektedir; birinci görsel sistem düzeyinde bir evrimi gösterirken, ikinci görsel bu sistemin temelini oluşturan PEM yakıt hücresi yığınının teknik patlatılmış montaj çizimini sunmaktadır.",
+      "discovered_at": "2026-12-09 03:18:06"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Characterization of Metallic Interconnects Extracted from Solid Oxide ...",
+      "page_url": "https://www.mdpi.com/1996-1073/13/24/6487",
+      "candidate_image_url": "https://www.mdpi.com/energies/energies-13-06487/article_deploy/html/images/energies-13-06487-g001.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görseller, yakıt hücresi sisteminin evrimsel gelişimini (GenCore) ve katı oksit yakıt hücresi (SOFC) birleşenlerinin teknik akış diyagramını göstererek, istenen sistem bileşenleri ve teknik mimari kapsamıyla uyumludur.",
+      "discovered_at": "2026-12-09 03:18:27"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "DE102007048866B4 - Insulation end plate for a fuel cell stack - Google ...",
+      "page_url": "https://patents.google.com/patent/DE102007048866B4/en",
+      "candidate_image_url": "https://patentimages.storage.googleapis.com/ae/c1/a7/2f505942c76f45/00000001.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görseller, kullanıcı gereksinimlerinde belirtilen PEM ve katı oksit yakıt hücresi sistemlerinin teknik bileşenlerini (bipolar plakalar, membran elektrot takımı) içeren teknik çizim dokümantasyonunu doğrulamaktadır.",
+      "discovered_at": "2026-12-09 03:18:30"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Figure 3 from Numerical modeling of interconnect flow channel design ...",
+      "page_url": "https://www.semanticscholar.org/paper/Numerical-modeling-of-interconnect-flow-channel-and-Wei-Wang/183828a69547334837d68a9c84b24c7db867a091/figure/4",
+      "candidate_image_url": "https://ai2-s2-public.s3.amazonaws.com/figures/2017-08-08/183828a69547334837d68a9c84b24c7db867a091/3-Figure3-1.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Her iki görsel de yakıt hücresi sistemi bileşenlerini ve çalışma prensibini (bipolar plakalar, akış kanalları ve membran elektrot takımı) teknik ve mühendislik düzeyinde açıklamaktadır.",
+      "discovered_at": "2026-12-09 03:18:33"
     }
   ]
 }
