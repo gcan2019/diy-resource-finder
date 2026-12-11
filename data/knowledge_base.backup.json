@@ -28874,6 +28874,61 @@
       "variant_type": "technical_drawing",
       "reason": "İkinci görsel, yakıt hücresi sistemlerinde kullanılan bipolar plaka akış kanallarının geometrik tasarımına yönelik teknik bir kesit çizimidir ve kullanıcı gereksinimlerinde belirtilen teknik dokümantasyon kapsamı ile uyumludur.",
       "discovered_at": "2026-12-09 17:40:38"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Fuel Cell Double Layer Capacitance at Susie Branch blog",
+      "page_url": "https://storage.googleapis.com/dvxbpsclogncne/fuel-cell-double-layer-capacitance.html",
+      "candidate_image_url": "https://www.mdpi.com/materials/materials-15-08800/article_deploy/html/images/materials-15-08800-g001.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 1 ticari bir yakıt hücresi sisteminin genel tasarım evrimini gösterirken, Görsel 2 bu sistemlerin temelini oluşturan PEM yakıt hücresi membran elektrot takımı (MEA) ve bipolar plaka çalışma prensibini teknik şema olarak açıklamaktadır.",
+      "discovered_at": "2026-12-11 01:07:51"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Fuel Cell Gas Diffusion Media at Sebastian Vosz blog",
+      "page_url": "https://storage.googleapis.com/dikfkearhsvrze/fuel-cell-gas-diffusion-media.html",
+      "candidate_image_url": "https://d3i71xaburhd42.cloudfront.net/01ee8250f8bfba2b90a72ee71bfe344e37147a38/2-Figure1-1.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, PEM yakıt hücresi sistemlerinin temel bileşenleri olan membran elektrot takımı ve montaj plakalarının teknik patlatılmış görünüm şemasını başarıyla temsil etmektedir.",
+      "discovered_at": "2026-12-11 01:07:56"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Laser Cutting Advantages: Precision & Efficiency",
+      "page_url": "https://www.komaspec.com/about-us/blog/laser-cutting-advantages/",
+      "candidate_image_url": "https://static.komaspec.com/media/gwelpsl3/laser-cutting-2.jpg?width=500&height=333.33333333333337",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görüntü 2, yakıt hücresi sistemlerinde kullanılan bipolar plakaların lazer kesim üretim sürecini göstermektedir; bu, referans sistemlerin temel imalat aşamasıyla doğrudan ilişkilidir.",
+      "discovered_at": "2026-12-11 01:32:06"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "The Ultimate Guide to Laser Cut Foam: Everything You Need to Know - UDTECH",
+      "page_url": "https://ud-machine.com/blog/laser-cut-foam/",
+      "candidate_image_url": "https://ud-machine.com/wp-content/uploads/2025/09/laser-cutting.png",
+      "score": 75,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Referans görsel yakıt hücresi sistem tasarım evrimini gösterirken, aday görsel bu sistemlerin üretiminde kullanılan bipolar plaka işleme veya komponent üretimi sürecini temsil etmektedir.",
+      "discovered_at": "2026-12-11 01:32:11"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Laser Beam Cutting Process - The Best Picture Of Beam",
+      "page_url": "https://www.cannondigi.com/laser-beam-cutting-process/",
+      "candidate_image_url": "https://enggkatta.com/wp-content/uploads/2022/01/laser-beam-machining.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi sistemlerinde kullanılan bipolar plaka üretimi için lazer kesim işlemini göstermektedir; bu, teknik gereksinimlerde belirtilen membran elektrot takımı ve akış kanalları imalat süreçleriyle doğrudan uyumludur.",
+      "discovered_at": "2026-12-11 01:32:17"
     }
   ]
 }

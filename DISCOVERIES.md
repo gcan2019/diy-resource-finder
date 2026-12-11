@@ -2,15 +2,70 @@
 > Bu katalog, Otonom Görsel Araştırma Ajanı tarafından taranmış ve **Gemini Vision** ile doğrulanmış kaynakları içerir.
 
 **Hedef Ürün:** `Tüm Ürünler Genel Kataloğu`
-**Doğrulanmış Kaynak Sayısı:** 2625 adet
-**Son Güncelleme:** 2026-12-10 08:00:05
+**Doğrulanmış Kaynak Sayısı:** 2630 adet
+**Son Güncelleme:** 2026-12-11 01:33:13
 
 ---
 
-## 📐 Teknik Çizimler, Ölçüler & Kesit Planları (1224 adet)
+## 📐 Teknik Çizimler, Ölçüler & Kesit Planları (1229 adet)
 _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
-### 1. [Study on Springback Behavior in Hydroforming of Micro Channels for a ...](https://www.mdpi.com/1996-1944/17/21/5386)
+### 1. [Laser Beam Cutting Process - The Best Picture Of Beam](https://www.cannondigi.com/laser-beam-cutting-process/)
+- **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
+- **Doğrulama Skoru:** `% 85` (technical_drawing)
+- **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinde kullanılan bipolar plaka üretimi için lazer kesim işlemini göstermektedir; bu, teknik gereksinimlerde belirtilen membran elektrot takımı ve akış kanalları imalat süreçleriyle doğrudan uyumludur.
+- **Tarih:** 2026-12-11 01:32:17
+
+![Önizleme](https://enggkatta.com/wp-content/uploads/2022/01/laser-beam-machining.jpg)
+
+
+---
+
+### 2. [The Ultimate Guide to Laser Cut Foam: Everything You Need to Know - UDTECH](https://ud-machine.com/blog/laser-cut-foam/)
+- **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
+- **Doğrulama Skoru:** `% 75` (technical_drawing)
+- **AI Teknik İncelemesi:** Referans görsel yakıt hücresi sistem tasarım evrimini gösterirken, aday görsel bu sistemlerin üretiminde kullanılan bipolar plaka işleme veya komponent üretimi sürecini temsil etmektedir.
+- **Tarih:** 2026-12-11 01:32:11
+
+![Önizleme](https://ud-machine.com/wp-content/uploads/2025/09/laser-cutting.png)
+
+
+---
+
+### 3. [Laser Cutting Advantages: Precision & Efficiency](https://www.komaspec.com/about-us/blog/laser-cutting-advantages/)
+- **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
+- **Doğrulama Skoru:** `% 85` (technical_drawing)
+- **AI Teknik İncelemesi:** Görüntü 2, yakıt hücresi sistemlerinde kullanılan bipolar plakaların lazer kesim üretim sürecini göstermektedir; bu, referans sistemlerin temel imalat aşamasıyla doğrudan ilişkilidir.
+- **Tarih:** 2026-12-11 01:32:06
+
+![Önizleme](https://static.komaspec.com/media/gwelpsl3/laser-cutting-2.jpg?width=500&height=333.33333333333337)
+
+
+---
+
+### 4. [Fuel Cell Gas Diffusion Media at Sebastian Vosz blog](https://storage.googleapis.com/dikfkearhsvrze/fuel-cell-gas-diffusion-media.html)
+- **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
+- **Doğrulama Skoru:** `% 85` (technical_drawing)
+- **AI Teknik İncelemesi:** İkinci görsel, PEM yakıt hücresi sistemlerinin temel bileşenleri olan membran elektrot takımı ve montaj plakalarının teknik patlatılmış görünüm şemasını başarıyla temsil etmektedir.
+- **Tarih:** 2026-12-11 01:07:56
+
+![Önizleme](https://d3i71xaburhd42.cloudfront.net/01ee8250f8bfba2b90a72ee71bfe344e37147a38/2-Figure1-1.png)
+
+
+---
+
+### 5. [Fuel Cell Double Layer Capacitance at Susie Branch blog](https://storage.googleapis.com/dvxbpsclogncne/fuel-cell-double-layer-capacitance.html)
+- **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
+- **Doğrulama Skoru:** `% 85` (technical_drawing)
+- **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sisteminin genel tasarım evrimini gösterirken, Görsel 2 bu sistemlerin temelini oluşturan PEM yakıt hücresi membran elektrot takımı (MEA) ve bipolar plaka çalışma prensibini teknik şema olarak açıklamaktadır.
+- **Tarih:** 2026-12-11 01:07:51
+
+![Önizleme](https://www.mdpi.com/materials/materials-15-08800/article_deploy/html/images/materials-15-08800-g001.png)
+
+
+---
+
+### 6. [Study on Springback Behavior in Hydroforming of Micro Channels for a ...](https://www.mdpi.com/1996-1944/17/21/5386)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinde kullanılan bipolar plaka akış kanallarının geometrik tasarımına yönelik teknik bir kesit çizimidir ve kullanıcı gereksinimlerinde belirtilen teknik dokümantasyon kapsamı ile uyumludur.
@@ -21,7 +76,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 2. [Design Features Of Fuel Cell Bipolar Plate - Ultrasonic Spray - Cheersonic](https://www.cheersonic.com/design-features-of-fuel-cell-bipolar-plate/)
+### 7. [Design Features Of Fuel Cell Bipolar Plate - Ultrasonic Spray - Cheersonic](https://www.cheersonic.com/design-features-of-fuel-cell-bipolar-plate/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşenlerinden olan bipolar plaka akış kanalları ve membran elektrot takımı (MEGA) yapısını detaylı bir teknik şema ile doğru şekilde temsil etmektedir.
@@ -32,7 +87,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 3. [How to Excellent power generation characteristics patent retrieval ...](https://eureka.patsnap.com/list-patents-excellent-power-generation-characteristics)
+### 8. [How to Excellent power generation characteristics patent retrieval ...](https://eureka.patsnap.com/list-patents-excellent-power-generation-characteristics)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemi için temel teşkil eden membran elektrot takımı ve bipolar plaka yığın yapısını detaylandıran teknik bir çizim olup, kullanıcının belirttiği teknik gereksinimlerle tam uyumluluk göstermektedir.
@@ -43,7 +98,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 4. [Graphite bipolar plates for fuel cells | Ensinger](https://www.ensingerplastics.com/en-us/hydrogen/bipolar-plates)
+### 9. [Graphite bipolar plates for fuel cells | Ensinger](https://www.ensingerplastics.com/en-us/hydrogen/bipolar-plates)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bir bileşeni olan bipolar plakayı göstermektedir; bu parça, referans sistemlerdeki (PEMFC) yığın mimarisinin teknik gereksinimleriyle doğrudan uyumludur.
@@ -54,7 +109,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 5. [A Simulation Tool for Geometrical Analysis and Optimization of Fuel ...](https://www.mdpi.com/1996-1073/2/3/582)
+### 10. [A Simulation Tool for Geometrical Analysis and Optimization of Fuel ...](https://www.mdpi.com/1996-1073/2/3/582)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığınlarının temel bileşeni olan bipolar plaka akış kanallarının teknik tasarım şemalarını göstermektedir ve kullanıcı gereksinimleriyle doğrudan örtüşmektedir.
@@ -65,7 +120,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 6. [Numerical Modelling and Simulation of the Solid Oxide Cell Stacks and ...](https://www.preprints.org/manuscript/202304.0136)
+### 11. [Numerical Modelling and Simulation of the Solid Oxide Cell Stacks and ...](https://www.preprints.org/manuscript/202304.0136)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi teknolojisine ait olup, birinci görsel sistem seviyesinde tasarım evrimini, ikinci görsel ise katı oksit yakıt hücresi (SOFC) birim hücresinin detaylı katman ve kanal geometrisini teknik şema olarak sunmaktadır.
@@ -76,7 +131,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 7. [Gas inlet end plate structure for fuel cell - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN113161570A)
+### 12. [Gas inlet end plate structure for fuel cell - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN113161570A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığını montajı için gerekli olan teknik bir sıkıştırma plakası ve manifolt yapısını gösteren bir teknik çizim olup, referans verilen yakıt hücresi sistemi bileşenleri ile uyumludur.
@@ -87,7 +142,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 8. [High-power metal plate fuel cell stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN111180754A)
+### 13. [High-power metal plate fuel cell stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN111180754A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görselde yer alan yakıt hücresi sisteminin temelini oluşturan membran elektrot takımı ve montaj sıkıştırma plakalarını içeren patlatılmış görünüm (exploded view) teknik çizimidir.
@@ -98,7 +153,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 9. [Stack silicon-base miniature fuel celles and manufacturing method ...](https://eureka.patsnap.com/patent-CN101000968A)
+### 14. [Stack silicon-base miniature fuel celles and manufacturing method ...](https://eureka.patsnap.com/patent-CN101000968A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi yığınlarının bipolar plaka akış kanalları ve membran elektrot takımı bileşenlerinin ayrıntılı teknik çizimini içermektedir.
@@ -109,7 +164,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 10. [Figure 3 from Numerical modeling of interconnect flow channel design ...](https://www.semanticscholar.org/paper/Numerical-modeling-of-interconnect-flow-channel-and-Wei-Wang/183828a69547334837d68a9c84b24c7db867a091/figure/4)
+### 15. [Figure 3 from Numerical modeling of interconnect flow channel design ...](https://www.semanticscholar.org/paper/Numerical-modeling-of-interconnect-flow-channel-and-Wei-Wang/183828a69547334837d68a9c84b24c7db867a091/figure/4)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve çalışma prensibini (bipolar plakalar, akış kanalları ve membran elektrot takımı) teknik ve mühendislik düzeyinde açıklamaktadır.
@@ -120,7 +175,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 11. [DE102007048866B4 - Insulation end plate for a fuel cell stack - Google ...](https://patents.google.com/patent/DE102007048866B4/en)
+### 16. [DE102007048866B4 - Insulation end plate for a fuel cell stack - Google ...](https://patents.google.com/patent/DE102007048866B4/en)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, kullanıcı gereksinimlerinde belirtilen PEM ve katı oksit yakıt hücresi sistemlerinin teknik bileşenlerini (bipolar plakalar, membran elektrot takımı) içeren teknik çizim dokümantasyonunu doğrulamaktadır.
@@ -131,7 +186,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 12. [Characterization of Metallic Interconnects Extracted from Solid Oxide ...](https://www.mdpi.com/1996-1073/13/24/6487)
+### 17. [Characterization of Metallic Interconnects Extracted from Solid Oxide ...](https://www.mdpi.com/1996-1073/13/24/6487)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sisteminin evrimsel gelişimini (GenCore) ve katı oksit yakıt hücresi (SOFC) birleşenlerinin teknik akış diyagramını göstererek, istenen sistem bileşenleri ve teknik mimari kapsamıyla uyumludur.
@@ -142,7 +197,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 13. [Sealing arrangement for a fuel cell stack and process for the ...](https://eureka.patsnap.com/patent-US20070003811A1)
+### 18. [Sealing arrangement for a fuel cell stack and process for the ...](https://eureka.patsnap.com/patent-US20070003811A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki yakıt hücresi sisteminin temelini oluşturan membran elektrot takımı (MEA) ve bipolar plaka bileşenlerini gösteren teknik bir patent çizimidir.
@@ -153,7 +208,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 14. [Figure 1 from Status of the Sulzer Hexis Solid Oxide Fuel Cell (SOFC ...](https://www.semanticscholar.org/paper/Status-of-the-Sulzer-Hexis-Solid-Oxide-Fuel-Cell-Diethelm/d70fa952f7ad358ffaa3d26c95bb72a32d67b913/figure/0)
+### 19. [Figure 1 from Status of the Sulzer Hexis Solid Oxide Fuel Cell (SOFC ...](https://www.semanticscholar.org/paper/Status-of-the-Sulzer-Hexis-Solid-Oxide-Fuel-Cell-Diethelm/d70fa952f7ad358ffaa3d26c95bb72a32d67b913/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik tasarımını ve temel bileşenlerini (katmanlı yapı, anot, katot, elektrolit) temsil eden teknik dokümantasyon niteliğindedir.
@@ -164,7 +219,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 15. [Numerical Study on Effects of Flow Channel Length on Solid Oxide Fuel ...](https://www.mdpi.com/2071-1050/16/4/1643)
+### 20. [Numerical Study on Effects of Flow Channel Length on Solid Oxide Fuel ...](https://www.mdpi.com/2071-1050/16/4/1643)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM ve katı oksit yakıt hücresi yığınlarının (SOFC stack) iç yapısını, akış kanallarını ve membran-elektrot düzenini gösteren teknik bir şema olduğu için gereksinimleri karşılamaktadır.
@@ -175,7 +230,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 16. [Bipolar Plate In Fuel Cell: Functions & Benefits](https://tmnetch.com/bipolar-plate-in-fuel-cell-functions-and-benefits/)
+### 21. [Bipolar Plate In Fuel Cell: Functions & Benefits](https://tmnetch.com/bipolar-plate-in-fuel-cell-functions-and-benefits/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi sistemleri için gerekli olan MEA, bipolar plakalar ve akışkan kanalları gibi iç bileşenlerin teknik şemasını ve montaj yapısını net bir şekilde göstermektedir.
@@ -186,7 +241,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 17. [Fuel Cell Technology AEM and Use of Hydrogen - Hydrolite - Advanced AEM ...](https://www.hydrolite-h2.com/fuel-cell-technology-aem-and-use-of-hydrogen-new/)
+### 22. [Fuel Cell Technology AEM and Use of Hydrogen - Hydrolite - Advanced AEM ...](https://www.hydrolite-h2.com/fuel-cell-technology-aem-and-use-of-hydrogen-new/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel bileşenleri olan bipolar plakalar, anot, katot ve MEA (membran elektrot takımı) yapısını gösteren teknik bir şema içermektedir.
@@ -197,7 +252,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 18. [PPT - High Temperature Solid Oxide Fuel Cells PowerPoint Presentation ...](https://www.slideserve.com/melissa-french/high-temperature-solid-oxide-fuel-cells)
+### 23. [PPT - High Temperature Solid Oxide Fuel Cells PowerPoint Presentation ...](https://www.slideserve.com/melissa-french/high-temperature-solid-oxide-fuel-cells)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerine ve teknolojisine ait teknik detayları (biri sistem seviyesi tasarım gelişimi, diğeri katı oksit yakıt hücresi hücre yapısı) içermektedir.
@@ -208,7 +263,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 19. [Thermo-Electro-Chemo-Mechanical Modeling of Solid Oxide Fuel Cell for ...](https://iopscience.iop.org/article/10.1149/1945-7111/abf4ef)
+### 24. [Thermo-Electro-Chemo-Mechanical Modeling of Solid Oxide Fuel Cell for ...](https://iopscience.iop.org/article/10.1149/1945-7111/abf4ef)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sisteminin evrimsel tasarımını gösterirken, Görsel 2 bir yakıt hücresi yığınının (SOFC) bileşen katmanlarını ve termal-elektrokimyasal analiz modelini teknik detaylarıyla sunarak kullanıcı gereksinimindeki teknik çizim ihtiyacını karşılamaktadır.
@@ -219,7 +274,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 20. [RAISED FEED CHANNELS TO MAINTAIN PLANAR BIPOLAR PLATE - Patent 4258392](https://data.epo.org/publication-server/rest/v1.0/publication-dates/20231011/patents/EP4258392NWA1/document.html)
+### 25. [RAISED FEED CHANNELS TO MAINTAIN PLANAR BIPOLAR PLATE - Patent 4258392](https://data.epo.org/publication-server/rest/v1.0/publication-dates/20231011/patents/EP4258392NWA1/document.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerine ait teknik dokümantasyon ve tasarım detaylarını içermekte olup, referans dokümandaki PEM yakıt hücresi sistem geliştirme süreci ile uyumlu teknik şemaları temsil etmektedir.
@@ -230,7 +285,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 21. [A New Approach to Modeling Solid Oxide Cell Reactors with Multiple ...](https://iopscience.iop.org/article/10.1149/1945-7111/ac7009)
+### 26. [A New Approach to Modeling Solid Oxide Cell Reactors with Multiple ...](https://iopscience.iop.org/article/10.1149/1945-7111/ac7009)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM ve katı oksit yakıt hücresi sistemlerinin iç mimarisini ve yakıt hücresi yığın düzenini gösteren teknik bir şematik çizimdir.
@@ -241,7 +296,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 22. [Developing a Novel Design for a Tubular Solid Oxide Fuel Cell Current ...](https://www.mdpi.com/2076-3417/12/12/6003)
+### 27. [Developing a Novel Design for a Tubular Solid Oxide Fuel Cell Current ...](https://www.mdpi.com/2076-3417/12/12/6003)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, katı oksit yakıt hücresi (SOFC) sistemlerinde kullanılan tübüler membran elektrot yapısının teknik detaylarını ve akış şemasını başarıyla temsil etmektedir.
@@ -252,7 +307,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 23. [Graphite as a Catalyst in Fuel Cells | MWI, Inc.](https://mwi-inc.com/blog-post/graphite-as-a-catalyst-in-fuel-cells/)
+### 28. [Graphite as a Catalyst in Fuel Cells | MWI, Inc.](https://mwi-inc.com/blog-post/graphite-as-a-catalyst-in-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin iç bileşenlerini ve akış kanallarını gösteren teknik bir şema olup kullanıcı gereksinimlerini doğrulamaktadır.
@@ -263,7 +318,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 24. [Sensors and Materials](https://sensors.myu-group.co.jp/index.php?vol=36&no=12&sub_no=2)
+### 29. [Sensors and Materials](https://sensors.myu-group.co.jp/index.php?vol=36&no=12&sub_no=2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi bileşeni olan bipolar plakaların akış kanalları üzerindeki deformasyon analizini gösteren teknik bir çizim/mühendislik verisidir.
@@ -274,7 +329,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 25. [Application of Machine Learning in Fuel Cell Research](https://www.mdpi.com/1996-1073/16/11/4390)
+### 30. [Application of Machine Learning in Fuel Cell Research](https://www.mdpi.com/1996-1073/16/11/4390)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri için gerekli olan bipolar plakalar, membran elektrot takımı ve yakıt hücresi yığını (stack) bileşenlerini detaylı bir teknik şema olarak göstermektedir.
@@ -285,7 +340,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 26. [Chapter 10: Fuel Cell Stack, Bipolar Plate, and Gas Flow Channel (8/10 ...](https://www.oreilly.com/library/view/fuel-cells/9781420089684/chapter-102.html)
+### 31. [Chapter 10: Fuel Cell Stack, Bipolar Plate, and Gas Flow Channel (8/10 ...](https://www.oreilly.com/library/view/fuel-cells/9781420089684/chapter-102.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri için bipolar plaka akış kanalları ve akış simülasyonlarına ait teknik analiz çizimlerini göstermektedir.
@@ -296,7 +351,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 27. [A Review of Proton Exchange Membrane Degradation Pathways, Mechanisms ...](https://www.mdpi.com/1996-1073/17/5/998)
+### 32. [A Review of Proton Exchange Membrane Degradation Pathways, Mechanisms ...](https://www.mdpi.com/1996-1073/17/5/998)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, PEM yakıt hücresi bileşenlerini ve katman yapısını detaylı teknik çizimlerle tam olarak açıklamaktadır.
@@ -307,7 +362,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 28. [Membrane Configuration , Membrane Modules and Process Design – YKFGZG](https://natural-funk.de/membrane-configuration-membrane-modules-and-process-design/)
+### 33. [Membrane Configuration , Membrane Modules and Process Design – YKFGZG](https://natural-funk.de/membrane-configuration-membrane-modules-and-process-design/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi sistemleri için gerekli olan membran elektrot takımı (MEA) ve bipolar plaka bileşenlerini detaylı teknik şema olarak göstermektedir.
@@ -318,7 +373,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 29. [Application and development of solid oxide fuel cell - TYCORUN ENERGY](https://www.takomabattery.com/solid-oxide-fuel-cell/)
+### 34. [Application and development of solid oxide fuel cell - TYCORUN ENERGY](https://www.takomabattery.com/solid-oxide-fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, katı oksit yakıt hücresi (SOFC) stack montajını ve bileşenlerini açıkça gösterdiği için hedef gereksinimleri karşılamaktadır.
@@ -329,7 +384,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 30. [Influence of Cathode Channel Parameters and Fan Duty Ratio on Low Power ...](https://www.mdpi.com/2072-666X/14/2/286)
+### 35. [Influence of Cathode Channel Parameters and Fan Duty Ratio on Low Power ...](https://www.mdpi.com/2072-666X/14/2/286)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi yığını bileşenlerini, bipolar plakaları ve akış kanallarını detaylı olarak gösteren teknik bir CAD çizimidir.
@@ -340,7 +395,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 31. [High-temperature proton exchange membrane fuel cell · openFuelCell2](https://openfuelcell2.github.io/tutorials/HTPEMFC.html)
+### 36. [High-temperature proton exchange membrane fuel cell · openFuelCell2](https://openfuelcell2.github.io/tutorials/HTPEMFC.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi bileşenlerini ve montaj şemasını (bipolar plakalar, MEA ve uç plakalar) detaylı bir şekilde gösteren teknik bir çizim ve CAD modelidir.
@@ -351,7 +406,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 32. [Proton Exchange Membrane Fuel Cell as an Alternative to the Internal ...](https://www.mdpi.com/2073-4433/14/3/439)
+### 37. [Proton Exchange Membrane Fuel Cell as an Alternative to the Internal ...](https://www.mdpi.com/2073-4433/14/3/439)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, PEM yakıt hücresi sistemlerinin temel bileşenleri olan membran elektrot takımı ve bipolar plakaları detaylı bir CAD/teknik çizim şeması olarak göstermektedir.
@@ -362,7 +417,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 33. [Proton exchange membrane hi-res stock photography and images - Alamy](https://www.alamy.com/stock-photo/proton-exchange-membrane.html)
+### 38. [Proton exchange membrane hi-res stock photography and images - Alamy](https://www.alamy.com/stock-photo/proton-exchange-membrane.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 88` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, PEM yakıt hücresinin bipolar plakalarını, akış kanallarını ve membran elektrot yapısını detaylandıran teknik bir izometrik şematik çizimdir.
@@ -373,7 +428,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 34. [Proton Exchange Membrane Fuel Cell Schematic Representation – FNQMNE](https://corner.soest-goes-veggie.de/proton-exchange-membrane-fuel-cell-schematic-representation/)
+### 39. [Proton Exchange Membrane Fuel Cell Schematic Representation – FNQMNE](https://corner.soest-goes-veggie.de/proton-exchange-membrane-fuel-cell-schematic-representation/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel bileşeni olan bir proton değişim membranlı (PEM) yakıt hücresi çalışma prensibini ve kesitini göstermektedir.
@@ -384,7 +439,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 35. [Fuel Cell Modeling at the Core of Proton Exchange Membrane Fuel Cell ...](https://www.youtube.com/watch?v=4yKwhWOlOEs)
+### 40. [Fuel Cell Modeling at the Core of Proton Exchange Membrane Fuel Cell ...](https://www.youtube.com/watch?v=4yKwhWOlOEs)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel bir PEM yakıt hücresi yığını (PEMFC stack) donanımını göstermekte olup kullanıcı gereksinimlerini ve kıyaslama markalarını (Plug Power) tam olarak karşılamaktadır.
@@ -395,7 +450,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 36. [What is the Purpose of a Gas Diffusion Layer (GDL)?](https://www.fuelcellstore.com/what-is-the-purpose-of-a-gdl)
+### 41. [What is the Purpose of a Gas Diffusion Layer (GDL)?](https://www.fuelcellstore.com/what-is-the-purpose-of-a-gdl)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınının bileşenlerini (bipolar plaka, GDL, CCM) detaylandıran teknik bir şema olup, sistemin iç yapısını kullanıcı gereksinimlerine uygun şekilde doğrulamaktadır.
@@ -406,7 +461,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 37. [Fuel Cell Stack Assembly Hydraulic Press - Hydraulic Press Solution](https://www.goodsjack.com/fuel-cell-stack-assembly-hydraulic-press.html)
+### 42. [Fuel Cell Stack Assembly Hydraulic Press - Hydraulic Press Solution](https://www.goodsjack.com/fuel-cell-stack-assembly-hydraulic-press.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi teknolojisini ele almaktadır; birincisi sistem seviyesinde entegrasyonu gösterirken, ikincisi belirtilen gereksinimler dahilinde bir PEM yakıt hücresi yığınının (stack) teknik bileşenlerini ve montaj yapısını sergilemektedir.
@@ -417,7 +472,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 38. [SOFC (Solid Oxide Fuel Cell) Stack - Energy Conversion Devices - KYOCERA](https://global.kyocera.com/prdct/ecd/sofc/index.html)
+### 43. [SOFC (Solid Oxide Fuel Cell) Stack - Energy Conversion Devices - KYOCERA](https://global.kyocera.com/prdct/ecd/sofc/index.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sistemlerinin endüstriyel tasarım evrimini ve SOFC hücre yapısının teknik prensiplerini detaylandıran şematik dokümanlardır.
@@ -428,7 +483,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 39. [Understanding Solid Oxide Fuel Cell (SOFC) | Advantages, Disadvantages ...](https://www.youtube.com/watch?v=PilpTDYtyIc)
+### 44. [Understanding Solid Oxide Fuel Cell (SOFC) | Advantages, Disadvantages ...](https://www.youtube.com/watch?v=PilpTDYtyIc)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve çalışma prensiplerini temsil etmekte olup, biri sistem seviyesinde tasarım evrimini, diğeri ise katı oksit yakıt hücresi (SOFC) yığını donanımını detaylandırmaktadır.
@@ -439,7 +494,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 40. [Fuel cell system｜Honda Technology｜Honda](https://global.honda/en/tech/Hydrogen_Fuel_Cell_System_FC/)
+### 45. [Fuel cell system｜Honda Technology｜Honda](https://global.honda/en/tech/Hydrogen_Fuel_Cell_System_FC/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik gelişimini, membran elektrot takımı (MEA) bileşenlerini ve yapısal tasarım özelliklerini detaylandıran endüstriyel teknik belgelerdir.
@@ -450,7 +505,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 41. [Ballard Power Systems signs largest order ever with European bus ...](https://www.castanet.net/news/Business/479766/Ballard-Power-Systems-signs-largest-order-ever-with-European-bus-manufacturer-Solaris)
+### 46. [Ballard Power Systems signs largest order ever with European bus ...](https://www.castanet.net/news/Business/479766/Ballard-Power-Systems-signs-largest-order-ever-with-European-bus-manufacturer-Solaris)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de Ballard Power Systems gibi endüstriyel standartlardaki proton değişim membranlı (PEM) yakıt hücresi teknolojisine ait sistem bileşenlerini ve entegrasyon altyapısını temsil etmektedir.
@@ -461,7 +516,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 42. [Ballard Power Systems Financial, Operating Chiefs to Exit in ...](https://www.wsj.com/business/c-suite/ballard-power-systems-financial-operating-chiefs-to-exit-in-restructuring-149d6946)
+### 47. [Ballard Power Systems Financial, Operating Chiefs to Exit in ...](https://www.wsj.com/business/c-suite/ballard-power-systems-financial-operating-chiefs-to-exit-in-restructuring-149d6946)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görseller, endüstriyel yakıt hücresi sistemlerinin tasarım evrimini ve Ballard Power Systems tarafından üretilen PEM yakıt hücresi yığını donanım bileşenlerini teknik düzeyde temsil etmektedir.
@@ -472,7 +527,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 43. [Figure 6 from The effect of different forming parameters on the depth ...](https://www.semanticscholar.org/paper/The-effect-of-different-forming-parameters-on-the-Kim-Jin/34522b9ae54341c98f44af43546d906befe98893/figure/7)
+### 48. [Figure 6 from The effect of different forming parameters on the depth ...](https://www.semanticscholar.org/paper/The-effect-of-different-forming-parameters-on-the-Kim-Jin/34522b9ae54341c98f44af43546d906befe98893/figure/7)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınlarında kullanılan bipolar plaka akış kanallarının mekanik üretim testleri ve yapısal bütünlüğü üzerine odaklanan teknik bir analizdir.
@@ -483,7 +538,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 44. [Advanced SOFC Stacking: Insights from the Lab & the Field](https://www.linkedin.com/pulse/advanced-sofc-stacking-insights-from-lab-field-karimaghaloo-ph-d--uohec)
+### 49. [Advanced SOFC Stacking: Insights from the Lab & the Field](https://www.linkedin.com/pulse/advanced-sofc-stacking-insights-from-lab-field-karimaghaloo-ph-d--uohec)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan bipolar plaka ve membran elektrot yığınını (stack) net bir şekilde göstermektedir ve belirtilen teknik gereksinimlerle tam uyumludur.
@@ -494,7 +549,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 45. [Simulation und Modellierung von PEM-Brennstoffzellen | AVL](https://www.avl.com/de/simulation-solutions/e-mobility-simulation/fuel-cell-simulation/simulation-and-modeling-pem-fuel-cells)
+### 50. [Simulation und Modellierung von PEM-Brennstoffzellen | AVL](https://www.avl.com/de/simulation-solutions/e-mobility-simulation/fuel-cell-simulation/simulation-and-modeling-pem-fuel-cells)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görselde referans verilen GenCore yakıt hücresi sisteminin çalışma prensibini gösteren teknik bir blok diyagramdır.
@@ -505,7 +560,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 46. [Collaborating to Advance Fuel Cell Systems for Stationary Power Generation](https://www.toyota.com/usa/environmentalsustainability/carbon/collaborating-to-advance-fuel-cell-systems-for-stationary-power-generation)
+### 51. [Collaborating to Advance Fuel Cell Systems for Stationary Power Generation](https://www.toyota.com/usa/environmentalsustainability/carbon/collaborating-to-advance-fuel-cell-systems-for-stationary-power-generation)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel ölçekli yakıt hücresi sistem mimarilerini ve bileşenlerini (elektrolizör, hidrojen depolama, inverter) gösteren teknik şematik ve konsept tasarımlardır.
@@ -516,7 +571,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 47. [CNC machined battery module compression plates and end plates with DFM ...](https://www.debaolong.com/battery-module-compression-plates-end-plates-manufacturing/)
+### 52. [CNC machined battery module compression plates and end plates with DFM ...](https://www.debaolong.com/battery-module-compression-plates-end-plates-manufacturing/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri için kritik öneme sahip olan montaj sıkıştırma plakaları, uç plakalar ve tolerans kontrol tekniklerini gösteren detaylı bir mühendislik dökümanıdır.
@@ -527,7 +582,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 48. [Fuel Cell Testing](https://www.fuelcellstore.com/fuel-cell-testing)
+### 53. [Fuel Cell Testing](https://www.fuelcellstore.com/fuel-cell-testing)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sistemleri ve yığın donanımları ile ilgili olup, teknik gereksinimlerde belirtilen montaj sıkıştırma plakaları ve yakıt hücresi yığını yapısını doğrudan temsil etmektedir.
@@ -538,7 +593,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 49. [Our new 100kN Fuel Cell Stack assembly press | AVL Fuel Cell Canada Inc.](https://www.linkedin.com/feed/update/urn:li:activity:7019374509883330561/)
+### 54. [Our new 100kN Fuel Cell Stack assembly press | AVL Fuel Cell Canada Inc.](https://www.linkedin.com/feed/update/urn:li:activity:7019374509883330561/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2'deki ekipman, yakıt hücresi yığınlarının (PEM/SOFC) montajı ve sıkıştırma plakalarının hassas hizalanması için kullanılan endüstriyel bir test/montaj presi olup, talep edilen yakıt hücresi üretim hattı donanımı ile teknik olarak uyumludur.
@@ -549,7 +604,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 50. [Fixture Design to Supplement Machining and Fuel Cell Education](https://file.scirp.org/Html/2-8102811_76637.htm)
+### 55. [Fixture Design to Supplement Machining and Fuel Cell Education](https://file.scirp.org/Html/2-8102811_76637.htm)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bir bileşeni olan ve kullanıcı gereksinimlerinde belirtilen bipolar plaka akış kanalları yapısını teknik bir parça olarak doğrudan temsil etmektedir.
@@ -560,7 +615,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 51. [Understanding Jig & Fixture Design, Construction, and Equipment](https://www.carrlane.com/engineering-resources/technical-information/design-standards-engineering-information/understanding-jig-fixture-construction)
+### 56. [Understanding Jig & Fixture Design, Construction, and Equipment](https://www.carrlane.com/engineering-resources/technical-information/design-standards-engineering-information/understanding-jig-fixture-construction)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik bileşenlerini ve montaj mekanizmalarını detaylandıran, endüstriyel standartlara uygun teknik çizim ve tasarım dokümantasyonudur.
@@ -571,7 +626,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 52. [Figure 1 from EXPERIMENTAL EVALUATION OF THE CLAMPING PRESSURE ...](https://www.semanticscholar.org/paper/EXPERIMENTAL-EVALUATION-OF-THE-CLAMPING-PRESSURE-IN-Montanini-Squadrito/446bd7d8dd638a402bf180bfae195aa612eaa632/figure/0)
+### 57. [Figure 1 from EXPERIMENTAL EVALUATION OF THE CLAMPING PRESSURE ...](https://www.semanticscholar.org/paper/EXPERIMENTAL-EVALUATION-OF-THE-CLAMPING-PRESSURE-IN-Montanini-Squadrito/446bd7d8dd638a402bf180bfae195aa612eaa632/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü, PEM yakıt hücresi yığını montajı, paslanmaz çelik sıkıştırma plakaları ve sızdırmazlık bileşenlerini içeren teknik bir test düzeneğini temsil etmektedir.
@@ -582,7 +637,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 53. [Figure 1 - from Fluid dynamics performance of different](https://www.academia.edu/figures/17992186/figure-1-sketch-and-pictures-of-the-bipolar-plates-used-in)
+### 58. [Figure 1 - from Fluid dynamics performance of different](https://www.academia.edu/figures/17992186/figure-1-sketch-and-pictures-of-the-bipolar-plates-used-in)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınları için kritik bir bileşen olan bipolar plaka akış kanalı tasarımlarını (paralel, serpantin ve kesikli) teknik olarak doğrulamaktadır.
@@ -593,7 +648,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 54. [24v Fuel Cell Stack Uav Hydrogen Fuel Cell](https://www.vet-china.com/24v-fuel-cell-stack-uav-hydrogen-fuel-cell.html/)
+### 59. [24v Fuel Cell Stack Uav Hydrogen Fuel Cell](https://www.vet-china.com/24v-fuel-cell-stack-uav-hydrogen-fuel-cell.html/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Birinci görsel ticari bir yakıt hücresi sisteminin evrimini ve entegrasyonunu gösterirken, ikinci görsel bu sistemlerin temelini oluşturan PEM yakıt hücresi istifinin ve membran elektrot takımının (MEA) teknik yapısını detaylandıran bir teknik çizimdir; her ikisi de aynı endüstriyel teknoloji kümesine aittir.
@@ -604,7 +659,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 55. [Effect of Metallic Bipolar Plates Fillet Radii on Fuel Cell Performance](https://www.mdpi.com/1996-1073/14/21/7109)
+### 60. [Effect of Metallic Bipolar Plates Fillet Radii on Fuel Cell Performance](https://www.mdpi.com/1996-1073/14/21/7109)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sistemlerinin endüstriyel tasarım evrimini, bipolar plaka modüllerini ve MEA (membran elektrot takımı) montaj süreçlerini içeren teknik dokümantasyonel içeriklerdir.
@@ -615,7 +670,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 56. [Bipolar Graphite Plate for Hydrogen Fuel Cell Reinforced Sheet ...](https://ouzhengtansu.en.made-in-china.com/product/LOlanbUrqqRf/China-Bipolar-Graphite-Plate-for-Hydrogen-Fuel-Cell-Reinforced-Sheet.html)
+### 61. [Bipolar Graphite Plate for Hydrogen Fuel Cell Reinforced Sheet ...](https://ouzhengtansu.en.made-in-china.com/product/LOlanbUrqqRf/China-Bipolar-Graphite-Plate-for-Hydrogen-Fuel-Cell-Reinforced-Sheet.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, PEM yakıt hücresi yığınlarının temel bileşeni olan grafit bipolar plaka akış kanallarını göstermektedir ve kullanıcı gereksinimlerinde belirtilen teknik donanım ile doğrudan eşleşmektedir.
@@ -626,7 +681,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 57. [A bipolar plate with high-performance complex bionic structure flow ...](https://eureka.patsnap.com/patent-CN111261894B)
+### 62. [A bipolar plate with high-performance complex bionic structure flow ...](https://eureka.patsnap.com/patent-CN111261894B)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için gereksinimlerde belirtilen bipolar plaka akış kanalları tasarımını gösteren teknik bir çizim olup, sistemin temel komponentiyle tam uyumludur.
@@ -637,7 +692,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 58. [5 Best Fuel Cell Bipolar Plate Manufacturers In 2025](https://tmnetch.com/top-fuel-cell-bipolar-plate-manufacturers-you-can-trust/)
+### 63. [5 Best Fuel Cell Bipolar Plate Manufacturers In 2025](https://tmnetch.com/top-fuel-cell-bipolar-plate-manufacturers-you-can-trust/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınının temel bileşeni olan bir bipolar plakanın teknik tasarımını ve akış kanalı yapısını göstermektedir; bu, talep edilen PEM yakıt hücresi sistemi bileşenleri gereksinimleriyle tam olarak örtüşmektedir.
@@ -648,7 +703,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 59. [Frontiers | Flow Field Patterns for Proton Exchange Membrane Fuel Cells](https://www.frontiersin.org/articles/10.3389/fenrg.2020.00013/full)
+### 64. [Frontiers | Flow Field Patterns for Proton Exchange Membrane Fuel Cells](https://www.frontiersin.org/articles/10.3389/fenrg.2020.00013/full)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik tasarım öğelerini (sistem mimarisi ve bipolar plaka akış kanalları) temsil etmekte olup, kullanıcı gereksinimlerinde belirtilen teknik detaylarla uyumludur.
@@ -659,7 +714,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 60. [(PDF) Membrane Electrode Assembly](https://www.academia.edu/2826084/Membrane_Electrode_Assembly)
+### 65. [(PDF) Membrane Electrode Assembly](https://www.academia.edu/2826084/Membrane_Electrode_Assembly)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinin temel yapı taşı olan membran elektrot takımının (MEA) teknik bir şemasını ve bileşen analizini içerdiği için kullanıcı gereksinimleri ile teknik olarak uyumludur.
@@ -670,7 +725,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 61. [Freudenberg Focuses on Fuel Cell Development | OEM Off-Highway](https://www.oemoffhighway.com/electronics/power-systems/article/21104539/freudenberg-focuses-on-fuel-cell-development)
+### 66. [Freudenberg Focuses on Fuel Cell Development | OEM Off-Highway](https://www.oemoffhighway.com/electronics/power-systems/article/21104539/freudenberg-focuses-on-fuel-cell-development)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sisteminin temelini oluşturan bipolar plakalar, membran elektrot takımı ve montaj yapısını teknik detaylarıyla açıklayan bir diyagramdır ve kullanıcı gereksinimleriyle tam örtüşmektedir.
@@ -681,7 +736,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 62. [Membrane Electrode Assemblies For Pem Fuel Cells: A Review Of – ABLZ](https://geschenkhamster.de/membrane-electrode-assemblies-for-pem-fuel-cells-a-review-of/)
+### 67. [Membrane Electrode Assemblies For Pem Fuel Cells: A Review Of – ABLZ](https://geschenkhamster.de/membrane-electrode-assemblies-for-pem-fuel-cells-a-review-of/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem teknolojisini temsil etmektedir; biri ticari bir sistemin tasarım evrimini, diğeri ise bu sistemin temelini oluşturan PEM yakıt hücresi yığınının teknik patlatılmış görünümünü göstermektedir.
@@ -692,7 +747,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 63. [Guide de conception des piles à combustible : dimensionnement, débit et ...](https://tmnetch.com/fr/principles-of-fuel-cell-stack-design-and-development/)
+### 68. [Guide de conception des piles à combustible : dimensionnement, débit et ...](https://tmnetch.com/fr/principles-of-fuel-cell-stack-design-and-development/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi mimarisini temsil etmekte olup, biri sistem seviyesinde entegrasyonu (GenCore), diğeri ise yakıt hücresi yığın yapısını (stack) teknik şema olarak detaylandırmaktadır.
@@ -703,7 +758,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 64. [Solid Oxide Fuel Cell Systems | WATT Fuel Cell](https://wattfuelcell.com/)
+### 69. [Solid Oxide Fuel Cell Systems | WATT Fuel Cell](https://wattfuelcell.com/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, katı oksit yakıt hücresi (SOFC) teknolojisine ait teknik bir şema olup, belirtilen yakıt hücresi sistemi gereksinimleriyle teknik açıdan uyumludur.
@@ -714,7 +769,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 65. [Unsteady 3D-CFD Simulation of a Large Active Area PEM Fuel Cell under ...](https://www.mdpi.com/2227-9717/10/8/1605)
+### 70. [Unsteady 3D-CFD Simulation of a Large Active Area PEM Fuel Cell under ...](https://www.mdpi.com/2227-9717/10/8/1605)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinin temel bileşenleri olan bipolar plakalar ve membran elektrot takımının teknik analizini ve modellemesini detaylı bir şekilde göstermektedir.
@@ -725,7 +780,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 66. [Single- and Double-Sided Coated Gas Diffusion Layers Used in Polymer ...](https://www.mdpi.com/1996-1073/16/11/4363)
+### 71. [Single- and Double-Sided Coated Gas Diffusion Layers Used in Polymer ...](https://www.mdpi.com/1996-1073/16/11/4363)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sisteminin temelini oluşturan membran elektrot takımı ve akış kanallarının teknik şematik kesitini göstermektedir, bu da kullanıcı gereksinimlerindeki teknik dokümantasyon tanımıyla tam uyumludur.
@@ -736,7 +791,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 67. [Membrane (PEM) Fuel Cell. Central Components Include Bipolar Stock ...](https://www.dreamstime.com/membrane-pem-fuel-cell-central-components-include-bipolar-cross-sectional-diagram-proton-exchange-plates-gas-diffusion-layers-image444326177)
+### 72. [Membrane (PEM) Fuel Cell. Central Components Include Bipolar Stock ...](https://www.dreamstime.com/membrane-pem-fuel-cell-central-components-include-bipolar-cross-sectional-diagram-proton-exchange-plates-gas-diffusion-layers-image444326177)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin genel yapısal evrimini gösterirken, aday görsel bu sistemlerin temelini oluşturan membran elektrot takımı ve bipolar plaka bileşenlerinin teknik şemasını detaylı bir şekilde temsil etmektedir.
@@ -747,7 +802,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 68. [Solid Oxide Cells : Modeling Solid Oxide Fuel Cells – ISTB](https://cyd.instrumentaler-unterricht.de/solid-oxide-cells-modeling-solid-oxide-fuel-cells/)
+### 73. [Solid Oxide Cells : Modeling Solid Oxide Fuel Cells – ISTB](https://cyd.instrumentaler-unterricht.de/solid-oxide-cells-modeling-solid-oxide-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir sistemin evrimsel tasarımını gösterirken, aday görsel teknik gereksinimlerde belirtilen SOFC yığınının yapısal bileşenlerini ve akış kanallarını teknik şematik olarak başarıyla tanımlamaktadır.
@@ -758,7 +813,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 69. [Hydrogen storage and integrated fuel cell assembly - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20060051638A1)
+### 74. [Hydrogen storage and integrated fuel cell assembly - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20060051638A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemleri için tanımlanan teknik gereksinimlere (bipolar plakalar, akış kanalları ve montaj yapısı) tam olarak uyan patent tabanlı bir teknik şematiktir.
@@ -769,7 +824,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 70. [An Overview on the Novel Core-Shell Electrodes for Solid Oxide Fuel ...](https://www.mdpi.com/2073-4360/13/16/2774)
+### 75. [An Overview on the Novel Core-Shell Electrodes for Solid Oxide Fuel ...](https://www.mdpi.com/2073-4360/13/16/2774)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sistemi muhafazasını (GenCore) gösterirken, Görsel 2 yakıt hücresi yığınını oluşturan membran elektrot takımı (MEA) ve bipolar plaka bileşenlerinin teknik şemasını temsil etmektedir; her iki görsel de aynı yakıt hücresi sistemi teknolojisi ile ilgilidir.
@@ -780,7 +835,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 71. [Automated Mass Production of SOC Stacks | HORIZON | CORDIS | Komisja ...](https://cordis.europa.eu/project/id/101111882/reporting/pl)
+### 76. [Automated Mass Production of SOC Stacks | HORIZON | CORDIS | Komisja ...](https://cordis.europa.eu/project/id/101111882/reporting/pl)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, katı oksit yakıt hücresi (SOFC) yığınını ve montaj sıkıştırma plakası mekanizmasını detaylı bir şekilde göstererek teknik gereksinimlerle tam uyum sağlamaktadır.
@@ -791,7 +846,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 72. [SOFC stack development - Fraunhofer IKTS](https://www.ikts.fraunhofer.de/en/departments/energy_systems/materials_and_components/ceramic_energy_converters/sofc_stack_development.html)
+### 77. [SOFC stack development - Fraunhofer IKTS](https://www.ikts.fraunhofer.de/en/departments/energy_systems/materials_and_components/ceramic_energy_converters/sofc_stack_development.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseller, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi sistem bileşenlerini (bipolar plakalar ve yığın montajı) ve bu sistemlerin endüstriyel gelişim aşamalarını teknik olarak doğru bir şekilde temsil etmektedir.
@@ -802,7 +857,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 73. [Impermeable Graphite Bipolar Plates for PEM Fuel Cells](https://www.alibaba.com/product-detail/Impermeable-Graphite-Bipolar-Plates-for-PEM_62501301654.html)
+### 78. [Impermeable Graphite Bipolar Plates for PEM Fuel Cells](https://www.alibaba.com/product-detail/Impermeable-Graphite-Bipolar-Plates-for-PEM_62501301654.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan bipolar plaka akış kanallarını göstermekte olup, kullanıcı gereksinimlerindeki teknik özelliklerle doğrudan örtüşmektedir.
@@ -813,7 +868,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 74. [Cell, fuel cell stack, fuel cell system, and membrane electrode ...](https://eureka.patsnap.com/patent-US20180175397A1)
+### 79. [Cell, fuel cell stack, fuel cell system, and membrane electrode ...](https://eureka.patsnap.com/patent-US20180175397A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve mimarisini temsil etmektedir; birinci görsel sistem düzeyindeki evrimi, ikinci görsel ise PEM yakıt hücresi yığınına ait detaylı kesit teknik çizimini göstermektedir.
@@ -824,7 +879,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 75. [PPT - Chapter 7 Materials for Solid-Oxide Fuel Cells (SOFCs) PowerPoint ...](https://www.slideserve.com/zuzana/chapter-7-materials-for-solid-oxide-fuel-cells-sofcs)
+### 80. [PPT - Chapter 7 Materials for Solid-Oxide Fuel Cells (SOFCs) PowerPoint ...](https://www.slideserve.com/zuzana/chapter-7-materials-for-solid-oxide-fuel-cells-sofcs)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin tasarım ve çalışma prensibini tanımlayan teknik dokümantasyon niteliğindedir; referans görsel sistem seviyesinde entegrasyonu gösterirken, aday görsel SOFC hücre katman yapısını şematik olarak açıklamaktadır.
@@ -835,7 +890,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 76. [Structure for improving weak piece of end plate of fuel cell stack ...](https://eureka.patsnap.com/patent-CN112768739A)
+### 81. [Structure for improving weak piece of end plate of fuel cell stack ...](https://eureka.patsnap.com/patent-CN112768739A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığınına (stack) ait teknik bir şematik çizimdir ve kullanıcı gereksinimlerinde belirtilen membran elektrot takımı ve bipolar plaka yapısını tanımlayan teknik dokümantasyon ile doğrudan uyumludur.
@@ -846,7 +901,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 77. [Cell Design, Fabrication, and Performance](https://ebrary.net/134224/engineering/cell_design_fabrication_performance)
+### 82. [Cell Design, Fabrication, and Performance](https://ebrary.net/134224/engineering/cell_design_fabrication_performance)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sistemleri için gereksinimlerde belirtilen membran elektrot takımı (MEA) ve montaj sıkıştırma plakalarının patlamış görünümü (exploded view) ile teknik detaylarını tam olarak yansıtmaktadır.
@@ -857,7 +912,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 78. [Comprehensive Exploration of Fuel Cell Technology | WiredWhite](https://wiredwhite.com/comprehensive-exploration-of-fuel-cell-technology/)
+### 83. [Comprehensive Exploration of Fuel Cell Technology | WiredWhite](https://wiredwhite.com/comprehensive-exploration-of-fuel-cell-technology/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin endüstriyel montajı, yığın yapısı (stack) ve sistem entegrasyonu ile ilgili teknik gereksinimleri karşılayan, katı oksit yakıt hücresi montajı ve sistem evrimini gösteren dokümantasyonlardır.
@@ -868,7 +923,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 79. [CreateProto | Custom Graphite Parts with Precision CNC Machining - YouTube](https://www.youtube.com/watch?v=W8MXYUkRPjs)
+### 84. [CreateProto | Custom Graphite Parts with Precision CNC Machining - YouTube](https://www.youtube.com/watch?v=W8MXYUkRPjs)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sistemleri için kritik öneme sahip bipolar plaka akış kanallarının CNC işleme sürecini ve teknik üretim detaylarını göstermektedir.
@@ -879,7 +934,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 80. [Anion Exchange Membrane, Membrane Electrode Assembly - Electrochemical ...](https://ebrary.net/134230/engineering/anion_exchange_membrane)
+### 85. [Anion Exchange Membrane, Membrane Electrode Assembly - Electrochemical ...](https://ebrary.net/134230/engineering/anion_exchange_membrane)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temel bileşenlerinden biri olan membran elektrot takımı (MEA) katmanlarını detaylandıran teknik bir şemadır ve kullanıcı gereksinimlerinde belirtilen teknik detaylarla uyumludur.
@@ -890,7 +945,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 81. [SOFC DFC Stack Module 100W - HydrogenTech | Hyfindr](https://hyfindr.com/en/shop/products/sofc-dfc-stack-module-100w)
+### 86. [SOFC DFC Stack Module 100W - HydrogenTech | Hyfindr](https://hyfindr.com/en/shop/products/sofc-dfc-stack-module-100w)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve çalışma prensiplerini teknik düzeyde temsil eden, endüstriyel yakıt hücresi stack teknolojisi dokümantasyonudur.
@@ -901,7 +956,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 82. [SOFC技术 - Fraunhofer IKTS](https://www.ikts.fraunhofer.de/zh/selected_research_highlights/fuel_cell_technology/sofc_technology.html)
+### 87. [SOFC技术 - Fraunhofer IKTS](https://www.ikts.fraunhofer.de/zh/selected_research_highlights/fuel_cell_technology/sofc_technology.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sisteminin hem genel kabin tasarımını hem de montaj aşamasındaki bipolar plaka istifleme (stacking) süreçlerini temsil eden endüstriyel gerekliliklerle uyumludur.
@@ -912,7 +967,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 83. [Figure 10 from Manufacturing Process of Laboratory Bipolar Plates ...](https://www.semanticscholar.org/paper/Manufacturing-Process-of-Laboratory-Bipolar-Plates-Varga-Kelemen/c921f238eb2da0a7acf56c95a820e2f877efa8d9/figure/12)
+### 88. [Figure 10 from Manufacturing Process of Laboratory Bipolar Plates ...](https://www.semanticscholar.org/paper/Manufacturing-Process-of-Laboratory-Bipolar-Plates-Varga-Kelemen/c921f238eb2da0a7acf56c95a820e2f877efa8d9/figure/12)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bir bileşeni olan bipolar plaka (BPP) akış kanallarının teknik tasarımını detaylandırmaktadır; bu, kullanıcı gereksinimlerinde belirtilen teknik kapsamla doğrudan örtüşmektedir.
@@ -923,7 +978,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 84. [Solved when designing fuel cell stacks should I draw it | Chegg.com](https://www.chegg.com/homework-help/questions-and-answers/designing-fuel-cell-stacks-draw-vertically-horizontal-also-need-explanation-please-example-q105431199)
+### 89. [Solved when designing fuel cell stacks should I draw it | Chegg.com](https://www.chegg.com/homework-help/questions-and-answers/designing-fuel-cell-stacks-draw-vertically-horizontal-also-need-explanation-please-example-q105431199)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşenlerini (bipolar plakalar, membran elektrot takımı ve montaj plakaları) teknik bir şema ile detaylandırdığı için kullanıcı gereksinimlerini teknik düzeyde karşılamaktadır.
@@ -934,7 +989,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 85. [MEMBRANE-ELECTRODE ASSEMBLY CAPABLE OF SATISFYING BOTH OF TWO REQUIREMENTS OF EXCELLENT ...](https://data.epo.org/publication-server/rest/v1.0/publication-dates/20230823/patents/EP4231395NWA1/document.html)
+### 90. [MEMBRANE-ELECTRODE ASSEMBLY CAPABLE OF SATISFYING BOTH OF TWO REQUIREMENTS OF EXCELLENT ...](https://data.epo.org/publication-server/rest/v1.0/publication-dates/20230823/patents/EP4231395NWA1/document.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel bileşenlerinden biri olan membran elektrot takımı (MEA) ve katmanlarının teknik çizimini göstermektedir.
@@ -945,7 +1000,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 86. [Figure 1 - from Effect of flow and temperature distribution](https://www.academia.edu/figures/8883191/figure-1-schematic-of-polymer-electrolyte-membrane-fuel-cell)
+### 91. [Figure 1 - from Effect of flow and temperature distribution](https://www.academia.edu/figures/8883191/figure-1-schematic-of-polymer-electrolyte-membrane-fuel-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -956,7 +1011,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 87. [Ballard Power Systems Inc -- KnowBC - the leading source of BC information](https://www.knowbc.com/limited/Books/Encyclopedia-of-BC/B/Ballard-Power-Systems-Inc)
+### 92. [Ballard Power Systems Inc -- KnowBC - the leading source of BC information](https://www.knowbc.com/limited/Books/Encyclopedia-of-BC/B/Ballard-Power-Systems-Inc)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, PEM yakıt hücresi stack bileşenlerini ve akış kanallarını gösteren teknik bir şema olup kullanıcı gereksinimlerini doğrudan karşılamaktadır.
@@ -967,7 +1022,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 88. [A Diagram of a Proton Exchange Membrane (PEM) Fuel Cell. it Shows Stock Illustration ...](https://www.dreamstime.com/diagram-proton-exchange-membrane-pem-fuel-cell-shows-diagram-proton-exchange-membrane-pem-fuel-cell-shows-image447146025)
+### 93. [A Diagram of a Proton Exchange Membrane (PEM) Fuel Cell. it Shows Stock Illustration ...](https://www.dreamstime.com/diagram-proton-exchange-membrane-pem-fuel-cell-shows-diagram-proton-exchange-membrane-pem-fuel-cell-shows-image447146025)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, Proton Değişim Membranlı Yakıt Hücresi (PEMFC) bileşenlerini ve katmanlarını gösteren detaylı bir teknik kesit modelidir.
@@ -978,7 +1033,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 89. [Recent Advanced Synthesis Strategies for the Nanomaterial-Modified Proton Exchange Membrane in ...](https://www.mdpi.com/2077-0375/13/6/590)
+### 94. [Recent Advanced Synthesis Strategies for the Nanomaterial-Modified Proton Exchange Membrane in ...](https://www.mdpi.com/2077-0375/13/6/590)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi sisteminin bileşenlerini (MEA, bipolar plakalar, akış kanalları ve uç plakaları) gösteren detaylı bir teknik şematik diyagramdır.
@@ -989,7 +1044,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 90. [Proton exchange membrane fuel cell - YouTube](https://www.youtube.com/watch?v=1jR1_6lV7Zo)
+### 95. [Proton exchange membrane fuel cell - YouTube](https://www.youtube.com/watch?v=1jR1_6lV7Zo)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, proton değişim membranlı yakıt hücresi (PEMFC) çalışma prensibini gösteren teknik bir şema içermektedir ve yakıt hücresi sistemi gereksinimlerini karşılamaktadır.
@@ -1000,7 +1055,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 91. [Stamped fuel cell bipolar plate - Eureka | Patsnap](https://eureka.patsnap.com/patent-US7459227B2)
+### 96. [Stamped fuel cell bipolar plate - Eureka | Patsnap](https://eureka.patsnap.com/patent-US7459227B2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel bileşeni olan bipolar plaka ve akış kanallarını gösteren detaylı bir teknik çizimdir ve kullanıcı gereksinimleriyle doğrudan örtüşmektedir.
@@ -1011,7 +1066,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 92. [Recent Advances in Membrane Electrode Assembly Based Nitrate Reduction ...](https://www.mdpi.com/2073-4344/15/2/172)
+### 97. [Recent Advances in Membrane Electrode Assembly Based Nitrate Reduction ...](https://www.mdpi.com/2073-4344/15/2/172)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temel bileşenlerini (bipolar plakalar, MEA, PTL) gösteren teknik bir şema olup, PEM yakıt hücresi mimarisini tam olarak tanımlamaktadır.
@@ -1022,7 +1077,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 93. [Membrane Electrode Assembly's Role in Humidity Control](https://eureka.patsnap.com/report-membrane-electrode-assembly-s-role-in-humidity-control)
+### 98. [Membrane Electrode Assembly's Role in Humidity Control](https://eureka.patsnap.com/report-membrane-electrode-assembly-s-role-in-humidity-control)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi yığın yapısının ve akış kanallarının teknik şemasını göstermekte olup, sistem bileşenleri ve çalışma prensibi açısından kullanıcı gereksinimlerini karşılayan teknik bir çizimdir.
@@ -1033,7 +1088,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 94. [Membrane electrode assembly and fuel cell unit - Eureka | Patsnap](https://eureka.patsnap.com/patent-US7056614B2)
+### 99. [Membrane electrode assembly and fuel cell unit - Eureka | Patsnap](https://eureka.patsnap.com/patent-US7056614B2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini (bipolar plaka ve membran elektrot takımı mimarisi) teknik olarak doğrulamaktadır; biri sistem seviyesinde diğeri ise yığın (stack) detay seviyesinde gereksinimleri karşılamaktadır.
@@ -1044,7 +1099,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 95. [Assess Microstructural Changes in Membrane Electrode Over Time](https://eureka.patsnap.com/report-assess-microstructural-changes-in-membrane-electrode-over-time)
+### 100. [Assess Microstructural Changes in Membrane Electrode Over Time](https://eureka.patsnap.com/report-assess-microstructural-changes-in-membrane-electrode-over-time)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin iç yığın (stack) donanımını ve bağlantı elemanlarını gösteren teknik bir patent çizimidir.
@@ -1055,7 +1110,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 96. ["Stability Studies for a Membrane Electrode Assembly Type CO2 Electro-R"](https://jelectrochem.xmu.edu.cn/image_gallery/313/)
+### 101. ["Stability Studies for a Membrane Electrode Assembly Type CO2 Electro-R"](https://jelectrochem.xmu.edu.cn/image_gallery/313/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sisteminin evrimsel tasarım şemasını gösterirken, Görsel 2 bu sistemlerin temelini oluşturan membran elektrot takımı (MEA) ve bipolar plaka istifinin teknik detaylarını ve katman yapısını açıkça tanımlamaktadır.
@@ -1066,7 +1121,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 97. [Ballard introduces new scalable FCmove®-XD fuel cell engine with class ...](https://fuelcellsworks.com/news/ballard-introduces-new-scalable-fcmove-xd-fuel-cell-engine-with-class-leading-power-density-at-iaa-transportation-2024)
+### 102. [Ballard introduces new scalable FCmove®-XD fuel cell engine with class ...](https://fuelcellsworks.com/news/ballard-introduces-new-scalable-fcmove-xd-fuel-cell-engine-with-class-leading-power-density-at-iaa-transportation-2024)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseller, endüstriyel ölçekte PEM yakıt hücresi sistemi stack donanımlarını temsil etmekte olup, Ballard Power Systems gibi referans alınan endüstri standardı sistemlerle teknik olarak eşdeğerdir.
@@ -1077,7 +1132,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 98. [Methods and apparatus for assembling solid oxide fuel cells - Eureka ...](https://eureka.patsnap.com/patent-US7358005B2)
+### 103. [Methods and apparatus for assembling solid oxide fuel cells - Eureka ...](https://eureka.patsnap.com/patent-US7358005B2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerine ait olup, ilk görsel sistem seviyesinde bir evrimi gösterirken, ikinci görsel bu sistemlerin temel bileşeni olan yığın ve elektrot yapısının teknik şemasını detaylandırmaktadır.
@@ -1088,7 +1143,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 99. [Collective Enhancements on Thermal-Electrical and Mechanical Properties ...](https://www.mdpi.com/2077-0375/12/2/222)
+### 104. [Collective Enhancements on Thermal-Electrical and Mechanical Properties ...](https://www.mdpi.com/2077-0375/12/2/222)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınlarının temel bileşeni olan bipolar plakaların (BP) üretim süreci ve teknik yapılandırmasına ait bir mühendislik diyagramını temsil etmektedir.
@@ -1099,7 +1154,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 100. [Electrode Assemblies | Understanding Membrane Electrode Assemblies in ...](https://neumeier-bauer.de/electrode-assemblies-understanding-membrane-electrode-assemblies-in-fuel-cells/)
+### 105. [Electrode Assemblies | Understanding Membrane Electrode Assemblies in ...](https://neumeier-bauer.de/electrode-assemblies-understanding-membrane-electrode-assemblies-in-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, PEM yakıt hücresi sisteminin evrimsel gelişimini ve sistemin iç yapısını oluşturan MEA (membran elektrot takımı) bileşenlerinin teknik detaylarını doğru bir şekilde yansıtmaktadır.
@@ -1110,7 +1165,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 101. [Figure 1 from CFD simulation and investigation of a new radial flow ...](https://www.semanticscholar.org/paper/CFD-simulation-and-investigation-of-a-new-radial-on-Xie/738b9354259269c6ac69041b97f314cc6329cee4/figure/0)
+### 106. [Figure 1 from CFD simulation and investigation of a new radial flow ...](https://www.semanticscholar.org/paper/CFD-simulation-and-investigation-of-a-new-radial-on-Xie/738b9354259269c6ac69041b97f314cc6329cee4/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığını için gerekli olan bipolar plaka akış kanalları ve membran elektrot takımı yapısını teknik çizim ve modelleme detaylarıyla tam olarak karşılamaktadır.
@@ -1121,7 +1176,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 102. [Determination of an Optimal Parameter Combination for Single PEMFC ...](https://www.mdpi.com/1996-1073/17/7/1690)
+### 107. [Determination of an Optimal Parameter Combination for Single PEMFC ...](https://www.mdpi.com/1996-1073/17/7/1690)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, membran elektrot takımı (MEA), bipolar plakalar ve sıkıştırma plakalarını içeren lab-tipi bir PEM yakıt hücresi sistemini açıkça göstermektedir.
@@ -1132,7 +1187,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 103. [Solid Oxide Fuel Cell - H2E Power](https://www.h2epower.net/solid-oxide-fuel-cell/)
+### 108. [Solid Oxide Fuel Cell - H2E Power](https://www.h2epower.net/solid-oxide-fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temel çalışma prensibini ve katmanlı yapısını (MEA ve bipolar plakalar) teknik bir diyagram olarak başarıyla açıklamaktadır.
@@ -1143,7 +1198,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 104. [Solid Oxide Fuel Cell (SOFC) – Nic Tenaga Keterbaharuan](https://www.ukm.my/nictk/research-clusters/fuel-cell-and-hydrogen-technology/solid-oxide-fuel-cell/)
+### 109. [Solid Oxide Fuel Cell (SOFC) – Nic Tenaga Keterbaharuan](https://www.ukm.my/nictk/research-clusters/fuel-cell-and-hydrogen-technology/solid-oxide-fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, katı oksit yakıt hücresi (SOFC) bileşenlerini, yığınlarını ve modül entegrasyonunu gösteren teknik bir şema sunmaktadır.
@@ -1154,7 +1209,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 105. [fuel cell and electrolysis model Archives - MR CFD](https://www.mr-cfd.com/product-tag/fuel-cell-and-electrolysis-model/)
+### 110. [fuel cell and electrolysis model Archives - MR CFD](https://www.mr-cfd.com/product-tag/fuel-cell-and-electrolysis-model/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, katı oksit yakıt hücresi (SOFC) soğutma sistemi ve hücre istifi donanımını göstermekte olup yakıt hücresi sistemi gereksinimlerini karşılamaktadır.
@@ -1165,7 +1220,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 106. [China Customized Graphite Bipolar Plate Manufacturers, Suppliers - Mishan](https://www.graphitemolds.com/graphite-plate/graphite-bipolar-plate.html)
+### 111. [China Customized Graphite Bipolar Plate Manufacturers, Suppliers - Mishan](https://www.graphitemolds.com/graphite-plate/graphite-bipolar-plate.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2'de yer alan grafit bipolar plaka, yakıt hücresi sistemlerinin temel bileşeni olan 'stack' donanımını temsil ettiği için kullanıcı gereksinimleri ile teknik düzeyde eşleşmektedir.
@@ -1176,7 +1231,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 107. [Effects of Different Channel Geometries of Metallic Bipolar Plates on ...](https://www.mdpi.com/1996-1073/16/23/7702)
+### 112. [Effects of Different Channel Geometries of Metallic Bipolar Plates on ...](https://www.mdpi.com/1996-1073/16/23/7702)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi bileşenlerinin (bipolar plakalar, membran elektrot takımı ve akış kanalları) detaylı teknik çizimini ve ölçülendirmesini göstermektedir.
@@ -1187,7 +1242,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 108. [(PDF) The compression of hydrogen in an electrochemical cell based on a ...](https://www.academia.edu/5108269/The_compression_of_hydrogen_in_an_electrochemical_cell_based_on_a_PE_fuel_cell_design)
+### 113. [(PDF) The compression of hydrogen in an electrochemical cell based on a ...](https://www.academia.edu/5108269/The_compression_of_hydrogen_in_an_electrochemical_cell_based_on_a_PE_fuel_cell_design)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin çalışma prensiplerini ve yapısal evrimini tanımlayan teknik dokümantasyon ve şematik diyagramlar kategorisine girmektedir.
@@ -1198,7 +1253,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 109. [Investigation of Bipolar Plate Forming with Various Die Configurations ...](https://www.mdpi.com/2075-4701/9/4/453)
+### 114. [Investigation of Bipolar Plate Forming with Various Die Configurations ...](https://www.mdpi.com/2075-4701/9/4/453)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sistem bileşenlerinden olan bipolar plaka akış kanallarının teknik tasarım parametrelerini ve geometrik kesit çizimlerini detaylı bir şekilde temsil etmektedir.
@@ -1209,7 +1264,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 110. [The Mechanical Characteristics of the Neck Zone for a PEMFC Stack](https://www.mdpi.com/1996-1073/16/4/2038/xml)
+### 115. [The Mechanical Characteristics of the Neck Zone for a PEMFC Stack](https://www.mdpi.com/1996-1073/16/4/2038/xml)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin önemli bir bileşeni olan bipolar plaka akış kanalları ve kesit detaylarını gösteren teknik çizimler içermektedir.
@@ -1220,7 +1275,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 111. [Manufacturing the Gas Diffusion Layer for PEM Fuel Cell Using a Novel ...](https://www.mdpi.com/1996-1944/10/7/796)
+### 116. [Manufacturing the Gas Diffusion Layer for PEM Fuel Cell Using a Novel ...](https://www.mdpi.com/1996-1944/10/7/796)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sistemi platformunu gösterirken, Görsel 2 bu sistemlerin temelini oluşturan membran elektrot takımı (MEA) ve gaz difüzyon katmanının teknik şemasını içermektedir; her ikisi de yakıt hücresi sistemi gereksinimleri ile uyumludur.
@@ -1231,7 +1286,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 112. [Performance Enhancement of PEM Fuel Cells with an Additional Outlet in the Parallel Flow Field](https://www.mdpi.com/2227-9717/9/11/2061)
+### 117. [Performance Enhancement of PEM Fuel Cells with an Additional Outlet in the Parallel Flow Field](https://www.mdpi.com/2227-9717/9/11/2061)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin genel montajını gösterirken, aday görsel bu sistemin temelini oluşturan membran elektrot takımı (MEA) ve bipolar plaka akış kanallarının teknik şematik analizini sunmaktadır.
@@ -1242,7 +1297,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 113. [Ballard Launches High-Power Density Fuel Cell Stack Developed with Audi – Sidevalve EV News](https://www.sidevalve.net/ballard-launches-high-power-density-fuel-cell-stack-developed-with-audi/)
+### 118. [Ballard Launches High-Power Density Fuel Cell Stack Developed with Audi – Sidevalve EV News](https://www.sidevalve.net/ballard-launches-high-power-density-fuel-cell-stack-developed-with-audi/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, Ballard Power Systems markasına ait bir PEM yakıt hücresi yığınını göstermekte olup, yakıt hücresi sistemi bileşenleri ve montaj donanımı gereksinimleri ile tam uyum içerisindedir.
@@ -1253,7 +1308,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 114. [Czero, Inc. | Integrated SOFC/GT System](https://czero-solutions.com/integrate-phase2)
+### 119. [Czero, Inc. | Integrated SOFC/GT System](https://czero-solutions.com/integrate-phase2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik tasarımını ve bileşen entegrasyonunu (SOFC yığınları, sıkıştırma mekanizmaları ve yardımcı sistemler) detaylandıran endüstriyel mühendislik belgeleridir.
@@ -1264,7 +1319,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 115. [A Review Of Gas Diffusion Layer In Pem Fuel Cells: Materials And - BZRBW](https://scene.fachschule-stadtroda.de/a-review-of-gas-diffusion-layer-in-pem-fuel-cells-materials-and/)
+### 120. [A Review Of Gas Diffusion Layer In Pem Fuel Cells: Materials And - BZRBW](https://scene.fachschule-stadtroda.de/a-review-of-gas-diffusion-layer-in-pem-fuel-cells-materials-and/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de Proton Değişim Membranlı (PEM) yakıt hücresi sistemlerinin çalışma prensiplerini ve bileşen mimarisini (bipolar plaka, membran, elektrot) teknik düzeyde açıklamaktadır.
@@ -1275,7 +1330,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 116. [Hydrogen Fuel Cell Graphite Bipolar Plate High Electrical & Thermal Conductivity - Graphite and ...](https://carbon-graphite.en.made-in-china.com/product/rnwUmKBlJSYJ/China-Hydrogen-Fuel-Cell-Graphite-Bipolar-Plate-High-Electrical-Thermal-Conductivity.html)
+### 121. [Hydrogen Fuel Cell Graphite Bipolar Plate High Electrical & Thermal Conductivity - Graphite and ...](https://carbon-graphite.en.made-in-china.com/product/rnwUmKBlJSYJ/China-Hydrogen-Fuel-Cell-Graphite-Bipolar-Plate-High-Electrical-Thermal-Conductivity.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınlarının temel bileşeni olan bir bipolar plaka veya akış kanalı tasarımıdır ve kullanıcı gereksinimlerindeki teknik teknik dokümantasyon kapsamı ile tam uyumludur.
@@ -1286,7 +1341,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 117. [Fuel Cell Stack Development at Michael Carandini blog](https://storage.googleapis.com/douefkntjrurie/fuel-cell-stack-development.html)
+### 122. [Fuel Cell Stack Development at Michael Carandini blog](https://storage.googleapis.com/douefkntjrurie/fuel-cell-stack-development.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve çalışma prensiplerini temsil etmektedir; birinci görsel sistem düzeyinde bir evrimi, ikinci görsel ise teknik çizim düzeyinde yığın (stack) yapısını ve bipolar plaka akış kanallarını detaylandırmaktadır.
@@ -1297,7 +1352,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 118. [Future Highly Efficient Engines with Solid Oxide Fuel Cell–Gas Turbine Coupling: System Modeling ...](https://www.mdpi.com/2226-4310/13/3/263)
+### 123. [Future Highly Efficient Engines with Solid Oxide Fuel Cell–Gas Turbine Coupling: System Modeling ...](https://www.mdpi.com/2226-4310/13/3/263)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de katı oksit yakıt hücresi (SOFC) sistemlerinin mimarisini, akış diyagramlarını ve bileşen konfigürasyonlarını teknik bir seviyede temsil etmektedir.
@@ -1308,7 +1363,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 119. [On the Technology of Solid Oxide Fuel Cell (SOFC) Energy Systems for Stationary Power Generation ...](https://www.mdpi.com/2071-1050/14/22/15276)
+### 124. [On the Technology of Solid Oxide Fuel Cell (SOFC) Energy Systems for Stationary Power Generation ...](https://www.mdpi.com/2071-1050/14/22/15276)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi teknolojisini (biri sistem seviyesi tasarım evrimini, diğeri ise SOFC çalışma prensibini) teknik bağlamda temsil etmektedir.
@@ -1319,7 +1374,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 120. [SOFC (Solid Oxide Fuel Cell) CFD Simulation, ANSYS Fluent Training - MR CFD](https://www.mr-cfd.com/shop/sofc-cfd-simulation-ansys-fluent-training/)
+### 125. [SOFC (Solid Oxide Fuel Cell) CFD Simulation, ANSYS Fluent Training - MR CFD](https://www.mr-cfd.com/shop/sofc-cfd-simulation-ansys-fluent-training/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve çalışma prensiplerini temsil eden teknik dökümanlardır, biri sistem seviyesinde tasarım evrimini gösterirken diğeri katı oksit yakıt hücresi (SOFC) birim hücresinin detaylı kesit diyagramını sunmaktadır.
@@ -1330,7 +1385,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 121. [Classification of Solid Oxide Fuel Cells | Encyclopedia MDPI](https://encyclopedia.pub/entry/21393)
+### 126. [Classification of Solid Oxide Fuel Cells | Encyclopedia MDPI](https://encyclopedia.pub/entry/21393)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM ve katı oksit yakıt hücresi yığınlarının temel çalışma prensibini ve bileşenlerini gösteren teknik bir şematik çizimdir.
@@ -1341,7 +1396,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 122. [Three-Dimensional Transport Modeling for Proton Exchange Membrane(PEM) Fuel Cell with Micro ...](https://www.mdpi.com/1424-8220/8/3/1475)
+### 127. [Three-Dimensional Transport Modeling for Proton Exchange Membrane(PEM) Fuel Cell with Micro ...](https://www.mdpi.com/1424-8220/8/3/1475)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 sistem düzeyinde bir yakıt hücresi tasarımı sunarken, Görsel 2 bu sistemin temelini oluşturan PEM yakıt hücresi yığını ve bipolar plaka bileşenlerinin teknik detaylarını doğru bir şekilde açıklamaktadır.
@@ -1352,7 +1407,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 123. [Hydrogen fuel cell stack assembling device - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN110828875A)
+### 128. [Hydrogen fuel cell stack assembling device - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN110828875A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi sistemleri ve yığın donanım mimarisi ile uyumlu teknik çizimler ve sistem bileşenleri içermektedir.
@@ -1363,7 +1418,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 124. [Optimization of the Relative Humidity of Reactant Gases in Hydrogen Fuel Cells Using Dynamic ...](https://www.mdpi.com/1996-1073/14/11/3038)
+### 129. [Optimization of the Relative Humidity of Reactant Gases in Hydrogen Fuel Cells Using Dynamic ...](https://www.mdpi.com/1996-1073/14/11/3038)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin iç bileşenlerini (MEAs, bipolar plakalar, uç plakalar) gösteren teknik bir montaj çizimidir ve kullanıcı gereksinimlerindeki teknik detaylarla doğrudan örtüşmektedir.
@@ -1374,7 +1429,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 125. [Fuel Cell Diffusion Design _ Fuel Cell Design – LOCKL](https://terminator-die-erloesung.de/fuel-cell-diffusion-design-fuel-cell-design/)
+### 130. [Fuel Cell Diffusion Design _ Fuel Cell Design – LOCKL](https://terminator-die-erloesung.de/fuel-cell-diffusion-design-fuel-cell-design/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -1385,7 +1440,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 126. [Fuel Cell Schematic Diagram](https://www.circuitdiagram.co/fuel-cell-schematic-diagram/)
+### 131. [Fuel Cell Schematic Diagram](https://www.circuitdiagram.co/fuel-cell-schematic-diagram/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin endüstriyel tasarım gelişimini gösterirken, aday görsel bu sistemin temel çalışma prensibini ve bileşenlerini (PEM yakıt hücresi yığını) açıklayan teknik bir şemadır.
@@ -1396,7 +1451,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 127. [Fuel Cell Components Hydrogen Fuel Cell Battery Gas Diffusion Layer Carbon Paper Gas Diffusion ...](https://ssiconveyer.en.made-in-china.com/product/AQyRhWpcgrVj/China-Fuel-Cell-Components-Hydrogen-Fuel-Cell-Battery-Gas-Diffusion-Layer-Carbon-Paper-Gas-Diffusion-Layer-and-Electrode.html)
+### 132. [Fuel Cell Components Hydrogen Fuel Cell Battery Gas Diffusion Layer Carbon Paper Gas Diffusion ...](https://ssiconveyer.en.made-in-china.com/product/AQyRhWpcgrVj/China-Fuel-Cell-Components-Hydrogen-Fuel-Cell-Battery-Gas-Diffusion-Layer-Carbon-Paper-Gas-Diffusion-Layer-and-Electrode.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sistemi evrimini, Görsel 2 ise bu sistemin temelini oluşturan membran elektrot takımı ve akış plakası çalışma prensibini teknik şematik olarak detaylandırmaktadır.
@@ -1407,7 +1462,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 128. [Project Log 55: DIY Hydrogen Fuel Cell. | Details | Hackaday.io](https://hackaday.io/project/188391-diy-mech-or-exoskeleton-suit/log/220341-project-log-55-diy-hydrogen-fuel-cell)
+### 133. [Project Log 55: DIY Hydrogen Fuel Cell. | Details | Hackaday.io](https://hackaday.io/project/188391-diy-mech-or-exoskeleton-suit/log/220341-project-log-55-diy-hydrogen-fuel-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sisteminin hem sistem düzeyindeki fiziksel tasarımını (Image 1) hem de temel çalışma prensibi olan PEM hücresi katman yapısını (Image 2) teknik detaylarıyla göstermektedir.
@@ -1418,7 +1473,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 129. [Flat-Tubular Solid Oxide Fuel Cells And Stacks: A Review – ELXJC](https://etudesphotographiques.org/flattubular-solid-oxide-fuel-cells-and-stacks-a-review/)
+### 134. [Flat-Tubular Solid Oxide Fuel Cells And Stacks: A Review – ELXJC](https://etudesphotographiques.org/flattubular-solid-oxide-fuel-cells-and-stacks-a-review/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, katı oksit yakıt hücresi (SOFC) yığın bileşenlerini ve montaj donanımını gösteren geçerli bir yakıt hücresi sistem varyasyonudur.
@@ -1429,7 +1484,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 130. [A Comprehensive Review of Thermal Management in Solid Oxide Fuel Cells: Focus on Burners, Heat ...](https://www.mdpi.com/1996-1073/17/5/1005)
+### 135. [A Comprehensive Review of Thermal Management in Solid Oxide Fuel Cells: Focus on Burners, Heat ...](https://www.mdpi.com/1996-1073/17/5/1005)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, katı oksit yakıt hücresi (SOFC) sisteminin yapısal bileşenlerini ve deneysel kurulumunu detaylı teknik çizimler halinde göstermektedir.
@@ -1440,7 +1495,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 131. [Bipolar Membrane Electrode at Brian Cordero blog](https://storage.googleapis.com/dnlpoonbcutnce/bipolar-membrane-electrode.html)
+### 136. [Bipolar Membrane Electrode at Brian Cordero blog](https://storage.googleapis.com/dnlpoonbcutnce/bipolar-membrane-electrode.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve montaj yapısını göstermektedir; ilk görsel ticari sistem evrimini, ikinci görsel ise PEM yakıt hücresi stack donanımının teknik detaylarını ve katman yapısını temsil etmektedir.
@@ -1451,7 +1506,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 132. [Graphite-Filled Composite Bipolar Plates for Fuel Cells: Material, Structure, and Performance](https://www.whxb.pku.edu.cn/EN/10.3866/PKU.WHXB202009095)
+### 137. [Graphite-Filled Composite Bipolar Plates for Fuel Cells: Material, Structure, and Performance](https://www.whxb.pku.edu.cn/EN/10.3866/PKU.WHXB202009095)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -1462,7 +1517,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 133. [Solid oxide fuel cells (SOFCs)](https://www.doitpoms.ac.uk/tlplib/fuel-cells/high_temp_sofc.php)
+### 138. [Solid oxide fuel cells (SOFCs)](https://www.doitpoms.ac.uk/tlplib/fuel-cells/high_temp_sofc.php)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, katı oksit yakıt hücresi (SOFC) bileşenlerini ve hücre katmanlarını gösteren teknik bir şema içermektedir.
@@ -1473,7 +1528,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 134. [Solid oxide fuel cell hi-res stock photography and images - Alamy](https://www.alamy.com/stock-photo/solid-oxide-fuel-cell.html)
+### 139. [Solid oxide fuel cell hi-res stock photography and images - Alamy](https://www.alamy.com/stock-photo/solid-oxide-fuel-cell.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, referans edilen yakıt hücresi sistemlerinin temel çalışma prensibini açıklayan didaktik bir teknik şemadır.
@@ -1484,7 +1539,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 135. [Bipolar plate structure and fuel cell - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN111697246A)
+### 140. [Bipolar plate structure and fuel cell - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN111697246A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temel bir bileşeni olan bipolar plaka akış kanallarının teknik çizimini göstermektedir ve kullanıcı gereksinimleri ile tam uyumludur.
@@ -1495,7 +1550,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 136. [Gas Diffusion Layer for Low-Temperature Fuel Cells](https://www.fuelcellstore.com/blog-section/component-information/gas-diffusion-layer-information/gas-diffusion-layer-low-temperature-fuel-cells)
+### 141. [Gas Diffusion Layer for Low-Temperature Fuel Cells](https://www.fuelcellstore.com/blog-section/component-information/gas-diffusion-layer-information/gas-diffusion-layer-low-temperature-fuel-cells)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sisteminin evrimini gösterirken, Görsel 2 bu sistemlerin temel çalışma prensibi olan membran elektrot takımı (MEA) katmanlarını şematize eden teknik bir diyagramdır.
@@ -1506,7 +1561,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 137. [Enhanced sealing gasket for fuel cell - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN108123150A)
+### 142. [Enhanced sealing gasket for fuel cell - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN108123150A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, yakıt hücresi sistemlerinin temel bileşeni olan bipolar plaka akış kanalları ve membran elektrot takımı (MEA) yapısını gösteren teknik bir kesit çizimidir.
@@ -1517,7 +1572,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 138. [Self-locking fuel cell sealing assembly structure - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN102324471A)
+### 143. [Self-locking fuel cell sealing assembly structure - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN102324471A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, bir yakıt hücresi yığınına ait membran elektrot takımı ve bipolar plaka akış kanallarını gösteren detaylı bir teknik çizim olup, kullanıcının belirttiği teknik gereksinimlerle doğrudan uyumludur.
@@ -1528,7 +1583,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 139. [Fuel cell assembly and vehicle - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN102448751A)
+### 144. [Fuel cell assembly and vehicle - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN102448751A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin evrimini ve bileşenlerini gösterirken, Görsel 2 bu sistemin teknik akış şemasını ve mimarisini detaylandıran bir teknik patent çizimidir.
@@ -1539,7 +1594,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 140. [Gaskets for a Fuel Cell - Maranata-Madrid SL - NIF B-85746204](https://www.alphaomega-electronics.com/en/1213-gasketing)
+### 145. [Gaskets for a Fuel Cell - Maranata-Madrid SL - NIF B-85746204](https://www.alphaomega-electronics.com/en/1213-gasketing)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, kullanıcı gereksinimlerinde belirtilen membran elektrot takımı (MEA) ve bipolar plaka katmanlarını detaylandıran temel bir yakıt hücresi yığını teknik şematik çizimidir.
@@ -1550,7 +1605,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 141. [PPT - FUEL CELL STACK MODEL BASED ON MULTIPLIPLY SHARED SPACE METHOD ...](https://www.slideserve.com/jenifer/fuel-cell-stack-model-based-on-multipliply-shared-space-method)
+### 146. [PPT - FUEL CELL STACK MODEL BASED ON MULTIPLIPLY SHARED SPACE METHOD ...](https://www.slideserve.com/jenifer/fuel-cell-stack-model-based-on-multipliply-shared-space-method)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, katı oksit yakıt hücresi (SOFC) bileşenlerini ve yığın yapısını gösteren teknik bir şema içermektedir.
@@ -1561,7 +1616,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 142. [Welding Accessories DXF File | CNC & Laser Cutting | Precision Bracket ...](https://www.etsy.com/listing/1868991992/welding-accessories-dxf-file-cnc-laser)
+### 147. [Welding Accessories DXF File | CNC & Laser Cutting | Precision Bracket ...](https://www.etsy.com/listing/1868991992/welding-accessories-dxf-file-cnc-laser)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinde kullanılan montaj sıkıştırma plakası veya benzeri yapısal bir bileşenin teknik çizimidir ve kullanıcı gereksinimlerindeki teknik dokümantasyon kapsamına girmektedir.
@@ -1572,7 +1627,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 143. [Refer DXF or DWG File For Laser Cutting. 2. Part Inspection Is On ...](https://www.scribd.com/document/579263371/20-106-Sheet1)
+### 148. [Refer DXF or DWG File For Laser Cutting. 2. Part Inspection Is On ...](https://www.scribd.com/document/579263371/20-106-Sheet1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, yakıt hücresi sistemlerinde montaj ve yapısal bütünlük için kullanılan tipik bir mekanik bileşen olan 'burner plate flange' teknik çizimini içermektedir ve talep edilen yakıt hücresi sistemi hardware kategorisi ile uyumludur.
@@ -1583,7 +1638,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 144. [New Tension C-Beam End Plate Kit - IT-TECH](https://www.it-tech-uk.com/product/tension-c-beam-end-plate-kit/)
+### 149. [New Tension C-Beam End Plate Kit - IT-TECH](https://www.it-tech-uk.com/product/tension-c-beam-end-plate-kit/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığınları için gerekli olan montaj ve sıkıştırma plakası (end plate) teknik çizimini temsil etmekte olup, kullanıcı gereksinimlerinde belirtilen teknik dokümantasyon kapsamı ile tam uyumludur.
@@ -1594,7 +1649,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 145. [132mm Laser Cut Mounting Plate CAD Drawing | Designs CAD](https://designscad.com/downloads/132mm-laser-cut-mounting-plate-with-dimensioned-hole-spacing/)
+### 150. [132mm Laser Cut Mounting Plate CAD Drawing | Designs CAD](https://designscad.com/downloads/132mm-laser-cut-mounting-plate-with-dimensioned-hole-spacing/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi istiflerinde kullanılan bir montaj veya akış plakası bileşenine ait teknik çizim olup, kullanıcının belirttiği teknik çizim gereksinimleri ile uyumludur.
@@ -1605,7 +1660,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 146. [Serpentine Structures and Materials for Bipolar Plates | Off Grid ...](https://www.offgridenergyindependence.com/articles/32964/serpentine-structures-and-materials-for-bipolar-plates)
+### 151. [Serpentine Structures and Materials for Bipolar Plates | Off Grid ...](https://www.offgridenergyindependence.com/articles/32964/serpentine-structures-and-materials-for-bipolar-plates)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi teknolojisine ait olup, referans görsel sistem seviyesinde tasarım evrimini, aday görsel ise kullanıcı gereksinimlerinde belirtilen membran elektrot takımı ve bipolar plaka detaylarını içeren teknik bir montaj şemasını sunmaktadır.
@@ -1616,7 +1671,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 147. [Membrane electrode assembly patented technology retrieval search ...](https://eureka.patsnap.com/topic-patents-membrane-electrode-assembly)
+### 152. [Membrane electrode assembly patented technology retrieval search ...](https://eureka.patsnap.com/topic-patents-membrane-electrode-assembly)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temel çalışma prensibini gösteren teknik bir şema olup, PEM yakıt hücresi teknolojisi için standart bir literatür çizimidir.
@@ -1627,7 +1682,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 148. [Expandable PEM Research Test Cell - 50cm²](https://www.fuelcellstore.com/expandable-pem-research-test-cell-50cm)
+### 153. [Expandable PEM Research Test Cell - 50cm²](https://www.fuelcellstore.com/expandable-pem-research-test-cell-50cm)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Referans görseldeki sistem seviyesi (GenCore) ve aday görseldeki PEM yakıt hücresi yığını, belirtilen bipolar plaka ve sıkıştırma mekanizması gereksinimlerini teknik olarak karşılayan yakıt hücresi bileşenleridir.
@@ -1638,7 +1693,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 149. [550w Stack - Machine, HD Png Download , Transparent Png Image - PNGitem](https://www.pngitem.com/middle/hxowobh_550w-stack-machine-hd-png-download/)
+### 154. [550w Stack - Machine, HD Png Download , Transparent Png Image - PNGitem](https://www.pngitem.com/middle/hxowobh_550w-stack-machine-hd-png-download/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 1 yakıt hücresi sisteminin genel kabin tasarımını gösterirken, Görsel 2 bu sistemlerin temelini oluşturan PEM yakıt hücresi yığınını (stack) ve sıkıştırma plakalarını teknik detayda göstermektedir.
@@ -1649,7 +1704,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 150. [Green Job Hazards - Hydrogen Fuel Cells | Occupational Safety and ...](https://www.osha.gov/green-jobs/hydrogen)
+### 155. [Green Job Hazards - Hydrogen Fuel Cells | Occupational Safety and ...](https://www.osha.gov/green-jobs/hydrogen)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel bir yakıt hücresi sisteminin temel bileşenlerini (bipolar plakalar, montaj sıkıştırma sistemleri ve yığın donanımı) temsil etmektedir.
@@ -1660,7 +1715,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 151. [Diy Hydrogen Fuel Cell Stack - Diy Closet Island](https://diyclosetisland.blogspot.com/2021/07/diy-hydrogen-fuel-cell-stack.html)
+### 156. [Diy Hydrogen Fuel Cell Stack - Diy Closet Island](https://diyclosetisland.blogspot.com/2021/07/diy-hydrogen-fuel-cell-stack.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip yakıt hücresi sistemlerinin tasarım evrimini ve çalışma prensiplerini gösteren teknik dokümantasyon niteliğindedir.
@@ -1671,7 +1726,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 152. [A nanoscale perspective on solid oxide and semiconductor membrane fuel ...](https://www.oaepublish.com/articles/energymater.2021.03/image/fig2)
+### 157. [A nanoscale perspective on solid oxide and semiconductor membrane fuel ...](https://www.oaepublish.com/articles/energymater.2021.03/image/fig2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin endüstriyel mimarisini, bileşenlerini ve hücre yığını konfigürasyonlarını teknik ve şematik düzeyde temsil eden tamamlayıcı referanslardır.
@@ -1682,7 +1737,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 153. [Fuel Cell Graphite Machining - Electrolyzer Cell - Metal Bipolar Flow ...](https://www.indiamart.com/gt-precision-industry/fuel-cell-graphite-machining.html)
+### 158. [Fuel Cell Graphite Machining - Electrolyzer Cell - Metal Bipolar Flow ...](https://www.indiamart.com/gt-precision-industry/fuel-cell-graphite-machining.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sistemi gereksinimlerinde belirtilen bipolar plaka akış kanallarına sahip, PEM yakıt hücresi stack bileşeni olan fiziksel bir donanım örneğidir.
@@ -1693,7 +1748,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 154. [MEMBRANE ELECTRODE ASSEMBLY AND FUEL CELL](https://fuelcellsworks.com/patent/wo2018155220-a1)
+### 159. [MEMBRANE ELECTRODE ASSEMBLY AND FUEL CELL](https://fuelcellsworks.com/patent/wo2018155220-a1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sistemi genel tasarımını gösterirken, Görsel 2 bu sistemin içinde yer alan membran elektrot takımı (MEA) bileşenine ait teknik bir şematik kesit çizimidir.
@@ -1704,7 +1759,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 155. [A Review of Designing Hierarchical Structure Within Membrane Electrode Assembly for Water ...](https://pmc.ncbi.nlm.nih.gov/articles/PMC12462931/)
+### 160. [A Review of Designing Hierarchical Structure Within Membrane Electrode Assembly for Water ...](https://pmc.ncbi.nlm.nih.gov/articles/PMC12462931/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sisteminin temel bileşenlerini (bipolar plakalar, membran elektrot takımı ve difüzyon katmanları) teknik bir şema ile tanımladığından gereksinimlerle uyumludur.
@@ -1715,7 +1770,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 156. [The effect of non-uniform compression and flow-field arrangements on membrane electrode ...](https://www.x-mol.com/paper/5642226?adv)
+### 161. [The effect of non-uniform compression and flow-field arrangements on membrane electrode ...](https://www.x-mol.com/paper/5642226?adv)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel bileşeni olan PEM yakıt hücresi membran elektrot takımının (MEA) mikroyapısal 3 boyutlu CAD modelini ve katman analizini göstermektedir.
@@ -1726,7 +1781,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 157. [The Possibility of Powering a Light Aircraft by Releasing the Energy Stored in Hydrogen within a ...](https://www.mdpi.com/2226-4310/11/6/469)
+### 162. [The Possibility of Powering a Light Aircraft by Releasing the Energy Stored in Hydrogen within a ...](https://www.mdpi.com/2226-4310/11/6/469)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi sisteminin akış şemasını ve çevre birimlerini gösteren teknik bir şema içermektedir.
@@ -1737,7 +1792,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 158. [Pennsylvania Clean-Tech Innovator Scales up 3D Printing for Fuel Cells - 3DPrint.com | Additive ...](https://3dprint.com/309873/pennsylvania-clean-tech-innovator-scales-up-3d-printing-for-fuel-cells/)
+### 163. [Pennsylvania Clean-Tech Innovator Scales up 3D Printing for Fuel Cells - 3DPrint.com | Additive ...](https://3dprint.com/309873/pennsylvania-clean-tech-innovator-scales-up-3d-printing-for-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, hedef tanımda belirtilen katı oksit yakıt hücresi (SOFC) bileşenlerini ve akış prensiplerini gösteren teknik bir şema içermektedir.
@@ -1748,7 +1803,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 159. [Graphite bipolar plate manufacturer - YouTube](https://www.youtube.com/watch?v=69uCh0ellmg)
+### 164. [Graphite bipolar plate manufacturer - YouTube](https://www.youtube.com/watch?v=69uCh0ellmg)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinde kullanılan bipolar plakaların (grafit levha) CNC işleme sürecini göstermektedir; bu, teknik gereksinimlerde belirtilen bileşen üretimi ile doğrudan uyumludur.
@@ -1759,7 +1814,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 160. [Pile à combustible à oxyde solide (SOFC) | Innovation.world](https://innovation.world/fr/invention/solid-oxide-fuel-cell/)
+### 165. [Pile à combustible à oxyde solide (SOFC) | Innovation.world](https://innovation.world/fr/invention/solid-oxide-fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel ölçekte bir katı oksit yakıt hücresi sistemini (SOFC) göstermekte olup, hedef sistem gereksinimlerini ve uluslararası standartları karşılamaktadır.
@@ -1770,7 +1825,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 161. [The HydroGEN project – 3D printed sealing for solid oxide electrochemical cell stacks - Direct ...](https://diw3d.com/applications/the-hydrogen-project-3d-printed-insulation-for-solid-oxide-electrochemical-cells/)
+### 166. [The HydroGEN project – 3D printed sealing for solid oxide electrochemical cell stacks - Direct ...](https://diw3d.com/applications/the-hydrogen-project-3d-printed-insulation-for-solid-oxide-electrochemical-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel evrimini ve şemasını gösterirken, Görsel 2 bu sistemlerin temel bileşeni olan gerçek bir yakıt hücresi yığını (stack) montajını temsil etmektedir ve kullanıcı gereksinimleriyle uyumludur.
@@ -1781,7 +1836,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 162. [Figure 1 from The effect of different forming parameters on the depth of bipolar-plate channels ...](https://www.semanticscholar.org/paper/The-effect-of-different-forming-parameters-on-the-Kim-Jin/34522b9ae54341c98f44af43546d906befe98893/figure/0)
+### 167. [Figure 1 from The effect of different forming parameters on the depth of bipolar-plate channels ...](https://www.semanticscholar.org/paper/The-effect-of-different-forming-parameters-on-the-Kim-Jin/34522b9ae54341c98f44af43546d906befe98893/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sistemleri için kritik öneme sahip olan bipolar plaka akış kanalları ve kanal üretim kalıplarının teknik analizini ve geometrik boyutlarını içermektedir.
@@ -1792,7 +1847,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 163. [Fuel cell stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20100092824A1)
+### 168. [Fuel cell stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20100092824A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığını montajı için teknik bir şema olup, kullanıcı gereksinimlerinde belirtilen montaj sıkıştırma plakaları ve bipolar plaka akış kanalları gibi PEM yakıt hücresi bileşenlerini detaylı olarak göstermektedir.
@@ -1803,7 +1858,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 164. [Fuel cell stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20100068599A1)
+### 169. [Fuel cell stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20100068599A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınının (stack) katmanlı yapısını, bipolar plakaları ve akış kanallarını detaylandıran teknik bir patent çizimi olup kullanıcı gereksinimleri ile tam uyumludur.
@@ -1814,7 +1869,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 165. [Fuel cell stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-US11081706B2)
+### 170. [Fuel cell stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-US11081706B2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin endüstriyel tasarım ve teknik altyapısını temsil etmektedir; birinci görsel sistem evrimini, ikinci görsel ise yakıt hücresi yığınının (stack) teknik detaylarını içeren patent çizimini göstermektedir.
@@ -1825,7 +1880,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 166. [How Do You Prepare CAD Files for Laser Cutting? - Profile Laser](https://roymfg.com/cad-files-for-laser-cutting/)
+### 171. [How Do You Prepare CAD Files for Laser Cutting? - Profile Laser](https://roymfg.com/cad-files-for-laser-cutting/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemi bileşenleri olan bipolar plaka veya membran elektrot takımı üretim sürecini temsil eden teknik bir lazer kesim çalışmasını göstermektedir.
@@ -1836,7 +1891,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 167. [Frontiers | Effects of a cooling channel on the creep damage and ...](https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2023.1238559/full)
+### 172. [Frontiers | Effects of a cooling channel on the creep damage and ...](https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2023.1238559/full)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve mimarisini; biri sistem seviyesi entegrasyonu, diğeri ise SOFC yığın içi akış kanalları ve membran yapısı düzeyinde teknik olarak tanımlamaktadır.
@@ -1847,7 +1902,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 168. [Customized Air-Cooled Fuel Cell MEA Module for Forklifts 25-200cm² ...](https://winwonchips.com/products/air-cooled-forklift-fuel-cell-mea-module/)
+### 173. [Customized Air-Cooled Fuel Cell MEA Module for Forklifts 25-200cm² ...](https://winwonchips.com/products/air-cooled-forklift-fuel-cell-mea-module/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 sistem seviyesinde bir yakıt hücresi ünitesini, Görsel 2 ise bu sistemin temelini oluşturan PEM yakıt hücresi membran elektrot takımı (MEA) ve bipolar plaka bileşenlerini teknik çizim detaylarıyla doğru şekilde göstermektedir.
@@ -1858,7 +1913,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 169. [A Finite Element Analysis Model-Based Study on the Effect of the Frame ...](https://www.mdpi.com/1996-1073/16/20/7044)
+### 174. [A Finite Element Analysis Model-Based Study on the Effect of the Frame ...](https://www.mdpi.com/1996-1073/16/20/7044)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinin temel bileşenleri olan bipolar plaka (BPP), membran elektrot takımı (MEA) ve akış kanallarını detaylı bir teknik kesit çizimi ile doğru bir şekilde tanımlamaktadır.
@@ -1869,7 +1924,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 170. [Effect of Terminal Design and Bipolar Plate Material on PEM Fuel Cell ...](https://file.scirp.org/Html/6-6401220_28123.htm)
+### 175. [Effect of Terminal Design and Bipolar Plate Material on PEM Fuel Cell ...](https://file.scirp.org/Html/6-6401220_28123.htm)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi yığını donanımını (bipolar plakalar, sıkıştırma plakaları ve terminaller) kullanıcı gereksinimlerine uygun olarak detaylı bir şekilde göstermektedir.
@@ -1880,7 +1935,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 171. [PEM FUEL CELL - Greenlight Innovation Corp. - PDF Catalogs | Technical ...](https://pdf.directindustry.com/pdf/greenlight-innovation-corp/pem-fuel-cell/57513-827147.html)
+### 176. [PEM FUEL CELL - Greenlight Innovation Corp. - PDF Catalogs | Technical ...](https://pdf.directindustry.com/pdf/greenlight-innovation-corp/pem-fuel-cell/57513-827147.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, PEM yakıt hücresi yığınlarının montajı ve sıkıştırma plakalarının hassas şekilde hizalanması için kullanılan endüstriyel bir montaj presini göstermektedir, bu da kullanıcı gereksinimlerindeki yakıt hücresi montaj donanımı tanımıyla doğrudan örtüşmektedir.
@@ -1891,7 +1946,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 172. [(PDF) Challenges in Biohydrogen Technologies for Fuel Cell Application](https://www.academia.edu/86303364/Challenges_in_Biohydrogen_Technologies_for_Fuel_Cell_Application)
+### 177. [(PDF) Challenges in Biohydrogen Technologies for Fuel Cell Application](https://www.academia.edu/86303364/Challenges_in_Biohydrogen_Technologies_for_Fuel_Cell_Application)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sisteminin temel çalışma prensibini ve membran elektrot takımı (MEA) bileşenlerini gösteren teknik bir şemadır; kullanıcı gereksinimlerindeki teknik dokümantasyon kapsamı ile tam uyumludur.
@@ -1902,7 +1957,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 173. [Proton Exchange Membrane Fuel Cell Archives - MR CFD](https://www.mr-cfd.com/product-tag/proton-exchange-membrane-fuel-cell/)
+### 178. [Proton Exchange Membrane Fuel Cell Archives - MR CFD](https://www.mr-cfd.com/product-tag/proton-exchange-membrane-fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, istenen PEM yakıt hücresi yığını (stack) montajı, sıkıştırma plakaları ve akış kanalları analizini içeren teknik bir simülasyon ve donanım tasarım modelidir.
@@ -1913,7 +1968,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 174. [Hydrogen Fuel Cell Stack at ₹ 1200000/set in New Delhi | ID: 2857909355088](https://www.indiamart.com/proddetail/hydrogen-fuel-cell-stack-2857909355088.html)
+### 179. [Hydrogen Fuel Cell Stack at ₹ 1200000/set in New Delhi | ID: 2857909355088](https://www.indiamart.com/proddetail/hydrogen-fuel-cell-stack-2857909355088.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sisteminin iç yapısını, montaj detaylarını ve akış kanalları ile sıkıştırma bileşenlerini içeren teknik bir çizim olduğu için gereksinimleri karşılamaktadır.
@@ -1924,7 +1979,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 175. [The Building Blocks of Proton Exchange Membrane Fuel Cells | Electric ...](https://www.electricvehiclesresearch.com/articles/34036/the-building-blocks-of-proton-exchange-membrane-fuel-cells)
+### 180. [The Building Blocks of Proton Exchange Membrane Fuel Cells | Electric ...](https://www.electricvehiclesresearch.com/articles/34036/the-building-blocks-of-proton-exchange-membrane-fuel-cells)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi yığınına ait membran elektrot takımı, bipolar plaka ve sıkıştırma plakalarını içeren teknik bir patlatılmış montaj çizimidir.
@@ -1935,7 +1990,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 176. [Design and Manufacturing Challenges in PEMFC Flow Fields—A Review](https://www.mdpi.com/1996-1073/17/14/3499)
+### 181. [Design and Manufacturing Challenges in PEMFC Flow Fields—A Review](https://www.mdpi.com/1996-1073/17/14/3499)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, bir yakıt hücresi sistemi içindeki bipolar plaka akış kanalları için yapılmış teknik bir CFD (hesaplamalı akışkanlar dinamiği) analiz çizimini göstermektedir.
@@ -1946,7 +2001,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 177. [How Hydrogen Fuel Cell Structure Affects Performance？ - HYCIRCLE](https://www.hycircle-tek.com/how-hydrogen-fuel-cell-structure-affects-performance.html)
+### 182. [How Hydrogen Fuel Cell Structure Affects Performance？ - HYCIRCLE](https://www.hycircle-tek.com/how-hydrogen-fuel-cell-structure-affects-performance.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen yakıt hücresi sisteminin temel bir bileşeni olan membran elektrot takımı (MEA) ve bipolar plaka konfigürasyonunu teknik bir çizim düzeyinde başarıyla göstermektedir.
@@ -1957,7 +2012,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 178. [Ensemble membrane-électrode (MEA) dans les piles à combustible ...](https://tmnetch.com/fr/membrane-electrode-assembly-mea-in-fuel-cells/)
+### 183. [Ensemble membrane-électrode (MEA) dans les piles à combustible ...](https://tmnetch.com/fr/membrane-electrode-assembly-mea-in-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sisteminin hem genel paketleme (sistem seviyesi) hem de membran elektrot takımı (bileşen seviyesi) gibi teknik gereksinimlerini karşılayan, birbirini tamamlayıcı teknik dokümantasyon niteliğindedir.
@@ -1968,7 +2023,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 179. [Design of a New Single-Cell Flow Field Based on the Multi-Physical ...](https://www.mdpi.com/1996-1073/16/16/5932)
+### 184. [Design of a New Single-Cell Flow Field Based on the Multi-Physical ...](https://www.mdpi.com/1996-1073/16/16/5932)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, PEM yakıt hücresi sistemlerinin çalışma prensibini ve bipolar plakalar ile membran yapısını detaylı gösteren teknik bir şemadır.
@@ -1979,7 +2034,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 180. [A Multi-Field Coupled PEMFC Model with Force-Temperature-Humidity and ...](https://www.mdpi.com/2071-1050/15/16/12436)
+### 185. [A Multi-Field Coupled PEMFC Model with Force-Temperature-Humidity and ...](https://www.mdpi.com/2071-1050/15/16/12436)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan bipolar plaka ve membran elektrot takımı (MEA) yapısını detaylandıran teknik bir analiz modelidir ve kullanıcı gereksinimlerinde belirtilen teknik çizim tanımına uygundur.
@@ -1990,7 +2045,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 181. [Horizon Educational - How Do Hydrogen Fuel Cells Work?](https://www.horizoneducational.com/how-do-hydrogen-fuel-cells-work/t1639?currency=usd)
+### 186. [Horizon Educational - How Do Hydrogen Fuel Cells Work?](https://www.horizoneducational.com/how-do-hydrogen-fuel-cells-work/t1639?currency=usd)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, proton değişim membranlı (PEM) yakıt hücresi sisteminin temel çalışma prensibini ve membran elektrot takımının (MEA) yapısını teknik düzeyde başarıyla temsil etmektedir.
@@ -2001,7 +2056,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 182. [Solid Oxide Fuel Cell, SOFC, Cooling System, CFD Simulation - MR CFD](https://www.mr-cfd.com/shop/solid-oxide-fuel-cell-sofc-cooling-system-cfd-simulation/)
+### 187. [Solid Oxide Fuel Cell, SOFC, Cooling System, CFD Simulation - MR CFD](https://www.mr-cfd.com/shop/solid-oxide-fuel-cell-sofc-cooling-system-cfd-simulation/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemleri için temel bir bileşen olan katı oksit yakıt hücresi (SOFC) yığınının yapısal montajını ve sıkıştırma plakalarını detaylandıran teknik bir simülasyon modelini temsil etmektedir.
@@ -2012,7 +2067,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 183. [Bipolar Plates | EKPO Fuel Cell Technologies](https://www.ekpo-fuelcell.com/products-technology/bipolar-plate)
+### 188. [Bipolar Plates | EKPO Fuel Cell Technologies](https://www.ekpo-fuelcell.com/products-technology/bipolar-plate)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi yığınlarının (PEMFC) tipik bir donanım örneği olan endüstriyel bir bipolar plaka ve yakıt hücresi modülü mekanizmasını teknik detaylarıyla göstermektedir.
@@ -2023,7 +2078,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 184. [Bipolar Plates And Flow Field Design – WEVBZ](https://sandermielke.de/bipolar-plates-and-flow-field-design/)
+### 189. [Bipolar Plates And Flow Field Design – WEVBZ](https://sandermielke.de/bipolar-plates-and-flow-field-design/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinde kullanılan bipolar plaka akış kanallarının basınç dağılımını gösteren teknik analiz çizimlerini içermekte olup, kullanıcı gereksinimlerinde belirtilen teknik detaylarla uyumludur.
@@ -2034,7 +2089,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 185. [Applications of Sealing and Solder Glass | SCHOTT](https://www.schott.com/en-ae/products/sealing-and-solder-glass-p1000291/applications)
+### 190. [Applications of Sealing and Solder Glass | SCHOTT](https://www.schott.com/en-ae/products/sealing-and-solder-glass-p1000291/applications)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem teknolojisini temsil etmekte olup, referans görsel sistem seviyesinde entegrasyonu, aday görsel ise katı oksit yakıt hücresi (SOFC) yığını mimarisini teknik detaylarıyla tanımlamaktadır.
@@ -2045,7 +2100,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 186. [Fabrication process of GDL-bipolar plate assembly](http://www.compositesres.org/journal/archive/view/1424)
+### 191. [Fabrication process of GDL-bipolar plate assembly](http://www.compositesres.org/journal/archive/view/1424)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem teknolojilerine (sistem tasarımı ve bileşen katman yapısı) ait teknik dokümantasyon ve mimari verileri temsil etmektedir.
@@ -2056,7 +2111,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 187. [Mining MarketWatch GRAPHITE](https://miningmarketwatch.net/graphite.htm)
+### 192. [Mining MarketWatch GRAPHITE](https://miningmarketwatch.net/graphite.htm)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Birinci görsel ticari bir yakıt hücresi sisteminin evrimini gösterirken, ikinci görsel bu sistemlerin temelini oluşturan membran elektrot takımı ve bipolar plaka bileşenlerinin teknik çalışma prensibini tanımlamaktadır.
@@ -2067,7 +2122,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 188. [(PDF) Impact of Cooling Channel Geometry on Thermal Management and ...](https://www.academia.edu/87679136/Impact_of_Cooling_Channel_Geometry_on_Thermal_Management_and_Performance_of_a_Proton_Exchange_Membrane_Fuel_Cell)
+### 193. [(PDF) Impact of Cooling Channel Geometry on Thermal Management and ...](https://www.academia.edu/87679136/Impact_of_Cooling_Channel_Geometry_on_Thermal_Management_and_Performance_of_a_Proton_Exchange_Membrane_Fuel_Cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem teknolojisini temsil etmektedir; ilk görsel sistem seviyesinde tasarım evrimini, ikinci görsel ise PEM yakıt hücresi yığınındaki temel bileşenlerin teknik kesitini göstermektedir.
@@ -2078,7 +2133,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 189. [Figure 1 from Uniform flow distribution to stacked parallel disk ...](https://www.semanticscholar.org/paper/Uniform-flow-distribution-to-stacked-parallel-disk-Tsunoda-Takeyama/0a43629eabe262a99208aaedab1bc04c7756d176/figure/0)
+### 194. [Figure 1 from Uniform flow distribution to stacked parallel disk ...](https://www.semanticscholar.org/paper/Uniform-flow-distribution-to-stacked-parallel-disk-Tsunoda-Takeyama/0a43629eabe262a99208aaedab1bc04c7756d176/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen katı oksit yakıt hücresi (SOFC) sistemlerinin teknik çizimlerini, akış kanalı yapısını ve hücre montaj şemasını detaylı bir şekilde yansıtmaktadır.
@@ -2089,7 +2144,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 190. [Energies | Free Full-Text | Effect of Metallic Bipolar Plates Fillet ...](https://www.mdpi.com/1996-1073/14/21/7109/xml)
+### 195. [Energies | Free Full-Text | Effect of Metallic Bipolar Plates Fillet ...](https://www.mdpi.com/1996-1073/14/21/7109/xml)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sistemleri için bipolar plakalar, MEA ve yığın montajı gibi kritik bileşenlerin teknik analizini ve üretim süreçlerini detaylı bir şekilde yansıtmaktadır.
@@ -2100,7 +2155,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 191. [Strip Coil for Bipolar Plates: A Key Component for Fuel… | Ulbrich](https://www.ulbrich.com/blog/strip-coil-for-bipolar-plates-a-key-component-for-fuel-cell-efficiency/)
+### 196. [Strip Coil for Bipolar Plates: A Key Component for Fuel… | Ulbrich](https://www.ulbrich.com/blog/strip-coil-for-bipolar-plates-a-key-component-for-fuel-cell-efficiency/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir sistemin evrimini ve bütünleşik kasasını gösterirken, aday görsel bu sistemlerin temelini oluşturan PEM yakıt hücresi yığını, bipolar plakalar ve membran elektrot takımının teknik yapısal detaylarını açıklayıcı bir diyagram olarak sunmaktadır.
@@ -2111,7 +2166,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 192. [7 Expert Tips for Assembling Your Fuel Cell Stack - Eco Home Genius](https://ecohomegenius.com/diy-fuel-cell-stack-assembly/)
+### 197. [7 Expert Tips for Assembling Your Fuel Cell Stack - Eco Home Genius](https://ecohomegenius.com/diy-fuel-cell-stack-assembly/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temel bileşeni olan bipolar plakalı yığın (stack) yapısını göstermektedir ve teknik gereksinimlerde belirtilen montaj sıkıştırma plakaları ile akış kanalları detaylarıyla uyumludur.
@@ -2122,7 +2177,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 193. [Professional Hydrogen Fuel Cells and Components Manufacturer, green ...](http://h2gatech.com/)
+### 198. [Professional Hydrogen Fuel Cells and Components Manufacturer, green ...](http://h2gatech.com/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel konfigürasyonunu ve evrimini gösterirken, Görsel 2 bu sistemlerin temelini oluşturan PEM veya SOFC yığın donanımını ve sıkıştırma plakası montajını detaylı bir şekilde sergilemektedir.
@@ -2133,7 +2188,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 194. [Reaction Engineering of Polymer Electrolyte Membrane Fuel Cells](https://www.princeton.edu/~benziger/PEMFC.htm)
+### 199. [Reaction Engineering of Polymer Electrolyte Membrane Fuel Cells](https://www.princeton.edu/~benziger/PEMFC.htm)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel çalışma prensibini gösteren bir teknik şemadır ve kullanıcının belirttiği membran elektrot takımı ile sıkıştırma plakaları gereksinimlerini teknik düzeyde karşılamaktadır.
@@ -2144,7 +2199,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 195. [Composites end markets: Batteries and fuel cells (2024) | CompositesWorld](https://www.compositesworld.com/articles/composites-end-markets-batteries-and-fuel-cells-(2024))
+### 200. [Composites end markets: Batteries and fuel cells (2024) | CompositesWorld](https://www.compositesworld.com/articles/composites-end-markets-batteries-and-fuel-cells-(2024))
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki yakıt hücresi sisteminin temelini oluşturan PEM yakıt hücresi yığınının (MEA, bipolar plaka ve akış kanalları) detaylı teknik bileşen diyagramını göstermektedir.
@@ -2155,7 +2210,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 196. [Sealing Technologies for the Manufacturing of Bipolar Plates via Active ...](https://www.mdpi.com/2673-4591/26/1/11)
+### 201. [Sealing Technologies for the Manufacturing of Bipolar Plates via Active ...](https://www.mdpi.com/2673-4591/26/1/11)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin evrimini gösterirken, ikinci görsel bu sistemlerin temel bileşeni olan bipolar plaka ve akış kanalları yapısını teknik bir deney düzeneği kapsamında doğrulamaktadır.
@@ -2166,7 +2221,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 197. [CNC Milling Solutions for Advanced Titanium Bipolar Plates | Israel ...](https://www.israelnationalnews.com/news/414252)
+### 202. [CNC Milling Solutions for Advanced Titanium Bipolar Plates | Israel ...](https://www.israelnationalnews.com/news/414252)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2'deki CNC işleme süreci, yakıt hücresi yığınları için kritik bir bileşen olan bipolar plaka veya sıkıştırma plakası üretimini temsil etmektedir.
@@ -2177,7 +2232,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 198. [Fraunhofer IWU wants to cut the cost of bipolar plate production ...](https://www.electrive.com/2024/04/04/fraunhofer-iwu-wants-to-cut-the-cost-of-bipolar-plate-production/)
+### 203. [Fraunhofer IWU wants to cut the cost of bipolar plate production ...](https://www.electrive.com/2024/04/04/fraunhofer-iwu-wants-to-cut-the-cost-of-bipolar-plate-production/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temel bileşeni olan bipolar plaka akış kanallarını gösteren teknik bir üretim aşamasını temsil etmektedir ve kullanıcı gereksinimlerindeki teknik detaylarla tam uyumludur.
@@ -2188,7 +2243,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 199. [Precision Metal Etching Bipolar Plate for Hydrogen Fuel Cells | High ...](https://www.hysonetch.com/sale-53219976-precision-metal-etching-bipolar-plates-fuel-cell-for-hydrogen.html)
+### 204. [Precision Metal Etching Bipolar Plate for Hydrogen Fuel Cells | High ...](https://www.hysonetch.com/sale-53219976-precision-metal-etching-bipolar-plates-fuel-cell-for-hydrogen.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi sistemleri için gerekli olan akış kanallarına sahip bipolar plaka bileşenini göstermektedir ve kullanıcı gereksinimleriyle doğrudan uyumludur.
@@ -2199,7 +2254,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 200. [Accelerated Durability Testing of Fuel Cell Stacks for Commercial ...](https://iopscience.iop.org/article/10.1149/1945-7111/ac662d)
+### 205. [Accelerated Durability Testing of Fuel Cell Stacks for Commercial ...](https://iopscience.iop.org/article/10.1149/1945-7111/ac662d)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sistem mimarisi, stack bileşenleri, bipolar plakalar ve MEA yapısını içeren endüstriyel teknik belgelerle uyumludur.
@@ -2210,7 +2265,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 201. [Ballard Granted Industry-First Type Approval By DNV For The FCwaveTM ...](https://fuelcellsworks.com/news/ballard-granted-industry-first-type-approval-by-dnv-for-the-fcwavetm-marine-fuel-cell-module/)
+### 206. [Ballard Granted Industry-First Type Approval By DNV For The FCwaveTM ...](https://fuelcellsworks.com/news/ballard-granted-industry-first-type-approval-by-dnv-for-the-fcwavetm-marine-fuel-cell-module/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, Ballard Power Systems tarafından üretilen endüstriyel ölçekli bir yakıt hücresi sisteminin denizcilik uygulaması için teknik şemasını ve donanım bileşenlerini içermektedir.
@@ -2221,7 +2276,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 202. [Ballard (Fcvelocity HD Family of Products Low Res) PDF | PDF | Fuel ...](https://www.scribd.com/document/435134339/Ballard-fcvelocity-hd-family-of-products-low-res-pdf)
+### 207. [Ballard (Fcvelocity HD Family of Products Low Res) PDF | PDF | Fuel ...](https://www.scribd.com/document/435134339/Ballard-fcvelocity-hd-family-of-products-low-res-pdf)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel standartlarda PEM yakıt hücresi sistemlerini ve bu sistemlerin teknik yapılandırmalarını temsil eden dokümantasyonel içeriklerdir.
@@ -2232,7 +2287,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 203. [Solid oxide fuel cell and electrochemical cell - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20200044263A1)
+### 208. [Solid oxide fuel cell and electrochemical cell - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20200044263A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınlarının temel bileşeni olan bipolar plaka ve membran elektrot takımı istifleme yapısını gösteren teknik bir çizimdir ve kullanıcı gereksinimleriyle doğrudan uyumludur.
@@ -2243,7 +2298,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 204. [10um Titanium Anode PTL GDL For PEM/PEMFC Customized Suppliers ...](https://www.toptitech.com/microporous-filter-components/10um-titanium-anode-ptl-gdl-for-pem-pemfc.html)
+### 209. [10um Titanium Anode PTL GDL For PEM/PEMFC Customized Suppliers ...](https://www.toptitech.com/microporous-filter-components/10um-titanium-anode-ptl-gdl-for-pem-pemfc.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin genel yapısını ve evrimini gösterirken, aday görsel bu tür sistemlerin temel bileşeni olan PEMFC membran elektrot takımı ve montaj katmanlarının teknik şemasını detaylandırmaktadır.
@@ -2254,7 +2309,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 205. [Bipolar Plates Manufacturer for Fuel Cells & Electrolysers](https://www.precisionmicro.com/components/bipolar-plates/)
+### 210. [Bipolar Plates Manufacturer for Fuel Cells & Electrolysers](https://www.precisionmicro.com/components/bipolar-plates/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemlerinde kullanılan bipolar plaka ve akış kanalı üretim sürecini göstermekte olup, sistemin teknik bileşen gereksinimleriyle doğrudan uyumludur.
@@ -2265,7 +2320,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 206. [Efficient production line for bipolar plates | Weil Technology ...](https://weil-technology.com/en/stories/efficient-production-line-for-bipolar-plates)
+### 211. [Efficient production line for bipolar plates | Weil Technology ...](https://weil-technology.com/en/stories/efficient-production-line-for-bipolar-plates)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, bir yakıt hücresi sistemi olan GenCore'un tasarım evrimini ve teknik parametrelerini içeren bir diyagramdır, bu nedenle endüstriyel yakıt hücresi sistemleri gereksinimleriyle doğrudan örtüşmektedir.
@@ -2276,7 +2331,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 207. [Chemical Etching Technology: Driving Innovation in Metal Bipolar Plate ...](https://www.szjetch.com.cn/news/chemical-etching-technology-driving-innovation-in-metal-bipolar-plate-manufacturing.html)
+### 212. [Chemical Etching Technology: Driving Innovation in Metal Bipolar Plate ...](https://www.szjetch.com.cn/news/chemical-etching-technology-driving-innovation-in-metal-bipolar-plate-manufacturing.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinde kullanılan bipolar plakaların lazerle işlenmesi sürecini gösterdiği için referans ürünün bileşen üretim aşamasıyla teknik olarak ilişkilidir.
@@ -2287,7 +2342,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 208. [World's Largest PEM Fuel Cell Stack Unveiled](https://www.all-about-industries.com/worlds-largest-pem-fuel-cell-stack-unveiled-a-255f8e2c090b5207c754cadc404db7d4/)
+### 213. [World's Largest PEM Fuel Cell Stack Unveiled](https://www.all-about-industries.com/worlds-largest-pem-fuel-cell-stack-unveiled-a-255f8e2c090b5207c754cadc404db7d4/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sisteminin evrimsel tasarımını gösterirken, Görsel 2 bu sistemlerin temel bileşeni olan bipolar plakayı ve yakıt hücresi yığın donanımını göstermektedir; her iki görsel de endüstriyel PEM yakıt hücresi teknolojisi gereksinimlerini karşılamaktadır.
@@ -2298,7 +2353,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 209. [Figure 1 from Fabrication and Performance Analysis of Pem Fuel Cells ...](https://www.semanticscholar.org/paper/Fabrication-and-Performance-Analysis-of-Pem-Fuel-Prakash-Kumar/574f0bce1ac4c94af5fe421638cc575c4842d100/figure/0)
+### 214. [Figure 1 from Fabrication and Performance Analysis of Pem Fuel Cells ...](https://www.semanticscholar.org/paper/Fabrication-and-Performance-Analysis-of-Pem-Fuel-Prakash-Kumar/574f0bce1ac4c94af5fe421638cc575c4842d100/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bir bileşeni olan grafit bipolar plakanın teknik çizimini ve fiziksel örneğini içermekte olup, kullanıcı gereksinimlerindeki teknik dokümantasyon kapsamı ile doğrudan örtüşmektedir.
@@ -2309,7 +2364,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 210. [Stainless Steel Fuel Cell Bipolar Plates Photo Chemical Etching ...](https://www.alibaba.com/product-detail/Photo-Chemical-Etching-Fuel-Cell-Plates_1601424453591.html)
+### 215. [Stainless Steel Fuel Cell Bipolar Plates Photo Chemical Etching ...](https://www.alibaba.com/product-detail/Photo-Chemical-Etching-Fuel-Cell-Plates_1601424453591.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi yığınlarının iç bileşenleri olan bipolar plaka akış kanalları ve termal yönetim mekanizmasının teknik tasarımını detaylandırmaktadır ve kullanıcı gereksinimleri ile tam uyumludur.
@@ -2320,7 +2375,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 211. [Cell and Stack Configuration](https://ebrary.net/203885/engineering/cell_stack_configuration)
+### 216. [Cell and Stack Configuration](https://ebrary.net/203885/engineering/cell_stack_configuration)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sisteminin evrimsel tasarım şemasını gösterirken, Görsel 2 bu tür sistemlerin temelini oluşturan bipolar plaka ve akış kanalı konfigürasyonlarını gösteren teknik bir şemadır; her ikisi de yakıt hücresi teknolojisi kapsamındadır.
@@ -2331,7 +2386,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 212. [CNC Machining of a Graphite Mold - YouTube](https://www.youtube.com/watch?v=kuxSxn3Vwyw)
+### 217. [CNC Machining of a Graphite Mold - YouTube](https://www.youtube.com/watch?v=kuxSxn3Vwyw)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sistemi evrimini gösterirken, aday görsel bu tür sistemlerin temel bileşeni olan bipolar plakaların CNC ile işlenme sürecini temsil eden teknik bir üretim aşamasıdır.
@@ -2342,7 +2397,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 213. [Mastering Machining Graphite: CNC Tools, Techniques, and Dust ...](https://ms-machining.com/machining-graphite/)
+### 218. [Mastering Machining Graphite: CNC Tools, Techniques, and Dust ...](https://ms-machining.com/machining-graphite/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinde kullanılan bipolar plaka akış kanallarının işlenme sürecini gösteren teknik bir üretim aşamasıdır ve kullanıcı gereksinimleriyle doğrudan uyumludur.
@@ -2353,7 +2408,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 214. [Fuel Cell Flow Field Design for Uniform Gas Distribution](https://eureka.patsnap.com/blog/triz-case/fuel-cell-flow-field-gas-distribution/)
+### 219. [Fuel Cell Flow Field Design for Uniform Gas Distribution](https://eureka.patsnap.com/blog/triz-case/fuel-cell-flow-field-gas-distribution/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinde kullanılan gaz akış kanalları ve manifold düzenine ait teknik bir patent çizimi olup, kullanıcı gereksinimlerinde belirtilen bipolar plaka ve akış kanalları kapsamı ile doğrudan ilişkilidir.
@@ -2364,7 +2419,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 215. [A visualization device and method for fluid distribution of a fuel cell bipolar plate flow field ...](https://eureka.patsnap.com/patent-CN106887611A)
+### 220. [A visualization device and method for fluid distribution of a fuel cell bipolar plate flow field ...](https://eureka.patsnap.com/patent-CN106887611A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temel bir bileşeni olan bipolar plaka akış kanallarını detaylandıran teknik bir çizim olup, kullanıcının talep ettiği teknik dokümantasyon gereksinimleri ile doğrudan örtüşmektedir.
@@ -2375,7 +2430,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 216. [Optimized Design and Testing of Enhanced Heat Transfer Secondary Micro-Channels on the Surface ...](https://www.mdpi.com/1996-1073/18/6/1459)
+### 221. [Optimized Design and Testing of Enhanced Heat Transfer Secondary Micro-Channels on the Surface ...](https://www.mdpi.com/1996-1073/18/6/1459)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de bir yakıt hücresi sisteminin bileşenlerini ve çalışma prensibini (bipolar plakalar, MEA ve akış kanalları) teknik bir seviyede temsil ettiği için eşleşmektedir.
@@ -2386,7 +2441,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 217. [Solid oxide fuel cell stack having an integral gas distribution manifold - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20070248868A1)
+### 222. [Solid oxide fuel cell stack having an integral gas distribution manifold - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20070248868A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel konfigürasyonunu gösterirken, Görsel 2 bu sistemin içindeki bipolar plaka ve akış kanallarını detaylandıran teknik bir montaj çizimidir; her iki görsel de aynı endüstriyel yakıt hücresi mimarisiyle uyumludur.
@@ -2397,7 +2452,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 218. [Development and Analysis of a Multifunctional Fuel Cell Structure - Sensorprod](https://www.sensorprod.com/research-articles/development-and-analysis-of-a-multifunctional-fuel-cell-structure/)
+### 223. [Development and Analysis of a Multifunctional Fuel Cell Structure - Sensorprod](https://www.sensorprod.com/research-articles/development-and-analysis-of-a-multifunctional-fuel-cell-structure/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temel bileşenleri olan membran elektrot takımı (MEA), conta ve akım toplayıcıları gösteren teknik bir montaj şemasıdır ve kullanıcı gereksinimleriyle doğrudan uyumludur.
@@ -2408,7 +2463,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 219. [A Study of Contact Pressure with Thermo-Mechanical Coupled Action for a Full-Dimensional PEMFC Stack](https://www.mdpi.com/2071-1050/14/14/8593)
+### 224. [A Study of Contact Pressure with Thermo-Mechanical Coupled Action for a Full-Dimensional PEMFC Stack](https://www.mdpi.com/2071-1050/14/14/8593)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sistemlerinin endüstriyel tasarım evrimini ve bipolar plaka, MEA, uç plakalar gibi kritik bileşenlerin teknik konfigürasyonunu detaylı bir şekilde yansıtmaktadır.
@@ -2419,7 +2474,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 220. [Fuel Cell Bipolar Plate, Graphite Plates](https://www.kimwancarbon.com/products/fuel-cell-bipolar-plate/)
+### 225. [Fuel Cell Bipolar Plate, Graphite Plates](https://www.kimwancarbon.com/products/fuel-cell-bipolar-plate/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sisteminin temel bir bileşeni olan grafit bipolar plaka akış kanalı tasarımını göstermektedir ve kullanıcı gereksinimlerinde belirtilen teknik detaylarla doğrudan örtüşmektedir.
@@ -2430,7 +2485,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 221. [Fuel Cell Graphite Bipolar Plate for Sale | Stanford Advanced Materials | UK Supplier](https://www.samaterials.co.uk/gr5615-fuel-cell-graphite-bipolar-plate.html)
+### 226. [Fuel Cell Graphite Bipolar Plate for Sale | Stanford Advanced Materials | UK Supplier](https://www.samaterials.co.uk/gr5615-fuel-cell-graphite-bipolar-plate.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temel bileşenlerinden biri olan bipolar plaka akış kanallarını teknik bir ürün detayı olarak temsil etmektedir ve kullanıcı gereksinimleriyle doğrudan örtüşmektedir.
@@ -2441,7 +2496,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 222. [Membrane Electrode Assembly Market Size, Share | Growth, 2028](https://www.fortunebusinessinsights.com/industry-reports/membrane-electrode-assemblies-mea-market-101346)
+### 227. [Membrane Electrode Assembly Market Size, Share | Growth, 2028](https://www.fortunebusinessinsights.com/industry-reports/membrane-electrode-assemblies-mea-market-101346)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de bir yakıt hücresi sisteminin farklı bileşenlerini (biri sistem düzeyinde tasarım evrimini, diğeri ise kritik bir alt bileşen olan membran elektrot düzeneğini) temsil eden endüstriyel teknik dokümantasyondur.
@@ -2452,7 +2507,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 223. [Research Highlights,Achieving the World's Highest Output in a Solid Oxide Fuel Cell (SOFC ...](https://www.aist.go.jp/aist_e/list/highlights/2023/vol1/index.html)
+### 228. [Research Highlights,Achieving the World's Highest Output in a Solid Oxide Fuel Cell (SOFC ...](https://www.aist.go.jp/aist_e/list/highlights/2023/vol1/index.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, katı oksit yakıt hücresi (SOFC) yığın mimarisini ve elektrokimyasal çalışma prensibini teknik şematik düzeyinde doğru bir şekilde temsil etmektedir.
@@ -2463,7 +2518,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 224. [Adaptation of a PEMFC Reference Electrode to PEMWE: Possibilities and Limitations - IOPscience](https://iopscience.iop.org/article/10.1149/1945-7111/acfac2)
+### 229. [Adaptation of a PEMFC Reference Electrode to PEMWE: Possibilities and Limitations - IOPscience](https://iopscience.iop.org/article/10.1149/1945-7111/acfac2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 1 sistem düzeyinde bir yakıt hücresi kabinini gösterirken, Görsel 2 bu sistemlerin temelini oluşturan membran elektrot takımı (MEA) ve akış kanalı yapısını içeren deneysel bir bileşeni temsil etmektedir.
@@ -2474,7 +2529,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 225. [Method for preassembly of membrane electrode assemblies and assembly of proton exchange membrane ...](https://eureka.patsnap.com/patent-US20060064867A1)
+### 230. [Method for preassembly of membrane electrode assemblies and assembly of proton exchange membrane ...](https://eureka.patsnap.com/patent-US20060064867A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınına ait membran elektrot takımı (MEA) ve bipolar plaka bileşenlerini gösteren teknik bir patent çizimidir, bu da sistem gereksinimlerini doğrudan karşılamaktadır.
@@ -2485,7 +2540,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 226. [Figure 1 from Enhancing the Performance of Fuel Cell Gas Diffusion Layers Using Ordered ...](https://www.semanticscholar.org/paper/Enhancing-the-Performance-of-Fuel-Cell-Gas-Layers-Niblett-Niasar/71629b6822b8187b7fdc7ea5ec94e136de669b4b/figure/0)
+### 231. [Figure 1 from Enhancing the Performance of Fuel Cell Gas Diffusion Layers Using Ordered ...](https://www.semanticscholar.org/paper/Enhancing-the-Performance-of-Fuel-Cell-Gas-Layers-Niblett-Niasar/71629b6822b8187b7fdc7ea5ec94e136de669b4b/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem teknolojisini ve bunun temel bileşenleri olan membran elektrot takımı (MEA) ile katmanlı yapısını teknik düzeyde tanımlayan belgelerdir.
@@ -2496,7 +2551,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 227. [Effect of the Gas Diffusion Layer Design on the Water Management and Cell Performance of a PEM ...](https://www.mdpi.com/2227-9717/10/7/1395)
+### 232. [Effect of the Gas Diffusion Layer Design on the Water Management and Cell Performance of a PEM ...](https://www.mdpi.com/2227-9717/10/7/1395)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için gerekli olan bipolar plaka akış kanalları, membran ve elektrot katmanlarını gösteren detaylı bir teknik çizimdir ve kullanıcı gereksinimleri ile tam uyumludur.
@@ -2507,7 +2562,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 228. [New approaches for the cost-efficient and high-speed production of fuel cells - Fraunhofer ILT](https://www.ilt.fraunhofer.de/en/press/press-releases/2024/09-11-new-approaches-for-production-of-fuel-cells.html)
+### 233. [New approaches for the cost-efficient and high-speed production of fuel cells - Fraunhofer ILT](https://www.ilt.fraunhofer.de/en/press/press-releases/2024/09-11-new-approaches-for-production-of-fuel-cells.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 sistem düzeyinde bir yakıt hücresi ünitesini (GenCore), Görsel 2 ise bu sistemlerin temelini oluşturan bipolar plaka komponentlerini gösterdiğinden, her iki görsel de belirtilen yakıt hücresi sistemi gereksinimleriyle teknik olarak uyumludur.
@@ -2518,7 +2573,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 229. [Enhancing Fuel Cell Performance by Constructing a Gas Diffusion Layer with Gradient Microstructure](https://www.mdpi.com/1996-1944/18/14/3271)
+### 234. [Enhancing Fuel Cell Performance by Constructing a Gas Diffusion Layer with Gradient Microstructure](https://www.mdpi.com/1996-1944/18/14/3271)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem teknolojisini temsil etmekle birlikte, birinci görsel sistem seviyesinde bir tasarımı, ikinci görsel ise bu sistemin temelini oluşturan membran elektrot takımı (MEA) ve bipolar plaka bileşenlerinin teknik detaylarını içermektedir.
@@ -2529,7 +2584,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 230. [Ballard Power Systems Technology Solutions | PDF](https://www.slideshare.net/slideshow/ballard-power-systems-technology-solutions/222581663)
+### 235. [Ballard Power Systems Technology Solutions | PDF](https://www.slideshare.net/slideshow/ballard-power-systems-technology-solutions/222581663)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin endüstriyel geliştirme süreçlerini, bileşenlerini (bipolar plakalar, MEA) ve sistem mimarisini belgeleyen teknik içerik ve endüstri standartlarını temsil etmektedir.
@@ -2540,7 +2595,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 231. [Bop system of solid oxide fuel cell, solid oxide fuel cell stack module, and method for ...](https://eureka.patsnap.com/patent-US20150318564A1)
+### 236. [Bop system of solid oxide fuel cell, solid oxide fuel cell stack module, and method for ...](https://eureka.patsnap.com/patent-US20150318564A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin genel yapısını gösterirken, aday görsel bu sistemin temelini oluşturan membran elektrot takımı veya yığın bileşeni için teknik bir detay çizimidir.
@@ -2551,7 +2606,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 232. [Building an App to Optimize the Design of an SOFC Stack | COMSOL Blog](https://www.comsol.com/blogs/building-an-app-to-optimize-the-design-of-an-sofc-stack)
+### 237. [Building an App to Optimize the Design of an SOFC Stack | COMSOL Blog](https://www.comsol.com/blogs/building-an-app-to-optimize-the-design-of-an-sofc-stack)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığınına ait sıcaklık dağılımını gösteren bir sonlu elemanlar analizi (FEA) simülasyonudur ve kullanıcı gereksinimlerinde belirtilen yakıt hücresi stack donanımı teknik çizim standartları ile örtüşmektedir.
@@ -2562,7 +2617,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 233. [Performance Analysis and Optimization of SOFC/GT Hybrid Systems: A Review](https://www.mdpi.com/1996-1073/17/5/1265)
+### 238. [Performance Analysis and Optimization of SOFC/GT Hybrid Systems: A Review](https://www.mdpi.com/1996-1073/17/5/1265)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem bileşenlerini ve tasarım evrimini teknik/şematik seviyede ele aldığı için kullanıcı gereksinimleriyle uyumludur.
@@ -2573,7 +2628,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 234. [New Inverse Design Method Accelerates Fuel Cell Development](https://cn.comsol.com/press-release/new-inverse-design-method-accelerates-fuel-cell-development-14091?lang=en_US&office=4)
+### 239. [New Inverse Design Method Accelerates Fuel Cell Development](https://cn.comsol.com/press-release/new-inverse-design-method-accelerates-fuel-cell-development-14091?lang=en_US&office=4)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin ayrılmaz bir bileşeni olan bipolar plaka ve akış kanalı yapısını teknik detaylarıyla temsil etmektedir.
@@ -2584,7 +2639,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 235. [Fuel Cell Gaskets, Spacers, and End Plates](https://www.fuelcellstore.com/fuel-cell-gaskets-spacers-and-end-plates)
+### 240. [Fuel Cell Gaskets, Spacers, and End Plates](https://www.fuelcellstore.com/fuel-cell-gaskets-spacers-and-end-plates)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sistemi muhafazasını gösterirken, Görsel 2 bu sistemlerin temel bileşeni olan PEM yakıt hücresi yığını (stack) montajının teknik çizimini göstermektedir ve her ikisi de yakıt hücresi teknolojisi gereksinimlerini karşılamaktadır.
@@ -2595,7 +2650,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 236. [Improved Performance of Composite Bipolar Plates for PEMFC Modified by Homogeneously Dispersed ...](https://www.mdpi.com/2079-4991/13/2/365)
+### 241. [Improved Performance of Composite Bipolar Plates for PEMFC Modified by Homogeneously Dispersed ...](https://www.mdpi.com/2079-4991/13/2/365)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sistemi genel tasarım evrimini gösterirken, aday görsel bu sistemlerin önemli bir bileşeni olan bipolar plakaların (BP) üretim sürecini ve teknik detaylarını şematize etmektedir.
@@ -2606,7 +2661,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 237. [Figure 4 from Design and Modelling of 3D Bionic Cathode Flow Field for ...](https://www.semanticscholar.org/paper/Design-and-Modelling-of-3D-Bionic-Cathode-Flow-for-Xuan-Wang/7cdd422383616b083846ce2641cc3df05f3f4014/figure/3)
+### 242. [Figure 4 from Design and Modelling of 3D Bionic Cathode Flow Field for ...](https://www.semanticscholar.org/paper/Design-and-Modelling-of-3D-Bionic-Cathode-Flow-for-Xuan-Wang/7cdd422383616b083846ce2641cc3df05f3f4014/figure/3)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve tasarım evrimini teknik belgeler çerçevesinde temsil etmektedir; biri sistem seviyesinde entegrasyonu, diğeri ise bipolar plaka içindeki akış kanalı mekaniğini göstermektedir.
@@ -2617,7 +2672,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 238. [Figure 6. Polymer electrolyte membrane fuel cell (PEMFC) System (a ...](https://pubs.sciepub.com/rse/10/1/1/figure/6)
+### 243. [Figure 6. Polymer electrolyte membrane fuel cell (PEMFC) System (a ...](https://pubs.sciepub.com/rse/10/1/1/figure/6)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel bir yakıt hücresi sisteminin mimarisini, bileşenlerini (PEMFC yığını, dengeleyici sistemler) ve çalışma prensiplerini teknik düzeyde açıklamaktadır.
@@ -2628,7 +2683,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 239. [Finite Element Analysis and Optimization of Hydrogen Fuel Cell City Bus ...](https://www.mdpi.com/2076-3417/13/19/10964/xml)
+### 244. [Finite Element Analysis and Optimization of Hydrogen Fuel Cell City Bus ...](https://www.mdpi.com/2076-3417/13/19/10964/xml)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 1, taşınabilir bir yakıt hücresi sisteminin evrimini gösterirken, Görüntü 2, bir otobüs şasisi içerisinde entegre edilmiş bir yakıt hücresi sistemi ve batarya paketini içeren teknik bir diyagramdır; her iki görüntü de endüstriyel yakıt hücresi sistem uygulamalarını temsil etmektedir.
@@ -2639,7 +2694,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 240. [Ballard Power Fuel Cell – Ballard Fuel Cell – BVFSXM](https://omtn.boshidora.com/ballard-power-fuel-cell-ballard-fuel-cell/)
+### 245. [Ballard Power Fuel Cell – Ballard Fuel Cell – BVFSXM](https://omtn.boshidora.com/ballard-power-fuel-cell-ballard-fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de Ballard Power Systems tarafından üretilen endüstriyel tip PEM yakıt hücresi yığınlarını ve entegre sistem donanımlarını temsil etmektedir.
@@ -2650,7 +2705,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 241. [A Deep Dive into EV Technology and Hydrogen Fuel Cells - Scientia Magazine](https://scientiamag.org/a-deep-dive-into-ev-technology-and-hydrogen-fuel-cells/)
+### 246. [A Deep Dive into EV Technology and Hydrogen Fuel Cells - Scientia Magazine](https://scientiamag.org/a-deep-dive-into-ev-technology-and-hydrogen-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem bileşenlerini ve bunların teknik montaj detaylarını, özellikle membran elektrot takımı (MEA) ve bipolar plaka (BPP) yapısını endüstriyel standartlara uygun şekilde belgelemektedir.
@@ -2661,7 +2716,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 242. [Fuel Cell Bipolar Plate Design Features - Fuel Cell Coating - Cheersonic](https://cheersonic-liquid.com/en/fuel-cell-bipolar-plate-design-features/)
+### 247. [Fuel Cell Bipolar Plate Design Features - Fuel Cell Coating - Cheersonic](https://cheersonic-liquid.com/en/fuel-cell-bipolar-plate-design-features/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sisteminin temel bileşeni olan membran elektrot takımı (MEGA) ve bipolar plaka akış kanallarını teknik şematik düzeyinde doğru şekilde tanımlamaktadır.
@@ -2672,7 +2727,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 243. [China 60w Pemfc Stack Supplier, Manufacturer - Vet](https://www.vet-china.com/hydrogen-fuel-cell-60w-air-cooled-pemfc-stack-for-laboratory-demonstration.html/)
+### 248. [China 60w Pemfc Stack Supplier, Manufacturer - Vet](https://www.vet-china.com/hydrogen-fuel-cell-60w-air-cooled-pemfc-stack-for-laboratory-demonstration.html/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, Ballard Power Systems markasına ait bir PEM yakıt hücresi yığınının teknik kesit şemasını göstermekte olup, kullanıcı gereksinimlerinde belirtilen membran elektrot takımı ve bipolar plaka detaylarını doğrudan içermektedir.
@@ -2683,7 +2738,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 244. [Video: Incline test of Ballard's FCwave™ marine fuel cell module](https://blog.ballard.com/marine/inclining-test-video-of-ballards-marine-fuel-cell-module-fcwave)
+### 249. [Video: Incline test of Ballard's FCwave™ marine fuel cell module](https://blog.ballard.com/marine/inclining-test-video-of-ballards-marine-fuel-cell-module-fcwave)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel ölçekli yakıt hücresi sistemlerini temsil etmekte olup, Ballard Power Systems gibi küresel endüstriyel standartlara uygun ticari enerji üretim modüllerini sergilemektedir.
@@ -2694,7 +2749,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 245. [Ballard Nexa Fuel Cell Power Module Installation Manual : Free Download ...](https://archive.org/details/ballard-nexa-fuel-cell-power-module-installation-manual)
+### 250. [Ballard Nexa Fuel Cell Power Module Installation Manual : Free Download ...](https://archive.org/details/ballard-nexa-fuel-cell-power-module-installation-manual)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem teknolojisi ile ilgili olup, referans görsel evrimsel tasarım şemasını, aday görsel ise sektör lideri Ballard Power Systems'e ait teknik dokümantasyon ve modül donanımını temsil etmektedir.
@@ -2705,7 +2760,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 246. [US20090117443A1 - Bipolar Plate Hydrophilic Treatment for Stable Fuel ...](https://patents.google.com/patent/US20090117443A1/en)
+### 251. [US20090117443A1 - Bipolar Plate Hydrophilic Treatment for Stable Fuel ...](https://patents.google.com/patent/US20090117443A1/en)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşenlerinden olan bipolar plaka ve membran elektrot takımı (MEA) montajının teknik kesit çizimini temsil etmektedir, bu da kullanıcı gereksinimleriyle doğrudan uyumludur.
@@ -2716,7 +2771,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 247. [Fuel cell stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20050221149A1)
+### 252. [Fuel cell stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20050221149A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi yığınına ait montaj sıkıştırma ve akış kanalları düzenini gösteren teknik bir patent çizimi olup kullanıcı gereksinimleriyle tam örtüşmektedir.
@@ -2727,7 +2782,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 248. [A High-Precision Micro-Roll Forming Facility for Fuel Cell Metal ...](https://www.mdpi.com/2072-666X/16/1/91)
+### 253. [A High-Precision Micro-Roll Forming Facility for Fuel Cell Metal ...](https://www.mdpi.com/2072-666X/16/1/91)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin evrimini gösterirken, aday görsel bu tür sistemlerin üretiminde kritik bir bileşen olan bipolar plaka akış kanallarının mikroskobik incelemesini ve teknik analizini sunmaktadır.
@@ -2738,7 +2793,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 249. [Fraunhofer explores lighter fuel cell bipolar plates - electrive.com](https://www.electrive.com/es/2026/11/23/fraunhofer-investiga-placas-bipolares-mas-ligeras-para-pilas-de-combustible/)
+### 254. [Fraunhofer explores lighter fuel cell bipolar plates - electrive.com](https://www.electrive.com/es/2026/11/23/fraunhofer-investiga-placas-bipolares-mas-ligeras-para-pilas-de-combustible/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, bir yakıt hücresi sistemi bileşeni olan bipolar plaka işleme sürecini (CNC imalat) gösterdiği için belirtilen teknik gereksinimlerle doğrudan uyumludur.
@@ -2749,7 +2804,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 250. [Bipolar Plates CNC Machining for Fuel Cell Applications](https://www.zintilon.com/industry/new-energy/bipolar-plates-2/)
+### 255. [Bipolar Plates CNC Machining for Fuel Cell Applications](https://www.zintilon.com/industry/new-energy/bipolar-plates-2/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinin temel bir bileşeni olan bipolar plakanın teknik tasarımını ve CNC işleme detayını göstermektedir; bu durum kullanıcı gereksinimlerindeki teknik özelliklerle doğrudan örtüşmektedir.
@@ -2760,7 +2815,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 251. [Table 1 from Manufacturing of Metallic Bipolar Plate Channels by ...](https://www.semanticscholar.org/paper/Manufacturing-of-Metallic-Bipolar-Plate-Channels-by-Bauer-Härtel/22be6371aeaa2ef2edef1cf37d654a203bb2ce6b/figure/0)
+### 256. [Table 1 from Manufacturing of Metallic Bipolar Plate Channels by ...](https://www.semanticscholar.org/paper/Manufacturing-of-Metallic-Bipolar-Plate-Channels-by-Bauer-Härtel/22be6371aeaa2ef2edef1cf37d654a203bb2ce6b/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerinin tasarım aşamalarını ve bipolar plaka akış kanallarının teknik detaylarını içeren mühendislik dokümantasyonudur.
@@ -2771,7 +2826,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 252. [End plate for fuel cell including anti-bending plate - Eureka | Patsnap](https://eureka.patsnap.com/patent-US9263759B2)
+### 257. [End plate for fuel cell including anti-bending plate - Eureka | Patsnap](https://eureka.patsnap.com/patent-US9263759B2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin genel yapısını gösterirken, aday görsel bu tür sistemlerin iç bileşeni olan membran elektrot takımı veya yığın montajının teknik çizimini (kesit görünümü) temsil etmektedir.
@@ -2782,7 +2837,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 253. [Hydrogen Fuel Cell Stack Dispensing Process Introduction - Energy Dawnice](https://www.energydawnice.com/hydrogen-fuel-cell-stack-dispensing-process-introduction/)
+### 258. [Hydrogen Fuel Cell Stack Dispensing Process Introduction - Energy Dawnice](https://www.energydawnice.com/hydrogen-fuel-cell-stack-dispensing-process-introduction/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin içyapısını ve PEM bileşenlerini açıklayan teknik bir şema sunmaktadır.
@@ -2793,7 +2848,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 254. [An Optimal Selection of the Clamping Fixture for Manufacturing an I ...](https://www.mdpi.com/2504-477X/7/9/369)
+### 259. [An Optimal Selection of the Clamping Fixture for Manufacturing an I ...](https://www.mdpi.com/2504-477X/7/9/369)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin yapısal bileşenlerini ve montaj süreçlerini konu almaktadır; ikinci görsel, yakıt hücresi yığını montajında kullanılan sıkıştırma plakaları ve fikstür ekipmanlarının teknik bir şemasını başarıyla temsil etmektedir.
@@ -2804,7 +2859,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 255. [Figure 1 from Fabrication Process and Forming Analysis of Fuel Cell ...](https://www.semanticscholar.org/paper/Fabrication-Process-and-Forming-Analysis-of-Fuel-by-Jin-Jang/6b3772e7fed3d42fc2f24b1b66b4d3ca31a53612/figure/0)
+### 260. [Figure 1 from Fabrication Process and Forming Analysis of Fuel Cell ...](https://www.semanticscholar.org/paper/Fabrication-Process-and-Forming-Analysis-of-Fuel-by-Jin-Jang/6b3772e7fed3d42fc2f24b1b66b4d3ca31a53612/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem teknolojisini temsil etmekte olup, biri sistem seviyesinde tasarım evrimini, diğeri ise bileşen seviyesinde bipolar plaka ve MEA yapısını teknik olarak detaylandırmaktadır.
@@ -2815,7 +2870,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 256. [PEM Fuel Cell Architecture with Flow Plates and Membrane Stock ...](https://www.dreamstime.com/d-technical-illustration-hydrogen-fuel-cell-stack-exploded-view-educational-diagram-proton-exchange-membrane-pem-image425398513)
+### 261. [PEM Fuel Cell Architecture with Flow Plates and Membrane Stock ...](https://www.dreamstime.com/d-technical-illustration-hydrogen-fuel-cell-stack-exploded-view-educational-diagram-proton-exchange-membrane-pem-image425398513)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin genel konfigürasyonunu ve evrimini gösterirken, aday görsel bu sistemin temelini oluşturan PEM yakıt hücresi istifinin teknik detaylı şemasını sunmaktadır.
@@ -2826,7 +2881,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 257. [The Effects of Compression and Gas Diffusion Layers On the Performance ...](https://www.sensorprod.com/research-articles/the-effects-of-compression-and-gas-diffusion-layers-on-the-performance-of-a-pem-fuel-cell/)
+### 262. [The Effects of Compression and Gas Diffusion Layers On the Performance ...](https://www.sensorprod.com/research-articles/the-effects-of-compression-and-gas-diffusion-layers-on-the-performance-of-a-pem-fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin genel yapısını ve evrimini gösterirken, aday görsel bu tür sistemlerin temelini oluşturan membran elektrot takımı ve montaj bileşenlerini teknik bir şema ile doğrulamaktadır.
@@ -2837,7 +2892,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 258. [Influence of the Gas Diffusion Layer Compression on the Oxygen ...](https://iopscience.iop.org/article/10.1149/2.0691706jes)
+### 263. [Influence of the Gas Diffusion Layer Compression on the Oxygen ...](https://iopscience.iop.org/article/10.1149/2.0691706jes)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, PEM yakıt hücresi yığınının sıkıştırma plakaları, bipolar plakalar, GDL ve CCM katmanlarını gösteren detaylı bir teknik kesit şemasıdır.
@@ -2848,7 +2903,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 259. [Multi-Objective Optimization of the Gas Diffusion Layer and Parallel ...](https://iopscience.iop.org/article/10.1149/1945-7111/acde62)
+### 264. [Multi-Objective Optimization of the Gas Diffusion Layer and Parallel ...](https://iopscience.iop.org/article/10.1149/1945-7111/acde62)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, talep edilen PEM yakıt hücresi sisteminin bipolar plaka, membran elektrot takımı ve montaj sıkıştırma bileşenlerini içeren teknik analiz ve CAD çizimlerini kapsamaktadır.
@@ -2859,7 +2914,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 260. [Tailoring Graphite for Battery & Fuel Cell Applications From Plates to ...](https://www.slideshare.net/slideshow/tailoring-graphite-for-battery-fuel-cell-applications-from-plates-to-complex-bipolar-structures-pptx/284613499)
+### 265. [Tailoring Graphite for Battery & Fuel Cell Applications From Plates to ...](https://www.slideshare.net/slideshow/tailoring-graphite-for-battery-fuel-cell-applications-from-plates-to-complex-bipolar-structures-pptx/284613499)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi sistemleri ve bipolar plaka üretim süreçlerine ait teknik detayları ve iş akışını içermektedir.
@@ -2870,7 +2925,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 261. [Novel membrane electrode assembly (MEA) architecture for improved ...](https://eureka.patsnap.com/patent-US20060263668A1)
+### 266. [Novel membrane electrode assembly (MEA) architecture for improved ...](https://eureka.patsnap.com/patent-US20060263668A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınlarının temelini oluşturan membran-elektrot düzeneklerinin katmanlı yapısını ve gözenekli akış kanalı geometrisini detaylandıran teknik bir şemadır.
@@ -2881,7 +2936,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 262. [Current collector for fuel cell, and fuel cell - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20170117557A1)
+### 267. [Current collector for fuel cell, and fuel cell - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20170117557A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, bir proton değişim membranlı yakıt hücresi (PEMFC) sisteminin membran elektrot takımı (MEA) ve akış kanalları çalışma prensibini detaylandıran teknik bir şemadır ve kullanıcı gereksinimleriyle tam olarak örtüşmektedir.
@@ -2892,7 +2947,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 263. [Assembly Drawings Explained - Purpose, Process & Best Practices](https://www.truecadd.com/news/assembly-drawings-purpose-process-best-practices)
+### 268. [Assembly Drawings Explained - Purpose, Process & Best Practices](https://www.truecadd.com/news/assembly-drawings-purpose-process-best-practices)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel bir güç sistemi için detaylı bir teknik montaj çizimini (exploded view) ve parça listesini içermekte olup, yakıt hücresi sistemleri için gerekli olan yapısal donanım dokümantasyonu gerekliliklerini karşılamaktadır.
@@ -2903,7 +2958,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 264. [Fuel Cell Mount | GTSparkplugs](https://gtsparkplugs.com/wb17/fuel-cell-mount.html)
+### 269. [Fuel Cell Mount | GTSparkplugs](https://gtsparkplugs.com/wb17/fuel-cell-mount.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınlarının (PEM/SOFC) montajı ve sıkıştırılması için kullanılan mekanik şasi yapısını göstermektedir; bu, teknik çizim ve donanım gereksinimleriyle doğrudan uyumludur.
@@ -2914,7 +2969,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 265. [Graphite machining, a precision solution - MTDCNC - The home of CNC ...](https://mtdcnc.com/event/mtdcnc/graphite-machining-a-precision-solution/)
+### 270. [Graphite machining, a precision solution - MTDCNC - The home of CNC ...](https://mtdcnc.com/event/mtdcnc/graphite-machining-a-precision-solution/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin evrimini gösterirken, Görsel 2 bu sistemlerin bileşeni olan bipolar plakaların CNC tezgahında işlendiği üretim sürecini teknik olarak doğrulamaktadır.
@@ -2925,7 +2980,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 266. [Full automation of electrodes with a true graphite solution - MTDCNC ...](https://mtdcnc.com/event/hwacheon-machinery-america/full-automation-of-electrodes-with-a-true-graphite-solution-2/)
+### 271. [Full automation of electrodes with a true graphite solution - MTDCNC ...](https://mtdcnc.com/event/hwacheon-machinery-america/full-automation-of-electrodes-with-a-true-graphite-solution-2/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri için kritik bir bileşen olan bipolar plaka akış kanallarının CNC tezgahında işlenme sürecini göstermektedir ve kullanıcı gereksinimlerini doğrudan destekler.
@@ -2936,7 +2991,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 267. [Figure 5 from Development and performance of a 10 kW PEMFC stack ...](https://www.semanticscholar.org/paper/Development-and-performance-of-a-10-kW-PEMFC-stack-Scholta-Berg/0612964cf0d52eeab7353a3a11f606c53a7763f3/figure/3)
+### 272. [Figure 5 from Development and performance of a 10 kW PEMFC stack ...](https://www.semanticscholar.org/paper/Development-and-performance-of-a-10-kW-PEMFC-stack-Scholta-Berg/0612964cf0d52eeab7353a3a11f606c53a7763f3/figure/3)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki yakıt hücresi sistemi hedefiyle doğrudan ilişkili bir yakıt hücresi test düzeneği ve stack donanımını göstermektedir.
@@ -2947,7 +3002,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 268. [Design Features Of Fuel Cell Bipolar Plate - Ultrasonic Spray - Cheersonic](https://cheersonic-liquid.com/en/design-features-of-fuel-cell-bipolar-plate/)
+### 273. [Design Features Of Fuel Cell Bipolar Plate - Ultrasonic Spray - Cheersonic](https://cheersonic-liquid.com/en/design-features-of-fuel-cell-bipolar-plate/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sistemleri için kritik öneme sahip olan bipolar plaka akış kanalları ve membran elektrot takımı (MEGA) bileşenlerini teknik bir diyagramla başarıyla açıklamaktadır.
@@ -2958,7 +3013,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 269. [A Brief Description of High Temperature Solid Oxide Fuel Cell’s ...](https://www.mdpi.com/2076-3417/6/3/75)
+### 274. [A Brief Description of High Temperature Solid Oxide Fuel Cell’s ...](https://www.mdpi.com/2076-3417/6/3/75)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi sistemleri için gerekli olan katı oksit yakıt hücresi bileşenlerini, anot, katot, elektrolit ve akışkan kanallarını teknik şema formatında detaylıca göstermektedir.
@@ -2969,7 +3024,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 270. [Proton Exchange Membrane Fuel Cell. News Photo - Getty Images](https://www.gettyimages.com.au/detail/news-photo/proton-exchange-membrane-fuel-cell-news-photo/143064502)
+### 275. [Proton Exchange Membrane Fuel Cell. News Photo - Getty Images](https://www.gettyimages.com.au/detail/news-photo/proton-exchange-membrane-fuel-cell-news-photo/143064502)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi bileşenlerini (bipolar plakalar, gaz difüzyon katmanı ve proton değişim membranı) detaylı teknik şema olarak göstermektedir.
@@ -2980,7 +3035,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 271. [A Three-Dimensional Simulation Model for Proton Exchange Membrane Fuel ...](https://www.mdpi.com/1996-1073/16/10/4086)
+### 276. [A Three-Dimensional Simulation Model for Proton Exchange Membrane Fuel ...](https://www.mdpi.com/1996-1073/16/10/4086)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi sistemlerinin temel bileşenlerinden biri olan membran elektrot takımı ve gaz kanallarını gösteren teknik bir şema içermektedir.
@@ -2991,7 +3046,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 272. [Figure 1 from Design of a proton exchange membrane portable fuel cell ...](https://www.semanticscholar.org/paper/Design-of-a-proton-exchange-membrane-portable-fuel-Inman-Ahmad/09a6f249042348eb93d194dd4b538e57257ef116/figure/0)
+### 277. [Figure 1 from Design of a proton exchange membrane portable fuel cell ...](https://www.semanticscholar.org/paper/Design-of-a-proton-exchange-membrane-portable-fuel-Inman-Ahmad/09a6f249042348eb93d194dd4b538e57257ef116/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 89` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -3002,7 +3057,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 273. [Exploded view of a proton exchange membrane fuel cell. flow](https://www.academia.edu/figures/36394584/figure-4-exploded-view-of-proton-exchange-membrane-fuel-cell)
+### 278. [Exploded view of a proton exchange membrane fuel cell. flow](https://www.academia.edu/figures/36394584/figure-4-exploded-view-of-proton-exchange-membrane-fuel-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 89` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -3013,7 +3068,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 274. [What are PEM Fuel Cells and Electrolyzers? - BioLogic Learning Center](https://www.biologic.net/topics/what-are-pem-fuel-cells-and-electrolyzers/)
+### 279. [What are PEM Fuel Cells and Electrolyzers? - BioLogic Learning Center](https://www.biologic.net/topics/what-are-pem-fuel-cells-and-electrolyzers/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi sistemleri için gerekli olan PEM membran, anot/katot bipolar plakalar ve gaz difüzyon katmanlarını net bir teknik şema olarak göstermektedir.
@@ -3024,7 +3079,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 275. [Showing The Working Principle Of Pem Fuel Cell – XOXUF](https://quiz.mental-leadership.de/showing-the-working-principle-of-pem-fuel-cell/)
+### 280. [Showing The Working Principle Of Pem Fuel Cell – XOXUF](https://quiz.mental-leadership.de/showing-the-working-principle-of-pem-fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 89` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -3035,7 +3090,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 276. [Evaluation Of Hydrogen Crossover Through Fuel Cell Membranes – WEOS](https://jodelpeter.de/evaluation-of-hydrogen-crossover-through-fuel-cell-membranes/)
+### 281. [Evaluation Of Hydrogen Crossover Through Fuel Cell Membranes – WEOS](https://jodelpeter.de/evaluation-of-hydrogen-crossover-through-fuel-cell-membranes/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, hedef yakıt hücresi sisteminin proton değişim membranı, akışkan plakaları ve çalışma prensibini gösteren teknik bir şema içermektedir.
@@ -3046,7 +3101,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 277. [End Of Line - END OF LINE TEST BENCH FOR SOLID OXIDE FUEL CELLS STACK ...](https://www.marposs.com/eng/product/solid-oxide-fuel-cells-stack-assembly)
+### 282. [End Of Line - END OF LINE TEST BENCH FOR SOLID OXIDE FUEL CELLS STACK ...](https://www.marposs.com/eng/product/solid-oxide-fuel-cells-stack-assembly)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -3057,7 +3112,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 278. [Laser welding of conductive coated metallic bipolar plates - Eureka ...](https://eureka.patsnap.com/patent-US20050252892A1)
+### 283. [Laser welding of conductive coated metallic bipolar plates - Eureka ...](https://eureka.patsnap.com/patent-US20050252892A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi bileşenlerinden biri olan membran elektrot takımı (MEA) veya gaz difüzyon katmanına ait patent teknik çizimidir ve kullanıcı gereksinimlerini doğrudan destekler.
@@ -3068,7 +3123,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 279. [What Is The Significance Of Laboratory Presses In Pem Fuel Cell ...](https://kinteksolution.com/faqs/what-is-the-significance-of-laboratory-presses-in-pem-fuel-cell-development)
+### 284. [What Is The Significance Of Laboratory Presses In Pem Fuel Cell ...](https://kinteksolution.com/faqs/what-is-the-significance-of-laboratory-presses-in-pem-fuel-cell-development)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de PEM yakıt hücresi sistemleri ve bileşenlerinin (MEA, sıkıştırma, akışkan yönetimi) teknik tasarım evrimini ve imalat parametrelerini göstermektedir.
@@ -3079,7 +3134,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 280. [Nondestructive Testing of the Integrity of Solid Oxide Fuel Cell Stack ...](https://www.mdpi.com/1996-1073/15/3/831)
+### 285. [Nondestructive Testing of the Integrity of Solid Oxide Fuel Cell Stack ...](https://www.mdpi.com/1996-1073/15/3/831)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinde kullanılan bipolar plakaların test ve kalite kontrol sürecini gösteren ilgili bir bileşen test düzeneğidir.
@@ -3090,7 +3145,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 281. [3D-printable gas diffusion layers promise improved performance in ...](https://pls.llnl.gov/article/22416/3d-printable-gas-diffusion-layers-promise-improved-performance-electrochemical-reduction-co2)
+### 286. [3D-printable gas diffusion layers promise improved performance in ...](https://pls.llnl.gov/article/22416/3d-printable-gas-diffusion-layers-promise-improved-performance-electrochemical-reduction-co2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel entegrasyonunu gösterirken, Görsel 2 bu sistemin temelini oluşturan membran elektrot takımı ve akış alanı mimarisinin teknik bir şemasını temsil etmektedir.
@@ -3101,7 +3156,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 282. [Thermal Stress in Full-Size Solid Oxide Fuel Cell Stacks by Multi ...](https://www.mdpi.com/1996-1073/17/9/2025)
+### 287. [Thermal Stress in Full-Size Solid Oxide Fuel Cell Stacks by Multi ...](https://www.mdpi.com/1996-1073/17/9/2025)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi yığını ve bileşenlerinin (bipolar plakalar, membran elektrot takımı ve montaj katmanları) teknik çizim ve CAD modelini başarıyla göstermektedir.
@@ -3112,7 +3167,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 283. [Solid-oxide fuel cell system having an integrated air/fuel manifold ...](https://eureka.patsnap.com/patent-US7279246B2)
+### 288. [Solid-oxide fuel cell system having an integrated air/fuel manifold ...](https://eureka.patsnap.com/patent-US7279246B2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemi bileşenlerini ve akış plakalarını detaylı şekilde gösteren patent teknik çizimidir.
@@ -3123,7 +3178,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 284. [How Does A Membrane Electrode Assembly Work at Levi Darwin blog](https://storage.googleapis.com/dunjysyxwggzke/how-does-a-membrane-electrode-assembly-work.html)
+### 289. [How Does A Membrane Electrode Assembly Work at Levi Darwin blog](https://storage.googleapis.com/dunjysyxwggzke/how-does-a-membrane-electrode-assembly-work.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel bileşeni olan Membran Elektrot Takımı (MEA) yapısını ve katmanlarını detaylı bir teknik şema ile göstermektedir.
@@ -3134,7 +3189,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 285. [Bipolar Plate Design | R&D for Automotive PEM Fuel Cell System – WXUIM](https://cimgv.prettydeliciouscookbook.com/bipolar-plate-design-r-d-for-automotive-pem-fuel-cell-system/)
+### 290. [Bipolar Plate Design | R&D for Automotive PEM Fuel Cell System – WXUIM](https://cimgv.prettydeliciouscookbook.com/bipolar-plate-design-r-d-for-automotive-pem-fuel-cell-system/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik bileşenlerini temsil etmektedir; birinci görsel sistem düzeyinde bir evrim şemasını, ikinci görsel ise PEM yakıt hücresi yığınının teknik katmanlarını ve bileşen detaylarını göstermektedir.
@@ -3145,7 +3200,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 286. [Assessment of a solid oxide fuel cell with system simulation](https://blogs.sw.siemens.com/simcenter/solid-oxide-fuel-cell-system-simulation/)
+### 291. [Assessment of a solid oxide fuel cell with system simulation](https://blogs.sw.siemens.com/simcenter/solid-oxide-fuel-cell-system-simulation/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi yığını (stack) donanımını, akışkanlar mekaniği şemalarını ve termal analiz modelini teknik olarak doğru bir şekilde göstermektedir.
@@ -3156,7 +3211,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 287. [Flexible Graphite Bipolar Plates For The Vanadium Redox Flow Battery ...](https://www.jpgraphites.com/flexible-graphite-bipolar-plates-for-the-vanadium-redox-flow-battery.html)
+### 292. [Flexible Graphite Bipolar Plates For The Vanadium Redox Flow Battery ...](https://www.jpgraphites.com/flexible-graphite-bipolar-plates-for-the-vanadium-redox-flow-battery.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sisteminin evrimini ve teknik parametrelerini sunarken, Görsel 2 bu sistemlerin temelini oluşturan PEM yakıt hücresi yığınının (stack) fiziksel montaj ve sıkıştırma mekanizmasını göstermektedir.
@@ -3167,7 +3222,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 288. [Glass and Glass Ceramic Sealants for Solid Oxide Fuel Cells (SOFC)](https://studylib.net/doc/18801875/glass-and-glass-ceramic-sealants-for-solid-oxide-fuel-cel...)
+### 293. [Glass and Glass Ceramic Sealants for Solid Oxide Fuel Cells (SOFC)](https://studylib.net/doc/18801875/glass-and-glass-ceramic-sealants-for-solid-oxide-fuel-cel...)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sistemlerinin tasarım evrimini ve katı oksit yakıt hücresi (SOFC) stack yapısını teknik dokümantasyon formatında detaylandırdığı için gereksinimlerle tam uyumludur.
@@ -3178,7 +3233,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 289. [Leak testing as a service for bipolar plates | ZELTWANGER](https://www.zeltwanger.de/en/leak-testing-as-a-service-for-bipolar-plates/)
+### 294. [Leak testing as a service for bipolar plates | ZELTWANGER](https://www.zeltwanger.de/en/leak-testing-as-a-service-for-bipolar-plates/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görseldeki sistem seviyesindeki yakıt hücresi tasarımı ile aday görseldeki bipolar plaka üretim süreci, yakıt hücresi yığını teknolojisinin birbirini tamamlayan teknik bileşenlerini temsil etmektedir.
@@ -3189,7 +3244,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 290. [Fabrication of Bipolar Plates from Thermoplastic Elastomer Composites ...](https://www.mdpi.com/2073-4360/14/11/2143)
+### 295. [Fabrication of Bipolar Plates from Thermoplastic Elastomer Composites ...](https://www.mdpi.com/2073-4360/14/11/2143)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel bileşeni olan bipolar plaka hazırlama sürecini ve kompozit katmanlarını teknik bir şema olarak göstermektedir.
@@ -3200,7 +3255,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 291. [Production Of Bipolar Plates : KONTIFLEX: Mass production of graphite ...](https://haus-der-geburten.de/production-of-bipolar-plates-kontiflex-mass-production-of-graphite-bipolar-plates/)
+### 296. [Production Of Bipolar Plates : KONTIFLEX: Mass production of graphite ...](https://haus-der-geburten.de/production-of-bipolar-plates-kontiflex-mass-production-of-graphite-bipolar-plates/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinde kullanılan bipolar plaka üretim sürecine ve membran elektrot takımı (MEA) bileşenlerinin üretimine dair teknik bir üretim şemasını temsil etmektedir.
@@ -3211,7 +3266,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 292. [Graphite Bipolar Plate - Buy Graphite Bipolar Plate Product on ...](https://www.hhgraphite.com/Graphite-Bipolar-Plate.html)
+### 297. [Graphite Bipolar Plate - Buy Graphite Bipolar Plate Product on ...](https://www.hhgraphite.com/Graphite-Bipolar-Plate.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemleri için kullanıcı gereksinimlerinde belirtilen bipolar plaka bileşenlerini göstermektedir.
@@ -3222,7 +3277,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 293. [Bipolar Plates | Schunk Carbon Technology](https://www.schunk-group.com/carbon-technology/en/products/bipolar-plates)
+### 298. [Bipolar Plates | Schunk Carbon Technology](https://www.schunk-group.com/carbon-technology/en/products/bipolar-plates)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, yakıt hücresi sistemlerinin temel bileşeni olan grafit bipolar plakaları göstermektedir ve kullanıcı gereksinimlerinde belirtilen yakıt hücresi yığını donanımı kapsamıyla teknik olarak örtüşmektedir.
@@ -3233,7 +3288,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 294. [Graphite Bipolar Plate - Buy Graphite Bipolar Plate Product on Zibo ...](https://www.jpgraphites.com/graphite-bipolar-plate.html)
+### 299. [Graphite Bipolar Plate - Buy Graphite Bipolar Plate Product on Zibo ...](https://www.jpgraphites.com/graphite-bipolar-plate.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel yakıt hücresi sistem tasarımını gösterirken, aday görsel bu sistemin temel bileşeni olan PEM yakıt hücresi yığını için gerekli olan grafit bipolar plakayı teknik bir ürün spesifikasyonu olarak sunmaktadır.
@@ -3244,7 +3299,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 295. [Sealing of bipolar plates for fuel cells - ViscoTec Global](https://www.viscotec.com/sealing-of-bipolar-plates-for-fuel-cells/)
+### 300. [Sealing of bipolar plates for fuel cells - ViscoTec Global](https://www.viscotec.com/sealing-of-bipolar-plates-for-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığını için kritik bir bileşen olan bipolar plaka üzerinde hassas sızdırmazlık maddesi uygulamasını gösteren teknik bir üretim sürecidir ve gereksinimlerde belirtilen bileşen detaylarıyla doğrudan örtüşmektedir.
@@ -3255,7 +3310,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 296. [Fuel Cell Components](https://app.swapcard.com/event/virtual-powergen-india-indian-utility-week-and-distributech-india/product/UHJvZHVjdF81NzYyNzM=)
+### 301. [Fuel Cell Components](https://app.swapcard.com/event/virtual-powergen-india-indian-utility-week-and-distributech-india/product/UHJvZHVjdF81NzYyNzM=)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi sistemleri için gerekli olan MEA, bipolar plakalar, uç plakalar ve gaz difüzyon katmanlarını detaylı bir teknik şema olarak göstermektedir.
@@ -3266,7 +3321,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 297. [Graphite Bipolar Plate Manufacturing - Buy graphite bipolar plate ...](https://www.hhgraphite.com/Graphite-Bipolar-Plate-Manufacturing.html)
+### 302. [Graphite Bipolar Plate Manufacturing - Buy graphite bipolar plate ...](https://www.hhgraphite.com/Graphite-Bipolar-Plate-Manufacturing.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sistemleri için kritik bir bileşen olan bipolar plaka üzerindeki akış kanallarının CNC işleme sürecini göstermektedir ve kullanıcı gereksinimlerindeki teknik donanım tanımıyla uyumludur.
@@ -3277,7 +3332,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 298. [Membrane Electrode Assembly (MEA) Electrolyzer with Ti Bipolar Plates ...](https://www.thasar.com/products/membrane-electrode-assembly-mea-electrolyzer-with-ti-bipolar-plates-for-water-splitting-and-co2-reduction-eq-mea-e-tibp)
+### 303. [Membrane Electrode Assembly (MEA) Electrolyzer with Ti Bipolar Plates ...](https://www.thasar.com/products/membrane-electrode-assembly-mea-electrolyzer-with-ti-bipolar-plates-for-water-splitting-and-co2-reduction-eq-mea-e-tibp)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan membran elektrot takımı (MEA) ve bipolar plaka yapısını detaylandıran teknik bir çizim/model olup, kullanıcı gereksinimlerinde belirtilen teknik detaylarla tam uyumludur.
@@ -3288,7 +3343,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 299. [Chapter 10: Fuel Cell Stack, Bipolar Plate, and Gas Flow Channel (9/10 ...](https://www.oreilly.com/library/view/fuel-cells/9781420089684/chapter-103.html)
+### 304. [Chapter 10: Fuel Cell Stack, Bipolar Plate, and Gas Flow Channel (9/10 ...](https://www.oreilly.com/library/view/fuel-cells/9781420089684/chapter-103.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin önemli bir bileşeni olan bipolar plaka akış kanallarının teknik çizimini ve CFD analizini göstermektedir.
@@ -3299,7 +3354,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 300. [The Composition and Function of membrane electrode assembly (MEA) in ...](https://www.linkedin.com/pulse/composition-function-membrane-electrode-assembly-olluf)
+### 305. [The Composition and Function of membrane electrode assembly (MEA) in ...](https://www.linkedin.com/pulse/composition-function-membrane-electrode-assembly-olluf)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik altyapısını; biri sistem seviyesinde entegrasyonu, diğeri ise bileşen düzeyinde MEA (Membran Elektrot Takımı) ve hücre yığını montaj yapısını temsil ederek doğrulamaktadır.
@@ -3310,7 +3365,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 301. [CNC Machining in the Hydrogen Energy Equipment Components - Runsom ...](https://www.runsom.com/zh-cn/blog/cnc-machining-in-the-hydrogen-energy-equipment-components/)
+### 306. [CNC Machining in the Hydrogen Energy Equipment Components - Runsom ...](https://www.runsom.com/zh-cn/blog/cnc-machining-in-the-hydrogen-energy-equipment-components/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin evrimini gösterirken, aday görsel bu sistemin temel bileşenlerinden biri olan yakıt hücresi yığını için üretilmiş bipolar plaka veya sıkıştırma plakası tasarımını göstermektedir.
@@ -3321,7 +3376,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 302. [Spectracarb porous graphite current collectors for pem electrolyzers | PPTX](https://www.slideshare.net/slideshow/spectracarb-porous-graphite-current-collectors-for-pem-electrolyzers/63353091)
+### 307. [Spectracarb porous graphite current collectors for pem electrolyzers | PPTX](https://www.slideshare.net/slideshow/spectracarb-porous-graphite-current-collectors-for-pem-electrolyzers/63353091)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sisteminin hem genel ünite tasarımını hem de içindeki bipolar plaka ve membran elektrot takımı (MEA) katmanlarının teknik yapısını doğruladığı için gerekliliklerle uyumludur.
@@ -3332,7 +3387,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 303. [Solved 2. Fuel cell engine below that fits in the place | Chegg.com](https://www.chegg.com/homework-help/questions-and-answers/2-fuel-cell-engine-fits-place-normally-taken-diesel-engine-bus-made-ballard-power-systems--q114008517)
+### 308. [Solved 2. Fuel cell engine below that fits in the place | Chegg.com](https://www.chegg.com/homework-help/questions-and-answers/2-fuel-cell-engine-fits-place-normally-taken-diesel-engine-bus-made-ballard-power-systems--q114008517)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel ölçekli yakıt hücresi sistemlerini ve Ballard Power Systems gibi referans alınan markaların ticari uygulamalarını teknik bir bağlamda temsil etmektedir.
@@ -3343,7 +3398,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 304. [MEMBRANE ELECTRODE ASSEMBLY AND FUEL CELL](https://fuelcellsworks.com/patent/wo2018155358-a1)
+### 309. [MEMBRANE ELECTRODE ASSEMBLY AND FUEL CELL](https://fuelcellsworks.com/patent/wo2018155358-a1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinde kullanılan membran elektrot takımı (MEA) ve akış plakalarının detaylı teknik kesit çizimini içermektedir ve sistemin temel çalışma prensibini doğrulamaktadır.
@@ -3354,7 +3409,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 305. [154 Cnc Machine Graphite Royalty-Free Images, Stock Photos & Pictures ...](https://www.shutterstock.com/search/cnc-machine-graphite)
+### 310. [154 Cnc Machine Graphite Royalty-Free Images, Stock Photos & Pictures ...](https://www.shutterstock.com/search/cnc-machine-graphite)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinde kullanılan bipolar plaka yüzeyinin CNC işleme veya yüzey kontrolü sürecini temsil etmekte olup, sistemin temel donanım bileşenleri ile doğrudan ilişkilidir.
@@ -3365,7 +3420,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 306. [Cnc Milling Machine Cutting Graphite Electrode Stock Photo 2207092337 ...](https://www.shutterstock.com/image-photo/cnc-milling-machine-cutting-graphite-electrode-2207092337)
+### 311. [Cnc Milling Machine Cutting Graphite Electrode Stock Photo 2207092337 ...](https://www.shutterstock.com/image-photo/cnc-milling-machine-cutting-graphite-electrode-2207092337)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Referans görseldeki yakıt hücresi sisteminin üretimi için gerekli olan metal işleme ve hassas üretim süreci, yakıt hücresi yığını bileşenlerinin imalatıyla teknik olarak ilişkilidir.
@@ -3376,7 +3431,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 307. [The CNC Milling Machine Cutting the Graphite Electrode Parts Stock ...](https://www.dreamstime.com/cnc-milling-machine-cutting-graphite-electrode-parts-cnc-milling-machine-cutting-graphite-electrode-parts-mold-image350755934)
+### 312. [The CNC Milling Machine Cutting the Graphite Electrode Parts Stock ...](https://www.dreamstime.com/cnc-milling-machine-cutting-graphite-electrode-parts-cnc-milling-machine-cutting-graphite-electrode-parts-mold-image350755934)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sistemlerinde kullanılan bipolar plakaların veya benzeri bileşenlerin CNC işleme yöntemiyle üretimini gösterdiği için teknik gereksinimlerle uyumludur.
@@ -3387,7 +3442,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 308. [European Commission backs 3D printed clean energy project Cell3Ditor ...](https://3dprintingindustry.com/news/european-commission-backs-3d-printed-clean-energy-project-cell3ditor-119467/)
+### 313. [European Commission backs 3D printed clean energy project Cell3Ditor ...](https://3dprintingindustry.com/news/european-commission-backs-3d-printed-clean-energy-project-cell3ditor-119467/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel çalışma prensibini ve bileşen katmanlarını teknik bir şema ile açıklamakta olup, kullanıcının belirttiği teknik çizim ve bileşen gereksinimleri ile uyumludur.
@@ -3398,7 +3453,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 309. [Three-dimensional flow field bipolar plate with enhanced heat and mass ...](https://eureka.patsnap.com/patent-CN114267851A)
+### 314. [Three-dimensional flow field bipolar plate with enhanced heat and mass ...](https://eureka.patsnap.com/patent-CN114267851A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir bütün halindeki yakıt hücresi sistemini gösterirken, Görsel 2 bu sistemin temelini oluşturan bipolar plaka üzerindeki gaz akış kanallarının detaylı teknik çizimini yansıtmaktadır; her iki görsel de yakıt hücresi sistemi gereksinimleriyle uyumludur.
@@ -3409,7 +3464,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 310. [Impact of Multiple Inlet and Outlet Structures of Bipolar Plate Channel ...](https://www.mdpi.com/1996-1073/18/11/2771)
+### 315. [Impact of Multiple Inlet and Outlet Structures of Bipolar Plate Channel ...](https://www.mdpi.com/1996-1073/18/11/2771)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sistemi genel tasarımını gösterirken, Görsel 2 yakıt hücresi yığınlarında kullanılan bipolar plaka akış kanalları için CFD (Hesaplamalı Akışkanlar Dinamiği) analizini temsil eden teknik bir çizimdir.
@@ -3420,7 +3475,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 311. [Paper release: 3D printing of reversible solid oxide cell stacks ...](https://www.atlab.es/2024/05/21/new-paper-published-3d-printing-of-reversible-solid-oxide-cell-stacks-for-efficient-hydrogen-production-and-power-generationnew-paper-published/)
+### 316. [Paper release: 3D printing of reversible solid oxide cell stacks ...](https://www.atlab.es/2024/05/21/new-paper-published-3d-printing-of-reversible-solid-oxide-cell-stacks-for-efficient-hydrogen-production-and-power-generationnew-paper-published/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel montajını gösterirken, Görsel 2 bu sistemlerin temelini oluşturan bipolar plaka ve istif (stack) bileşenlerini teknik detaylarıyla doğrulamaktadır.
@@ -3431,7 +3486,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 312. [Figure 1 from Finite Element Approach for the Analysis of the Fuel Cell ...](https://www.semanticscholar.org/paper/Finite-Element-Approach-for-the-Analysis-of-the-Firat-Beckhaus/c72d7d5369f3f0ce088e94c95d8afadc2b9b8ba9/figure/0)
+### 317. [Figure 1 from Finite Element Approach for the Analysis of the Fuel Cell ...](https://www.semanticscholar.org/paper/Finite-Element-Approach-for-the-Analysis-of-the-Firat-Beckhaus/c72d7d5369f3f0ce088e94c95d8afadc2b9b8ba9/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik bileşenlerini, montaj yapısını ve çalışma prensiplerini detaylandıran endüstriyel tasarımları ve sistem evrimini temsil etmektedir.
@@ -3442,7 +3497,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 313. [Membrane Electrode Assembly (MEA) – The Open Fuel Cell Project](https://openfuelcell.org/componentsposts/the-one-and-only-mea/)
+### 318. [Membrane Electrode Assembly (MEA) – The Open Fuel Cell Project](https://openfuelcell.org/componentsposts/the-one-and-only-mea/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi yığını montajı için gerekli olan bir sızdırmazlık contası veya bipolar plaka ara parçasına ait 3D baskı sürecini göstermekte olup, referans verilen yakıt hücresi sistemi bileşenleri ile uyumludur.
@@ -3453,7 +3508,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 314. [How to Easy and efficient assembly patent retrieval - Eureka | Patsnap](https://eureka.patsnap.com/list-patents-easy-and-efficient-assembly)
+### 319. [How to Easy and efficient assembly patent retrieval - Eureka | Patsnap](https://eureka.patsnap.com/list-patents-easy-and-efficient-assembly)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görselde bahsedilen yakıt hücresi sisteminin temelini oluşturan bipolar plaka ve membran elektrot takımı bileşenlerinin detaylı bir teknik çizimini temsil etmektedir.
@@ -3464,7 +3519,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 315. [Modelling compression pressure distribution in fuel cell stacks ...](https://www.sensorprod.com/research-articles/modelling-compression-pressure-distribution-in-fuel-cell-stacks/)
+### 320. [Modelling compression pressure distribution in fuel cell stacks ...](https://www.sensorprod.com/research-articles/modelling-compression-pressure-distribution-in-fuel-cell-stacks/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığınına ait montaj sıkıştırma plakalarını ve bipolar plaka akış kanallarını gösteren teknik bir mühendislik çizimi olup talep edilen teknik gereksinimlerle tam uyumludur.
@@ -3475,7 +3530,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 316. [Fuel cell stack assembly - Eureka | Patsnap](https://eureka.patsnap.com/patent-US6951698B2)
+### 321. [Fuel cell stack assembly - Eureka | Patsnap](https://eureka.patsnap.com/patent-US6951698B2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, bir yakıt hücresi sisteminin temelini oluşturan membran elektrot takımı (MEA) ve ayırıcı bileşenlerin teknik patlatılmış görünüm çizimini temsil etmektedir.
@@ -3486,7 +3541,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 317. [Numerical Analysis and Optimization of Secondary Flow Channels in a ...](https://www.mdpi.com/2077-1312/13/4/764)
+### 322. [Numerical Analysis and Optimization of Secondary Flow Channels in a ...](https://www.mdpi.com/2077-1312/13/4/764)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınlarının (stack) kritik bir bileşeni olan bipolar plaka akış kanalı tasarımlarını (serpentine ve interdigitated modeller) teknik çizim formatında göstermektedir.
@@ -3497,7 +3552,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 318. [[PDF] Mechanical Analysis of PEM Fuel Cell Stack Design | 9783736992573 ...](https://www.perlego.com/book/3154939/mechanical-analysis-of-pem-fuel-cell-stack-design-pdf)
+### 323. [[PDF] Mechanical Analysis of PEM Fuel Cell Stack Design | 9783736992573 ...](https://www.perlego.com/book/3154939/mechanical-analysis-of-pem-fuel-cell-stack-design-pdf)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen PEM yakıt hücresi yığını (stack) montajı, mekanik sıkıştırma plakaları ve yapısal analiz verilerini içeren teknik bir dökümanı temsil etmektedir.
@@ -3508,7 +3563,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 319. [Membrane Electrode Assembly, The Core Of Hydrogen Fuel Cells](https://www.thinkru.com/new/new-73-703.html)
+### 324. [Membrane Electrode Assembly, The Core Of Hydrogen Fuel Cells](https://www.thinkru.com/new/new-73-703.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi sisteminin temel çalışma prensibini ve membran elektrot takımını gösteren teknik bir şema olup, talep edilen yakıt hücresi sistemi bileşenleri ile doğrudan uyumludur.
@@ -3519,7 +3574,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 320. [Degradation of Fuel Cell Membrane Electrode Assemblies from Buses ...](https://iopscience.iop.org/article/10.1149/1945-7111/ade82b)
+### 325. [Degradation of Fuel Cell Membrane Electrode Assemblies from Buses ...](https://iopscience.iop.org/article/10.1149/1945-7111/ade82b)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınlarının temel bileşenleri olan anot ve katot gözenekli taşıyıcı plakaların akış kanallarını teknik şemalarla detaylandırmaktadır.
@@ -3530,7 +3585,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 321. [A Review of the Transition Region of Membrane Electrode Assembly of ...](https://www.mdpi.com/2077-0375/12/3/306)
+### 326. [A Review of the Transition Region of Membrane Electrode Assembly of ...](https://www.mdpi.com/2077-0375/12/3/306)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi sistem bileşenlerine ait membran elektrot takımı ve katman detaylarını gösteren teknik çizimler içermektedir.
@@ -3541,7 +3596,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 322. [SOFC (Solid Oxide Fuel Cell) Stack - Energy Conversion Devices - KYOCERA](https://global.kyocera.com/prdct/ecd/sofc/)
+### 327. [SOFC (Solid Oxide Fuel Cell) Stack - Energy Conversion Devices - KYOCERA](https://global.kyocera.com/prdct/ecd/sofc/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin endüstriyel tasarımı ve iç yapısal çalışma prensipleri ile ilgili teknik veriler içermektedir.
@@ -3552,7 +3607,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 323. [Performance Improvement of Proton Exchange Membrane Fuel Cell by a New ...](https://www.mdpi.com/1996-1073/18/15/4068)
+### 328. [Performance Improvement of Proton Exchange Membrane Fuel Cell by a New ...](https://www.mdpi.com/1996-1073/18/15/4068)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sisteminin evrimini gösterirken, Görsel 2 yakıt hücresi bipolar plakalarındaki gaz akış kanalları için yapılmış teknik simülasyon ve tasarım analizlerini temsil etmektedir.
@@ -3563,7 +3618,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 324. [Voltage-Dependent Optimization of Split-Flow Channels in High ...](https://www.mdpi.com/1996-1073/19/8/1957)
+### 329. [Voltage-Dependent Optimization of Split-Flow Channels in High ...](https://www.mdpi.com/1996-1073/19/8/1957)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerine ait olup, aday görsel bipolar plaka akış kanalları ve membran elektrot takımı yapısının detaylı teknik analizini ve modellemesini sunmaktadır.
@@ -3574,7 +3629,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 325. [Ballard supplies IdaTech fuel cell stacks, Canada. News story in ...](https://www.forkliftaction.com/news/ballard-supplies-idatech-fuel-cell-stacks.aspx?n=5487)
+### 330. [Ballard supplies IdaTech fuel cell stacks, Canada. News story in ...](https://www.forkliftaction.com/news/ballard-supplies-idatech-fuel-cell-stacks.aspx?n=5487)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de Ballard Power Systems tipi PEM yakıt hücresi yığını donanımını, montaj sıkıştırma plakaları ve hücre dizilimleri ile teknik bir bağlamda temsil etmektedir.
@@ -3585,7 +3640,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 326. [Generative Design Puts Hydrogen Fuel Cell Development in High Gear](https://fuelcellsworks.com/news/generative-design-puts-hydrogen-fuel-cell-development-in-high-gear)
+### 331. [Generative Design Puts Hydrogen Fuel Cell Development in High Gear](https://fuelcellsworks.com/news/generative-design-puts-hydrogen-fuel-cell-development-in-high-gear)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sisteminin evrimsel tasarımını ve bipolar plaka üzerindeki akış kanalı mekanizmasını temsil eden teknik dokümantasyonel verilerdir.
@@ -3596,7 +3651,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 327. [Fuel cell stack flow field plate capable of supporting high-current ...](https://eureka.patsnap.com/patent-CN108172857A)
+### 332. [Fuel cell stack flow field plate capable of supporting high-current ...](https://eureka.patsnap.com/patent-CN108172857A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığını için kritik bir bileşen olan bipolar plaka akış kanallarının teknik bir çizimidir ve kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi donanımı spesifikasyonlarıyla tam uyumludur.
@@ -3607,7 +3662,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 328. [3D Printed Fuel Cells Redefine Aerospace](https://www.electronicsforu.com/news/3d-printed-fuel-cells-redefine-aerospace)
+### 333. [3D Printed Fuel Cells Redefine Aerospace](https://www.electronicsforu.com/news/3d-printed-fuel-cells-redefine-aerospace)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sisteminin evrimini gösterirken, Görsel 2 katı oksit yakıt hücresi (SOFC) yığınına ait teknik analiz çizimlerini ve TPMS yapılarını içermektedir; her iki görsel de yakıt hücresi teknolojisi gereksinimlerini karşılayan teknik dokümantasyon niteliğindedir.
@@ -3618,7 +3673,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 329. [Load Following Solid Oxide Fuel Cell – PRKTK](https://dashboard.gesslein-indy.de/load-following-solid-oxide-fuel-cell/)
+### 334. [Load Following Solid Oxide Fuel Cell – PRKTK](https://dashboard.gesslein-indy.de/load-following-solid-oxide-fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve donanım mimarisini temsil etmektedir; biri sistem seviyesinde tasarım evrimini, diğeri ise bileşen seviyesinde bipolar plaka/membran elektrot takımı yapısını göstermektedir.
@@ -3629,7 +3684,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 330. [Graphite Flow Field Graphite Bipolar Plate - Graphite Battery and ...](https://f69fe4bdad5cc81f.en.made-in-china.com/product/sOyTCctJEdrG/China-Graphite-Flow-Field-Graphite-Bipolar-Plate.html)
+### 335. [Graphite Flow Field Graphite Bipolar Plate - Graphite Battery and ...](https://f69fe4bdad5cc81f.en.made-in-china.com/product/sOyTCctJEdrG/China-Graphite-Flow-Field-Graphite-Bipolar-Plate.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi sistemleri için kritik bir bileşen olan grafit bipolar plaka akış kanallarını göstermektedir ve sistem gereksinimlerini doğrudan destekler.
@@ -3640,7 +3695,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 331. [Good Conductivity and Liquid Permablity Graphite Bipolar Plates from ...](https://www.ltgraphite.com/Good-Conductivity-and-Liquid-Permablity-Graphite-Bipolar-Plates-pd502578148.html)
+### 336. [Good Conductivity and Liquid Permablity Graphite Bipolar Plates from ...](https://www.ltgraphite.com/Good-Conductivity-and-Liquid-Permablity-Graphite-Bipolar-Plates-pd502578148.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel bileşeni olan grafit bipolar plaka akış kanallarını göstermektedir.
@@ -3651,7 +3706,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 332. [Impact of Channel Designs in Bipolar Plates for Hydrogen Electrolysis ...](https://www.switzermfg.com/blog/impact-of-channel-designs-and-configurations-on-material-flow-in-bipolar-plates-for-hydrogen-electrolysis/)
+### 337. [Impact of Channel Designs in Bipolar Plates for Hydrogen Electrolysis ...](https://www.switzermfg.com/blog/impact-of-channel-designs-and-configurations-on-material-flow-in-bipolar-plates-for-hydrogen-electrolysis/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sistemi tasarım evrimini gösterirken, Görsel 2 bu sistemlerin temelini oluşturan kritik bir bileşen olan bipolar plaka akış kanal yapısını teknik detaylarıyla doğrulamaktadır.
@@ -3662,7 +3717,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 333. [Membrane Electrode Assembly MEA Electrolyzer 1c㎡ 1x1cm channel width ...](https://www.dekresearch.com/membrane-electrode-assembly-mea-electrolyzer-1c㎡-1x1cm-channel-width-1mm-4020.html)
+### 338. [Membrane Electrode Assembly MEA Electrolyzer 1c㎡ 1x1cm channel width ...](https://www.dekresearch.com/membrane-electrode-assembly-mea-electrolyzer-1c㎡-1x1cm-channel-width-1mm-4020.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi sisteminin temelini oluşturan membran elektrot takımı ve montaj plakası donanımını temsil eden teknik bir prototip örneğidir.
@@ -3673,7 +3728,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 334. [Fuel Cell - Graphite Bipolar Plate Flow Field Machining at ₹ 5000/piece ...](https://www.indiamart.com/proddetail/fuel-cell-graphite-bipolar-plate-flow-field-machining-20460203712.html)
+### 339. [Fuel Cell - Graphite Bipolar Plate Flow Field Machining at ₹ 5000/piece ...](https://www.indiamart.com/proddetail/fuel-cell-graphite-bipolar-plate-flow-field-machining-20460203712.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinin temel bir bileşeni olan bipolar plaka akış kanalı yapısını göstermektedir ve kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi donanımı ile teknik olarak uyumludur.
@@ -3684,7 +3739,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 335. [Bonded Bipolar Plate-Graphite Felt Components for Redox Flow Batteries ...](https://iopscience.iop.org/article/10.1149/1945-7111/ad6d96)
+### 340. [Bonded Bipolar Plate-Graphite Felt Components for Redox Flow Batteries ...](https://iopscience.iop.org/article/10.1149/1945-7111/ad6d96)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri ve membran elektrot takımı bileşenlerinin test düzeneğini gösteren ilgili bir teknik şemadır.
@@ -3695,7 +3750,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 336. [Figure 1-1 from Flow visualization in 3D printed PEM fuel cell bipolar ...](https://www.semanticscholar.org/paper/Flow-visualization-in-3D-printed-PEM-fuel-cell-Piri/97bfe973d8cc088ebf6bc7c3442bcf751cf6e855/figure/0)
+### 341. [Figure 1-1 from Flow visualization in 3D printed PEM fuel cell bipolar ...](https://www.semanticscholar.org/paper/Flow-visualization-in-3D-printed-PEM-fuel-cell-Piri/97bfe973d8cc088ebf6bc7c3442bcf751cf6e855/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri için gerekli olan PEM yakıt hücresi yığını bileşenlerini, bipolar plakaları ve membran elektrot takımını gösteren teknik bir şema içermektedir.
@@ -3706,7 +3761,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 337. [Ballard Technology Solutions | PDF](https://www.slideshare.net/slideshow/engineering-services-website/14787672)
+### 342. [Ballard Technology Solutions | PDF](https://www.slideshare.net/slideshow/engineering-services-website/14787672)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, Ballard Power Systems'e ait yakıt hücresi yığınları, modülleri ve eksiksiz sistem portföyünü gösteren teknik bir şema içermektedir.
@@ -3717,7 +3772,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 338. [PEM Fuel Cell System: Complete 2026 Buyer's Guide](https://www.hovogen.com/post/pem-fuel-cell-system-guide)
+### 343. [PEM Fuel Cell System: Complete 2026 Buyer's Guide](https://www.hovogen.com/post/pem-fuel-cell-system-guide)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi sisteminin bileşenlerini ve akış şemasını detaylı olarak gösteren teknik bir şematik diyagramdır.
@@ -3728,7 +3783,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 339. [CCM for PEM fuel cells](https://www.fst.com/products/ccm-for-fuel-cell-and-electrolysis/ccm-for-pem-fuel-cells/)
+### 344. [CCM for PEM fuel cells](https://www.fst.com/products/ccm-for-fuel-cell-and-electrolysis/ccm-for-pem-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi bileşenlerini (GDL, CCM, proton değişim membranı) ayrıntılı olarak gösteren teknik bir şema sunmaktadır ve kullanıcı gereksinimleriyle tamamen uyumludur.
@@ -3739,7 +3794,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 340. [Resource Hub - Ballard](https://www.ballard.com/publication/fcmove-hd/)
+### 345. [Resource Hub - Ballard](https://www.ballard.com/publication/fcmove-hd/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, referans yakıt hücresi sistem gereksinimlerini karşılayan endüstriyel standartta bir Ballard FCmove-HD+ PEM yakıt hücresi modülünü göstermektedir.
@@ -3750,7 +3805,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 341. [HYDRAIL: Fuel Cell Solutions for Rail Applications | PDF](https://www.slideshare.net/slideshow/hydrail-fuel-cell-solutions-for-rail-applications-65991780/65991780)
+### 346. [HYDRAIL: Fuel Cell Solutions for Rail Applications | PDF](https://www.slideshare.net/slideshow/hydrail-fuel-cell-solutions-for-rail-applications-65991780/65991780)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel bir yakıt hücresi sistemi olan Ballard marka raylı uygulama yakıt hücresi ünitesini göstermektedir ve hedef sistem gereksinimlerini karşılamaktadır.
@@ -3761,7 +3816,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 342. [Optimized design of planar solid oxide fuel cell interconnectors - PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11221743/)
+### 347. [Optimized design of planar solid oxide fuel cell interconnectors - PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11221743/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri için kritik bir bileşen olan bipolar plaka akış kanallarının teknik ve detaylı bir modelini göstermektedir.
@@ -3772,7 +3827,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 343. [Ballard Power Systems Inc. (USA) Earnings: Will Fuel Cells Power Up ...](https://www.fool.com/investing/general/2014/04/26/ballard-power-systems-inc-usa-earnings-will-fuel-c.aspx)
+### 348. [Ballard Power Systems Inc. (USA) Earnings: Will Fuel Cells Power Up ...](https://www.fool.com/investing/general/2014/04/26/ballard-power-systems-inc-usa-earnings-will-fuel-c.aspx)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referans yakıt hücresi sisteminin tasarım evrimini ve Ballard Power Systems portföyündeki endüstriyel PEMFC çözümlerini göstermektedir.
@@ -3783,7 +3838,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 344. [Membrane Electrode Assemblies (MEA)](https://www.fuelcellstore.com/membrane-electrode-assembly)
+### 349. [Membrane Electrode Assemblies (MEA)](https://www.fuelcellstore.com/membrane-electrode-assembly)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi membran elektrot takımı (MEA) katmanlarını detaylı teknik şema olarak göstermektedir.
@@ -3794,7 +3849,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 345. [Fuel Cells: Advanced Measurement Techniques and Navigating the Hydrogen ...](https://www.stresshq.com/post/fuel-cells-advanced-measurement-techniques-and-navigating-the-hydrogen-market)
+### 350. [Fuel Cells: Advanced Measurement Techniques and Navigating the Hydrogen ...](https://www.stresshq.com/post/fuel-cells-advanced-measurement-techniques-and-navigating-the-hydrogen-market)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığını bileşenlerini (bipolar plakalar, MEA, GDL) teknik detaylarıyla açıklayan bir şemadır ve kullanıcı gereksinimlerindeki yakıt hücresi sistemi bileşenlerini doğrulamaktadır.
@@ -3805,7 +3860,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 346. [China Pemfc Stack Modular Design Of Hydrogen Fuel Cell UAV Fuel Cell ...](https://www.vet-china.com/pemfc-stack-modular-design-of-hydrogen-fuel-cell-uav-fuel-cell-stack.html/)
+### 351. [China Pemfc Stack Modular Design Of Hydrogen Fuel Cell UAV Fuel Cell ...](https://www.vet-china.com/pemfc-stack-modular-design-of-hydrogen-fuel-cell-uav-fuel-cell-stack.html/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 sistem düzeyindeki bir yakıt hücresi ünitesini (GenCore), Görsel 2 ise bu sistemin temelini oluşturan PEM yakıt hücresi yığınının (stack) teknik bileşenlerini (bipolar plaka, MEA, GDL) detaylandırdığı için kullanıcı gereksinimleriyle teknik olarak uyumludur.
@@ -3816,7 +3871,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 347. [Design and modelling of metallic bipolar plates for a fuel cell range ...](https://www.fz-juelich.de/de/iet/iet-4/aktuelles/meldungen/design-and-modelling-of-metallic-bipolar-plates-for-a-fuel-cell-range-extender)
+### 352. [Design and modelling of metallic bipolar plates for a fuel cell range ...](https://www.fz-juelich.de/de/iet/iet-4/aktuelles/meldungen/design-and-modelling-of-metallic-bipolar-plates-for-a-fuel-cell-range-extender)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin tasarım ve mühendislik aşamalarını, bipolar plakalar ve akış kanalları gibi kritik teknik bileşenler üzerinden doğrulamaktadır.
@@ -3827,7 +3882,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 348. [Metal Bipolar-Plate MEA Cell (Ti) | ScienceGears](https://www.sciencegears.com.au/metal-bipolar-plate-membrane-electrode-electrolytic-cell)
+### 353. [Metal Bipolar-Plate MEA Cell (Ti) | ScienceGears](https://www.sciencegears.com.au/metal-bipolar-plate-membrane-electrode-electrolytic-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerini temsil etmekte olup, ikinci görsel PEM yakıt hücresi yığını donanımının teknik bir montaj şemasını başarıyla detaylandırmaktadır.
@@ -3838,7 +3893,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 349. [Ballard Power Systems — Empower Operations](https://empowerops.com/en/ballard-power-systems)
+### 354. [Ballard Power Systems — Empower Operations](https://empowerops.com/en/ballard-power-systems)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temel çalışma prensibini gösteren şematik bir teknik çizim olup, sistemin genel işleyiş gereksinimlerini karşılamaktadır.
@@ -3849,7 +3904,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 350. [Recent Novel Fabrication Techniques for Proton-Conducting Solid Oxide ...](https://www.mdpi.com/2073-4352/14/3/225)
+### 355. [Recent Novel Fabrication Techniques for Proton-Conducting Solid Oxide ...](https://www.mdpi.com/2073-4352/14/3/225)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve montaj yapısını teknik düzeyde belgeleyen, sistemin iç mimarisini gösteren teknik çizim ve modellemelerdir.
@@ -3860,7 +3915,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 351. [Transport Phenomena in a Banded Solid Oxide Fuel Cell Stack—Part 1 ...](https://www.mdpi.com/1996-1073/16/11/4511)
+### 356. [Transport Phenomena in a Banded Solid Oxide Fuel Cell Stack—Part 1 ...](https://www.mdpi.com/1996-1073/16/11/4511)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik bileşenlerini (PEN düzeneği, gaz manifoldları ve elektrot yapıları) temsil etmektedir, ancak biri sistem düzeyinde bir entegrasyonu, diğeri ise bileşen düzeyinde bir laboratuvar tipi hücre yapısını göstermektedir.
@@ -3871,7 +3926,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 352. [Fuel Cells (all content)](https://www.doitpoms.ac.uk/tlplib/fuel-cells/printall.php)
+### 357. [Fuel Cells (all content)](https://www.doitpoms.ac.uk/tlplib/fuel-cells/printall.php)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan katı oksit yakıt hücresi (SOFC) katmanlı yapısının teknik bir şemasını temsil etmekte olup, kullanıcı gereksinimlerinde belirtilen teknik detaylarla doğrudan örtüşmektedir.
@@ -3882,7 +3937,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 353. [Figure 1 from Performance of Solid Oxide Fuel Cell with Porous Metal as ...](https://www.semanticscholar.org/paper/Performance-of-Solid-Oxide-Fuel-Cell-with-Porous-as-Numata-Okuno/57cf745fa6c1986b1697ebf57a6402cb3068668d/figure/0)
+### 358. [Figure 1 from Performance of Solid Oxide Fuel Cell with Porous Metal as ...](https://www.semanticscholar.org/paper/Performance-of-Solid-Oxide-Fuel-Cell-with-Porous-as-Numata-Okuno/57cf745fa6c1986b1697ebf57a6402cb3068668d/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, katı oksit yakıt hücresi (SOFC) yapısını ve bileşenlerini teknik bir şema olarak tanımladığından, talep edilen yakıt hücresi sistemi teknik dokümantasyon gereksinimleriyle doğrudan uyumludur.
@@ -3893,7 +3948,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 354. [Considerations for Stainless Steel Bipolar Plate Manufacturing: Part 2](https://www.fuelcellstore.com/blog-section/component-information/considerations-for-stainless-steel-bipolar-plate-manufacturing-part-2)
+### 359. [Considerations for Stainless Steel Bipolar Plate Manufacturing: Part 2](https://www.fuelcellstore.com/blog-section/component-information/considerations-for-stainless-steel-bipolar-plate-manufacturing-part-2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemi bileşeni olan bipolar plakaların üretim sürecini ve teknik iş akışını detaylandıran bir şematik çizimdir.
@@ -3904,7 +3959,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 355. [Exaktes Tracing beim Laserschweißen von Bipolarplatten](https://industrieanzeiger.industrie.de/technik/laserschweissen-mit-mikrometer-genauem-tracking/)
+### 360. [Exaktes Tracing beim Laserschweißen von Bipolarplatten](https://industrieanzeiger.industrie.de/technik/laserschweissen-mit-mikrometer-genauem-tracking/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerine aittir; birincisi sistem seviyesinde tasarım evrimini, ikincisi ise yakıt hücresi yığını için gerekli olan bipolar plaka ve hassas montaj fikstürünün teknik üretim sürecini göstermektedir.
@@ -3915,7 +3970,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 356. [Cutting · Graebener Maschinentechnik](https://www.graebener.com/en/cutting)
+### 361. [Cutting · Graebener Maschinentechnik](https://www.graebener.com/en/cutting)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinde kullanılan bipolar plakaların hassas üretim veya lazer işleme aşamasını göstermektedir.
@@ -3926,7 +3981,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 357. [4 Examples of Fuel Cell Modeling in COMSOL Multiphysics® | COMSOL Blog](https://www.comsol.com/blogs/4-examples-of-fuel-cell-modeling-in-comsol-multiphysics)
+### 362. [4 Examples of Fuel Cell Modeling in COMSOL Multiphysics® | COMSOL Blog](https://www.comsol.com/blogs/4-examples-of-fuel-cell-modeling-in-comsol-multiphysics)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sistemlerinde kullanılan bipolar plaka ve membran elektrot takımı (MEA) yapısını temsil eden teknik bir diyagram olup, kullanıcı gereksinimlerinde belirtilen teknik bileşenlerle uyumludur.
@@ -3937,7 +3992,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 358. [Thermal Stress Analysis of a Solid Oxide Fuel Cell Considering ...](https://iopscience.iop.org/article/10.1149/1945-7111/aceb32)
+### 363. [Thermal Stress Analysis of a Solid Oxide Fuel Cell Considering ...](https://iopscience.iop.org/article/10.1149/1945-7111/aceb32)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin bileşen seviyesindeki (bipolar plaka ve membran elektrot takımı) detaylı teknik çizimlerini içerdiğinden, referans sistemin teknik mimarisini teknik dokümantasyon gereksinimlerine uygun olarak doğrulamaktadır.
@@ -3948,7 +4003,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 359. [Fraction type end plate structure for measuring current distribution of ...](https://eureka.patsnap.com/patent-CN102110818B)
+### 364. [Fraction type end plate structure for measuring current distribution of ...](https://eureka.patsnap.com/patent-CN102110818B)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınına ait montaj plakası ve bileşenlerinin teknik çizimini içermektedir ve kullanıcı gereksinimlerinde belirtilen yakıt hücresi donanımı spesifikasyonlarıyla uyumludur.
@@ -3959,7 +4014,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 360. [DIY Plans To Build Homemade Hydrogen Fuel Cell For Car or Truck - YouTube](https://www.youtube.com/watch?v=Q7v1_u7U00Q)
+### 365. [DIY Plans To Build Homemade Hydrogen Fuel Cell For Car or Truck - YouTube](https://www.youtube.com/watch?v=Q7v1_u7U00Q)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sistemleri için kritik öneme sahip olan bipolar plakalar ve montaj sıkıştırma donanımlarının parçalarını gösteren bir montaj hazırlığı sürecini yansıtmaktadır.
@@ -3970,7 +4025,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 361. [Effect of clamping pressure on liquid-cooled PEMFC stack performance ...](https://www.x-mol.com/paper/5948682)
+### 366. [Effect of clamping pressure on liquid-cooled PEMFC stack performance ...](https://www.x-mol.com/paper/5948682)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 88` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel; yakıt hücresi yığını, bipolar plakalar, akış kanalları ve uç sıkıştırma plakalarını içeren ayrıntılı bir teknik çizim ve simülasyon diyagramıdır.
@@ -3981,7 +4036,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 362. [Technology Information | Fuel cell cutting-edge research center ...](https://www.fc-cubic.or.jp/en/pages/technical-info/)
+### 367. [Technology Information | Fuel cell cutting-edge research center ...](https://www.fc-cubic.or.jp/en/pages/technical-info/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik bileşenlerini, membran elektrot takımı (MEA) ve hücre yığını mimarisini açıklayan profesyonel endüstriyel dokümantasyon formatındadır.
@@ -3992,7 +4047,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 363. [Effect of Accelerated Stress Testing Conditions on Combined Chemical ...](https://iopscience.iop.org/article/10.1149/1945-7111/ad0e43)
+### 368. [Effect of Accelerated Stress Testing Conditions on Combined Chemical ...](https://iopscience.iop.org/article/10.1149/1945-7111/ad0e43)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sisteminin evrimini gösterirken, Görsel 2 bu sistemlerin temelini oluşturan membran elektrot takımı ve bipolar plaka bileşenlerinin teknik montaj şemasını detaylandırmaktadır.
@@ -4003,7 +4058,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 364. [Automated Fuel Cell Stacking System for Higher Productivity](https://eureka.patsnap.com/blog/triz-case/automated-fuel-cell-stacking/)
+### 369. [Automated Fuel Cell Stacking System for Higher Productivity](https://eureka.patsnap.com/blog/triz-case/automated-fuel-cell-stacking/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sistemi evrimini gösterirken, görsel 2 bu sistemlerin temelini oluşturan bipolar plaka ve istifleme mekanizmasının detaylı bir teknik çizimidir ve gereksinimlerle uyumludur.
@@ -4014,7 +4069,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 365. [Ballard Supplies Infintium With Fuel Cell Stacks to Power Material ...](http://www.infintium.cn/ballard-supplies-infintium-with-fuel-cell-stacks-to-power-material-handling-equipment-for-daimler/)
+### 370. [Ballard Supplies Infintium With Fuel Cell Stacks to Power Material ...](http://www.infintium.cn/ballard-supplies-infintium-with-fuel-cell-stacks-to-power-material-handling-equipment-for-daimler/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülenen sistemler, endüstriyel forklift uygulamaları için kullanılan hidrojen yakıt hücresi batarya değişim üniteleridir ve referans alınan PEM yakıt hücresi sistem teknolojisi ile aynı fonksiyonel amaca sahiptir.
@@ -4025,7 +4080,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 366. [Fuel-Cell Firm Stages Comeback 20 Years Later With Help of China ...](https://www.bloomberg.com/news/articles/2020-07-29/fuel-cell-firm-stages-comeback-20-years-later-with-help-of-china)
+### 371. [Fuel-Cell Firm Stages Comeback 20 Years Later With Help of China ...](https://www.bloomberg.com/news/articles/2020-07-29/fuel-cell-firm-stages-comeback-20-years-later-with-help-of-china)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görseller, endüstriyel bir yakıt hücresi sisteminin hem sistem düzeyindeki entegrasyonunu (GenCore) hem de stack seviyesindeki donanım bileşenlerini (Ballard Power Systems) temsil ederek teknik gereksinimleri başarıyla karşılamaktadır.
@@ -4036,7 +4091,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 367. [Ballard Launches High-Power Density Fuel Cell Stack Developed with Audi](https://electriccarsreport.com/2020/09/ballard-launches-high-power-density-fuel-cell-stack-developed-with-audi/)
+### 372. [Ballard Launches High-Power Density Fuel Cell Stack Developed with Audi](https://electriccarsreport.com/2020/09/ballard-launches-high-power-density-fuel-cell-stack-developed-with-audi/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseller, Ballard Power Systems markasına ait PEM yakıt hücresi yığın teknolojisini ve endüstriyel sistem tasarım evrimini teknik olarak temsil eden eşleşen donanımlardır.
@@ -4047,7 +4102,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 368. [What are 9 Key Factors to Consider for CNC Part Machining - KENENG](https://www.kenenghardware.com/what-are-9-key-factors-to-consider-for-cnc-part-machining/)
+### 373. [What are 9 Key Factors to Consider for CNC Part Machining - KENENG](https://www.kenenghardware.com/what-are-9-key-factors-to-consider-for-cnc-part-machining/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel mekanik parçası olan montaj plakalarının teknik çizimlerini içermekte olup, sistemin teknik gereksinimlerine ve endüstriyel tasarım standartlarına tam uyum sağlamaktadır.
@@ -4058,7 +4113,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 369. [Understand the Technical Drawings in CNC Machining - BOYI](https://www.boyiprototyping.com/cnc-machining-guide/understand-the-technical-drawings-in-cnc-machining/)
+### 374. [Understand the Technical Drawings in CNC Machining - BOYI](https://www.boyiprototyping.com/cnc-machining-guide/understand-the-technical-drawings-in-cnc-machining/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin montajı ve yapısal bütünlüğü için kritik olan hassas işlenmiş sıkıştırma plakası veya montaj parçasına ait teknik çizimdir, bu da kullanıcı gereksinimlerindeki teknik dokümantasyon kapsamına girmektedir.
@@ -4069,7 +4124,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 370. [A Review of Thermoplastic Composites for Bipolar Plate Materials in PEM ...](https://www.intechopen.com/chapters/16985)
+### 375. [A Review of Thermoplastic Composites for Bipolar Plate Materials in PEM ...](https://www.intechopen.com/chapters/16985)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri için kritik bir bileşen olan bipolar plakaların üretim yöntemlerini ve kalıp tasarım tekniklerini gösteren teknik şemalar içermektedir.
@@ -4080,7 +4135,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 371. [Design and Modeling of Metallic Bipolar Plates for a Fuel Cell Range ...](https://www.mdpi.com/1996-1073/14/17/5484)
+### 376. [Design and Modeling of Metallic Bipolar Plates for a Fuel Cell Range ...](https://www.mdpi.com/1996-1073/14/17/5484)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, bir yakıt hücresi sisteminin temel bileşeni olan bipolar plaka akış kanallarının akış dinamiği analizini içeren teknik bir çizimdir ve kullanıcı gereksinimleriyle tam olarak örtüşmektedir.
@@ -4091,7 +4146,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 372. [Clamp for detecting compactness of bipolar plate of fuel cell - Eureka ...](https://eureka.patsnap.com/patent-CN111006967A)
+### 377. [Clamp for detecting compactness of bipolar plate of fuel cell - Eureka ...](https://eureka.patsnap.com/patent-CN111006967A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinde kullanılan bir bipolar plaka veya hücre yığını montajına ait teknik bir çizim olup, kullanıcının belirttiği yakıt hücresi sistemi bileşenleri gereksinimleriyle uyumludur.
@@ -4102,7 +4157,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 373. [FUEL CELL BIPOLAR PLATES - Patent 4207397](https://data.epo.org/publication-server/rest/v1.0/publication-dates/20230705/patents/EP4207397NWA1/document.html)
+### 378. [FUEL CELL BIPOLAR PLATES - Patent 4207397](https://data.epo.org/publication-server/rest/v1.0/publication-dates/20230705/patents/EP4207397NWA1/document.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sistemi için gerekli olan bipolar plaka akış kanalları ve yığın sıkıştırma plakaları montajını gösteren teknik bir çizimdir; kullanıcı gereksinimleri ile doğrudan uyumludur.
@@ -4113,7 +4168,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 374. [Proton exchange membrane fuel cell bipolar plate based on symmetrical ...](https://eureka.patsnap.com/patent-CN112103531A)
+### 379. [Proton exchange membrane fuel cell bipolar plate based on symmetrical ...](https://eureka.patsnap.com/patent-CN112103531A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bir bileşeni olan bipolar plaka akış kanallarını gösteren teknik bir çizim olup, kullanıcının belirttiği teknik çizim gereksinimleriyle doğrudan örtüşmektedir.
@@ -4124,7 +4179,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 375. [How to Build, Test & Optimise an MEA | ScienceGears AU](https://www.sciencegears.com.au/blogs/how-to-build-test-and-optimise-a-membrane-electrode-assembly-mea)
+### 380. [How to Build, Test & Optimise an MEA | ScienceGears AU](https://www.sciencegears.com.au/blogs/how-to-build-test-and-optimise-a-membrane-electrode-assembly-mea)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemlerinde membran elektrot takımı (MEA) üretimi için kullanılan temel endüstriyel yöntemleri ve montaj süreçlerini açıklayan teknik bir şemadır.
@@ -4135,7 +4190,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 376. [The influence of bipolar plate structure on fuel cell performance | TMNetch](https://tmnetch.com/overview-of-key-mechanical-design-points-for-fuel-cell-bipolar-plates/)
+### 381. [The influence of bipolar plate structure on fuel cell performance | TMNetch](https://tmnetch.com/overview-of-key-mechanical-design-points-for-fuel-cell-bipolar-plates/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel bileşeni olan bipolar plaka akış kanallarının teknik tasarımını temsil ettiği için kullanıcı gereksinimleriyle tam uyumludur.
@@ -4146,7 +4201,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 377. [Multiple serpentine flow channels [25].](https://www.academia.edu/figures/7481276/figure-13-multiple-serpentine-flow-channels)
+### 382. [Multiple serpentine flow channels [25].](https://www.academia.edu/figures/7481276/figure-13-multiple-serpentine-flow-channels)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığını için kritik bir bileşen olan bipolar plaka akış kanallarını gösteren teknik bir çizim olup, belirtilen teknik gereksinimlerle doğrudan uyumludur.
@@ -4157,7 +4212,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 378. [Gas-filled gasket for a solid-oxide fuel cell assembly - Eureka | Patsnap](https://eureka.patsnap.com/patent-US7402357B2)
+### 383. [Gas-filled gasket for a solid-oxide fuel cell assembly - Eureka | Patsnap](https://eureka.patsnap.com/patent-US7402357B2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, bir yakıt hücresi sisteminin temel bileşeni olan membran elektrot takımı ve bipolar plaka arayüzünü gösteren teknik bir patent çizimidir; bu durum, talep edilen yakıt hücresi sistemi bileşenleri gereksinimi ile teknik açıdan uyumludur.
@@ -4168,7 +4223,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 379. [Start-Up of a Solid Oxide Fuel Cell System with a View to Materials ...](https://www.mdpi.com/2073-4352/11/7/732)
+### 384. [Start-Up of a Solid Oxide Fuel Cell System with a View to Materials ...](https://www.mdpi.com/2073-4352/11/7/732)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem teknolojilerini (sırasıyla sistem seviyesi evrimi ve tübüler katı oksit yakıt hücresi yığın mimarisi) konu aldığından teknik gereksinimlerle uyumludur.
@@ -4179,7 +4234,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 380. [What’s the Structure of the PEM Fuel Cell Stack?](https://www.linkedin.com/pulse/whats-structure-pem-fuel-cell-stack-tmn-electronics-co-limited-xnopf)
+### 385. [What’s the Structure of the PEM Fuel Cell Stack?](https://www.linkedin.com/pulse/whats-structure-pem-fuel-cell-stack-tmn-electronics-co-limited-xnopf)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınının montaj bileşenlerini (bipolar plakalar, MEA, sıkıştırma plakaları) detaylandıran teknik bir şema olup yakıt hücresi sistemi gereksinimlerini doğrudan karşılamaktadır.
@@ -4190,7 +4245,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 381. [Mechanical Analysis of PEM Fuel Cell Stack Design Firat, Ahmet Evren ...](https://www.jarir.com/sa-en/mechanical-analysis-of-pem-fuel-cell-stack-design-9783736992573.html)
+### 386. [Mechanical Analysis of PEM Fuel Cell Stack Design Firat, Ahmet Evren ...](https://www.jarir.com/sa-en/mechanical-analysis-of-pem-fuel-cell-stack-design-9783736992573.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de PEM yakıt hücresi sistemi bileşenlerini ve stack tasarımını teknik ve yapısal analiz seviyesinde temsil etmektedir.
@@ -4201,7 +4256,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 382. [Figure 1 from The effects of compression and gas diffusion layers on ...](https://www.semanticscholar.org/paper/The-effects-of-compression-and-gas-diffusion-layers-Lee-Ho/11ec76609be73dc28152ae6f99b17e126a481cbf/figure/0)
+### 387. [Figure 1 from The effects of compression and gas diffusion layers on ...](https://www.semanticscholar.org/paper/The-effects-of-compression-and-gas-diffusion-layers-Lee-Ho/11ec76609be73dc28152ae6f99b17e126a481cbf/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve montaj yapısını teknik dokümantasyon perspektifinden tanımlamaktadır; biri sistem seviyesinde tasarım evrimini, diğeri ise PEM yakıt hücresinin detaylı katmanlı montaj bileşenlerini göstermektedir.
@@ -4212,7 +4267,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 383. [bipolar graphite plates CNC machining - YouTube](https://www.youtube.com/watch?v=y2Ioqzg_GsA)
+### 388. [bipolar graphite plates CNC machining - YouTube](https://www.youtube.com/watch?v=y2Ioqzg_GsA)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinde kullanılan bipolar plaka yüzeyinin CNC freze tezgahında işlendiğini göstermektedir; bu durum, talep edilen teknik bileşenlerin (bipolar plaka akış kanalları) üretim aşamasıyla doğrudan örtüşmektedir.
@@ -4223,7 +4278,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 384. [Hyfindr Clips - Laser Cutting and Welding of Bipolar Plates explained ...](https://www.youtube.com/watch?v=odf6QevVTP0)
+### 389. [Hyfindr Clips - Laser Cutting and Welding of Bipolar Plates explained ...](https://www.youtube.com/watch?v=odf6QevVTP0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 88` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temel alt bileşeni olan akış kanallı bipolar plakasını ve üretim süreçlerini detaylandırmaktadır.
@@ -4234,7 +4289,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 385. [MC LaserBip - Oversized compound bipolar plates for fuel cells ...](https://zbt.de/en/projects/mc-laserbip-oversized-compound-bipolar-plates-for-fuel-cells/)
+### 390. [MC LaserBip - Oversized compound bipolar plates for fuel cells ...](https://zbt.de/en/projects/mc-laserbip-oversized-compound-bipolar-plates-for-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerine ait olup, aday görsel bipolar plaka yüzey işleme ve akış kanalı yapısını temsil eden teknik bir tasarım çizimidir.
@@ -4245,7 +4300,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 386. [Manufacturing of Metallic Bipolar Plate Channels by Rolling](https://www.mdpi.com/2504-4494/3/2/48)
+### 391. [Manufacturing of Metallic Bipolar Plate Channels by Rolling](https://www.mdpi.com/2504-4494/3/2/48)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinde kritik öneme sahip bipolar plaka akış kanallarının teknik analizini ve geometrik boyutlarını içeren bir mühendislik çizimi/modelidir.
@@ -4256,7 +4311,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 387. [6nm3/H Pem Hydrogen Production Electrolytic Stacks Green Hydrogen ...](https://hydrogen-123.en.made-in-china.com/product/MTBUtoerggWl/China-6nm3-H-Pem-Hydrogen-Production-Electrolytic-Stacks-Green-Hydrogen-Generator.html)
+### 392. [6nm3/H Pem Hydrogen Production Electrolytic Stacks Green Hydrogen ...](https://hydrogen-123.en.made-in-china.com/product/MTBUtoerggWl/China-6nm3-H-Pem-Hydrogen-Production-Electrolytic-Stacks-Green-Hydrogen-Generator.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, kullanıcı gereksinimlerinde belirtilen yakıt hücresi yığını montaj sıkıştırma plakalarını ve bipolar plaka yapısını teknik açıdan doğrudan temsil eden bir endüstriyel donanım bileşenidir.
@@ -4267,7 +4322,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 388. [Fuel Cells Membrane Electrode Assemblies at Eileen Crofts blog](https://storage.googleapis.com/ddjyyivhxgvebe/fuel-cells-membrane-electrode-assemblies.html)
+### 393. [Fuel Cells Membrane Electrode Assemblies at Eileen Crofts blog](https://storage.googleapis.com/ddjyyivhxgvebe/fuel-cells-membrane-electrode-assemblies.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sisteminin evrimsel tasarımını gösterirken, Görsel 2 bu sistemlerin temel bileşeni olan PEM yakıt hücresi yığın yapısının teknik bir diyagramını sunmaktadır.
@@ -4278,7 +4333,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 389. [Graphite Flow Field Plate](https://www.fuelcellstore.com/index.php?route=product/product&product_id=2122)
+### 394. [Graphite Flow Field Plate](https://www.fuelcellstore.com/index.php?route=product/product&product_id=2122)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temel bir bileşeni olan grafit bipolar plaka akış kanallı montaj parçasını temsil etmekte olup, kullanıcının belirttiği teknik gereksinimlerle doğrudan örtüşmektedir.
@@ -4289,7 +4344,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 390. [12kW SOFC System | Celectis](https://www.celectis.com/portfolio/12kw-sofc-system/)
+### 395. [12kW SOFC System | Celectis](https://www.celectis.com/portfolio/12kw-sofc-system/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan PEM veya SOFC yakıt hücresi yığınını (stack) ve montaj sıkıştırma mekanizmasını teknik bir ekipman olarak başarıyla temsil etmektedir.
@@ -4300,7 +4355,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 391. [Exploring Foam, Film, and Tape Solutions for Hydrogen Applications ...](https://www.tapesolutions.saint-gobain.com/en-gb/resources/blog/exploring-foam-film-and-tape-solutions-hydrogen-applications)
+### 396. [Exploring Foam, Film, and Tape Solutions for Hydrogen Applications ...](https://www.tapesolutions.saint-gobain.com/en-gb/resources/blog/exploring-foam-film-and-tape-solutions-hydrogen-applications)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, bir yakıt hücresi yığınının temel bileşenleri olan MEA (membran elektrot takımı) ve grafit akış kanallarının teknik şematik yapısını doğru bir şekilde temsil etmektedir.
@@ -4311,7 +4366,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 392. [SOLID OXIDE FUEL CELL](https://www.linkedin.com/pulse/solid-oxide-fuel-cell-vijay-tharad-eciac)
+### 397. [SOLID OXIDE FUEL CELL](https://www.linkedin.com/pulse/solid-oxide-fuel-cell-vijay-tharad-eciac)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik yapısını ve bileşenlerini temsil etmekte olup, ikinci görsel sistemin temel membran elektrot takımı ve bipolar plaka mimarisini gösteren teknik bir şemadır.
@@ -4322,7 +4377,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 393. [Membrane Electrode Assembly (MEA)](https://www.newdigit.tech/store/Membrane_Electrode_Assembly_(MEA))
+### 398. [Membrane Electrode Assembly (MEA)](https://www.newdigit.tech/store/Membrane_Electrode_Assembly_(MEA))
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de bir yakıt hücresi sisteminin evrimsel tasarımını ve temel membran elektrot takımı (MEA) bileşenlerini teknik düzeyde açıklayan literatür odaklı dokümanlardır.
@@ -4333,7 +4388,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 394. [(PDF) A review on the sealing structures of membrane electrode assembly ...](https://www.academia.edu/4719723/A_review_on_the_sealing_structures_of_membrane_electrode_assembly_of_proton_exchange_membrane_fuel_cells)
+### 399. [(PDF) A review on the sealing structures of membrane electrode assembly ...](https://www.academia.edu/4719723/A_review_on_the_sealing_structures_of_membrane_electrode_assembly_of_proton_exchange_membrane_fuel_cells)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan membran elektrot takımı (MEA) ve bipolar plaka akış kanallarının teknik kesit çizimini göstererek kullanıcı gereksinimlerini doğrudan karşılamaktadır.
@@ -4344,7 +4399,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 395. [Films and stamped parts for fuel cells | SynFlex](https://www.synflex.com/en/solutions/fuel-cells/)
+### 400. [Films and stamped parts for fuel cells | SynFlex](https://www.synflex.com/en/solutions/fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi yığınının temel bir bileşeni olan membran elektrot takımı ve conta katmanlarını teknik bir detay çizimi olarak başarıyla temsil etmektedir.
@@ -4355,7 +4410,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 396. [Fuel starvation in automotive PEMFC stacks: stack current and bipolar ...](https://iopscience.iop.org/article/10.1088/2515-7655/ada184)
+### 401. [Fuel starvation in automotive PEMFC stacks: stack current and bipolar ...](https://iopscience.iop.org/article/10.1088/2515-7655/ada184)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığını (stack) montajını, sıkıştırma plakaları, akım toplayıcılar ve pnömatik bağlantılarla detaylı bir şekilde teknik olarak doğrulamaktadır.
@@ -4366,7 +4421,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 397. [Ballard Announces Q3 2023 Results Conference Call - FuelCellsWorks](https://fuelcellsworks.com/news/ballard-announces-q3-2023-results-conference-call/)
+### 402. [Ballard Announces Q3 2023 Results Conference Call - FuelCellsWorks](https://fuelcellsworks.com/news/ballard-announces-q3-2023-results-conference-call/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görseldeki yakıt hücresi sistem tasarımı ve süreç evrimi ile aday görseldeki Ballard markası, sektördeki yakıt hücresi teknolojileri ve endüstriyel standartlar kapsamında teknik olarak uyumludur.
@@ -4377,7 +4432,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 398. [MEA in fuel cell/ Membrane Electrode assembly preparation, basic ...](https://www.youtube.com/watch?v=9N1-5t7zC8U)
+### 403. [MEA in fuel cell/ Membrane Electrode assembly preparation, basic ...](https://www.youtube.com/watch?v=9N1-5t7zC8U)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin endüstriyel tasarım evrimini ve teknik bileşenlerini (MEA, gaz difüzyon katmanları) teknik bir perspektifle başarılı bir şekilde temsil etmektedir.
@@ -4388,7 +4443,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 399. [Bipolar plate, Bipolar plate for fuel cell](https://www.vet-china.com/news/bipolar-plate-bipolar-plate-for-fuel-cell/)
+### 404. [Bipolar plate, Bipolar plate for fuel cell](https://www.vet-china.com/news/bipolar-plate-bipolar-plate-for-fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 sistem düzeyinde bir yakıt hücresi ünitesini (GenCore) gösterirken, Görsel 2 bu sistemlerin temelini oluşturan PEM yakıt hücresi yığınının teknik detaylarını ve katman yapısını (MEA, bipolar plaka, GDL) detaylı bir şekilde açıklamaktadır.
@@ -4399,7 +4454,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 400. [SOFC - Solid Oxide Fuel Cell optimization](https://www.math2market.com/industrial-solutions/fuel-cells/sofc.html)
+### 405. [SOFC - Solid Oxide Fuel Cell optimization](https://www.math2market.com/industrial-solutions/fuel-cells/sofc.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sisteminin evrimini gösterirken, Görsel 2 bu sistemlerin temelini oluşturan katı oksit yakıt hücresi (SOFC) çalışma prensibini gösteren teknik bir şemadır.
@@ -4410,7 +4465,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 401. [Fuel Cell Graphite Bipolar Plate for Sale | Stanford Advanced Materials](https://www.samaterials.com/gr5615-fuel-cell-graphite-bipolar-plate.html)
+### 406. [Fuel Cell Graphite Bipolar Plate for Sale | Stanford Advanced Materials](https://www.samaterials.com/gr5615-fuel-cell-graphite-bipolar-plate.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel yapıtaşı olan bipolar plaka akış kanallarını teknik bir parça çizimi olarak detaylandırmakta olup, kullanıcı gereksinimlerinde belirtilen teknik dokümantasyon kapsamı ile tam uyumludur.
@@ -4421,7 +4476,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 402. [Production of bipolar plates - as prototypes and in series | Weil ...](https://weil-technology.com/en/stories/production-of-bipolar-plates-as-prototypes-and-in-series)
+### 407. [Production of bipolar plates - as prototypes and in series | Weil ...](https://weil-technology.com/en/stories/production-of-bipolar-plates-as-prototypes-and-in-series)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri için kritik bir bileşen olan metal bipolar plakaların lazer kaynağı ile işlenmesini göstermektedir ve sistemin üretim aşamasındaki teknik gereksinimlerle örtüşmektedir.
@@ -4432,7 +4487,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 403. [Solid oxide fuel cell - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20140295303A1)
+### 408. [Solid oxide fuel cell - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20140295303A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin teknik bir şemasını ve akış kanalları tasarımını detaylandırdığı için kullanıcı gereksinimlerindeki teknik dokümantasyon tanımıyla tam uyumludur.
@@ -4443,7 +4498,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 404. [Solid oxide fuel cell · openFuelCell2](https://openfuelcell2.github.io/tutorials/SOFC.html)
+### 409. [Solid oxide fuel cell · openFuelCell2](https://openfuelcell2.github.io/tutorials/SOFC.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemlerinde kullanılan bipolar plaka ve membran elektrot takımı bileşenlerinin teknik yapısını açıklayan bir şematik çizimdir.
@@ -4454,7 +4509,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 405. [Figure 1 from Numerical Study of Liquid Cooling Plate with Secondary ...](https://www.semanticscholar.org/paper/Numerical-Study-of-Liquid-Cooling-Plate-with-Flow-Liu-Chen/e3216e11de920314ebfa8ed866e9df167a7d2e85/figure/0)
+### 410. [Figure 1 from Numerical Study of Liquid Cooling Plate with Secondary ...](https://www.semanticscholar.org/paper/Numerical-Study-of-Liquid-Cooling-Plate-with-Flow-Liu-Chen/e3216e11de920314ebfa8ed866e9df167a7d2e85/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sistemlerinin temel bileşenleri olan bipolar plakalar ve MEA (membran elektrot takımı) yapısının teknik detaylarını ve çalışma prensibini tanımlamaktadır.
@@ -4465,7 +4520,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 406. [Exploded view diagram of a Fuel Cell Stack component, showing gas flow ...](https://stock.adobe.com/images/exploded-view-diagram-of-a-fuel-cell-stack-component-showing-gas-flow-h2-and-o2-gas-diffusion-layers-and-the-flow-field-plate-structure-for-clean-energy-generation/1754713677)
+### 411. [Exploded view diagram of a Fuel Cell Stack component, showing gas flow ...](https://stock.adobe.com/images/exploded-view-diagram-of-a-fuel-cell-stack-component-showing-gas-flow-h2-and-o2-gas-diffusion-layers-and-the-flow-field-plate-structure-for-clean-energy-generation/1754713677)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi çalışma prensibini gösteren teknik bir şema olup, kullanıcının talep ettiği membran elektrot takımı ve akış kanalları bileşenlerini teorik düzeyde doğru şekilde yansıtmaktadır.
@@ -4476,7 +4531,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 407. [Fuel Cell Shop Fuel Cell Stack Assembly and Operation Explained](https://www.fuelcellshop.com/fuel-cell-stack-assembly-and-operation-explained/t1371?currency=usd)
+### 412. [Fuel Cell Shop Fuel Cell Stack Assembly and Operation Explained](https://www.fuelcellshop.com/fuel-cell-stack-assembly-and-operation-explained/t1371?currency=usd)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik tasarımını ve operasyonel bileşenlerini (membran, akış kanalları, uç plakalar) temsil eden mühendislik dokümantasyonlarıdır.
@@ -4487,7 +4542,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 408. [Comprehensive Analysis of Solid Oxide Fuel Cell Performance Degradation ...](https://www.mdpi.com/1996-1073/16/2/788)
+### 413. [Comprehensive Analysis of Solid Oxide Fuel Cell Performance Degradation ...](https://www.mdpi.com/1996-1073/16/2/788)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sistemlerinin endüstriyel uygulama tasarımı (GenCore sistemi) ile çalışma prensibini açıklayan teknik diyagramları içerdiğinden dolayı yakıt hücresi teknolojisi gereksinimleriyle uyumludur.
@@ -4498,7 +4553,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 409. [Bipolar plates for the next generation of proton exchange membrane fuel ...](https://arxiv.org/html/2604.00461v1)
+### 414. [Bipolar plates for the next generation of proton exchange membrane fuel ...](https://arxiv.org/html/2604.00461v1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sisteminin evrimsel tasarımını ve temel çalışma prensibi olan PEM yakıt hücresi bileşenlerini (bipolar plakalar, membran ve elektrot katmanları) teknik düzeyde doğru bir şekilde temsil etmektedir.
@@ -4509,7 +4564,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 410. [The role of metal bipolar plates in PEM fuel cells](https://tmnetch.com/understanding-metallic-bipolar-plates-for-pem-fuel-cells/)
+### 415. [The role of metal bipolar plates in PEM fuel cells](https://tmnetch.com/understanding-metallic-bipolar-plates-for-pem-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görselde genel sistem seviyesinde tanımlanan yakıt hücresi yığınının temel bileşenleri olan bipolar plaka, gaz difüzyon katmanı ve membran elektrot takımının teknik detaylarını göstermektedir.
@@ -4520,7 +4575,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 411. [KR101934082B1 - Fuel cell stack with thin endplate with integrated gas ...](https://patents.google.com/patent/KR101934082B1/en)
+### 416. [KR101934082B1 - Fuel cell stack with thin endplate with integrated gas ...](https://patents.google.com/patent/KR101934082B1/en)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, bir yakıt hücresi yığınına (stack) ait detaylı teknik kesit çizimini temsil etmekte olup, kullanıcı gereksinimlerinde belirtilen membran elektrot takımı ve montaj bileşenlerini standart mühendislik formatında tanımlamaktadır.
@@ -4531,7 +4586,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 412. [Method of manufacturing membrane electrode assembly and membrane ...](https://eureka.patsnap.com/patent-US20210167409A1)
+### 417. [Method of manufacturing membrane electrode assembly and membrane ...](https://eureka.patsnap.com/patent-US20210167409A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, bir yakıt hücresi yığınına ait membran elektrot takımı (MEA) ve bipolar plaka kesitini gösteren teknik bir çizimdir; kullanıcı gereksinimlerinde belirtilen yakıt hücresi bileşenleri ile teknik olarak tam uyumludur.
@@ -4542,7 +4597,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 413. [4 Examples of Fuel Cell Modeling in COMSOL Multiphysics® | COMSOL Blog](https://www.comsol.it/blogs/4-examples-of-fuel-cell-modeling-in-comsol-multiphysics)
+### 418. [4 Examples of Fuel Cell Modeling in COMSOL Multiphysics® | COMSOL Blog](https://www.comsol.it/blogs/4-examples-of-fuel-cell-modeling-in-comsol-multiphysics)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, bir yakıt hücresi sisteminin genel montajından ziyade, sistemin temel bileşeni olan PEM yakıt hücresi yığınına ait katmanlı yapıyı ve bipolar plaka konfigürasyonunu teknik olarak doğru bir şekilde temsil etmektedir.
@@ -4553,7 +4608,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 414. [Hydrogen at Home with Cost-Effective SPE Generators](https://heletitaniumhydrogen.com/hydrogen-at-home-unlock-clean-energy-with-spe-generators-2025/)
+### 419. [Hydrogen at Home with Cost-Effective SPE Generators](https://heletitaniumhydrogen.com/hydrogen-at-home-unlock-clean-energy-with-spe-generators-2025/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin genel konfigürasyonunu ve evrimini gösterirken, aday görsel bu sistemin içindeki membran elektrot takımı (MEA) ve bipolar plaka mimarisinin teknik bir şematik çizimidir.
@@ -4564,7 +4619,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 415. [The Effect of Clamping Pressure on Fuel Cell Performance](https://www.fuelcellstore.com/blog-section/fuel-cell-information/effects-of-clamping-pressure-fuel-cell-performance)
+### 420. [The Effect of Clamping Pressure on Fuel Cell Performance](https://www.fuelcellstore.com/blog-section/fuel-cell-information/effects-of-clamping-pressure-fuel-cell-performance)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sisteminin temel yapı taşını oluşturan membran elektrot takımı (MEA), bipolar plakalar ve montaj sıkıştırma mekanizmasının şematik bir teknik çizimini temsil etmektedir.
@@ -4575,7 +4630,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 416. [Solid oxide fuel cell patented technology retrieval search results ...](https://eureka.patsnap.com/topic-patents-solid-oxide-fuel-cell)
+### 421. [Solid oxide fuel cell patented technology retrieval search results ...](https://eureka.patsnap.com/topic-patents-solid-oxide-fuel-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi yığınına ait bipolar plaka akış kanalları ve montaj kesitlerini detaylandıran teknik bir patent çizimidir, bu da kullanıcı gereksinimleriyle tam uyumludur.
@@ -4586,7 +4641,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 417. [Figure 3 from Analysis of the compression characteristics of a PEM ...](https://www.semanticscholar.org/paper/Analysis-of-the-compression-characteristics-of-a-of-Ahmad-Harrison/7f732be7f3ec10450693810a3d6b88904b252a08/figure/2)
+### 422. [Figure 3 from Analysis of the compression characteristics of a PEM ...](https://www.semanticscholar.org/paper/Analysis-of-the-compression-characteristics-of-a-of-Ahmad-Harrison/7f732be7f3ec10450693810a3d6b88904b252a08/figure/2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sistemleri için kritik bir bileşen olan montaj sıkıştırma düzeneğinin teknik şemasını göstermekte olup, kullanıcı gereksinimlerinde belirtilen yakıt hücresi donanımı teknik çizim standartlarıyla örtüşmektedir.
@@ -4597,7 +4652,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 418. [Low-Temperature Fuel Cell Membrane Electrode Assembly Processing Techniques](https://www.fuelcellstore.com/blog-section/component-information/electrode-information/low-temperature-fuel-cell-mea-processing-techniques)
+### 423. [Low-Temperature Fuel Cell Membrane Electrode Assembly Processing Techniques](https://www.fuelcellstore.com/blog-section/component-information/electrode-information/low-temperature-fuel-cell-mea-processing-techniques)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınının (stack) bileşenlerini, bipolar plakalar ve MEA katmanları dahil olmak üzere teknik olarak doğru bir patlatılmış montaj çizimi ile tanımlamaktadır.
@@ -4608,7 +4663,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 419. [Membrane Electrode Assemblies (MEA) and hydrogen fuel cell stacks ...](https://www.h2gatech.com/products.html)
+### 424. [Membrane Electrode Assemblies (MEA) and hydrogen fuel cell stacks ...](https://www.h2gatech.com/products.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sistemlerinin endüstriyel tasarımlarını ve stack donanımlarını temsil etmekte olup, PEM ve SOFC gereksinimleri ile tam uyumlu teknik bir içeriğe sahiptir.
@@ -4619,7 +4674,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 420. [Figure 5 from Mounting structure of the fuel cell | Semantic Scholar](https://www.semanticscholar.org/paper/Mounting-structure-of-the-fuel-cell-剛司-片野/21624b27d5562ed24c68a9edd2e476da6710d733/figure/0)
+### 425. [Figure 5 from Mounting structure of the fuel cell | Semantic Scholar](https://www.semanticscholar.org/paper/Mounting-structure-of-the-fuel-cell-剛司-片野/21624b27d5562ed24c68a9edd2e476da6710d733/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için gereksinim duyulan bipolar plaka, membran elektrot takımı ve montaj mekanizmalarının teknik detaylarını içeren patent çizimlerini temsil etmektedir.
@@ -4630,7 +4685,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 421. [Resource Hub - Ballard](https://www.ballard.com/publication/fcmove-xd/)
+### 426. [Resource Hub - Ballard](https://www.ballard.com/publication/fcmove-xd/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel standartlarda PEM yakıt hücresi sistemlerini ve bu sistemlerin teknik tasarım detaylarını (bakiye tesisat/BOP ve stack entegrasyonu) içermektedir.
@@ -4641,7 +4696,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 422. [Fuel cell components, Ballard to scale production of its graphite ...](https://www.sustainabletruckvan.com/ballard-fuel-cell-manufacturing-bipolar-plates/)
+### 427. [Fuel cell components, Ballard to scale production of its graphite ...](https://www.sustainabletruckvan.com/ballard-fuel-cell-manufacturing-bipolar-plates/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel standartlara sahip yakıt hücresi sistemlerini temsil etmekte olup, biri sistem tasarımı evrimini gösteren teknik bir doküman, diğeri ise Ballard Power Systems'a ait ticari bir PEM yakıt hücresi yığınıdır.
@@ -4652,7 +4707,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 423. [Ballard announces global manufacturing strategy, including plan to ...](https://motortransport.co.uk/ballard-announces-global-manufacturing-strategy-including-plan-to-invest-130-million-manufacturing-facility-and-randd-in-china/228.article)
+### 428. [Ballard announces global manufacturing strategy, including plan to ...](https://motortransport.co.uk/ballard-announces-global-manufacturing-strategy-including-plan-to-invest-130-million-manufacturing-facility-and-randd-in-china/228.article)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel sınıf yakıt hücresi sistemi donanımını temsil etmektedir; referans görsel sistem tasarımı gelişimini gösterirken, aday görsel Ballard Power Systems'in PEM yakıt hücresi yığın teknolojisini fiziksel bir prototip olarak doğrulamaktadır.
@@ -4663,7 +4718,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 424. [PPT - Ionic ceramic conductors. Solid Oxide Fuell Cells (SOFCs ...](https://www.slideserve.com/yoland/ionic-ceramic-conductors-solid-oxide-fuell-cells-sofcs)
+### 429. [PPT - Ionic ceramic conductors. Solid Oxide Fuell Cells (SOFCs ...](https://www.slideserve.com/yoland/ionic-ceramic-conductors-solid-oxide-fuell-cells-sofcs)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, katı oksit yakıt hücresi (SOFC) yığınlarının teknik yapısını, bipolar plakaları ve montaj detaylarını içeren, kullanıcı gereksinimleriyle tam uyumlu teknik çizimler sunmaktadır.
@@ -4674,7 +4729,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 425. [PPT - Sustainable Artificial Horse: Fuel Cell Electric Prime Movers ...](https://www.slideserve.com/jesushanson/fuel-cell-electric-amp-hybrid-prime-movers-powerpoint-ppt-presentation)
+### 430. [PPT - Sustainable Artificial Horse: Fuel Cell Electric Prime Movers ...](https://www.slideserve.com/jesushanson/fuel-cell-electric-amp-hybrid-prime-movers-powerpoint-ppt-presentation)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, katı oksit yakıt hücresi (SOFC) yığınının yapısal montajını, bipolar plakaları ve sıkıştırma mekanizmasını gösteren teknik bir şematik olup, belirtilen gereksinimler ile tam uyumludur.
@@ -4685,7 +4740,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 426. [Horizon Educational - How to Build a Fuel Cell](https://www.horizoneducational.com/how-to-build-a-fuel-cell/t1488?currency=usd)
+### 431. [Horizon Educational - How to Build a Fuel Cell](https://www.horizoneducational.com/how-to-build-a-fuel-cell/t1488?currency=usd)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığın yapısının (bipolar plakalar ve membran elektrot takımı) teknik bir şemasını temsil etmekte olup, kullanıcı gereksinimlerinde belirtilen yakıt hücresi bileşenlerini görselleştirmektedir.
@@ -4696,7 +4751,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 427. [Characterization of Commercial Polymer–Carbon Composite Bipolar Plates ...](https://www.mdpi.com/2077-0375/12/11/1050)
+### 432. [Characterization of Commercial Polymer–Carbon Composite Bipolar Plates ...](https://www.mdpi.com/2077-0375/12/11/1050)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sistemlerinin endüstriyel tasarım evrimi ve bipolar plaka gibi kritik bileşenlerin teknik analizini içeren teknik dokümantasyonel içeriklerle uyumludur.
@@ -4707,7 +4762,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 428. [Types Of Bipolar Flow Channel Design | 3 Types Best For Fuel Cell ...](https://tmnetch.com/types-of-bipolar-flow-channel-design-for-fuel-cells/)
+### 433. [Types Of Bipolar Flow Channel Design | 3 Types Best For Fuel Cell ...](https://tmnetch.com/types-of-bipolar-flow-channel-design-for-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Birinci görsel yakıt hücresi sisteminin evrimsel bir tasarımını gösterirken, ikinci görsel bu sistemlerin temel bileşeni olan bipolar plaka akış kanallarının teknik çizimlerini sunmaktadır; her iki görsel de yakıt hücresi sistemi gereksinimleriyle doğrudan uyumludur.
@@ -4718,7 +4773,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 429. [Isometric illustration of a PEM fuel cell stack with layered membrane ...](https://www.vecteezy.com/vector-art/68538345-isometric-illustration-of-a-pem-fuel-cell-stack-with-layered-membrane-components-and-metallic-bolts-used-in-clean-energy-systems-and-hydrogen-power-generation)
+### 434. [Isometric illustration of a PEM fuel cell stack with layered membrane ...](https://www.vecteezy.com/vector-art/68538345-isometric-illustration-of-a-pem-fuel-cell-stack-with-layered-membrane-components-and-metallic-bolts-used-in-clean-energy-systems-and-hydrogen-power-generation)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan PEMFC stack donanımının teknik bir çizimini temsil etmekte olup kullanıcı gereksinimleriyle tam uyumludur.
@@ -4729,7 +4784,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 430. [Modeling of Reversible Solid Oxide Cell Stacks with an Open-Source ...](https://iopscience.iop.org/article/10.1149/1945-7111/ac9c32)
+### 435. [Modeling of Reversible Solid Oxide Cell Stacks with an Open-Source ...](https://iopscience.iop.org/article/10.1149/1945-7111/ac9c32)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınlarının termal ve akış analizi için kullanılan teknik bir CAD modelleme/simülasyon diyagramını temsil etmekte olup, talep edilen yakıt hücresi sistemi bileşenlerini ve çalışma prensiplerini teknik düzeyde doğrulamaktadır.
@@ -4740,7 +4795,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 431. [The Role of Bi-Polar Plate Design and the Start-Up Protocol in the ...](https://www.mdpi.com/1996-1073/13/14/3552)
+### 436. [The Role of Bi-Polar Plate Design and the Start-Up Protocol in the ...](https://www.mdpi.com/1996-1073/13/14/3552)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sisteminin temelini oluşturan bipolar plaka, membran elektrot takımı ve yığın yapısını gösteren teknik bir şema olup kullanıcı gereksinimleri ile tam uyumludur.
@@ -4751,7 +4806,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 432. [Exchange Membrane Cell Stock Illustrations – 141 Exchange Membrane Cell ...](https://www.dreamstime.com/illustration/exchange-membrane-cell.html)
+### 437. [Exchange Membrane Cell Stock Illustrations – 141 Exchange Membrane Cell ...](https://www.dreamstime.com/illustration/exchange-membrane-cell.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel yapı taşları olan bipolar plakalar ve membran elektrot takımının (MEA) detaylı bir teknik patlatılmış görünümünü sunarak kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -4762,7 +4817,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 433. [Harog's graphite bipolar plates for redox flow batteries | FILO LI ...](https://www.linkedin.com/posts/喆-李-39128b241_redox-flow-batteries-graphite-bipolar-plates-activity-7327855478053445632-J8ba)
+### 438. [Harog's graphite bipolar plates for redox flow batteries | FILO LI ...](https://www.linkedin.com/posts/喆-李-39128b241_redox-flow-batteries-graphite-bipolar-plates-activity-7327855478053445632-J8ba)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel yakıt hücresi sistem tasarımını gösterirken, aday görsel bu sistemlerin kritik bir bileşeni olan grafit bipolar plakaların teknik özelliklerini ve üretim verilerini içermektedir.
@@ -4773,7 +4828,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 434. [Figure 2 from Reversible operation of a pressurized solid oxide cell ...](https://www.semanticscholar.org/paper/Reversible-operation-of-a-pressurized-solid-oxide-Jensen-Langnickel/1f3d705e0d024aa5bb04c389f3f481418265b9e8/figure/2)
+### 439. [Figure 2 from Reversible operation of a pressurized solid oxide cell ...](https://www.semanticscholar.org/paper/Reversible-operation-of-a-pressurized-solid-oxide-Jensen-Langnickel/1f3d705e0d024aa5bb04c389f3f481418265b9e8/figure/2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, katı oksit yakıt hücresi (SOFC) sisteminin teknik şemasını, gaz akış hatları, basınç yönetimi ve montaj sıkıştırma bileşenleri ile tanımlanan teknik gereksinimlere uygun bir şekilde göstermektedir.
@@ -4784,7 +4839,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 435. [How to control fuel cell stack for mass production](https://www.damgroup.fr/en/portfolio/fuel-cell-stack-testing-and-assembly-line/)
+### 440. [How to control fuel cell stack for mass production](https://www.damgroup.fr/en/portfolio/fuel-cell-stack-testing-and-assembly-line/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sistemlerinin endüstriyel üretim hattı, sızıntı testi ve yığınlama süreçlerine yönelik teknik ekipman yapılandırmasını temsil etmektedir.
@@ -4795,7 +4850,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 436. [Mechanical Analysis of PEM Fuel Cell Stack Design (English shop ...](https://cuvillier.de/en/shop/publications/7247-mechanical-analysis-of-pem-fuel-cell-stack-design)
+### 441. [Mechanical Analysis of PEM Fuel Cell Stack Design (English shop ...](https://cuvillier.de/en/shop/publications/7247-mechanical-analysis-of-pem-fuel-cell-stack-design)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, PEM yakıt hücresi yığınına ait mekanik tasarım ve analiz dokümanını temsil etmekte olup, kullanıcı gereksinimlerinde belirtilen teknik çizim ve montaj plakası odaklı teknik kapsamla uyumludur.
@@ -4806,7 +4861,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 437. [The Mechanical Characteristics of the Neck Zone for a PEMFC Stack](https://www.mdpi.com/1996-1073/16/4/2038)
+### 442. [The Mechanical Characteristics of the Neck Zone for a PEMFC Stack](https://www.mdpi.com/1996-1073/16/4/2038)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve tasarım evrimini konu almaktadır; ilk görsel sistem düzeyinde bir evrimi, ikinci görsel ise sistemin temel yapı taşı olan bipolar plaka akış kanallarının teknik detaylarını göstermektedir.
@@ -4817,7 +4872,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 438. [Figure 1.1 from THERMODYNAMIC OPTIMIZATION OF A PLANAR SOLID OXIDE FUEL ...](https://www.semanticscholar.org/paper/THERMODYNAMIC-OPTIMIZATION-OF-A-PLANAR-SOLID-OXIDE-Ford/9154bf73b146022e7fdedc77cf9205f9b94ac050/figure/0)
+### 443. [Figure 1.1 from THERMODYNAMIC OPTIMIZATION OF A PLANAR SOLID OXIDE FUEL ...](https://www.semanticscholar.org/paper/THERMODYNAMIC-OPTIMIZATION-OF-A-PLANAR-SOLID-OXIDE-Ford/9154bf73b146022e7fdedc77cf9205f9b94ac050/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve çalışma prensiplerini temsil etmektedir; birinci görsel ticari bir sistemin evrimini, ikinci görsel ise PEM yakıt hücresi yığınının teknik kesit ve yapısal tasarım şemasını göstermektedir.
@@ -4828,7 +4883,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 439. [Getting Electricity From Solid Oxide Fuel Cell](https://electrical-engineering-portal.com/getting-electricity-from-solid-oxide-fuel-cell)
+### 444. [Getting Electricity From Solid Oxide Fuel Cell](https://electrical-engineering-portal.com/getting-electricity-from-solid-oxide-fuel-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM ve katı oksit yakıt hücresi yığınlarının temel çalışma prensibini ve katman yapısını açıklayan teknik bir şemadır; kullanıcı gereksinimlerinde belirtilen yakıt hücresi sistemi bileşenleri ile tam uyumludur.
@@ -4839,7 +4894,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 440. [A long stack assembly fixing device and assembly method of a fuel cell ...](https://eureka.patsnap.com/patent-CN109103486A)
+### 445. [A long stack assembly fixing device and assembly method of a fuel cell ...](https://eureka.patsnap.com/patent-CN109103486A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerine ait olup, aday görsel, montaj sıkıştırma plakaları ve yapısal destek çerçevelerini içeren teknik bir patent çizimidir.
@@ -4850,7 +4905,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 441. [Enhancing Proton Exchange Membrane Fuel Cell (PEMFC) Performance ...](https://www.mbi-journals.com/index.php/riestech/article/view/94)
+### 446. [Enhancing Proton Exchange Membrane Fuel Cell (PEMFC) Performance ...](https://www.mbi-journals.com/index.php/riestech/article/view/94)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen yakıt hücresi sisteminin temel bileşeni olan bipolar plaka akış kanallarına ait ANSYS ortamında yapılmış teknik bir akış simülasyonunu göstermektedir.
@@ -4861,7 +4916,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 442. [Membrane Electrode Assembly (MEA) Lifetime in PEM Plants](https://www.hualihg.com/news/Green_Hydrogen/Megawatt_PEM_Electrolyzers/Membrane_Electrode_Assembly_MEA_Lifetime_What_Shortens_It_First_in_Real_Plants.html)
+### 447. [Membrane Electrode Assembly (MEA) Lifetime in PEM Plants](https://www.hualihg.com/news/Green_Hydrogen/Megawatt_PEM_Electrolyzers/Membrane_Electrode_Assembly_MEA_Lifetime_What_Shortens_It_First_in_Real_Plants.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi stack bileşenlerini, bipolar plakaları ve montaj test düzeneğini endüstriyel standartlara uygun olarak detaylı bir şekilde sergilemektedir.
@@ -4872,7 +4927,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 443. [Membrane Electrode Assembly (MEA) Lifetime in PEM](https://www.hualihg.com/news/Green_Hydrogen/Megawatt_PEM_Electrolyzers/MEA_Lifetime_in_PEM_Electrolyzers_Which_Test_Data_Is_Actually_Useful_.html)
+### 448. [Membrane Electrode Assembly (MEA) Lifetime in PEM](https://www.hualihg.com/news/Green_Hydrogen/Megawatt_PEM_Electrolyzers/MEA_Lifetime_in_PEM_Electrolyzers_Which_Test_Data_Is_Actually_Useful_.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sistemi tasarım evrimini gösterirken, görsel 2 bu sistemlerin geliştirilmesinde kullanılan laboratuvar tipi PEM elektroliz/yakıt hücresi test düzeneğini temsil etmektedir; her ikisi de yakıt hücresi teknolojisi ve stack donanımı kategorisinde yer almaktadır.
@@ -4883,7 +4938,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 444. [Figure 1 from Fabrication of a Planar Solid Oxide Fuel Cell by Tape ...](https://www.semanticscholar.org/paper/Fabrication-of-a-Planar-Solid-Oxide-Fuel-Cell-by-Kawada-Sakai/40c15c51be7909972d09fa9758ab68edd54ef592/figure/0)
+### 449. [Figure 1 from Fabrication of a Planar Solid Oxide Fuel Cell by Tape ...](https://www.semanticscholar.org/paper/Fabrication-of-a-Planar-Solid-Oxide-Fuel-Cell-by-Kawada-Sakai/40c15c51be7909972d09fa9758ab68edd54ef592/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve çalışma prensibini temsil etmektedir; birinci görsel ticari sistem evrimini gösterirken, ikinci görsel katı oksit yakıt hücresi yığınının teknik şematik yapısını detaylandırmaktadır.
@@ -4894,7 +4949,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 445. [Energies | Special Issue : Emerging Materials and Fabrication Methods ...](https://www.mdpi.com/journal/energies/special_issues/Emerging_Materials_and_Fabrication_Methods_for_Solid_Oxide_Fuel_Cells)
+### 450. [Energies | Special Issue : Emerging Materials and Fabrication Methods ...](https://www.mdpi.com/journal/energies/special_issues/Emerging_Materials_and_Fabrication_Methods_for_Solid_Oxide_Fuel_Cells)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sistemlerinin hem sistem seviyesinde (Reference) hem de hücre yığını (Stack) bazında bileşen seviyesinde (Candidate) teknik tasarımlarını ve yapılandırmalarını temsil eden teknik dokümantasyonel içeriklerdir.
@@ -4905,7 +4960,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 446. [Bipolar Plates and Their Critical Role in Fuel Cells - Interplex](https://interplex.com/resources/bipolar-plates-and-their-critical-role-in-fuel-cells-2/)
+### 451. [Bipolar Plates and Their Critical Role in Fuel Cells - Interplex](https://interplex.com/resources/bipolar-plates-and-their-critical-role-in-fuel-cells-2/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınına ait membran elektrot takımı (MEA) ve bipolar plaka bileşenlerini gösteren detaylı bir teknik çizim olup, belirtilen PEM yakıt hücresi donanım gereksinimleriyle tam uyumludur.
@@ -4916,7 +4971,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 447. [Figure 3 from An Advanced Anode Supported Solid Oxide Fuel Cell Flow ...](https://www.semanticscholar.org/paper/An-Advanced-Anode-Supported-Solid-Oxide-Fuel-Cell-Xu-Qu/5f537d12f7dd25ebc5f01635a9269fa539c6d398/figure/2)
+### 452. [Figure 3 from An Advanced Anode Supported Solid Oxide Fuel Cell Flow ...](https://www.semanticscholar.org/paper/An-Advanced-Anode-Supported-Solid-Oxide-Fuel-Cell-Xu-Qu/5f537d12f7dd25ebc5f01635a9269fa539c6d398/figure/2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bir bileşeni olan bipolar plaka akış kanalları için teknik bir tasarım şeması sunmaktadır ve kullanıcı gereksinimlerinde belirtilen teknik detaylarla doğrudan örtüşmektedir.
@@ -4927,7 +4982,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 448. [Figure 5 from An Advanced Anode Supported Solid Oxide Fuel Cell Flow ...](https://www.semanticscholar.org/paper/An-Advanced-Anode-Supported-Solid-Oxide-Fuel-Cell-Xu-Qu/5f537d12f7dd25ebc5f01635a9269fa539c6d398/figure/3)
+### 453. [Figure 5 from An Advanced Anode Supported Solid Oxide Fuel Cell Flow ...](https://www.semanticscholar.org/paper/An-Advanced-Anode-Supported-Solid-Oxide-Fuel-Cell-Xu-Qu/5f537d12f7dd25ebc5f01635a9269fa539c6d398/figure/3)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 sistem düzeyinde bir yakıt hücresi ünitesini temsil ederken, Görsel 2 bu sistemin temel bileşeni olan bipolar plaka akış kanallarının teknik tasarım çizimini temsil etmektedir ve kullanıcı gereksinimleri ile tam uyumludur.
@@ -4938,7 +4993,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 449. [Toward the Adoption of a Photocatalytic Membrane Electrode Assembly (P ...](https://www.mdpi.com/2071-1050/17/22/10037)
+### 454. [Toward the Adoption of a Photocatalytic Membrane Electrode Assembly (P ...](https://www.mdpi.com/2071-1050/17/22/10037)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sisteminin evrimini gösterirken, Görsel 2 bu sistemlerin temelini oluşturan PEM yakıt hücresi yığınına (stack) ait teknik bir şema ve montaj diyagramını temsil etmektedir.
@@ -4949,7 +5004,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 450. [Simplified schematic of ballard mk5-e based pgs-105b system.](https://www.academia.edu/figures/25505167/figure-3-simplified-schematic-of-ballard-mk-based-pgs-system)
+### 455. [Simplified schematic of ballard mk5-e based pgs-105b system.](https://www.academia.edu/figures/25505167/figure-3-simplified-schematic-of-ballard-mk-based-pgs-system)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de bir yakıt hücresi sisteminin mimarisini ve çalışma prensibini tanımlayan teknik belgelerdir; birinci görsel ticari bir tasarımın evrimini gösterirken, ikincisi sistemin temel işlevsel şemasını sunmaktadır.
@@ -4960,7 +5015,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 451. [Assembly technology](https://www.ebz-group.com/en/technology-fields/assembly-technology)
+### 456. [Assembly technology](https://www.ebz-group.com/en/technology-fields/assembly-technology)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel yakıt hücresi sistemlerinin tasarım evrelerini ve teknik mimarisini temsil etmektedir; birinci görsel bir ürün evrim şemasını, ikinci görsel ise yakıt hücresi sistemleri için gereken karmaşık akış ve tesisat diyagramını içeren teknik bir çizimi ifade eder.
@@ -4971,7 +5026,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 452. [Membrane Electrode Assembly Fabrication Process for Directly Coating ...](https://iopscience.iop.org/article/10.1149/2.103206jes)
+### 457. [Membrane Electrode Assembly Fabrication Process for Directly Coating ...](https://iopscience.iop.org/article/10.1149/2.103206jes)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik bileşenlerini (biri sistem düzeyinde tasarım evrimini, diğeri ise membran elektrot takımı bileşenlerini) tanımladığı için yakıt hücresi sistemleri kategorisinde teknik olarak uyumludur.
@@ -4982,7 +5037,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 453. [Gas Diffusion Layers | Fuel Cells | CAPLINQ](https://www.caplinq.com/renewable-energy/fuel-cells/gas-diffusion-layers/)
+### 458. [Gas Diffusion Layers | Fuel Cells | CAPLINQ](https://www.caplinq.com/renewable-energy/fuel-cells/gas-diffusion-layers/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve tasarım evrimini teknik detaylarıyla temsil eden, PEM yakıt hücresi stack teknolojisi ile doğrudan ilişkili belgelerdir.
@@ -4993,7 +5048,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 454. [Review: Modeling and Simulation of Membrane Electrode Material ...](https://www.mdpi.com/2079-6412/12/8/1145)
+### 459. [Review: Modeling and Simulation of Membrane Electrode Material ...](https://www.mdpi.com/2079-6412/12/8/1145)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem bileşenlerini ve PEMFC yığın mimarisini temsil etmekte olup, biri sistem seviyesinde tasarım evrimini, diğeri ise membran elektrot takımı (MEA) katman yapısını teknik olarak tanımlamaktadır.
@@ -5004,7 +5059,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 455. [Figure 2 from Design and Investigation of Honeycomb End Plates for PEM ...](https://www.semanticscholar.org/paper/Design-and-Investigation-of-Honeycomb-End-Plates-Habibnia-Tamami/0648b836f945b1360a7db1a340f60af1693e7fb1/figure/2)
+### 460. [Figure 2 from Design and Investigation of Honeycomb End Plates for PEM ...](https://www.semanticscholar.org/paper/Design-and-Investigation-of-Honeycomb-End-Plates-Habibnia-Tamami/0648b836f945b1360a7db1a340f60af1693e7fb1/figure/2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, kullanıcı gereksinimlerinde belirtilen yakıt hücresi sistemleri ve bunların temel bileşenlerini (mekanik yapısal tasarım) temsil eden teknik dokümantasyonel içeriklerdir.
@@ -5015,7 +5070,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 456. [Solid oxide fuel cell stack and packet designs - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN1316644C)
+### 461. [Solid oxide fuel cell stack and packet designs - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN1316644C)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sistemlerinde kullanılan bipolar plaka ve membran elektrot takımı bileşenlerinin teknik patent çizimlerini içermekte olup, sistemin temel teknik gereksinimlerini karşılamaktadır.
@@ -5026,7 +5081,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 457. [Figure 2 from Multiscale modeling of degradation of full solid oxide ...](https://www.semanticscholar.org/paper/Multiscale-modeling-of-degradation-of-full-solid-Rizvandi-Miao/4e1462383191e347c217cad14886c8c988d6d29c/figure/2)
+### 462. [Figure 2 from Multiscale modeling of degradation of full solid oxide ...](https://www.semanticscholar.org/paper/Multiscale-modeling-of-degradation-of-full-solid-Rizvandi-Miao/4e1462383191e347c217cad14886c8c988d6d29c/figure/2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan membran elektrot takımı ve akış kanalı geometrisine ait detaylı bir teknik çizimdir ve kullanıcı gereksinimleri ile tam uyumludur.
@@ -5037,7 +5092,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 458. [Figure 13 - Review of bipolar plates in PEM fuel cells:](https://www.academia.edu/figures/7481267/figure-13-review-of-bipolar-plates-in-pem-fuel-cells-flow)
+### 463. [Figure 13 - Review of bipolar plates in PEM fuel cells:](https://www.academia.edu/figures/7481267/figure-13-review-of-bipolar-plates-in-pem-fuel-cells-flow)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan bipolar plaka akış kanal tasarımını teknik çizim olarak başarıyla temsil etmektedir.
@@ -5048,7 +5103,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 459. [Frontiers | Advancements and challenges in design of flow field plates ...](https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2025.1506011/full)
+### 464. [Frontiers | Advancements and challenges in design of flow field plates ...](https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2025.1506011/full)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sisteminin çalışma prensibini ve membran elektrot takımı bileşenlerini teknik şema düzeyinde başarıyla tanımlamaktadır.
@@ -5059,7 +5114,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 460. [Solid Oxide Fuel Cell Stack with High Electrical Efficiency | NTT ...](https://www.ntt-review.jp/archive/ntttechnical.php?contents=ntr200910sf3.html)
+### 465. [Solid Oxide Fuel Cell Stack with High Electrical Efficiency | NTT ...](https://www.ntt-review.jp/archive/ntttechnical.php?contents=ntr200910sf3.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin endüstriyel tasarım, teknik çalışma prensipleri ve yakıt hücresi yığını (stack) mimarisini teknik düzeyde açıklamaktadır.
@@ -5070,7 +5125,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 461. [Dynamic Modeling of a Parallel-Connected Solid Oxide Fuel Cell Stack System](https://www.mdpi.com/1996-1073/13/2/501)
+### 466. [Dynamic Modeling of a Parallel-Connected Solid Oxide Fuel Cell Stack System](https://www.mdpi.com/1996-1073/13/2/501)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin endüstriyel tasarım, evrimsel gelişim ve teknik şematik mimarisi ile ilgili teknik dokümantasyon standartlarını karşılamaktadır.
@@ -5081,7 +5136,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 462. [Fuel cell stack compression assembly - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20060188771A1)
+### 467. [Fuel cell stack compression assembly - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20060188771A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan membran elektrot takımı ve montaj sıkıştırma plakalarını içeren teknik bir bileşen çizimidir ve kullanıcı gereksinimlerindeki teknik dokümantasyon tanımıyla örtüşmektedir.
@@ -5092,7 +5147,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 463. [Technology | SSR Engineering](https://www.ssr-engineering.com/technology)
+### 468. [Technology | SSR Engineering](https://www.ssr-engineering.com/technology)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik bileşenlerini (sistem seviyesinde entegrasyon ve yığın seviyesinde montaj parçaları) temsil eden, endüstri standardı PEM/SOFC tasarım dokümantasyonu ile uyumlu içeriklerdir.
@@ -5103,7 +5158,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 464. [PEM fuel Cell Product Portfolio - Ballard - PDF Catalogs | Technical ...](https://pdf.directindustry.com/pdf/ballard/pem-fuel-cell-product-portfolio/22779-160251.html)
+### 469. [PEM fuel Cell Product Portfolio - Ballard - PDF Catalogs | Technical ...](https://pdf.directindustry.com/pdf/ballard/pem-fuel-cell-product-portfolio/22779-160251.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel yakıt hücresi sistemlerinin teknik tasarım ve donanım özelliklerini belgeleyen, PEM teknolojisine dayalı sistem mimarilerini temsil eden dokümanlardır.
@@ -5114,7 +5169,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 465. [Fcvelocity-Hd Spec Sheet , High Performance Fuel Cell Stack – UOTDCZ](https://thomas-caspari.de/fcvelocityhd-spec-sheet-high-performance-fuel-cell-stack/)
+### 470. [Fcvelocity-Hd Spec Sheet , High Performance Fuel Cell Stack – UOTDCZ](https://thomas-caspari.de/fcvelocityhd-spec-sheet-high-performance-fuel-cell-stack/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, her ikisi de endüstriyel ölçekte sabit PEM yakıt hücresi sistemlerini temsil eden teknik dokümantasyon ve tasarım evrimini içeren eşdeğer sistem verileridir.
@@ -5125,7 +5180,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 466. [Fuel cell stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-US8007950B2)
+### 471. [Fuel cell stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-US8007950B2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan membran elektrot takımı ve bipolar plaka akış kanallarının teknik şemasını göstermekte olup kullanıcı gereksinimleri ile tam uyumludur.
@@ -5136,7 +5191,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 467. [PPT - Example: Structural Analysis of a Bipolar Plate in a Fuel Cell ...](https://www.slideserve.com/logan-franklin/example-structural-analysis-of-a-bipolar-plate-in-a-fuel-cell-stack)
+### 472. [PPT - Example: Structural Analysis of a Bipolar Plate in a Fuel Cell ...](https://www.slideserve.com/logan-franklin/example-structural-analysis-of-a-bipolar-plate-in-a-fuel-cell-stack)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temel bileşenlerinden olan bipolar plakanın mühendislik analizine (FEA/Mesh) yönelik teknik bir çizim ve modelleme verisini temsil etmektedir.
@@ -5147,7 +5202,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 468. [Design and Analysis of Bipolar Plate for 500w Pem Fuel Cell Stack ...](https://www.semanticscholar.org/paper/Design-and-Analysis-of-Bipolar-Plate-for-500w-Pem-Kalaiyarasan-Srinivasan/74d8c2aad77f72794c8524cca20b5ede48d6a958)
+### 473. [Design and Analysis of Bipolar Plate for 500w Pem Fuel Cell Stack ...](https://www.semanticscholar.org/paper/Design-and-Analysis-of-Bipolar-Plate-for-500w-Pem-Kalaiyarasan-Srinivasan/74d8c2aad77f72794c8524cca20b5ede48d6a958)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik analizini ve yapısal bileşenlerini (bipolar plakalar, MEA, membran) içeren teknik dokümantasyon niteliğindedir.
@@ -5158,7 +5213,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 469. [Download Layout And Operation Of A Typical Pem Fuel Cell Stack - Fuel ...](https://www.pngkey.com/maxpic/u2w7i1i1o0y3t4i1/)
+### 474. [Download Layout And Operation Of A Typical Pem Fuel Cell Stack - Fuel ...](https://www.pngkey.com/maxpic/u2w7i1i1o0y3t4i1/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sisteminin çalışma prensibini ve membran elektrot takımı (MEA) ile bipolar plaka yapılarını teknik bir şema olarak başarılı bir şekilde açıklamaktadır.
@@ -5169,7 +5224,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 470. [PEM Electrolysis for Hydrogen Production: Efficiency, Benefits, and ...](https://heletitaniumhydrogen.com/sustainable-hydrogen-production-understanding-pem-electrolysis-technology/)
+### 475. [PEM Electrolysis for Hydrogen Production: Efficiency, Benefits, and ...](https://heletitaniumhydrogen.com/sustainable-hydrogen-production-understanding-pem-electrolysis-technology/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temel bileşeni olan PEMFC membran elektrot takımı ve bipolar plaka akış yapısını detaylandıran teknik bir şemadır ve kullanıcı gereksinimlerini teknik olarak tam karşılamaktadır.
@@ -5180,7 +5235,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 471. [Custom PEM Stacks for High Performance | OEM & Wholesale](https://heletitaniumhydrogen.com/custom-pem-stack-solutions/)
+### 476. [Custom PEM Stacks for High Performance | OEM & Wholesale](https://heletitaniumhydrogen.com/custom-pem-stack-solutions/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sistemi muhafazasını gösterirken, Görsel 2 bu sistemlerin temelini oluşturan PEM yığını (stack) iç bileşenlerinin teknik bir diyagramını sunmaktadır; her ikisi de yakıt hücresi sistem teknolojisi gereksinimlerini karşılamaktadır.
@@ -5191,7 +5246,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 472. [How do graphite bipolar plates work in fuel cells?](https://www.vet-china.com/news/how-do-graphite-bipolar-plates-work-in-fuel-cells/)
+### 477. [How do graphite bipolar plates work in fuel cells?](https://www.vet-china.com/news/how-do-graphite-bipolar-plates-work-in-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin genel mimarisini gösterirken, aday görsel bu sistemlerin temel bileşeni olan bipolar plakaların teknik tasarım ve akış kanalı detaylarını göstermektedir.
@@ -5202,7 +5257,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 473. [Improvement of Blocked Long-Straight Flow Channels in Proton Exchange ...](https://www.mdpi.com/2076-3417/14/1/428)
+### 478. [Improvement of Blocked Long-Straight Flow Channels in Proton Exchange ...](https://www.mdpi.com/2076-3417/14/1/428)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temelini oluşturan bipolar plaka ve membran elektrot takımı (MEA) bileşenlerinin teknik şemasını ve akış kanalı yapısını detaylı bir şekilde göstermektedir.
@@ -5213,7 +5268,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 474. [Materials for PEM Fuel Cells 2026-2036: Technologies, Markets, Players ...](https://www.idtechex.com/en/research-report/materials-for-pem-fuel-cells/1133)
+### 479. [Materials for PEM Fuel Cells 2026-2036: Technologies, Markets, Players ...](https://www.idtechex.com/en/research-report/materials-for-pem-fuel-cells/1133)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi teknolojisini ele almaktadır; birincisi sistem seviyesinde tasarım evrimini, ikincisi ise kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi yığınının teknik bileşenlerini göstermektedir.
@@ -5224,7 +5279,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 475. [El papel de las placas bipolares metálicas en las pilas de combustible PEM](https://tmnetch.com/es/understanding-metallic-bipolar-plates-for-pem-fuel-cells/)
+### 480. [El papel de las placas bipolares metálicas en las pilas de combustible PEM](https://tmnetch.com/es/understanding-metallic-bipolar-plates-for-pem-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik bileşenlerini temsil etmektedir; referans görsel sistem seviyesindeki tasarımı, aday görsel ise sistemin temelini oluşturan membran elektrot takımı ve bipolar plaka detaylarını göstermektedir.
@@ -5235,7 +5290,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 476. [Integrated Membrane-Electrode-Assembly Photoelectrochemical Cell under ...](https://iopscience.iop.org/article/10.1149/2.0041905jes)
+### 481. [Integrated Membrane-Electrode-Assembly Photoelectrochemical Cell under ...](https://iopscience.iop.org/article/10.1149/2.0041905jes)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem bileşenlerini; özellikle membran elektrot takımı, bipolar plakalar ve montaj sıkıştırma donanımlarını teknik detaylarıyla temsil etmektedir.
@@ -5246,7 +5301,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 477. [Hydrogen Fuel Cell Cars: Maintenance Challenges and Solutions 🚗💧 - DIY ...](https://procarmanuals.com/hydrogen-fuel-cell-cars-maintenance-challenges-and-solutions-🚗💧/)
+### 482. [Hydrogen Fuel Cell Cars: Maintenance Challenges and Solutions 🚗💧 - DIY ...](https://procarmanuals.com/hydrogen-fuel-cell-cars-maintenance-challenges-and-solutions-🚗💧/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de bir yakıt hücresi sisteminin temel bileşenlerini ve çalışma prensibini teknik dokümantasyon bağlamında açıklamaktadır; görsel 1 sistem düzeyinde evrimi gösterirken, görsel 2 bu sistemlerin kalbini oluşturan PEM hücresi yığınının patlatılmış teknik görünümünü temsil etmektedir.
@@ -5257,7 +5312,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 478. [Development of a Hydrogen Fuel Cell Prototype Vehicle Supported by ...](https://www.mdpi.com/1996-1073/17/7/1519)
+### 483. [Development of a Hydrogen Fuel Cell Prototype Vehicle Supported by ...](https://www.mdpi.com/1996-1073/17/7/1519)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de PEM yakıt hücresi sistem mimarisini ve entegrasyonunu teknik bir perspektiften ele alan endüstriyel tasarım şemalarıdır.
@@ -5268,7 +5323,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 479. [Fuel Cell Bipolar Plate Design Features - Fuel Cell Coating - Cheersonic](https://www.cheersonic.com/fuel-cell-bipolar-plate-design-features/)
+### 484. [Fuel Cell Bipolar Plate Design Features - Fuel Cell Coating - Cheersonic](https://www.cheersonic.com/fuel-cell-bipolar-plate-design-features/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sistemlerinde kullanılan bipolar plaka ve membran elektrot takımı (MEGA) bileşenlerinin teknik akış diyagramını içermektedir ve kullanıcı gereksinimleriyle tam olarak örtüşmektedir.
@@ -5279,7 +5334,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 480. [Helping the Hydrogen Fuel Cell Industry with Fuel Cell Bipolar Plate ...](https://www.neograf.com/2024/01/02/helping-the-hydrogen-fuel-cell-industry-with-fuel-cell-bipolar-plate-design-assistance/)
+### 485. [Helping the Hydrogen Fuel Cell Industry with Fuel Cell Bipolar Plate ...](https://www.neograf.com/2024/01/02/helping-the-hydrogen-fuel-cell-industry-with-fuel-cell-bipolar-plate-design-assistance/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sistemlerinde kullanılan bipolar plaka akış kanallarının ve membran elektrot takımının teknik çalışma prensibini açıklayan şematik bir çizimdir ve kullanıcı gereksinimleriyle doğrudan uyumludur.
@@ -5290,7 +5345,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 481. [Fuel Cell Stacks - Improvement of durability of membrane electrode ...](https://hydrogen-central.com/fuel-cell-stacks-improvement-of-durability-of-membrane-electrode-assembly-by-frame-sealing-structure-in-temperature-shock/)
+### 486. [Fuel Cell Stacks - Improvement of durability of membrane electrode ...](https://hydrogen-central.com/fuel-cell-stacks-improvement-of-durability-of-membrane-electrode-assembly-by-frame-sealing-structure-in-temperature-shock/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi yığınına ait bipolar plaka (BPP) ve membran elektrot takımı (MEA) yapısını detaylandıran teknik bir çizimdir.
@@ -5301,7 +5356,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 482. [Planar SOFC Stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20120100453A1)
+### 487. [Planar SOFC Stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20120100453A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve istif mimarisini temsil etmektedir; birinci görsel sistem düzeyinde bir evrim tasarımını gösterirken, ikinci görsel bu sistemlerin temelini oluşturan membran elektrot takımı ve bipolar plaka istif montajının teknik detaylarını içeren patent tipi bir çizimdir.
@@ -5312,7 +5367,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 483. [Development and production of SOFC component base and stacks with power ...](http://www.issp.ac.ru/main/index.php/en/innovation/1150-development-and-production-of-sofc-component-base-and-stacks-with-power-output-of-500-1000-w-at-the-institute-of-solid-state-physics-ras.html)
+### 488. [Development and production of SOFC component base and stacks with power ...](http://www.issp.ac.ru/main/index.php/en/innovation/1150-development-and-production-of-sofc-component-base-and-stacks-with-power-output-of-500-1000-w-at-the-institute-of-solid-state-physics-ras.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan membran elektrot takımı ve bipolar plaka yığın yapısını gösteren teknik bir CAD çizimi olup, kullanıcı gereksinimlerindeki teknik dokümantasyon tanımıyla tam uyumludur.
@@ -5323,7 +5378,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 484. [US20180191018A1 - Frame for fuel cell and fuel cell stack structure ...](https://patents.google.com/patent/US20180191018A1/en)
+### 489. [US20180191018A1 - Frame for fuel cell and fuel cell stack structure ...](https://patents.google.com/patent/US20180191018A1/en)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve tasarım evrimini konu almaktadır; ilk görsel sistemin genel mimarisini, ikinci görsel ise yakıt hücresi yığınları için teknik bir akış kanalı çizimini temsil etmektedir.
@@ -5334,7 +5389,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 485. [Challenges and Solutions for Fuel Cell stacks in Transportation ...](https://iopscience.iop.org/article/10.1149/1945-7111/adb7c4)
+### 490. [Challenges and Solutions for Fuel Cell stacks in Transportation ...](https://iopscience.iop.org/article/10.1149/1945-7111/adb7c4)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan membran elektrot takımı (MEA), bipolar plakalar ve montaj sıkıştırma plakalarını içeren teknik bir bileşen çizimidir; Görsel 1 ise bu tür sistemlerin entegre edildiği endüstriyel bir cihazın evrimini göstermektedir.
@@ -5345,7 +5400,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 486. [(a) schematic diagram of the cross section of a sofc unit](https://www.academia.edu/figures/4012089/figure-76-schematic-diagram-of-the-cross-section-of-sofc)
+### 491. [(a) schematic diagram of the cross section of a sofc unit](https://www.academia.edu/figures/4012089/figure-76-schematic-diagram-of-the-cross-section-of-sofc)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, katı oksit yakıt hücresi (SOFC) yığını donanım bileşenlerinin teknik çizimini ve katmanlı yapısını detaylı bir şekilde göstermektedir; bu da kullanıcı gereksinimlerinde belirtilen teknik dokümantasyon ile doğrudan örtüşmektedir.
@@ -5356,7 +5411,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 487. [Fuel Cell Stack Seals at Anthony Sears blog](https://storage.googleapis.com/dbvtrnookcgffe/fuel-cell-stack-seals.html)
+### 492. [Fuel Cell Stack Seals at Anthony Sears blog](https://storage.googleapis.com/dbvtrnookcgffe/fuel-cell-stack-seals.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi bileşenleri (MEA ve bipolar plakalar) ile stack üretim sürecini gösteren teknik bir şema içermektedir.
@@ -5367,7 +5422,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 488. [Low-Temperature Fuel Cell Membrane Electrode Assembly Processing Techniques](https://www.fuelcellstore.com/blog-section/low-temperature-fuel-cell-mea-processing-techniques)
+### 493. [Low-Temperature Fuel Cell Membrane Electrode Assembly Processing Techniques](https://www.fuelcellstore.com/blog-section/low-temperature-fuel-cell-mea-processing-techniques)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1, ticari bir yakıt hücresi sisteminin evrimini ve entegrasyonunu gösterirken, Görsel 2 bu sistemlerin temelini oluşturan membran elektrot takımı (MEA) çalışma prensibini teknik şema ile açıklamaktadır.
@@ -5378,7 +5433,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 489. [New system revolutionizes production of fuel cell bipolar plates ...](https://hydrogen-central.com/new-system-revolutionizes-production-of-fuel-cell-bipolar-plates/)
+### 494. [New system revolutionizes production of fuel cell bipolar plates ...](https://hydrogen-central.com/new-system-revolutionizes-production-of-fuel-cell-bipolar-plates/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi yığınlarının imalatında kullanılan bipolar plaka akış kanallarının oluşturulması için kullanılan hassas bir işleme veya şekillendirme kalıbını gösterdiğinden kullanıcı gereksinimleri ile teknik uyum içerisindedir.
@@ -5389,7 +5444,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 490. [Graphite Bipolar Plates for Hydrogen Fuel Cells | Harog Technology](https://en.harog.net/graphite-bipolar-plate.html)
+### 495. [Graphite Bipolar Plates for Hydrogen Fuel Cells | Harog Technology](https://en.harog.net/graphite-bipolar-plate.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan bipolar plakaları ve montaj yığınını göstererek teknik gereksinimlerle doğrudan uyum sağlamaktadır.
@@ -5400,7 +5455,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 491. [H2Gatech 600W Hydrogen Fuel Cell Stack|Hydrogen Fuel Cell Stacks ...](https://www.h2gatech.com/hydrogen-fuel-cell-stacks/h2gatech-600w-hydrogen-fuel-cell-stack.html)
+### 496. [H2Gatech 600W Hydrogen Fuel Cell Stack|Hydrogen Fuel Cell Stacks ...](https://www.h2gatech.com/hydrogen-fuel-cell-stacks/h2gatech-600w-hydrogen-fuel-cell-stack.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi sistemlerinde kullanılan soğutma/havalandırma bloğu veya yığın çevre bileşenine ait teknik bir çizimdir ve istenen yakıt hücresi sistemi donanım gereksinimleriyle uyumludur.
@@ -5411,7 +5466,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 492. [Hydrogen Fuel Cell Stack Cutaway Energy Conversion Diagram with ...](https://www.dreamstime.com/hydrogen-fuel-cell-stack-cutaway-energy-conversion-diagram-technical-callouts-photorealistic-illustrating-air-flow-image461405790)
+### 497. [Hydrogen Fuel Cell Stack Cutaway Energy Conversion Diagram with ...](https://www.dreamstime.com/hydrogen-fuel-cell-stack-cutaway-energy-conversion-diagram-technical-callouts-photorealistic-illustrating-air-flow-image461405790)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM ve katı oksit yakıt hücresi yığın yapısını, bipolar plakalar ve anot/katot katmanlarını detaylandıran teknik bir şema olup kullanıcı gereksinimleriyle doğrudan uyumludur.
@@ -5422,7 +5477,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 493. [Do manufacturing sheet metal design fabrication laser cutting bending ...](https://www.fiverr.com/njambians/do-sheet-metal-design-for-manufacturing-fabrication-laser-cutting-dxf-files)
+### 498. [Do manufacturing sheet metal design fabrication laser cutting bending ...](https://www.fiverr.com/njambians/do-sheet-metal-design-for-manufacturing-fabrication-laser-cutting-dxf-files)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin montajı için gerekli olan sac levha ve şasi parçalarının teknik çizimlerini (CAD modelleriyle birlikte) içermektedir, bu da sistemin mekanik donanım gereksinimleriyle doğrudan örtüşmektedir.
@@ -5433,7 +5488,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 494. [Multi-Level Mathematical Modeling of Solid Oxide Fuel Cells | IntechOpen](https://www.intechopen.com/chapters/39364)
+### 499. [Multi-Level Mathematical Modeling of Solid Oxide Fuel Cells | IntechOpen](https://www.intechopen.com/chapters/39364)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temelini oluşturan bipolar plaka ve membran elektrot takımı (MEA) bileşenlerini teknik çizim seviyesinde detaylandırdığı için kullanıcı gereksinimleriyle uyumludur.
@@ -5444,7 +5499,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 495. [Frontiers | Experimental Study and Comparison of Various Designs of Gas ...](https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2014.00002/full)
+### 500. [Frontiers | Experimental Study and Comparison of Various Designs of Gas ...](https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2014.00002/full)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan bipolar plaka akış kanalları için teknik bir çizimdir ve kullanıcı gereksinimlerinde belirtilen teknik tasarım standartları ile doğrudan örtüşmektedir.
@@ -5455,7 +5510,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 496. [Ensuring Flawless Performance of Fuel Cell Separator Layers](https://www.azom.com/article.aspx?ArticleID=23257)
+### 501. [Ensuring Flawless Performance of Fuel Cell Separator Layers](https://www.azom.com/article.aspx?ArticleID=23257)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sisteminin temel bileşenlerini, bipolar plakaları ve membran elektrot takımını gösteren teknik bir şema olup, kullanıcının talep ettiği yakıt hücresi sistemi mimarisiyle doğrudan uyumludur.
@@ -5466,7 +5521,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 497. [A flat lay of a hydrogen fuel cell with diagrams and technical ...](https://stock.adobe.com/images/a-flat-lay-of-a-hydrogen-fuel-cell-with-diagrams-and-technical-schematics-representing-the-components-of-hydrogen-energy-technology/1031090309)
+### 502. [A flat lay of a hydrogen fuel cell with diagrams and technical ...](https://stock.adobe.com/images/a-flat-lay-of-a-hydrogen-fuel-cell-with-diagrams-and-technical-schematics-representing-the-components-of-hydrogen-energy-technology/1031090309)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi yığınına ait detaylı bir teknik çizim ve bileşen montaj yapısını temsil ederek, kullanıcı gereksinimlerinde belirtilen teknik dokümantasyon ve donanım standartları ile uyumludur.
@@ -5477,7 +5532,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 498. [(PDF) Review of bipolar plates in PEM fuel cells: Flow-field designs](https://www.academia.edu/27189334/Review_of_bipolar_plates_in_PEM_fuel_cells_Flow_field_designs)
+### 503. [(PDF) Review of bipolar plates in PEM fuel cells: Flow-field designs](https://www.academia.edu/27189334/Review_of_bipolar_plates_in_PEM_fuel_cells_Flow_field_designs)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi yığınlarında kullanılan tipik bir bipolar plaka akış kanalı teknik çizimidir ve kullanıcı gereksinimlerindeki teknik dokümantasyon kapsamı ile tam uyumludur.
@@ -5488,7 +5543,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 499. [Top 10 Sheet Metal Fabrication Components for New Energy | Be-cu.com](https://be-cu.com/blog/top-10-sheet-metal-fabrication-components-for-new-energy/)
+### 504. [Top 10 Sheet Metal Fabrication Components for New Energy | Be-cu.com](https://be-cu.com/blog/top-10-sheet-metal-fabrication-components-for-new-energy/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan bipolar plaka ve montaj sıkıştırma düzeneğini gösteren endüstriyel bir teknik ekipmandır ve belirtilen PEM yakıt hücresi gereksinimleri ile doğrudan uyumludur.
@@ -5499,7 +5554,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 500. [Mechanical Analysis of PEM Fuel Cell Stack Design – Cuvillier Verlag](https://cuvillier.de/de/shop/publications/7247-mechanical-analysis-of-pem-fuel-cell-stack-design)
+### 505. [Mechanical Analysis of PEM Fuel Cell Stack Design – Cuvillier Verlag](https://cuvillier.de/de/shop/publications/7247-mechanical-analysis-of-pem-fuel-cell-stack-design)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, PEM yakıt hücresi yığınının mekanik analizini ve tasarımını gösteren bir akademik kaynak olup yakıt hücresi sistemi gereksinimini karşılamaktadır.
@@ -5510,7 +5565,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 501. [High speed machining of aluminium end plate - Broxton](https://www.broxton.com/news/high-speed-machining-of-aluminium-end-plate/)
+### 506. [High speed machining of aluminium end plate - Broxton](https://www.broxton.com/news/high-speed-machining-of-aluminium-end-plate/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinde kullanılan metal bipolar plakaların CNC ile işlenme sürecini gösteren teknik bir imalat aşamasıdır ve sistemin donanım bileşenleri ile doğrudan ilişkilidir.
@@ -5521,7 +5576,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 502. [Hydrogen & EV Engineering](https://hydronixmobility.com/hydrogen-ev-engineering)
+### 507. [Hydrogen & EV Engineering](https://hydronixmobility.com/hydrogen-ev-engineering)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınına ait montaj sıkıştırma plakaları ve akış kanallarını içeren endüstriyel bir sistem donanımını teknik bir uygulama bağlamında sergilemektedir.
@@ -5532,7 +5587,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 503. [Optimization and design for additive manufacturing of a fuel cell end ...](https://pubs.aip.org/lia/jla/article/34/4/042027/2844042/Optimization-and-design-for-additive-manufacturing)
+### 508. [Optimization and design for additive manufacturing of a fuel cell end ...](https://pubs.aip.org/lia/jla/article/34/4/042027/2844042/Optimization-and-design-for-additive-manufacturing)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi yığınına ait montaj sıkıştırma plakaları ve akış kanalı bağlantılarını içeren, kullanıcı gereksinimleriyle uyumlu teknik bir çalışma prototipini temsil etmektedir.
@@ -5543,7 +5598,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 504. [Transport Phenomena in a Banded Solid Oxide Fuel Cell Stack—Part 1 ...](https://www.mdpi.com/1996-1073/16/11/4511?type=check_update&version=3)
+### 509. [Transport Phenomena in a Banded Solid Oxide Fuel Cell Stack—Part 1 ...](https://www.mdpi.com/1996-1073/16/11/4511?type=check_update&version=3)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, katı oksit yakıt hücresi (SOFC) sisteminin teknik şemasını ve montaj detaylarını içerdiği için yakıt hücresi sistemi gereksinimleriyle doğrudan uyumludur.
@@ -5554,7 +5609,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 505. [Sealants - Solid Oxide Fuel Cells: From Fundamental Principles to ...](https://ebrary.net/203878/engineering/sealants)
+### 510. [Sealants - Solid Oxide Fuel Cells: From Fundamental Principles to ...](https://ebrary.net/203878/engineering/sealants)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 sistem düzeyinde bir yakıt hücresi tasarımı sunarken, Görsel 2 bu sistemin temelini oluşturan katı oksit yakıt hücresi (SOFC) yığınına ait teknik detayları ve bileşen yapısını şematik olarak doğrulamaktadır.
@@ -5565,7 +5620,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 506. [Bipolar Plate: Etching vs Stamping vs Hydroforming vs CNC](https://tmnetch.com/bipolar-plate-manufacturing-process-comparison/)
+### 511. [Bipolar Plate: Etching vs Stamping vs Hydroforming vs CNC](https://tmnetch.com/bipolar-plate-manufacturing-process-comparison/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemlerinin kritik bir bileşeni olan bipolar plakaların üretim süreçlerini ve teknik tasarım detaylarını başarıyla yansıtmaktadır.
@@ -5576,7 +5631,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 507. [A Review of Sealing Systems for Proton Exchange Membrane Fuel Cells](https://www.mdpi.com/2032-6653/15/8/358)
+### 512. [A Review of Sealing Systems for Proton Exchange Membrane Fuel Cells](https://www.mdpi.com/2032-6653/15/8/358)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınının temel bileşenlerini (bipolar plaka, MEA, uç plakalar) teknik bir şema ile doğru şekilde temsil etmektedir.
@@ -5587,7 +5642,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 508. [High-temperature PEM fuel cell stack](https://www.dlr.de/en/tt/latest/news/2025/high-temperature-pem-fuel-cell-stack)
+### 513. [High-temperature PEM fuel cell stack](https://www.dlr.de/en/tt/latest/news/2025/high-temperature-pem-fuel-cell-stack)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için gerekli olan bipolar plaka akış kanalları ve yakıt hücresi yığını donanımlarının teknik tasarım detaylarını başarıyla yansıtmaktadır.
@@ -5598,7 +5653,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 509. [Continuous preparation method and equipment for graphite bipolar plate ...](https://eureka.patsnap.com/patent-CN114725417A)
+### 514. [Continuous preparation method and equipment for graphite bipolar plate ...](https://eureka.patsnap.com/patent-CN114725417A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir ticari yakıt hücresi sisteminin genel yapısını ve evrimini gösterirken, görsel 2 bu sistemlerin iç bileşenlerini (membran, elektrot, bipolar plakalar) oluşturan üretim hattına veya montaj aşamalarına ait teknik bir şemadır.
@@ -5609,7 +5664,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 510. [Frontiers | Surrogate-assisted reliability-based design optimization of ...](https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2024.1468702/full)
+### 515. [Frontiers | Surrogate-assisted reliability-based design optimization of ...](https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2024.1468702/full)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bir bileşeni olan bipolar plaka akış kanallarının teknik tasarımını detaylı bir şekilde göstermektedir ve kullanıcı gereksinimlerinde belirtilen teknik dokümantasyon kapsamı ile uyumludur.
@@ -5620,7 +5675,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 511. [Graphite bipolar plate - Gotrays Graphite](https://www.gotrayscarb.com/graphite-bipolar-plate)
+### 516. [Graphite bipolar plate - Gotrays Graphite](https://www.gotrayscarb.com/graphite-bipolar-plate)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel montajını gösterirken, Görsel 2 bu sistemlerin temel bileşeni olan bipolar plaka akış kanallarını teknik tasarım detaylarıyla sunmaktadır; her iki görsel de aynı yakıt hücresi teknolojisi ekosistemine aittir.
@@ -5631,7 +5686,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 512. [Graphite Bipolar Plate](https://www.hhgraphite.com/Graphite-for-the-Fuel-Cell.html)
+### 517. [Graphite Bipolar Plate](https://www.hhgraphite.com/Graphite-for-the-Fuel-Cell.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemlerinde kritik bir bileşen olan bipolar plaka akış kanal tasarımını göstermektedir ve kullanıcı gereksinimlerinde belirtilen teknik detaylarla doğrudan örtüşmektedir.
@@ -5642,7 +5697,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 513. [Bipolarplatte aus Graphit für Brennstoffzellen zu verkaufen | Stanford ...](https://www.samaterials.de/gr5615-fuel-cell-graphite-bipolar-plate.html)
+### 518. [Bipolarplatte aus Graphit für Brennstoffzellen zu verkaufen | Stanford ...](https://www.samaterials.de/gr5615-fuel-cell-graphite-bipolar-plate.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan bipolar plakayı teknik çizim/üretim formuyla göstermekte olup, kullanıcı gereksinimlerindeki yakıt hücresi sistemi bileşenleri tanımıyla tam uyumludur.
@@ -5653,7 +5708,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 514. [Novel fuel cell graphite bipolar plate structure - Eureka | Patsnap ...](https://eureka.patsnap.com/patent-CN110323466A)
+### 519. [Novel fuel cell graphite bipolar plate structure - Eureka | Patsnap ...](https://eureka.patsnap.com/patent-CN110323466A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri için akış kanallarına sahip bipolar plakaların teknik çizimini göstermektedir ve kullanıcı gereksinimleriyle doğrudan uyumludur.
@@ -5664,7 +5719,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 515. [Metal bipolar plate of fuel cell variable cross-section step-shaped ...](https://eureka.patsnap.com/patent-CN111211336A)
+### 520. [Metal bipolar plate of fuel cell variable cross-section step-shaped ...](https://eureka.patsnap.com/patent-CN111211336A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan bipolar plaka akış kanallarını gösteren teknik bir çizimdir ve kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi donanım detayları ile tam uyumludur.
@@ -5675,7 +5730,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 516. [An Overview of the Design and Optimized Operation of Vanadium Redox ...](https://www.mdpi.com/2313-0105/9/4/221)
+### 521. [An Overview of the Design and Optimized Operation of Vanadium Redox ...](https://www.mdpi.com/2313-0105/9/4/221)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sisteminin hem genel sistem mimarisini (kabin tasarımı) hem de temel bileşenleri olan membran elektrot takımı ve bipolar plaka konfigürasyonlarını teknik olarak doğrulamaktadır.
@@ -5686,7 +5741,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 517. [ELCOGEN – HIGHLY EFFICIENT SOLID OXIDE CELLS AND STACKS FOR FUEL CELL ...](https://innovationsoftheworld.com/elcogen-highly-efficient-solid-oxide-cells-and-stacks-for-fuel-cell-systems-and-electrolysers/)
+### 522. [ELCOGEN – HIGHLY EFFICIENT SOLID OXIDE CELLS AND STACKS FOR FUEL CELL ...](https://innovationsoftheworld.com/elcogen-highly-efficient-solid-oxide-cells-and-stacks-for-fuel-cell-systems-and-electrolysers/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin endüstriyel tasarım ve donanım bileşenlerini (yığın montajı ve sistem entegrasyonu) konu almaktadır; ilk görsel ticari sistem evrimini, ikincisi ise bu sistemlerin temelini oluşturan yığın donanımını göstermektedir.
@@ -5697,7 +5752,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 518. [Figure 1 from Design of Experiment (DOE) Analysis of 5-Cell Stack Fuel ...](https://www.semanticscholar.org/paper/Design-of-Experiment-(DOE)-Analysis-of-5-Cell-Stack-Wilberforce-Olabi/c8c08170fbd78e4e9684f13c7cf61b6c30e13e6a/figure/0)
+### 523. [Figure 1 from Design of Experiment (DOE) Analysis of 5-Cell Stack Fuel ...](https://www.semanticscholar.org/paper/Design-of-Experiment-(DOE)-Analysis-of-5-Cell-Stack-Wilberforce-Olabi/c8c08170fbd78e4e9684f13c7cf61b6c30e13e6a/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin genel konfigürasyonunu (ticari sistem seviyesi) gösterirken, aday görsel bu sistemin temelini oluşturan PEM (Proton Değişim Membranı) yakıt hücresi yığınının ve bipolar plakaların teknik montaj şemasını sunmaktadır.
@@ -5708,7 +5763,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 519. [Stack Assembly PEM Fuel Cell Assembly Press - Greenlight Innovation ...](https://pdf.directindustry.com/pdf/greenlight-innovation-corp/stack-assembly-pem-fuel-cell-assembly-press/57513-821671.html)
+### 524. [Stack Assembly PEM Fuel Cell Assembly Press - Greenlight Innovation ...](https://pdf.directindustry.com/pdf/greenlight-innovation-corp/stack-assembly-pem-fuel-cell-assembly-press/57513-821671.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınlarının montajı ve sıkıştırma plakası presleme süreci için endüstriyel bir ekipmanı temsil etmektedir; bu, yakıt hücresi sistemleri teknik gereksinimleri ile uyumludur.
@@ -5719,7 +5774,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 520. [Transport Phenomena in a Banded Solid Oxide Fuel Cell Stack—Part 2 ...](https://www.mdpi.com/1996-1073/16/11/4512)
+### 525. [Transport Phenomena in a Banded Solid Oxide Fuel Cell Stack—Part 2 ...](https://www.mdpi.com/1996-1073/16/11/4512)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan membran elektrot takımı ve akış kanallarının detaylı teknik çizimlerini içermekte olup, referans dokümandaki sistem gereksinimleri ile teknik bağlamda tam uyumludur.
@@ -5730,7 +5785,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 521. [Solid oxide fuel cell stack with uniform flow distribution structure ...](https://eureka.patsnap.com/patent-US20140093805A1)
+### 526. [Solid oxide fuel cell stack with uniform flow distribution structure ...](https://eureka.patsnap.com/patent-US20140093805A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik gelişimini ve membran elektrot takımı ile bipolar plaka katmanlarını detaylandıran endüstriyel tasarım şemalarını temsil etmektedir.
@@ -5741,7 +5796,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 522. [fuel cell stack Archives - MR CFD](https://www.mr-cfd.com/product-tag/fuel-cell-stack/)
+### 527. [fuel cell stack Archives - MR CFD](https://www.mr-cfd.com/product-tag/fuel-cell-stack/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de PEM yakıt hücresi sistemlerinin endüstriyel geliştirme aşamalarını, stack donanımını, montaj sıkıştırma plakalarını ve akış modellerini kapsayan teknik dokümantasyon niteliğindedir.
@@ -5752,7 +5807,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 523. [Application of fuel cells - Functionality and fields | MackSmaTec GmbH](https://macksmatec.de/en/company/blog/function-and-application-fields-of-fuel-cells)
+### 528. [Application of fuel cells - Functionality and fields | MackSmaTec GmbH](https://macksmatec.de/en/company/blog/function-and-application-fields-of-fuel-cells)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için MEA, bipolar plaka ve montaj hattı süreçlerini içeren teknik bir üretim şeması sunarak kullanıcı gereksinimlerini karşılamaktadır.
@@ -5763,7 +5818,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 524. [Fuel Cell Pemfc Stack Metal Powered Hydrogen Fuel Cells 1000w Hydrogen ...](https://www.vet-china.com/fuel-cell-pemfc-stack-metal-powered-hydrogen-fuel-cells-1000w-hydrogen-fuel-cell-24v.html/)
+### 529. [Fuel Cell Pemfc Stack Metal Powered Hydrogen Fuel Cells 1000w Hydrogen ...](https://www.vet-china.com/fuel-cell-pemfc-stack-metal-powered-hydrogen-fuel-cells-1000w-hydrogen-fuel-cell-24v.html/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 sistem düzeyinde bir yakıt hücresi tasarımı evrimini gösterirken, Görsel 2 bu sistemlerin kalbinde yer alan PEM yakıt hücresi yığını ve bileşenlerinin (bipolar plakalar, MEA, GDL) detaylı teknik diyagramını içermektedir; her ikisi de yakıt hücresi teknolojisi kapsamında doğrudan ilişkilidir.
@@ -5774,7 +5829,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 525. [Se vende placa bipolar de grafito para pilas de combustible | Stanford ...](https://www.samaterials.es/gr5615-fuel-cell-graphite-bipolar-plate.html)
+### 530. [Se vende placa bipolar de grafito para pilas de combustible | Stanford ...](https://www.samaterials.es/gr5615-fuel-cell-graphite-bipolar-plate.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığınlarının temel bir bileşeni olan bipolar plaka akış kanalları tasarımını teknik bir çizim/ürün detayı olarak başarıyla temsil etmektedir.
@@ -5785,7 +5840,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 526. [Bipolar Plates - Etching in Fuel Cell & Electrolyzer Technology](https://www.elconprecision.com/bipolar-plates/)
+### 531. [Bipolar Plates - Etching in Fuel Cell & Electrolyzer Technology](https://www.elconprecision.com/bipolar-plates/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinin temel bileşenlerinden biri olan bipolar plaka akış kanallarını gösteren profesyonel bir teknik çizim olup, kullanıcının belirttiği teknik çizim gereksinimleri ile tam uyumludur.
@@ -5796,7 +5851,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 527. [Membrane–Electrode Assembly Fabrication Techniques for Electrochemical ...](https://blog.krayden.com/membrane-electrode-assembly-fabrication-techniques-for-electrochemical-stacks_11708/)
+### 532. [Membrane–Electrode Assembly Fabrication Techniques for Electrochemical ...](https://blog.krayden.com/membrane-electrode-assembly-fabrication-techniques-for-electrochemical-stacks_11708/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin temel bileşenlerini (sistem tasarımı ve membran elektrot takımı yapısı) temsil etmekte olup, teknik gereksinimlerle doğrudan örtüşmektedir.
@@ -5807,7 +5862,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 528. [DMFC / PEM Membrane Electrode Assembly ( MEA ) Fabrication Unit at best ...](https://www.indiamart.com/proddetail/dmfc-pem-membrane-electrode-assembly-mea-fabrication-unit-2852510064348.html)
+### 533. [DMFC / PEM Membrane Electrode Assembly ( MEA ) Fabrication Unit at best ...](https://www.indiamart.com/proddetail/dmfc-pem-membrane-electrode-assembly-mea-fabrication-unit-2852510064348.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, bir yakıt hücresi sistemi için gerekli olan temel bileşenleri (MEA, Nafion membran, elektrotlar ve sıcak pres montajı) teknik şema formatında detaylı olarak göstermektedir.
@@ -5818,7 +5873,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 529. [Chemical Etching for Bipolar Plate Flow Channels | TMNetch](https://tmnetch.com/chemical-etching-bipolar-plate-flow-channels/)
+### 534. [Chemical Etching for Bipolar Plate Flow Channels | TMNetch](https://tmnetch.com/chemical-etching-bipolar-plate-flow-channels/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemlerinin temel bileşeni olan bipolar plaka akış kanallarını teknik bir diyagramla başarıyla temsil etmektedir.
@@ -5829,7 +5884,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 530. [Dichtheitsprüfungen als Serviceleistung für Bipolarplatten | ZELTWANGER](https://www.zeltwanger.de/de/dichtheitspruefungen-als-serviceleistung-fuer-bipolarplatten/)
+### 535. [Dichtheitsprüfungen als Serviceleistung für Bipolarplatten | ZELTWANGER](https://www.zeltwanger.de/de/dichtheitspruefungen-als-serviceleistung-fuer-bipolarplatten/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sistemlerinin gelişim aşamalarını ve kritik bileşenlerinden biri olan bipolar plaka montaj süreçlerini teknik düzeyde temsil etmektedir.
@@ -5840,7 +5895,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 531. [Analysis of flow field design in bipolar plates for water management](https://eureka.patsnap.com/report-analysis-of-flow-field-design-in-bipolar-plates-for-water-management)
+### 536. [Analysis of flow field design in bipolar plates for water management](https://eureka.patsnap.com/report-analysis-of-flow-field-design-in-bipolar-plates-for-water-management)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi yığınının temel bileşenleri olan bipolar plakalar ve membran elektrot takımını gösteren teknik bir patent çizimidir, bu da referans yakıt hücresi sisteminin alt bileşenleriyle teknik olarak uyumludur.
@@ -5851,7 +5906,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 532. [Figure 1 from Investigation of bio-inspired flow channel designs for ...](https://www.semanticscholar.org/paper/Investigation-of-bio-inspired-flow-channel-designs-Kloess-Wang/9f7e1c96ff5b4beda281e8222ab671a0db96edf9/figure/0)
+### 537. [Figure 1 from Investigation of bio-inspired flow channel designs for ...](https://www.semanticscholar.org/paper/Investigation-of-bio-inspired-flow-channel-designs-Kloess-Wang/9f7e1c96ff5b4beda281e8222ab671a0db96edf9/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik gereksinimleri ile uyumludur; birinci görsel sistem entegrasyonunu, ikinci görsel ise yakıt hücresi yığınlarında kullanılan bipolar plaka akış kanalı tasarımlarını (serpentine ve spiral) göstermektedir.
@@ -5862,7 +5917,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 533. [Top PEM Electrolyzer Manufacturers in China | Heletitanium hydrogen](https://heletitaniumhydrogen.com/pem-electrolyzer-manufacturers-china-heletitanium/)
+### 538. [Top PEM Electrolyzer Manufacturers in China | Heletitanium hydrogen](https://heletitaniumhydrogen.com/pem-electrolyzer-manufacturers-china-heletitanium/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, PEM bazlı bir hidrojen sistemi (elektrolizör) göstermektedir; bu sistem yakıt hücresi sistemleri ile benzer temel elektrokimyasal membran teknolojisini ve endüstriyel kabin donanım yapısını paylaştığı için teknik açıdan uyumludur.
@@ -5873,7 +5928,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 534. [Polymer Electrolyte Membrane Pem Electrolyzer – CEMK](https://trip.arrowheadsabroad.com/polymer-electrolyte-membrane-pem-electrolyzer/)
+### 539. [Polymer Electrolyte Membrane Pem Electrolyzer – CEMK](https://trip.arrowheadsabroad.com/polymer-electrolyte-membrane-pem-electrolyzer/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, Proton Değişim Membranlı (PEM) yakıt hücresi sisteminin hem genel endüstriyel uygulama tasarımını hem de temel çalışma prensibi şemasını temsil ederek teknik gereksinimlerle uyumluluk göstermektedir.
@@ -5884,7 +5939,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 535. [Pem Water Electrolysis Hydrogen – ZXZMJS](https://os.wrub.org/pem-water-electrolysis-hydrogen/)
+### 540. [Pem Water Electrolysis Hydrogen – ZXZMJS](https://os.wrub.org/pem-water-electrolysis-hydrogen/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi bileşenlerini, membran elektrot takımlarını ve akış kanallı plakaları teknik detaylarıyla açıklayan bir sistem şeması içermektedir; kullanıcı gereksinimleriyle doğrudan örtüşmektedir.
@@ -5895,7 +5950,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 536. [Titanium Mesh For PEM Electrolyzer Support Layer Customized Suppliers ...](https://www.toptitech.com/microporous-filter-components/titanium-mesh-for-pem-electrolyzer-support.html)
+### 541. [Titanium Mesh For PEM Electrolyzer Support Layer Customized Suppliers ...](https://www.toptitech.com/microporous-filter-components/titanium-mesh-for-pem-electrolyzer-support.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, kullanıcı gereksinimlerinde belirtilen membran elektrot takımı (MEA) ve akış plakaları dahil olmak üzere bir yakıt hücresi yığınının temel teknik bileşenlerini ve montaj yapısını net bir şekilde göstermektedir.
@@ -5906,7 +5961,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 537. [Find a Reliable PEM Electrolyzer OEM Supplier | 2025 Guide](https://heletitaniumhydrogen.com/pem-electrolyzer-oem-supplier-guide/)
+### 542. [Find a Reliable PEM Electrolyzer OEM Supplier | 2025 Guide](https://heletitaniumhydrogen.com/pem-electrolyzer-oem-supplier-guide/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sisteminin temel çalışma prensibini ve bipolar plaka, membran elektrot takımı gibi bileşenlerin teknik şemasını başarılı bir şekilde göstermektedir.
@@ -5917,7 +5972,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 538. [Energies | Free Full-Text | Optimal Parameter Identification of a PEM ...](https://www.mdpi.com/1996-1073/16/14/5246/xml)
+### 543. [Energies | Free Full-Text | Optimal Parameter Identification of a PEM ...](https://www.mdpi.com/1996-1073/16/14/5246/xml)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sistemi evrimini gösterirken, görsel 2 bu sistemlerin temel çalışma prensibini açıklayan teknik bir şemadır; her ikisi de PEM yakıt hücresi teknolojisi kapsamındadır.
@@ -5928,7 +5983,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 539. [PEM Electrolyzer: Complete Guide to How It Works, Types & Cost (2026)](https://www.hovogen.com/post/pem-electrolyzer-the-complete-guide)
+### 544. [PEM Electrolyzer: Complete Guide to How It Works, Types & Cost (2026)](https://www.hovogen.com/post/pem-electrolyzer-the-complete-guide)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin endüstriyel tasarım evrimini gösterirken, aday görsel PEM teknolojisinin çalışma prensibini açıklayan teknik bir şema sunmaktadır ve her ikisi de aynı yakıt hücresi ekosistemiyle ilgilidir.
@@ -5939,7 +5994,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 540. [KR100988915B1 - Fuel cell separator and manufacturing method thereof - Google Patents](https://patents.google.com/patent/KR100988915B1/en)
+### 545. [KR100988915B1 - Fuel cell separator and manufacturing method thereof - Google Patents](https://patents.google.com/patent/KR100988915B1/en)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınına ait bipolar plaka ve membran elektrot takımı bileşenlerini gösteren teknik bir patent çizimi olup, kullanıcı gereksinimlerini doğrudan karşılayan teknik detayları içermektedir.
@@ -5950,7 +6005,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 541. [Fuel cell gas-liquid separator with adjustable separating efficiency - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN112316569A)
+### 546. [Fuel cell gas-liquid separator with adjustable separating efficiency - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN112316569A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinde kullanılan gaz-sıvı ayırıcı veya nemlendirici bileşenine ait teknik bir çizim olup, referans dokümandaki PEM yakıt hücresi sistemi mimarisi ile uyumludur.
@@ -5961,7 +6016,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 542. [Aqueous electrolyte fuel cells patented technology retrieval search results - Eureka | Patsnap](https://eureka.patsnap.com/application-patents-aqueous-electrolyte-fuel-cells)
+### 547. [Aqueous electrolyte fuel cells patented technology retrieval search results - Eureka | Patsnap](https://eureka.patsnap.com/application-patents-aqueous-electrolyte-fuel-cells)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve çalışma prensiplerini detaylandıran teknik dokümantasyon ve parça tasarımı çizimleridir.
@@ -5972,7 +6027,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 543. [One piece fuel cell separator plate - Eureka | Patsnap](https://eureka.patsnap.com/patent-US6040076A)
+### 548. [One piece fuel cell separator plate - Eureka | Patsnap](https://eureka.patsnap.com/patent-US6040076A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerine ait olup, referans görsel sistem seviyesinde bir tasarımı temsil ederken, aday görsel bu sistemin temelini oluşturan bipolar plaka akış kanalları ve gaz dağıtım geometrisini içeren teknik bir çizimdir.
@@ -5983,7 +6038,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 544. [Fuel cell bipolar separator plate and current collector assembly and method of manufacture ...](https://eureka.patsnap.com/patent-US7279016B2)
+### 549. [Fuel cell bipolar separator plate and current collector assembly and method of manufacture ...](https://eureka.patsnap.com/patent-US7279016B2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sistemi gereksinimlerinde belirtilen bipolar plaka ve membran elektrot takımı bileşenlerini detaylandıran teknik bir patent çizimidir.
@@ -5994,7 +6049,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 545. [Fuel Cell Separator Design to Prevent Resin Damage](https://eureka.patsnap.com/blog/triz-case/fuel-cell-separator-resin-damage/)
+### 550. [Fuel Cell Separator Design to Prevent Resin Damage](https://eureka.patsnap.com/blog/triz-case/fuel-cell-separator-resin-damage/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen teknik gereksinimlerle tam olarak örtüşen bir yakıt hücresi yığını (stack) montajı ve bipolar plaka akış kanallarına ait teknik detaylı bir patent çizimini göstermektedir.
@@ -6005,7 +6060,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 546. [Figure 1 from Quantitative contribution of resistance sources of components to stack performance ...](https://www.semanticscholar.org/paper/Quantitative-contribution-of-resistance-sources-of-Jin-Guan/143a468c5313b0ff0d726bc96e7be93420cec1fc/figure/0)
+### 551. [Figure 1 from Quantitative contribution of resistance sources of components to stack performance ...](https://www.semanticscholar.org/paper/Quantitative-contribution-of-resistance-sources-of-Jin-Guan/143a468c5313b0ff0d726bc96e7be93420cec1fc/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerinin tasarım evrimini ve katı oksit yakıt hücresi (SOFC) yığını mekanik yapısını teknik şemalar ile başarıyla tanımlamaktadır.
@@ -6016,7 +6071,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 547. [Aspen Plus on LinkedIn: Tubular solid oxide fuel cell stack rigorously modelled on aspen plus…](https://www.linkedin.com/posts/aspenpluspk_tubular-solid-oxide-fuel-cell-stack-rigorously-activity-7204185811657863169-d7Pr)
+### 552. [Aspen Plus on LinkedIn: Tubular solid oxide fuel cell stack rigorously modelled on aspen plus…](https://www.linkedin.com/posts/aspenpluspk_tubular-solid-oxide-fuel-cell-stack-rigorously-activity-7204185811657863169-d7Pr)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, Katı Oksit Yakıt Hücresi (SOFC) sistemi için süreç akış şemasını ve teknik bileşenlerini tanımlayan mühendislik tabanlı bir teknik dokümandır.
@@ -6027,7 +6082,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 548. [(PDF) A new process of forming metallic bipolar plates for PEM fuel cell with pin-type pattern](https://www.academia.edu/11227399/A_new_process_of_forming_metallic_bipolar_plates_for_PEM_fuel_cell_with_pin_type_pattern)
+### 553. [(PDF) A new process of forming metallic bipolar plates for PEM fuel cell with pin-type pattern](https://www.academia.edu/11227399/A_new_process_of_forming_metallic_bipolar_plates_for_PEM_fuel_cell_with_pin_type_pattern)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve bipolar plaka akış kanallarını içeren teknik dokümantasyon gerekliliklerini karşılamaktadır.
@@ -6038,7 +6093,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 549. [The geometry of the bipolar plate. Electronic category, dwg project details](https://alldwg.com/dwgdetails/83688xallydwgThe_geometry_of_the_bipolar_platexallydwg.html)
+### 554. [The geometry of the bipolar plate. Electronic category, dwg project details](https://alldwg.com/dwgdetails/83688xallydwgThe_geometry_of_the_bipolar_platexallydwg.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sistemi genel yerleşimini gösterirken, görsel 2 bu sistemin temel bileşeni olan bipolar plaka akış kanalının teknik CAD çizimidir ve kullanıcı gereksinimlerini doğrudan karşılamaktadır.
@@ -6049,7 +6104,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 550. [Fabrication and Performance Evaluation of Six-Cell Two-Dimensional Configuration Solid Oxide ...](https://www.mdpi.com/1996-1073/12/18/3541)
+### 555. [Fabrication and Performance Evaluation of Six-Cell Two-Dimensional Configuration Solid Oxide ...](https://www.mdpi.com/1996-1073/12/18/3541)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin iç çalışma prensibini gösteren teknik bir şematik çizimdir ve kullanıcı gereksinimlerinde belirtilen teknik detaylarla doğrudan örtüşmektedir.
@@ -6060,7 +6115,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 551. [Thesis Defense Presentation ONE-STEP PROCESS FOR SOLID OXIDE FUEL CELL FABRICATION | PDF](https://www.slideshare.net/slideshow/thesis-defense-presentation-onestep-process-for-solid-oxide-fuel-cell-fabrication/113009872)
+### 556. [Thesis Defense Presentation ONE-STEP PROCESS FOR SOLID OXIDE FUEL CELL FABRICATION | PDF](https://www.slideshare.net/slideshow/thesis-defense-presentation-onestep-process-for-solid-oxide-fuel-cell-fabrication/113009872)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem teknolojilerinin; birincisi ticari sistem tasarımı ve evrimini, ikincisi ise SOFC yığın konfigürasyonlarının teknik şematik yapısını temsil ederek kullanıcı gereksinimlerini doğrulamaktadır.
@@ -6071,7 +6126,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 552. [MEA Membrane Electrode Assembly | Fuel Cell Efficiency](https://tmnetch.com/membrane-electrode-assembly-mea-in-fuel-cells/)
+### 557. [MEA Membrane Electrode Assembly | Fuel Cell Efficiency](https://tmnetch.com/membrane-electrode-assembly-mea-in-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem teknolojisini temsil etmekte olup, ikinci görsel sistemin temel yapı taşı olan membran elektrot takımı (MEA) ve plaka düzeneğinin teknik şemasını detaylandırmaktadır.
@@ -6082,7 +6137,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 553. [End Plates](https://www.fuelcellstore.com/end-plates)
+### 558. [End Plates](https://www.fuelcellstore.com/end-plates)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinin temel bileşenleri olan membran elektrot takımı ve bipolar plakaların çalışma prensibini gösteren teknik bir şematiktir ve Görsel 1'deki sistemin iç mekanizmasını tanımlamaktadır.
@@ -6093,7 +6148,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 554. [Fuel cell stack having an end plate assembly with a tapered spring plate - Eureka | Patsnap](https://eureka.patsnap.com/patent-US10199673B2)
+### 559. [Fuel cell stack having an end plate assembly with a tapered spring plate - Eureka | Patsnap](https://eureka.patsnap.com/patent-US10199673B2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel görünümünü ve evrimini gösterirken, Görsel 2 bu sistemlerin temelini oluşturan PEM yakıt hücresi yığını ve montaj plakası detaylarını içeren teknik bir patent çizimidir.
@@ -6104,7 +6159,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 555. [Hydrogen Fuel Cell Stack Exploded View Diagram 3D Illustration Stock Illustration - Illustration ...](https://www.dreamstime.com/hydrogen-fuel-cell-stack-exploded-view-diagram-d-illustration-technical-educational-proton-exchange-membrane-pem-image425398500)
+### 560. [Hydrogen Fuel Cell Stack Exploded View Diagram 3D Illustration Stock Illustration - Illustration ...](https://www.dreamstime.com/hydrogen-fuel-cell-stack-exploded-view-diagram-d-illustration-technical-educational-proton-exchange-membrane-pem-image425398500)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1'deki yakıt hücresi sistemi evriminin bir parçası olan temel bileşen teknolojisi, Görsel 2'de bipolar plaka ve membran elektrot takımı (MEA) yapısını temsil eden teknik bir model ile uyumludur.
@@ -6115,7 +6170,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 556. [Power Output Optimisation via Arranging Gas Flow Channels for Low-Temperature Polymer ...](https://www.mdpi.com/1996-1073/16/9/3722)
+### 561. [Power Output Optimisation via Arranging Gas Flow Channels for Low-Temperature Polymer ...](https://www.mdpi.com/1996-1073/16/9/3722)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemleri ile ilişkili olup, biri sistem seviyesinde tasarım evrimini gösterirken diğeri PEM yakıt hücresi için gerekli olan bipolar plaka akış kanallarının teknik detaylarını içermektedir.
@@ -6126,7 +6181,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 557. [Cheap Membrane Electrode Assembly MEA Electrolyzer 9c㎡ 3x3cm Three-S channel - Dekresearch](https://www.dekresearch.com/membrane-electrode-assembly-mea-electrolyzer-9c㎡-3x3cm-three-s-channel-4027.html)
+### 562. [Cheap Membrane Electrode Assembly MEA Electrolyzer 9c㎡ 3x3cm Three-S channel - Dekresearch](https://www.dekresearch.com/membrane-electrode-assembly-mea-electrolyzer-9c㎡-3x3cm-three-s-channel-4027.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi sistemleri için gerekli olan bipolar plaka akış kanalları ve montaj donanımını fiziksel bir prototip/test düzeneği olarak başarıyla temsil etmektedir.
@@ -6137,7 +6192,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 558. [Cheap Membrane Electrode Assembly MEA Electrolyzer 1c㎡ 1x1cm channel width 1.5mm - Dekresearch](https://www.dekresearch.com/membrane-electrode-assembly-mea-electrolyzer-1c㎡-1x1cm-channel-width-1.5mm-4021.html)
+### 563. [Cheap Membrane Electrode Assembly MEA Electrolyzer 1c㎡ 1x1cm channel width 1.5mm - Dekresearch](https://www.dekresearch.com/membrane-electrode-assembly-mea-electrolyzer-1c㎡-1x1cm-channel-width-1.5mm-4021.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi sistemlerinde kullanılan tipik bir tek hücreli yığın (stack) donanımını ve montaj plakalarını temsil etmekte olup, kullanıcının belirttiği teknik gereksinimlerle tam uyum sağlamaktadır.
@@ -6148,7 +6203,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 559. [Hydrogen fuel cell stack assembly on testing bench for green energy storage and zero emission ...](https://stock.adobe.com/images/hydrogen-fuel-cell-stack-assembly-on-testing-bench-for-green-energy-storage-and-zero-emission-vehicle-propulsion/2020277920)
+### 564. [Hydrogen fuel cell stack assembly on testing bench for green energy storage and zero emission ...](https://stock.adobe.com/images/hydrogen-fuel-cell-stack-assembly-on-testing-bench-for-green-energy-storage-and-zero-emission-vehicle-propulsion/2020277920)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi yığınının (stack) fiziksel bir bileşeni olup, kullanıcı gereksinimlerinde belirtilen bipolar plakalar ve montaj donanımları ile doğrudan örtüşen bir sistemdir.
@@ -6159,7 +6214,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 560. [Membrane Electrode Assemblies MEA Market Unidentified Segments – The Biggest Opportunity Of 2024 ...](https://www.newstrail.com/membrane-electrode-assemblies-mea-market-unidentified-segments-the-biggest-opportunity-of-2024/)
+### 565. [Membrane Electrode Assemblies MEA Market Unidentified Segments – The Biggest Opportunity Of 2024 ...](https://www.newstrail.com/membrane-electrode-assemblies-mea-market-unidentified-segments-the-biggest-opportunity-of-2024/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve montaj yapısını teknik düzeyde belgeleyen, birbirini tamamlayan tasarım ve bileşen çizimleridir.
@@ -6170,7 +6225,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 561. [What is MEA? Membrane Electrode Assembly Complete Guide](https://www.sciencegears.com.au/blogs/what-is-mea-membrane-electrode-assembly-complete-guide)
+### 566. [What is MEA? Membrane Electrode Assembly Complete Guide](https://www.sciencegears.com.au/blogs/what-is-mea-membrane-electrode-assembly-complete-guide)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller farklı ölçeklerde olsa da, referans görsel sistem seviyesinde bir yakıt hücresi ünitesini, aday görsel ise bu sistemlerin temelini oluşturan membran elektrot takımı ve bipolar plaka yapısını teknik şematik olarak başarıyla tanımlamaktadır.
@@ -6181,7 +6236,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 562. [Adhesives and Sealants for Hydrogen-Based Fuel Cell Assembly | Adhesives & Sealants Industry](https://www.adhesivesmag.com/articles/100369-adhesives-and-sealants-for-hydrogen-based-fuel-cell-assembly)
+### 567. [Adhesives and Sealants for Hydrogen-Based Fuel Cell Assembly | Adhesives & Sealants Industry](https://www.adhesivesmag.com/articles/100369-adhesives-and-sealants-for-hydrogen-based-fuel-cell-assembly)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bir bileşeni olan PEM yığın yapısını (bipolar plaka, membran elektrot takımı, uç plakalar) gösteren detaylı bir teknik şemadır ve kullanıcı gereksinimindeki donanım tanımlarıyla doğrudan örtüşmektedir.
@@ -6192,7 +6247,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 563. [Fuel Cell Gaskets, Spacers, and End Plates](https://www.fuelcellstore.com/blog-section/component-information/hardware-information/fuel-cell-gaskets-spacers-and-end-plates)
+### 568. [Fuel Cell Gaskets, Spacers, and End Plates](https://www.fuelcellstore.com/blog-section/component-information/hardware-information/fuel-cell-gaskets-spacers-and-end-plates)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sisteminin hem sistem düzeyinde genel yerleşimini (Image 1) hem de temel bileşenleri olan membran elektrot takımı ve bipolar plaka konfigürasyonunu (Image 2) teknik olarak doğrulamaktadır.
@@ -6203,7 +6258,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 564. [Solid oxide fuel cell - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20130202982A1)
+### 569. [Solid oxide fuel cell - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20130202982A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve yığın mimarisini temsil etmektedir; ikinci görsel, yakıt hücresi yığınının patlatılmış görünüm (exploded view) teknik çizimini sağlayarak sistemin iç yapısını doğrulamaktadır.
@@ -6214,7 +6269,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 565. [Solid oxide fuel cell stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN102122722A)
+### 570. [Solid oxide fuel cell stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN102122722A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin genel yapısını gösterirken, aday görsel bu sistemin temelini oluşturan PEM yakıt hücresi yığını (stack) ve montaj sıkıştırma plakalarının teknik çizimini yansıtmaktadır.
@@ -6225,7 +6280,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 566. [Numerical Study on the Formability of Metallic Bipolar Plates for Proton Exchange Membrane (PEM ...](https://www.mdpi.com/2075-4701/9/7/810)
+### 571. [Numerical Study on the Formability of Metallic Bipolar Plates for Proton Exchange Membrane (PEM ...](https://www.mdpi.com/2075-4701/9/7/810)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinin temelini oluşturan bipolar plaka akış kanalı tasarımlarını gösteren teknik şemalardır ve kullanıcı gereksinimlerindeki teknik çizim ihtiyacı ile doğrudan örtüşmektedir.
@@ -6236,7 +6291,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 567. [Design of Flow Fields for High-Temperature PEM Fuel Cells Using Computational Fluid Dynamics](https://www.mdpi.com/1996-1073/17/19/4898)
+### 572. [Design of Flow Fields for High-Temperature PEM Fuel Cells Using Computational Fluid Dynamics](https://www.mdpi.com/1996-1073/17/19/4898)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sistemlerinin hem sistem seviyesi tasarımını (GenCore) hem de bipolar plaka içindeki akış kanallarının CFD simülasyonu yoluyla teknik analizini içerdiğinden kullanıcı gereksinimleri ile uyumludur.
@@ -6247,7 +6302,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 568. [Figure 8 from Design and Analysis of Bipolar Plate for 500w Pem Fuel Cell Stack | Semantic Scholar](https://www.semanticscholar.org/paper/Design-and-Analysis-of-Bipolar-Plate-for-500w-Pem-Kalaiyarasan-Srinivasan/74d8c2aad77f72794c8524cca20b5ede48d6a958/figure/7)
+### 573. [Figure 8 from Design and Analysis of Bipolar Plate for 500w Pem Fuel Cell Stack | Semantic Scholar](https://www.semanticscholar.org/paper/Design-and-Analysis-of-Bipolar-Plate-for-500w-Pem-Kalaiyarasan-Srinivasan/74d8c2aad77f72794c8524cca20b5ede48d6a958/figure/7)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sistemi entegrasyonunu gösterirken, görsel 2 bu sistemlerin temelini oluşturan PEM yakıt hücresi yığınının teknik şemasını ve bileşen detaylarını teknik bir çizim olarak sunmaktadır.
@@ -6258,7 +6313,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 569. [Customizable PEM Hydrogen Fuel Cell Membrane Electrode Assemblies (MEA & CCM) for Electric Power ...](https://www.alibaba.com/product-detail/Customization-Hydrogen-Fuel-Cell-Membrane-Electrode_1601068504957.html)
+### 574. [Customizable PEM Hydrogen Fuel Cell Membrane Electrode Assemblies (MEA & CCM) for Electric Power ...](https://www.alibaba.com/product-detail/Customization-Hydrogen-Fuel-Cell-Membrane-Electrode_1601068504957.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemleri için gerekli olan PEM yığını, bipolar plakalar ve gaz difüzyon elektrotları gibi kritik bileşenlerin teknik donanımını doğrudan temsil etmektedir.
@@ -6269,7 +6324,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 570. [Energies | Free Full-Text | Leakage Analysis of PEMFC Sealing System Considering Temperature Cycling](https://www.mdpi.com/1996-1073/16/14/5475)
+### 575. [Energies | Free Full-Text | Leakage Analysis of PEMFC Sealing System Considering Temperature Cycling](https://www.mdpi.com/1996-1073/16/14/5475)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini (bipolar plakalar, PEM ve membran elektrot montajı) teknik detay seviyesinde temsil etmektedir.
@@ -6280,7 +6335,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 571. [Recent Progress in Materials Design and Fabrication Techniques for Membrane Electrode Assembly ...](https://www.mdpi.com/2073-4344/15/1/74)
+### 576. [Recent Progress in Materials Design and Fabrication Techniques for Membrane Electrode Assembly ...](https://www.mdpi.com/2073-4344/15/1/74)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemleri ve bunların temel bileşenleri (bipolar plakalar, MEA, uç plakalar) ile ilgili teknik dokümantasyon ve tasarım şemalarını temsil etmektedir.
@@ -6291,7 +6346,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 572. [Frontiers | Progress and outlook of solid oxide fuel cell technology for stationary power ...](https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2025.1650696/full)
+### 577. [Frontiers | Progress and outlook of solid oxide fuel cell technology for stationary power ...](https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2025.1650696/full)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, katı oksit yakıt hücresi (SOFC) sisteminin akış şemasını ve termal yönetim döngüsünü gösteren teknik bir şemadır.
@@ -6302,7 +6357,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 573. [Development of Simulation Methods for Solid Oxide Fuel Cell Stacks Considering Thermal ...](https://iopscience.iop.org/article/10.1149/MA2025-031225mtgabs)
+### 578. [Development of Simulation Methods for Solid Oxide Fuel Cell Stacks Considering Thermal ...](https://iopscience.iop.org/article/10.1149/MA2025-031225mtgabs)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri ve stack bileşenlerine ait detaylı CAD şemaları ve teknik analiz çizimlerini göstermektedir.
@@ -6313,7 +6368,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 574. [Figure 4 from Design and Comparison Analysis of Various Flow Configurations in Bipolar Plates ...](https://www.semanticscholar.org/paper/Design-and-Comparison-Analysis-of-Various-Flow-in-Azzam-Qaq/3923a161f804fecf3311ed371d27c8c03f7e47f5/figure/5)
+### 579. [Figure 4 from Design and Comparison Analysis of Various Flow Configurations in Bipolar Plates ...](https://www.semanticscholar.org/paper/Design-and-Comparison-Analysis-of-Various-Flow-in-Azzam-Qaq/3923a161f804fecf3311ed371d27c8c03f7e47f5/figure/5)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi bileşenleri için gerekli olan bipolar plaka akış kanallarının CFD (Hesaplamalı Akışkanlar Dinamiği) analizini ve tasarım optimizasyonunu teknik düzeyde göstermektedir.
@@ -6324,7 +6379,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 575. [A Competitive Design and Material Consideration for Fabrication of Polymer Electrolyte Membrane ...](https://www.mdpi.com/2411-9660/3/1/13)
+### 580. [A Competitive Design and Material Consideration for Fabrication of Polymer Electrolyte Membrane ...](https://www.mdpi.com/2411-9660/3/1/13)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemi için belirtilen teknik gereksinimlerle tam uyumlu olan bipolar plaka ve akış kanalı yapısını gösteren bir teknik çizim/CAD modelidir.
@@ -6335,7 +6390,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 576. [Design and modelling of metallic bipolar plates for a fuel cell range extender](https://www.fz-juelich.de/en/iet/iet-4/current/news/design-and-modelling-of-metallic-bipolar-plates-for-a-fuel-cell-range-extender)
+### 581. [Design and modelling of metallic bipolar plates for a fuel cell range extender](https://www.fz-juelich.de/en/iet/iet-4/current/news/design-and-modelling-of-metallic-bipolar-plates-for-a-fuel-cell-range-extender)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin tasarım, modelleme ve teknik mimarisiyle (bipolar plakalar, akış kanalları ve sistem entegrasyonu) doğrudan ilgili profesyonel dokümanlardır.
@@ -6346,7 +6401,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 577. [Disclosure of the patent for measuring the stack deformation in the SOFC/SOEC joining process ...](https://www.sivonic.com/en/company/news/article/disclosure-of-the-patent-for-measuring-the-stack-deformation-in-the-sofc-soec-joining-process/)
+### 582. [Disclosure of the patent for measuring the stack deformation in the SOFC/SOEC joining process ...](https://www.sivonic.com/en/company/news/article/disclosure-of-the-patent-for-measuring-the-stack-deformation-in-the-sofc-soec-joining-process/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sistemi evrimini gösterirken, aday görsel bu tür sistemlerin temelini oluşturan yakıt hücresi yığını (stack) montajı ve hücre katmanlarını gösteren teknik bir şemadır.
@@ -6357,7 +6412,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 578. [Assembly comprising a soec/sofc-type solid oxide stack, a clamping system, and a heat exchange ...](https://eureka.patsnap.com/patent-US20200403261A1)
+### 583. [Assembly comprising a soec/sofc-type solid oxide stack, a clamping system, and a heat exchange ...](https://eureka.patsnap.com/patent-US20200403261A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel evrimini ve uygulama düzeyini gösterirken, Görsel 2 bu sistemlerin temelini oluşturan katı oksit yakıt hücresi (SOFC) birim hücresinin ve akış kanallarının teknik şemasını detaylandırmaktadır.
@@ -6368,7 +6423,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 579. [Hydrogen Power Generation Unit Exploded Technical Art Stock Illustration - Illustration of layer ...](https://www.dreamstime.com/d-technical-illustration-hydrogen-fuel-cell-stack-exploded-view-educational-diagram-proton-exchange-membrane-pem-image425398503)
+### 584. [Hydrogen Power Generation Unit Exploded Technical Art Stock Illustration - Illustration of layer ...](https://www.dreamstime.com/d-technical-illustration-hydrogen-fuel-cell-stack-exploded-view-educational-diagram-proton-exchange-membrane-pem-image425398503)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, bir yakıt hücresi sisteminin temelini oluşturan bipolar plaka ve membran elektrot takımı (MEA) yığınının detaylı teknik modelini temsil etmektedir.
@@ -6379,7 +6434,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 580. [Figure 1 from Design and Investigation of Honeycomb End Plates for PEM Fuel Cells | Semantic Scholar](https://www.semanticscholar.org/paper/Design-and-Investigation-of-Honeycomb-End-Plates-Habibnia-Tamami/0648b836f945b1360a7db1a340f60af1693e7fb1/figure/0)
+### 585. [Figure 1 from Design and Investigation of Honeycomb End Plates for PEM Fuel Cells | Semantic Scholar](https://www.semanticscholar.org/paper/Design-and-Investigation-of-Honeycomb-End-Plates-Habibnia-Tamami/0648b836f945b1360a7db1a340f60af1693e7fb1/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen teknik gereksinimlerle tam uyumlu olarak bir PEM yakıt hücresi yığınının temel bileşenlerini (bipolar plaka, GDL, MEA ve uç plakalar) detaylandıran teknik bir şemadır.
@@ -6390,7 +6445,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 581. [Fuel cell stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20080305368A1)
+### 586. [Fuel cell stack - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20080305368A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan PEM yakıt hücresi yığınının (stack) teknik çizimini ve akış kanallarını detaylandırdığı için kullanıcı gereksinimleri ile teknik olarak uyumludur.
@@ -6401,7 +6456,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 582. [Manifold Design in a PEM Fuel Cell Stack to Improve Flow Distribution Uniformity](https://www.mdpi.com/2071-1050/14/23/15702)
+### 587. [Manifold Design in a PEM Fuel Cell Stack to Improve Flow Distribution Uniformity](https://www.mdpi.com/2071-1050/14/23/15702)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, bir yakıt hücresi sisteminin temel bileşeni olan bipolar plaka akış kanalının teknik bir simülasyonunu ve CAD modelleme verilerini göstermektedir, bu da kullanıcı gereksinimlerinde belirtilen teknik tasarım standartlarıyla örtüşmektedir.
@@ -6412,7 +6467,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 583. [Design of the fuel cell stack](https://www.academia.edu/figures/42008561/figure-9-design-of-the-fuel-cell-stack)
+### 588. [Design of the fuel cell stack](https://www.academia.edu/figures/42008561/figure-9-design-of-the-fuel-cell-stack)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, referans sistemin temelini oluşturan PEM yakıt hücresi yığınına ait detaylı bir patlatılmış görünüm teknik çizimidir ve kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -6423,7 +6478,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 584. [Preventing Resin Manifold Cracking in Fuel Cell Stacks](https://eureka.patsnap.com/blog/triz-case/resin-manifold-cracking-solution/)
+### 589. [Preventing Resin Manifold Cracking in Fuel Cell Stacks](https://eureka.patsnap.com/blog/triz-case/resin-manifold-cracking-solution/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin endüstriyel tasarım ve teknik dokümantasyon aşamalarını temsil etmekte olup, ikinci görsel sistemin montaj ve yapısal bileşenlerini detaylandıran bir mühendislik çizimidir.
@@ -6434,7 +6489,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 585. [MEA (Membrane Electrode Assemblies) encapsulated sealing structure as well as manufacturing ...](https://eureka.patsnap.com/patent-CN107742735A)
+### 590. [MEA (Membrane Electrode Assemblies) encapsulated sealing structure as well as manufacturing ...](https://eureka.patsnap.com/patent-CN107742735A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerine ve bunların teknik tasarım/yapi özelliklerine odaklanmaktadır; ilki sistem seviyesindeki evrimi gösterirken, ikincisi bipolar plaka ve membran elektrot takımı (MEA) seviyesinde detaylı bir kesit teknik çizim sunmaktadır.
@@ -6445,7 +6500,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 586. [Investigating effects of different frame sealing structures on durability of membrane electrode ...](https://techxplore.com/news/2024-08-effects-durability-membrane-electrode.html)
+### 591. [Investigating effects of different frame sealing structures on durability of membrane electrode ...](https://techxplore.com/news/2024-08-effects-durability-membrane-electrode.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, PEM yakıt hücresi sistemine ait bipolar plakaları (BPP), membran elektrot takımını (MEA) ve akış kanallarını ayrıntılı olarak gösteren teknik bir CAD kesit çizimidir.
@@ -6456,7 +6511,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 587. [Membrane Electrode Assembly MEA Electrolyzer 4c㎡ 2x2cm channel width 1.5mm - Dekresearch](https://www.dekresearch.com/membrane-electrode-assembly-mea-electrolyzer-4c㎡-2x2cm-channel-width-1.5mm-4023.html)
+### 592. [Membrane Electrode Assembly MEA Electrolyzer 4c㎡ 2x2cm channel width 1.5mm - Dekresearch](https://www.dekresearch.com/membrane-electrode-assembly-mea-electrolyzer-4c㎡-2x2cm-channel-width-1.5mm-4023.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel konfigürasyonunu gösterirken, Görsel 2 bu sistemin temel bileşenlerinden biri olan membran elektrot takımı (MEA) ve bipolar plaka yapısının detaylı teknik şemasını içermektedir.
@@ -6467,7 +6522,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 588. [Graphite Bipolar Plates | Hongfeng Carbon Solutions](https://www.hongfengcarbon.com/industry/fuel-cell-flow-battery)
+### 593. [Graphite Bipolar Plates | Hongfeng Carbon Solutions](https://www.hongfengcarbon.com/industry/fuel-cell-flow-battery)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sistemi genel tasarımını gösterirken, aday görsel bu tür sistemlerin temel bileşeni olan bipolar plaka üzerindeki akış kanallarını ve yüzey dokusunu detaylı bir şekilde göstermektedir.
@@ -6478,7 +6533,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 589. [Connection of Bipolar Plate with Graphite Felt Electrode for Vanadium Flow Battery Using a ...](https://iopscience.iop.org/article/10.1149/1945-7111/ac96a7)
+### 594. [Connection of Bipolar Plate with Graphite Felt Electrode for Vanadium Flow Battery Using a ...](https://iopscience.iop.org/article/10.1149/1945-7111/ac96a7)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinde kullanılan bipolar plakalar ve elektrot montaj süreçlerini gösteren teknik bir şema içermektedir.
@@ -6489,7 +6544,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 590. [Graphite Bipolar Plates | Fuel Cell Stacks | Hydrogen | Electric Vehicles | Schunk Carbon ...](https://www.youtube.com/watch?v=eXyqTEj3lYs)
+### 595. [Graphite Bipolar Plates | Fuel Cell Stacks | Hydrogen | Electric Vehicles | Schunk Carbon ...](https://www.youtube.com/watch?v=eXyqTEj3lYs)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sistem tasarım evrimini gösterirken, görsel 2 bu sistemlerin temel bileşeni olan grafit bipolar plakaları teknik olarak detaylandırmaktadır; her ikisi de yakıt hücresi yığını teknolojisi ile doğrudan ilişkilidir.
@@ -6500,7 +6555,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 591. [Functional Test - PEM FUEL CELL STACK ASSEMBLY MODULE EMPTYING & FILLING TESTING - products ...](https://www.marposs.com/eng/product/pem-fuel-cell-stack-assembly-module-emptying-and-filling-test)
+### 596. [Functional Test - PEM FUEL CELL STACK ASSEMBLY MODULE EMPTYING & FILLING TESTING - products ...](https://www.marposs.com/eng/product/pem-fuel-cell-stack-assembly-module-emptying-and-filling-test)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sistemlerinin endüstriyel tasarımı, gaz yönetimi ve mekanik montaj bileşenlerini içeren teknik bir yapılandırmayı ve evrimsel tasarım şemasını yansıtmaktadır.
@@ -6511,7 +6566,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 592. [1-Cell Rebuildable PEM Fuel Cell Kit](https://www.fuelcellstore.com/1-cell-rebuildable-pem-fuel-cell-kit-f107)
+### 597. [1-Cell Rebuildable PEM Fuel Cell Kit](https://www.fuelcellstore.com/1-cell-rebuildable-pem-fuel-cell-kit-f107)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de bir yakıt hücresi sisteminin farklı ölçeklerini (biri sistem seviyesinde entegrasyonu, diğeri ise bileşen seviyesinde stack yapısını) temsil eden teknik dokümantasyonlardır.
@@ -6522,7 +6577,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 593. [The structure of fuel cell stack in Bipolar plates](https://tmnetch.com/the-design-of-fuel-cell-stack-in-bipolar-plates/)
+### 598. [The structure of fuel cell stack in Bipolar plates](https://tmnetch.com/the-design-of-fuel-cell-stack-in-bipolar-plates/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sistemi genel tasarım evrimini gösterirken, Görsel 2 bu sistemlerin temel bileşeni olan bipolar plakayı göstermektedir; her iki görsel de aynı yakıt hücresi teknolojisi ekosistemine aittir.
@@ -6533,7 +6588,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 594. [Fuel Cell EVs Hit the Road | ASSEMBLY](https://www.assemblymag.com/articles/97329-fuel-cell-evs-hit-the-road)
+### 599. [Fuel Cell EVs Hit the Road | ASSEMBLY](https://www.assemblymag.com/articles/97329-fuel-cell-evs-hit-the-road)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemlerinde kullanılan bipolar plaka ve membran elektrot takımı (MEA) bileşenlerinin fiziksel detaylarını gösteren teknik bir uygulama olup, sistemin temel donanım gereksinimleriyle doğrudan örtüşmektedir.
@@ -6544,7 +6599,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 595. [Efficient Fuel Cell Stack Design: Principles & Integration](https://tmnetch.com/efficient-fuel-cell-stack-design-principles-and-integration/)
+### 600. [Efficient Fuel Cell Stack Design: Principles & Integration](https://tmnetch.com/efficient-fuel-cell-stack-design-principles-and-integration/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem teknolojisini temsil etmektedir; ilk görsel ticari bir sistemin gelişimini gösterirken, ikinci görsel bu sistemlerin temelini oluşturan PEM yakıt hücresi stack bileşenlerinin teknik şemasını detaylandırmaktadır.
@@ -6555,7 +6610,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 596. [Design of Experiment (DOE) Analysis of 5-Cell Stack Fuel Cell Using Three Bipolar Plate Geometry ...](https://www.mdpi.com/2071-1050/12/11/4488)
+### 601. [Design of Experiment (DOE) Analysis of 5-Cell Stack Fuel Cell Using Three Bipolar Plate Geometry ...](https://www.mdpi.com/2071-1050/12/11/4488)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerini temsil etmekte olup, ikinci görsel PEM yakıt hücresi yığını, bipolar plakalar ve montaj bileşenlerini içeren teknik bir patlatılmış montaj çizimini göstermektedir.
@@ -6566,7 +6621,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 597. [Magliner Gemini Sr Convertible Hand Truck (unassembled) - Oahu Auctions](https://bid.oahuauctions.com/Magliner-Gemini-Sr-Convertible-Hand-Truck-unassembled_i60119535)
+### 602. [Magliner Gemini Sr Convertible Hand Truck (unassembled) - Oahu Auctions](https://bid.oahuauctions.com/Magliner-Gemini-Sr-Convertible-Hand-Truck-unassembled_i60119535)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Magliner marka endüstriyel taşıma sistemine ait montaj kılavuzu, hedef ürün olan gaz tüpü taşıma arabasının mekanik yapısını ve bileşenlerini teknik düzeyde doğrulamaktadır.
@@ -6577,7 +6632,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 598. [Welding Cart | PDF](https://www.scribd.com/document/865249048/welding-cart)
+### 603. [Welding Cart | PDF](https://www.scribd.com/document/865249048/welding-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerinin taşınmasına yönelik, talep edilen gereksinimleri karşılayan yapısal bir teknik çizimi (CAD/plan) temsil etmektedir.
@@ -6588,7 +6643,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 599. [Hospital Stainless Steel Gas Cylinder Trolley ,Oxygen Cylinder Trolley ...](https://www.machineryoffers.com/offer/19612-Hospital-Stainless-Steel-Gas-Cylinder-Trolley-Oxygen-Cylinder-Trolley-for-Oxygen-Cylinder.html)
+### 604. [Hospital Stainless Steel Gas Cylinder Trolley ,Oxygen Cylinder Trolley ...](https://www.machineryoffers.com/offer/19612-Hospital-Stainless-Steel-Gas-Cylinder-Trolley-Oxygen-Cylinder-Trolley-for-Oxygen-Cylinder.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen sanayi tipi tüp taşıma gereksinimlerini karşılayan, zincirli emniyet kilidi ve çok tekerlekli yapısı ile standart bir gaz tüpü taşıma arabasının teknik dokümantasyonunu içermektedir.
@@ -6599,7 +6654,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 600. [Trolley-Schaum-Feuerlöscher - Kostenlose CAD-Zeichnungen](https://freecadfloorplans.com/de/trolley-schaum-feuerloschgerat/)
+### 605. [Trolley-Schaum-Feuerlöscher - Kostenlose CAD-Zeichnungen](https://freecadfloorplans.com/de/trolley-schaum-feuerloschgerat/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma arabasının teknik çizimini göstermektedir ve kullanıcı gereksinimlerini karşılayan mekanik bir yapıya sahiptir.
@@ -6610,7 +6665,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 601. [Gas Trolley Malaysia | Gas Truck Malaysia | Gas Cylinder Trolley | Gas ...](https://avertec.com.my/products/material-handling-equipment/hand-trolley/double-gas-cylinder-trolley-ct02-series/)
+### 606. [Gas Trolley Malaysia | Gas Truck Malaysia | Gas Cylinder Trolley | Gas ...](https://avertec.com.my/products/material-handling-equipment/hand-trolley/double-gas-cylinder-trolley-ct02-series/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Her iki görsel de sanayi tipi gaz tüplerini taşımak için tasarlanmış, zincirli emniyet kilidine ve ergonomik tutamağa sahip standart kaynaklı çelik taşıma arabası gereksinimlerini karşılamaktadır.
@@ -6621,7 +6676,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 602. [Welding Gas Cylinder Storage at Leroy Gonzales blog](https://storage.googleapis.com/djbhyecfexovce/welding-gas-cylinder-storage.html)
+### 607. [Welding Gas Cylinder Storage at Leroy Gonzales blog](https://storage.googleapis.com/djbhyecfexovce/welding-gas-cylinder-storage.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenle taşımak ve sabitlemek için tasarlanmış zincirli emniyet kilitlerine sahip endüstriyel taşıma ekipmanlarıdır.
@@ -6632,7 +6687,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 603. [Cylinder Trolley at ₹ 2200/piece | Ghatkopar West | Mumbai | ID ...](https://www.indiamart.com/proddetail/cylinder-trolley-2858661845433.html)
+### 608. [Cylinder Trolley at ₹ 2200/piece | Ghatkopar West | Mumbai | ID ...](https://www.indiamart.com/proddetail/cylinder-trolley-2858661845433.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, talep edilen zincirli emniyet kilidi, 3 tekerlekli yapı ve sanayi tipi tüp taşıma ergonomisine tam uyum sağlayan endüstriyel bir taşıma arabasıdır.
@@ -6643,7 +6698,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 604. [Magliner Gemini Jr. 2 in 1 Sack Truck Trolley Heavy Duty, Two Way ...](https://www.diy.com/departments/magliner-gemini-jr-2-in-1-sack-truck-trolley-heavy-duty-two-way-folding-hand-truck-up-to-450kg-capacity/5055364001380_BQ.prd)
+### 609. [Magliner Gemini Jr. 2 in 1 Sack Truck Trolley Heavy Duty, Two Way ...](https://www.diy.com/departments/magliner-gemini-jr-2-in-1-sack-truck-trolley-heavy-duty-two-way-folding-hand-truck-up-to-450kg-capacity/5055364001380_BQ.prd)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi tüp taşıma arabasının tekerlek ve kilit mekanizmasını detaylandıran teknik bir bileşen fotoğrafıdır ve istenen ürün standartları ile tam uyumludur.
@@ -6654,7 +6709,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 605. [VEVOR 3-Tier Welding Cart User Manual](https://manuals.plus/asin/B0C84DHTNB)
+### 610. [VEVOR 3-Tier Welding Cart User Manual](https://manuals.plus/asin/B0C84DHTNB)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerinin taşınması için gerekli olan zincirli emniyet kilidi, sağlam çelik gövde ve ergonomik tasarım gereksinimlerini tam olarak karşılayan profesyonel bir endüstriyel taşıma arabasıdır.
@@ -6665,7 +6720,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 606. [Fold Down Single Double Gas Cylinder Hand Truck Trolley With ...](https://www.katypotaty.com/thai/sale-5081425-fold-down-single-double-gas-cylinder-hand-truck-trolley-with-restraining-strap.html)
+### 611. [Fold Down Single Double Gas Cylinder Hand Truck Trolley With ...](https://www.katypotaty.com/thai/sale-5081425-fold-down-single-double-gas-cylinder-hand-truck-trolley-with-restraining-strap.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan endüstriyel tip gaz tüpü taşıma arabasının teknik çizimini yansıtmaktadır.
@@ -6676,7 +6731,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 607. [AJD Gas Cylinder Trolley TY120B – Durable, Compact, and Ergonomic ...](https://www.zayani-store.com/Gas-cylinder-trolley/1031029-ajd-gas-cylinder-trolley-ty120b-dimensions-910430mm-1-unit.html)
+### 612. [AJD Gas Cylinder Trolley TY120B – Durable, Compact, and Ergonomic ...](https://www.zayani-store.com/Gas-cylinder-trolley/1031029-ajd-gas-cylinder-trolley-ty120b-dimensions-910430mm-1-unit.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, referans ürünle aynı mekanik yapıya, güvenlik zinciri ve tekerlek konfigürasyonuna sahip endüstriyel tip gaz tüpü taşıma arabasının teknik dokümantasyonudur.
@@ -6687,7 +6742,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 608. [AJD Gas Cylinder Trolley TY120 – Durable, Compact, Ergonomic Gas ...](https://www.zayani-store.com/Gas-cylinder-trolley/1031028-ajd-gas-cylinder-trolley-ty120-size-910430mm-1-unit.html)
+### 613. [AJD Gas Cylinder Trolley TY120 – Durable, Compact, Ergonomic Gas ...](https://www.zayani-store.com/Gas-cylinder-trolley/1031028-ajd-gas-cylinder-trolley-ty120-size-910430mm-1-unit.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, talep edilen teknik gereksinimleri (zincirli emniyet kilidi, ergonomik tutamak ve çelik konstrüksiyon) tam olarak karşılayan endüstriyel tip bir gaz tüp taşıma arabasının teknik dokümantasyonudur.
@@ -6698,7 +6753,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 609. [Mild Steel Gas Cylinder Trolley at ₹ 8500/piece in New Delhi | ID ...](https://www.indiamart.com/proddetail/gas-cylinder-trolley-2854438044373.html)
+### 614. [Mild Steel Gas Cylinder Trolley at ₹ 8500/piece in New Delhi | ID ...](https://www.indiamart.com/proddetail/gas-cylinder-trolley-2854438044373.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen sanayi tipi gaz tüpü taşıma arabası özelliklerini (zincirli emniyet, çelik yapı, tekerlekli sistem) karşılayan endüstriyel bir çözümdür.
@@ -6709,7 +6764,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 610. [Custom Hand Truck REY2014 | Reytek](https://reytek.com/products/carts/miscellaneous-carts/custom-hand-truck-rey2014/)
+### 615. [Custom Hand Truck REY2014 | Reytek](https://reytek.com/products/carts/miscellaneous-carts/custom-hand-truck-rey2014/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel gaz tüplerini taşımak üzere tasarlanmış, zincir yerine mandallı kelepçe sistemi kullanan teknik bir mühendislik çizimidir ve temel fonksiyonel gereksinimleri karşılamaktadır.
@@ -6720,7 +6775,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 611. [Deluxe 4-Wheel Commercial Hand Truck, Extended Frame - Valley Craft](https://valleycraft.com/product/deluxe-4-wheel-commercial-hand-truck-extended-frame/)
+### 616. [Deluxe 4-Wheel Commercial Hand Truck, Extended Frame - Valley Craft](https://valleycraft.com/product/deluxe-4-wheel-commercial-hand-truck-extended-frame/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki tüp taşıma arabasının endüstriyel standartlara uygun teknik detaylarını ve ölçülendirme şemalarını içeren bir teknik çizimidir.
@@ -6731,7 +6786,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 612. [SAFTCART, 780 lb, Side by Side, Cylinder Hand Truck - 5WXE8|552-16 ...](https://www.grainger.com/product/SAFTCART-Cylinder-Hand-Truck-780-lb-5WXE8)
+### 617. [SAFTCART, 780 lb, Side by Side, Cylinder Hand Truck - 5WXE8|552-16 ...](https://www.grainger.com/product/SAFTCART-Cylinder-Hand-Truck-780-lb-5WXE8)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerinin taşınması için tasarlanmış, emniyet zinciri ve ergonomik tutamak gibi temel gereksinimleri karşılayan endüstriyel taşıma arabalarıdır.
@@ -6742,7 +6797,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 613. [SAFTCART, 400 lb, Back to Back, Cylinder Hand Truck - 5WXF1|600-10FW ...](https://www.grainger.com/product/SAFTCART-Cylinder-Hand-Truck-400-lb-5WXF1)
+### 618. [SAFTCART, 400 lb, Back to Back, Cylinder Hand Truck - 5WXF1|600-10FW ...](https://www.grainger.com/product/SAFTCART-Cylinder-Hand-Truck-400-lb-5WXF1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini zincirli emniyet kilidiyle güvenli taşıma kriterlerini karşılayan işlevsel bir çelik taşıma arabasıdır.
@@ -6753,7 +6808,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 614. [SAFTCART, 890 lb, Single, Cylinder Hand Truck - 5WXF8|730-12 - Grainger](https://www.grainger.com/product/SAFTCART-Cylinder-Hand-Truck-890-lb-5WXF8)
+### 619. [SAFTCART, 890 lb, Single, Cylinder Hand Truck - 5WXF8|730-12 - Grainger](https://www.grainger.com/product/SAFTCART-Cylinder-Hand-Truck-890-lb-5WXF8)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, belirtilen sanayi tipi gaz tüplerini taşıma gereksinimlerini karşılayan, zincirli emniyet kilidi ve tekerlekli yapısı ile standart endüstriyel tüp taşıma arabasıdır.
@@ -6764,7 +6819,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 615. [Welding Accessories - Electrode Drying Oven Manufacturer from Coimbatore](https://www.cncgasplasmacutting.com/welding-accessories.html)
+### 620. [Welding Accessories - Electrode Drying Oven Manufacturer from Coimbatore](https://www.cncgasplasmacutting.com/welding-accessories.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, istenen sanayi tipi gaz tüpü taşıma arabası özelliklerini (çelik yapı, emniyet zinciri, ergonomik tutamak) tam olarak karşılayan endüstriyel bir üründür.
@@ -6775,7 +6830,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 616. [Welding - Canbuilt Mfg.](https://canbuilt.com/category/welding/)
+### 621. [Welding - Canbuilt Mfg.](https://canbuilt.com/category/welding/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerinin güvenli taşınması için gereken zincirli emniyet kilidi, sağlam çelik gövde ve ergonomik tutamak özelliklerine sahip endüstriyel bir tüp taşıma arabasıdır.
@@ -6786,7 +6841,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 617. [Adjustable and collapsible hand truck with lifting apparatus - Eureka | Patsnap develop ...](https://eureka.patsnap.com/patent-US9321471B1)
+### 622. [Adjustable and collapsible hand truck with lifting apparatus - Eureka | Patsnap develop ...](https://eureka.patsnap.com/patent-US9321471B1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, referans ürünle aynı mekanik işlevselliğe ve temel yapısal bileşenlere (tüplü taşıma arabası geometrisi) sahip teknik bir patent çizimidir.
@@ -6797,7 +6852,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 618. [VEVOR Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart with 440LBS Static Weight Capacity ...](https://www.vevor.co.uk/welding-cart-c_12105/dual-welding-cylinder-cart-oxygen-acetylene-tank-cart-with-10-solid-wheels-p_010647925665)
+### 623. [VEVOR Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart with 440LBS Static Weight Capacity ...](https://www.vevor.co.uk/welding-cart-c_12105/dual-welding-cylinder-cart-oxygen-acetylene-tank-cart-with-10-solid-wheels-p_010647925665)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, istenen teknik özelliklere sahip, emniyet zincirli ve sanayi tipi tüp taşıma arabasının tüm işlevsel gereksinimlerini karşılayan standart bir endüstriyel taşıma ekipmanıdır.
@@ -6808,7 +6863,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 619. [504-30 Oxy/Acetylene Cart – Lawson Products](https://www.lawsonproducts.com/products/504-30-oxy-acetylene-cart-1327279)
+### 624. [504-30 Oxy/Acetylene Cart – Lawson Products](https://www.lawsonproducts.com/products/504-30-oxy-acetylene-cart-1327279)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, çelik konstrüksiyonlu, emniyet sistemli ve sanayi tipi gaz tüplerini taşımaya uygun endüstriyel bir gaz tüpü arabasıdır.
@@ -6819,7 +6874,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 620. [Amazon.com: FHUKMZOI Heavy Duty Welding Gas Cylinder Cart - 440 LBS ...](https://www.amazon.com/FHUKMZOI-Welding-Gas-Cylinder-Cart/dp/B0GS5HLQ2F)
+### 625. [Amazon.com: FHUKMZOI Heavy Duty Welding Gas Cylinder Cart - 440 LBS ...](https://www.amazon.com/FHUKMZOI-Welding-Gas-Cylinder-Cart/dp/B0GS5HLQ2F)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, sanayi tipi tüplerin taşınması için gerekli olan çelik konstrüksiyon, emniyet zinciri ve ergonomik taşıma standartlarını tam olarak karşılayan bir tüp taşıma arabasıdır.
@@ -6830,7 +6885,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 621. [Large Oxygen and Medium Acetylene Cylinder Transport Cart, Semin ...](https://www.firstindustrialsupplies.com/large-oxygen-and-medium-acetylene-cylinder-transport-cart-semin-pneumatic-wheels-with-chain-860-14/)
+### 626. [Large Oxygen and Medium Acetylene Cylinder Transport Cart, Semin ...](https://www.firstindustrialsupplies.com/large-oxygen-and-medium-acetylene-cylinder-transport-cart-semin-pneumatic-wheels-with-chain-860-14/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilidi, çelik konstrüksiyon ve tüp taşıma işlevini tam olarak karşılayan standart bir endüstriyel tüp arabasıdır.
@@ -6841,7 +6896,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 622. [Saf-T-Cart Firewall and Oxy-Acetylene Cylinder Carts](https://usmadesupply.com/companies/saf-t-cart)
+### 627. [Saf-T-Cart Firewall and Oxy-Acetylene Cylinder Carts](https://usmadesupply.com/companies/saf-t-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, kullanıcının belirttiği zincirli emniyet kilidi, çelik konstrüksiyon ve tüp taşıma fonksiyonlarını başarıyla karşılayan endüstriyel bir tüp taşıma arabasıdır.
@@ -6852,7 +6907,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 623. [Garvee 3-Tier Welding Cart with 360° Wheels & Tank Storage - TikTok Shop](https://shop.tiktok.com/us/pdp/garvee-3-tier-welding-cart-sturdy-design-with-wheels-chains/1732222458540167208)
+### 628. [Garvee 3-Tier Welding Cart with 360° Wheels & Tank Storage - TikTok Shop](https://shop.tiktok.com/us/pdp/garvee-3-tier-welding-cart-sturdy-design-with-wheels-chains/1732222458540167208)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini güvenle taşımak için zincirleme emniyet kilitleri ve kaynak ekipmanları için ek raf sistemleri içeren, sanayi tipi gaz tüpü taşıma arabası gereksinimlerini karşılayan işlevsel bir varyasyondur.
@@ -6863,7 +6918,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 624. [Hand Trolleys | Heavy Duty, Platform & Foldable Trolleys | Blackwoods](https://www.blackwoods.com.au/manual-handling-storage/trolleys/c/207920299)
+### 629. [Hand Trolleys | Heavy Duty, Platform & Foldable Trolleys | Blackwoods](https://www.blackwoods.com.au/manual-handling-storage/trolleys/c/207920299)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenle taşımak üzere tasarlanmış, emniyet kilit mekanizmasına ve çelik yapıya sahip endüstriyel taşıma arabalarıdır.
@@ -6874,7 +6929,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 625. [BLUE TROLLEY Three Wheel Gas Cylinder Trolley (Tri Truck)](https://visionforex.info/product/blue-trolley-three-wheel-gas-cylinder-trolley-tri-truck)
+### 630. [BLUE TROLLEY Three Wheel Gas Cylinder Trolley (Tri Truck)](https://visionforex.info/product/blue-trolley-three-wheel-gas-cylinder-trolley-tri-truck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilitli, çelik konstrüksiyonlu ve tüp taşımaya uygun sanayi tipi taşıma arabası ile tam uyum sağlamaktadır.
@@ -6885,7 +6940,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 626. [ANTHONY WELDED PRODUCTS 214-3N1 Cylinder Cart Large Cart 14 inch Solid ...](https://voomisupply.com/products/214-3n1-anthony-carts-cylinder-cart-large-cart-14-solid)
+### 631. [ANTHONY WELDED PRODUCTS 214-3N1 Cylinder Cart Large Cart 14 inch Solid ...](https://voomisupply.com/products/214-3n1-anthony-carts-cylinder-cart-large-cart-14-solid)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, kaynaklı çelik gövde ve ergonomik tutamak özelliklerine sahip endüstriyel bir tüp arabasıdır.
@@ -6896,7 +6951,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 627. [Amazon.com: 40L Gas Cylinder Trolley,Propane Cylinder Cart with 4 ...](https://www.amazon.com/Cylinder-Trolley-Propane-Factory-Laboratory/dp/B0DYSQLYBM)
+### 632. [Amazon.com: 40L Gas Cylinder Trolley,Propane Cylinder Cart with 4 ...](https://www.amazon.com/Cylinder-Trolley-Propane-Factory-Laboratory/dp/B0DYSQLYBM)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen sanayi tipi gaz tüpü taşıma arabası gereksinimlerini, zincirli emniyet kilidi, ergonomik tutamak ve tekerlekli yapısı ile tam olarak karşılamaktadır.
@@ -6907,7 +6962,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 628. [The Workplace Depot Gas Bottle Trolley, Heavy Duty Blue Steel, Wheel ...](https://www.amazon.co.uk/Trolley-Cylinder-Support-Ergonomic-Transporting/dp/B0DTPXKTM7)
+### 633. [The Workplace Depot Gas Bottle Trolley, Heavy Duty Blue Steel, Wheel ...](https://www.amazon.co.uk/Trolley-Cylinder-Support-Ergonomic-Transporting/dp/B0DTPXKTM7)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi tüp taşıma arabası gereksinimlerini karşılayan, zincirli emniyet kilidi, 3 tekerlekli yapısı ve çelik gövdesiyle referans ürünle aynı endüstriyel standartlara ve fonksiyona sahiptir.
@@ -6918,7 +6973,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 629. [Handling cart / gas bottle - RITM Industry](https://ritmindustry.com/catalog/platform-carts/handling-cart-gas-bottle/)
+### 634. [Handling cart / gas bottle - RITM Industry](https://ritmindustry.com/catalog/platform-carts/handling-cart-gas-bottle/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, talep edilen sanayi tipi tüp taşıma arabasının tüm temel gereksinimlerini (zincirli emniyet kilidi, kaynaklı çelik gövde ve ergonomik tutamak) birebir karşılayan endüstriyel bir üründür.
@@ -6929,7 +6984,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 630. [Cylinder Hand Truck D-LCA126N – Dutro](https://dutro.com/dutro-store/cylinder-hand-truck-d-lca126n/)
+### 635. [Cylinder Hand Truck D-LCA126N – Dutro](https://dutro.com/dutro-store/cylinder-hand-truck-d-lca126n/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan endüstriyel tip, çelik konstrüksiyonlu ve güvenlik kilitli bir gaz tüpü taşıma arabasının teknik dokümantasyonunu ve özelliklerini sunmaktadır.
@@ -6940,7 +6995,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 631. [Heavy Duty 2-Tier Welding Cart with Dual Cylinder Rack | Portable & Mobile](https://www.retailmarket.net/products/2-tier-welding-cart-welder-portable-heavy-duty-dual-cylinder-rack-welding-cart-for-plasma-cutter-arc-mobile-design-welder-stand-storage-with-tank-storage-trolley-workshop-organizer/)
+### 636. [Heavy Duty 2-Tier Welding Cart with Dual Cylinder Rack | Portable & Mobile](https://www.retailmarket.net/products/2-tier-welding-cart-welder-portable-heavy-duty-dual-cylinder-rack-welding-cart-for-plasma-cutter-arc-mobile-design-welder-stand-storage-with-tank-storage-trolley-workshop-organizer/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini güvenli şekilde taşımak için gerekli olan zincirli emniyet kilidi, sağlam çelik gövde ve ergonomik tutamak özelliklerine sahip, işlevsel bir tüp taşıma arabasıdır.
@@ -6951,7 +7006,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 632. [Welding Machine Carts — Weldready](https://weld-ready.com/collections/welding-machine-carts)
+### 637. [Welding Machine Carts — Weldready](https://weld-ready.com/collections/welding-machine-carts)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, kaynak istasyonları için özelleştirilmiş, zincirli emniyet kilitlerine ve çoklu tüp taşıma kapasitesine sahip profesyonel bir endüstriyel taşıma arabasıdır.
@@ -6962,7 +7017,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 633. [Dual Welding Cylinder Cart Oxygen Acetylene Tank Cart with 10" Solid ...](https://www.ebay.com/itm/126833433783)
+### 638. [Dual Welding Cylinder Cart Oxygen Acetylene Tank Cart with 10" Solid ...](https://www.ebay.com/itm/126833433783)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, talep edilen teknik gereksinimleri (zincirli emniyet kilidi, çelik kaynaklı yapı ve endüstriyel tüp taşıma işlevi) tam olarak karşılayan standart bir endüstriyel tüp taşıma arabasıdır.
@@ -6973,7 +7028,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 634. [YUTENG Gas Cylinder Mounting Bracket Y580 – Dual-Cylinder with Wheels ...](https://www.proairductus.com/Cylinder-rack/1028694-yuteng-gas-cylinder-mounting-bracket-dual-cylinder-with-wheels-40l-universal-y580-diameter-2025cm-1-piece.html)
+### 639. [YUTENG Gas Cylinder Mounting Bracket Y580 – Dual-Cylinder with Wheels ...](https://www.proairductus.com/Cylinder-rack/1028694-yuteng-gas-cylinder-mounting-bracket-dual-cylinder-with-wheels-40l-universal-y580-diameter-2025cm-1-piece.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi tüplerin taşınması için tasarlanmış, zincirli emniyet kilitli ve çelik konstrüksiyonlu bir taşıma arabası olup kullanıcı gereksinimlerini karşılayan işlevsel bir alternatiftir.
@@ -6984,7 +7039,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 635. [Large Oxygen and Medium Acetylene Cylinder Transport Cart, Large Steel ...](https://www.firstindustrialsupplies.com/large-oxygen-and-medium-acetylene-cylinder-transport-cart-large-steel-wheels-863-20/)
+### 640. [Large Oxygen and Medium Acetylene Cylinder Transport Cart, Large Steel ...](https://www.firstindustrialsupplies.com/large-oxygen-and-medium-acetylene-cylinder-transport-cart-large-steel-wheels-863-20/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini taşımak üzere tasarlanmış, emniyet kilitli ve çelik gövdeli endüstriyel taşıma arabalarıdır.
@@ -6995,7 +7050,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 636. [Single Cylinder Trolley | Free Next Day Delivery](https://www.theworkplacedepot.co.uk/single-cylinder-trolley)
+### 641. [Single Cylinder Trolley | Free Next Day Delivery](https://www.theworkplacedepot.co.uk/single-cylinder-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış ve boyut ölçüleri eklenmiş alternatif bir endüstriyel tüp arabası teknik çizimidir.
@@ -7006,7 +7061,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 637. [Heavy Duty Cylinder Transport Trolley Langley Oxygen/Acetylene Cylinder ...](https://proscissors.pl/Trolley-Steel-Trolley-For-Full-Size-Gas-Bottles-391630/)
+### 642. [Heavy Duty Cylinder Transport Trolley Langley Oxygen/Acetylene Cylinder ...](https://proscissors.pl/Trolley-Steel-Trolley-For-Full-Size-Gas-Bottles-391630/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilitli, tekerlekli ve sanayi tipi gaz tüplerini taşımaya uygun endüstriyel tüp arabası standartlarını tam olarak karşılamaktadır.
@@ -7017,7 +7072,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 638. [Tig Welder Cart Plans](https://www.all-about-moose.com/tig-welder-cart.html)
+### 643. [Tig Welder Cart Plans](https://www.all-about-moose.com/tig-welder-cart.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma özelliklerini de içeren çok katlı bir kaynak arabasının teknik çizimidir ve gereksinimleri karşılar.
@@ -7028,7 +7083,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 639. [3D Fixture Welding Table for CNC Laser Waterjet Cutting DXF DWG Files ...](https://www.etsy.com/listing/1687808032/3d-fixture-welding-table-for-cnc-laser)
+### 644. [3D Fixture Welding Table for CNC Laser Waterjet Cutting DXF DWG Files ...](https://www.etsy.com/listing/1687808032/3d-fixture-welding-table-for-cnc-laser)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, 16 mm delik çapına ve 50x50 mm delik aralığına sahip modüler 3D kaynak masasının teknik resim/kesim şablonunu göstermektedir ve gereksinimleri tam olarak karşılamaktadır.
@@ -7039,7 +7094,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 640. ["Blueprints for the Perfect Welding Table: DIY Plans & Designs"](https://storage.googleapis.com/qxsbfjhzzmbsvslqmblog/welding-table-blueprints.html)
+### 645. ["Blueprints for the Perfect Welding Table: DIY Plans & Designs"](https://storage.googleapis.com/qxsbfjhzzmbsvslqmblog/welding-table-blueprints.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli 3D kaynak ve fikstür masasının konstrüksiyon detaylarını, parça listesini ve montaj şemasını içeren teknik bir çizimdir.
@@ -7050,7 +7105,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 641. [Welding Table - Plans and Measurements + 3D Model - Etsy](https://www.etsy.com/listing/745726309/welding-table-plans-and-measurements-3d)
+### 646. [Welding Table - Plans and Measurements + 3D Model - Etsy](https://www.etsy.com/listing/745726309/welding-table-plans-and-measurements-3d)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli modüler kaynak masası için kullanıcı gereksinimlerini karşılayan detaylı bir DIY proje teknik çizimi ve yapım kılavuzu içermektedir.
@@ -7061,7 +7116,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 642. [Welding Table Plans + Bonus 3D Model [standard & Metric] | DIY ...](https://www.etsy.com/au/listing/804862153/welding-table-plans-bonus-3d-model)
+### 647. [Welding Table Plans + Bonus 3D Model [standard & Metric] | DIY ...](https://www.etsy.com/au/listing/804862153/welding-table-plans-bonus-3d-model)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli üst tabla ve ağır hizmet tipi şasi gereksinimlerini karşılayan detaylı bir kaynak masası teknik resim ve montaj projesidir.
@@ -7072,7 +7127,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 643. [Welding Table Plans + Bonus 3D Model [standard & Metric] | DIY ...](https://www.etsy.com/listing/804862153/welding-table-plans-bonus-3d-model)
+### 648. [Welding Table Plans + Bonus 3D Model [standard & Metric] | DIY ...](https://www.etsy.com/listing/804862153/welding-table-plans-bonus-3d-model)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans verilen delikli 3D kaynak ve fikstür masasının detaylı teknik resim ve montaj planını göstermektedir.
@@ -7083,7 +7138,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 644. [What Grid Pattern Should I Get for My Welding Table? D16 vs D28 Explained](https://www.precisionweldingtable.com/post/welding-table-grid-pattern-guide)
+### 649. [What Grid Pattern Should I Get for My Welding Table? D16 vs D28 Explained](https://www.precisionweldingtable.com/post/welding-table-grid-pattern-guide)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, D16 delik sistemine sahip modüler kaynak masası bileşeni için teknik çizim ve ölçüleri göstermektedir.
@@ -7094,7 +7149,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 645. [Demmeler 3D Welding Table system D16 and D28 | SQUARE ENGINEERING WORKS](https://sew1987.blogspot.com/2014/04/demmeler-3d-welding-table-system-d16.html)
+### 650. [Demmeler 3D Welding Table system D16 and D28 | SQUARE ENGINEERING WORKS](https://sew1987.blogspot.com/2014/04/demmeler-3d-welding-table-system-d16.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara tam uygun bir Demmeler D16 modular kaynak fikstür masası ve teknik çizimlerini göstermektedir.
@@ -7105,7 +7160,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 646. [Elevating Welding Tables - Welding Machinery Ireland](https://weldingmachinery.ie/elevating-welding-tables/)
+### 651. [Elevating Welding Tables - Welding Machinery Ireland](https://weldingmachinery.ie/elevating-welding-tables/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D16 sistemine sahip modüler kaynak masası için talep edilen 50x50 ve 100x100 mm hassas delik aralığı teknik spesifikasyonlarını tam olarak karşılamaktadır.
@@ -7116,7 +7171,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 647. [800 x 1200mm M16 Pro Series Welding Table Cart WT16 1208C - Hare ...](https://www.machineryhouse.com.au/w07805)
+### 652. [800 x 1200mm M16 Pro Series Welding Table Cart WT16 1208C - Hare ...](https://www.machineryhouse.com.au/w07805)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, 3D kaynak masaları için gerekli olan 50x50 mm delik aralığı ölçülendirmesini ve havşa açılmış hassas delik detayını net bir şekilde göstermektedir.
@@ -7127,7 +7182,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 648. [Welding Table 10mm Thick, 16mm Holes & 50mm Spacing With DXF Files and ...](https://www.etsy.com/listing/1674445722/welding-table-10mm-thick-16mm-holes-50mm)
+### 653. [Welding Table 10mm Thick, 16mm Holes & 50mm Spacing With DXF Files and ...](https://www.etsy.com/listing/1674445722/welding-table-10mm-thick-16mm-holes-50mm)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli 3D kaynak ve fikstür masasının tüm detaylı imalat ölçülerini ve parça listesini içeren teknik resmidir.
@@ -7138,7 +7193,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 649. [D28 vs. D16 3D Welding Tables – Which One is Right for Your Welding ...](https://www.canadaweldingtable.com/post/d28-and-d16-3d-welding-table)
+### 654. [D28 vs. D16 3D Welding Tables – Which One is Right for Your Welding ...](https://www.canadaweldingtable.com/post/d28-and-d16-3d-welding-table)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, D28 standartlarında modüler kaynak fikstür sistemlerine ait teknik bir tasarım şablonunu ve sistemin yapısal detaylarını net bir şekilde temsil etmektedir.
@@ -7149,7 +7204,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 650. [Modular Welding Table](https://www.chinasurfaceplate.com/3d_welding_table/Modular-Welding-Table.html)
+### 655. [Modular Welding Table](https://www.chinasurfaceplate.com/3d_welding_table/Modular-Welding-Table.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, istenen D28 delik çapı, 100mm delik aralığı, döküm/çelik malzeme seçenekleri ve kalınlık ölçüleri ile 3D modüler kaynak masası gereksinimlerini tam olarak karşılamaktadır.
@@ -7160,7 +7215,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 651. [1200x600mm Welding Table DXF Files - 12mm Steel – Build It Plans • DXF ...](https://www.builditplans.ca/products/welding-table-plans-12mm-steel-cnc-cut-dxf-files-digital-download)
+### 656. [1200x600mm Welding Table DXF Files - 12mm Steel – Build It Plans • DXF ...](https://www.builditplans.ca/products/welding-table-plans-12mm-steel-cnc-cut-dxf-files-digital-download)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, talep edilen modüler kaynak masası sisteminin teknik çizimini ve yapısal parçalarını detaylandıran, DIY veya imalat amaçlı bir montaj planını temsil etmektedir.
@@ -7171,7 +7226,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 652. [DIY Welding Table DXF Plans: Laser Cut Templates (digital Download) - Etsy](https://www.etsy.com/listing/1598045789/diy-welding-table-dxf-plans-laser-cut)
+### 657. [DIY Welding Table DXF Plans: Laser Cut Templates (digital Download) - Etsy](https://www.etsy.com/listing/1598045789/diy-welding-table-dxf-plans-laser-cut)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, delikli kaynak masası için gerekli olan delik ızgara sistemini ve modüler yapıyı detaylandıran teknik bir çizim projesi sunmaktadır.
@@ -7182,7 +7237,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 653. [A Guide To CNC Fixtures Design | cncfirst](https://cncfirst.com/cnc-fixtures/)
+### 658. [A Guide To CNC Fixtures Design | cncfirst](https://cncfirst.com/cnc-fixtures/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, referans verilen delikli 3D kaynak ve fikstür masası standartlarına uygun, modüler bağlantı noktalarına ve yardımcı fikstür elemanlarına sahip endüstriyel bir uygulamayı temsil etmektedir.
@@ -7193,7 +7248,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 654. [3D welding table, Fixture table, Modular welding table, jig table ...](https://in.pinterest.com/pin/863424559827372812/)
+### 659. [3D welding table, Fixture table, Modular welding table, jig table ...](https://in.pinterest.com/pin/863424559827372812/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartlara sahip bir Siegmund 3D kaynak ve fikstür masasını göstermektedir; delik ızgarası, yan yanak yapısı ve kullanılan modüler sıkıştırma aparatları belirtilen teknik gereksinimlerle tam olarak örtüşmektedir.
@@ -7204,7 +7259,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 655. [Basic Workstations | Bluco Corp - Welding Tables | Miller welding table ...](https://www.pinterest.com/pin/311241024249159187/)
+### 660. [Basic Workstations | Bluco Corp - Welding Tables | Miller welding table ...](https://www.pinterest.com/pin/311241024249159187/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, standartlara uygun delik ızgara sistemine, modüler fikstür aparatlarına ve ağır hizmet şasi yapısına sahip profesyonel bir 3D kaynak masasıdır.
@@ -7215,7 +7270,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 656. [3D Welding Fixture Table Fixture Platform Kits Steel Welded Table ...](https://btxthb04.en.made-in-china.com/product/XOifJodDhlaQ/China-3D-Welding-Fixture-Table-Fixture-Platform-Kits-Steel-Welded-Table.html)
+### 661. [3D Welding Fixture Table Fixture Platform Kits Steel Welded Table ...](https://btxthb04.en.made-in-china.com/product/XOifJodDhlaQ/China-3D-Welding-Fixture-Table-Fixture-Platform-Kits-Steel-Welded-Table.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, istenen D28/D16 delik sistemine, yan yanaklara ve modüler fikstür ekipmanlarına sahip endüstriyel standartta bir 3D kaynak ve fikstür masasını temsil etmektedir.
@@ -7226,7 +7281,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 657. [3 Wheeled Double Gas Cylinder Trolley at Best Price in Surat | Skega Engineering Co. Pvt. Ltd.](https://www.tradeindia.com/products/3-wheeled-double-gas-cylinder-trolley-1646349.html)
+### 662. [3 Wheeled Double Gas Cylinder Trolley at Best Price in Surat | Skega Engineering Co. Pvt. Ltd.](https://www.tradeindia.com/products/3-wheeled-double-gas-cylinder-trolley-1646349.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, sanayi tipi tüplerin güvenli taşınması için zincir kilidi ve tekerlek sistemi ile donatılmış, referans ürünle aynı işlevsel özelliklere sahip endüstriyel tip bir tüp taşıma arabasıdır.
@@ -7237,7 +7292,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 658. [Lifting Equipment Perth - Stock ready in Perth | Welding Trolley For ...](https://www.liftingequipmentperth.com.au/welding-trolley-for-oxy-acetylene-bottles-perth)
+### 663. [Lifting Equipment Perth - Stock ready in Perth | Welding Trolley For ...](https://www.liftingequipmentperth.com.au/welding-trolley-for-oxy-acetylene-bottles-perth)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenli bir şekilde taşımak üzere tasarlanmış, zincirli emniyet mekanizmasına ve çelik konstrüksiyon yapıya sahip endüstriyel taşıma arabalarıdır.
@@ -7248,7 +7303,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 659. [Twin Cylinder Oxy Acetylene Gas Cylinder Trolley](https://www.migtigarc.co.uk/twin-cylinder-oxy-acetylene-gas-cylinder-trolley)
+### 664. [Twin Cylinder Oxy Acetylene Gas Cylinder Trolley](https://www.migtigarc.co.uk/twin-cylinder-oxy-acetylene-gas-cylinder-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen sanayi tipi gaz tüplerini taşımak için gerekli olan çelik konstrüksiyon, zincirli emniyet kilidi ve ergonomik tutamak özelliklerine sahip endüstriyel bir tüp arabasıdır.
@@ -7259,7 +7314,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 660. [Warehouse and Industrial Oxygen Cylinder Carts by Responsive Respiratory](https://www.rehabmart.com/product/warehouse-and-industrial-oxygen-cylinder-carts-23929.html)
+### 665. [Warehouse and Industrial Oxygen Cylinder Carts by Responsive Respiratory](https://www.rehabmart.com/product/warehouse-and-industrial-oxygen-cylinder-carts-23929.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de endüstriyel gaz tüplerini taşımak üzere tasarlanmış, zincirli veya çerçeveli emniyet sistemlerine sahip, atölye kullanımına uygun profesyonel taşıma arabalarıdır.
@@ -7270,7 +7325,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 661. [Cylinder Trolley at Best Price in Delhi, Delhi | Anand Surgical ...](https://www.tradeindia.com/products/cylinder-trolley-c1809059.html)
+### 666. [Cylinder Trolley at Best Price in Delhi, Delhi | Anand Surgical ...](https://www.tradeindia.com/products/cylinder-trolley-c1809059.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan çelik konstrüksiyon, tekerlekli taban ve tüp sabitleme mekanizması kriterlerini karşılayan standart bir tüp taşıma arabasıdır.
@@ -7281,7 +7336,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 662. [Welding Cylinder Truck, 780 lb Load Capacity - Grainger](https://www.grainger.com/product/SAFTCART-Welding-Cylinder-Truck-5WXE5)
+### 667. [Welding Cylinder Truck, 780 lb Load Capacity - Grainger](https://www.grainger.com/product/SAFTCART-Welding-Cylinder-Truck-5WXE5)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini güvenli bir şekilde taşımak için gerekli olan gövde, tekerlek düzeneği ve emniyet unsurlarını içeren endüstriyel bir gaz tüpü taşıma arabasıdır.
@@ -7292,7 +7347,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 663. [Welding Cylinder Truck, 500 lb Load Capacity - Grainger](https://www.grainger.com/product/Welding-Cylinder-Truck-4ERY3)
+### 668. [Welding Cylinder Truck, 500 lb Load Capacity - Grainger](https://www.grainger.com/product/Welding-Cylinder-Truck-4ERY3)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenli bir şekilde taşımak, sabitlemek ve ergonomik kullanım sağlamak amacıyla tasarlanmış, aynı endüstriyel fonksiyona sahip taşıma arabalarıdır.
@@ -7303,7 +7358,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 664. [AC10 AC10A Steel Bottle Trolley With Safety Chain Capacity 10-50L](https://www.drumhandlingequipments.com/sale-12522899-ac10-ac10a-steel-bottle-trolley-with-safety-chain-capacity-10-50l.html)
+### 669. [AC10 AC10A Steel Bottle Trolley With Safety Chain Capacity 10-50L](https://www.drumhandlingequipments.com/sale-12522899-ac10-ac10a-steel-bottle-trolley-with-safety-chain-capacity-10-50l.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, talep edilen zincirli emniyet kilitli, sanayi tipi gaz tüpü taşıma arabası gereksinimlerini tam olarak karşılamaktadır.
@@ -7314,7 +7369,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 665. [Gas Cylinder Hand Trucks | Enhance Cleanliness & Safety | DENIOS](https://www.denios.ca/shop/handling-equipment-and-accessories/gas-cylinder-handling/gas-cylinder-hand-trucks/)
+### 670. [Gas Cylinder Hand Trucks | Enhance Cleanliness & Safety | DENIOS](https://www.denios.ca/shop/handling-equipment-and-accessories/gas-cylinder-handling/gas-cylinder-hand-trucks/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilidi, çelik kaynaklı yapı ve ergonomik tutamak özelliklerine sahip endüstriyel tip gaz tüpü taşıma arabası ile tam uyum sağlamaktadır.
@@ -7325,7 +7380,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 666. [STS Gas Cylinder Trolley — Ballinphellic Lifting Solutions](https://www.liftingsolutions.ie/products/sts-gas-cylinder-trolley)
+### 671. [STS Gas Cylinder Trolley — Ballinphellic Lifting Solutions](https://www.liftingsolutions.ie/products/sts-gas-cylinder-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki endüstriyel gaz tüpü taşıma arabasının çalışma prensibini ve uygulama alanını tam olarak karşılayan, zincirli emniyet kilidine sahip, profesyonel bir tüp taşıma sistemidir.
@@ -7336,7 +7391,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 667. [Gas Cylinder Trolley Ergonomic – Kongamek - Firespect Marine Safety Service](https://firespect.se/product/gas-cylinder-trolley-ergonomic-kongamek/)
+### 672. [Gas Cylinder Trolley Ergonomic – Kongamek - Firespect Marine Safety Service](https://firespect.se/product/gas-cylinder-trolley-ergonomic-kongamek/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, kullanıcı gereksinimlerini tam olarak karşılayan, zincirli emniyet kilidine ve ergonomik tasarıma sahip endüstriyel tip bir gaz tüpü taşıma arabasını temsil etmektedir.
@@ -7347,7 +7402,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 668. [Hand Trolley – Magliner - Aluminium - Box n' Crate Hire Perth](https://boxncratehire.com.au/product/hand-trolley-magliner-aluminium/)
+### 673. [Hand Trolley – Magliner - Aluminium - Box n' Crate Hire Perth](https://boxncratehire.com.au/product/hand-trolley-magliner-aluminium/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi tüplerin taşınması için gerekli olan çelik gövde, tekerlekli yapı ve tutamak özelliklerini taşıyan endüstriyel bir gaz tüpü taşıma arabasıdır.
@@ -7358,7 +7413,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 669. [Why the DEM CGT1002N Stainless Steel Double Gas Cylinder Trolley Is My ...](https://www.aliexpress.com/p/wiki/article.html?keywords=double-gas-cylinder-trolley)
+### 674. [Why the DEM CGT1002N Stainless Steel Double Gas Cylinder Trolley Is My ...](https://www.aliexpress.com/p/wiki/article.html?keywords=double-gas-cylinder-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, talep edilen sanayi tipi tüp taşıma arabası gereksinimlerini (zincirli emniyet kilidi, çelik kaynaklı gövde ve ergonomik tutamak) tam olarak karşılamaktadır.
@@ -7369,7 +7424,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 670. [METAL MAN Heavy Duty Single/Dual Bottle Welding Cart w/ Handle – Welding Equipment Plus LLC](https://weldingequipmentplus.com/products/metal-man-heavy-duty-single-dual-bottle-welding-cart-w-handle)
+### 675. [METAL MAN Heavy Duty Single/Dual Bottle Welding Cart w/ Handle – Welding Equipment Plus LLC](https://weldingequipmentplus.com/products/metal-man-heavy-duty-single-dual-bottle-welding-cart-w-handle)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini zincir emniyet sistemi ve tekerlekli yapısı ile taşıma gereksinimlerini karşılayan, kaynak atölyeleri için tasarlanmış fonksiyonel bir taşıma arabasıdır.
@@ -7380,7 +7435,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 671. [Nitrogen Bottle Racks at Francis Manley blog](https://storage.googleapis.com/depqxoxgbnpwae/nitrogen-bottle-racks.html)
+### 676. [Nitrogen Bottle Racks at Francis Manley blog](https://storage.googleapis.com/depqxoxgbnpwae/nitrogen-bottle-racks.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 1 ve 2, her ikisi de endüstriyel gaz tüplerini güvenli bir şekilde taşımak veya depolamak için zincirli emniyet kilidine sahip, çelik konstrüksiyonlu aynı tip taşıma ve sabitleme ekipmanını temsil etmektedir.
@@ -7391,7 +7446,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 672. [Industrial-Strength Acetylene Oxygen Cylinder Transport Cart for ...](https://lylishan.en.made-in-china.com/product/FJURgzHhaNWQ/China-Industrial-Strength-Acetylene-Oxygen-Cylinder-Transport-Cart-for-Welding-Shops.html)
+### 677. [Industrial-Strength Acetylene Oxygen Cylinder Transport Cart for ...](https://lylishan.en.made-in-china.com/product/FJURgzHhaNWQ/China-Industrial-Strength-Acetylene-Oxygen-Cylinder-Transport-Cart-for-Welding-Shops.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, çift tüp kapasiteli, emniyet zincirli ve kaynaklı çelik konstrüksiyona sahip profesyonel bir gaz tüpü taşıma arabasıdır.
@@ -7402,7 +7457,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 673. [Ultimate HSE Guide • Gas Cylinder Handling • HSE Store](https://hsestore.co.uk/ultimate-hse-guide-gas-cylinder-handling-and-storage/)
+### 678. [Ultimate HSE Guide • Gas Cylinder Handling • HSE Store](https://hsestore.co.uk/ultimate-hse-guide-gas-cylinder-handling-and-storage/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini taşımak için tasarlanmış, zincirli emniyet kilidi ve tekerlekli yapısı ile kullanıcı gereksinimlerini tam olarak karşılayan endüstriyel bir taşıma arabasıdır.
@@ -7413,7 +7468,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 674. [5 Water Bottle Magliner Hand Truck 128-HM-1060-5WB](https://www.handtrucksdirect.co.uk/5-water-bottle-magliner-hand-truck-128-hm-1060-5wb-7-p.asp)
+### 679. [5 Water Bottle Magliner Hand Truck 128-HM-1060-5WB](https://www.handtrucksdirect.co.uk/5-water-bottle-magliner-hand-truck-128-hm-1060-5wb-7-p.asp)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel bir taşıma ekipmanı olan Magliner marka bir merdiven tırmanma ataşmanını göstermekte olup, referans tüp arabası ile aynı kullanım amacı ve malzeme kalitesi standartlarına sahip tamamlayıcı bir parçadır.
@@ -7424,7 +7479,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 675. [Gas cutting welding1 | PDF](https://www.slideshare.net/slideshow/gas-cutting-welding1/72952521)
+### 680. [Gas cutting welding1 | PDF](https://www.slideshare.net/slideshow/gas-cutting-welding1/72952521)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerinin taşınması için kullanılan tüp arabasının çalışma prensibini ve kullanım amacını gösteren şematik bir çizimdir.
@@ -7435,7 +7490,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 676. [MAGLINER, Convertible Hand Truck - 69ZL62|GMK81UAB - Grainger](https://www.grainger.com/product/MAGLINER-Convertible-Hand-Truck-69ZL62)
+### 681. [MAGLINER, Convertible Hand Truck - 69ZL62|GMK81UAB - Grainger](https://www.grainger.com/product/MAGLINER-Convertible-Hand-Truck-69ZL62)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, endüstriyel gaz tüplerini taşımak için tasarlanmış profesyonel bir el arabası olup, talep edilen zincirli emniyet kilidi ve tekerlekli yapı standartlarını tam olarak karşılayan Magliner markalı bir taşıma sistemidir.
@@ -7446,7 +7501,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 677. [Ento Sales Equipment - magliner_aluminum_hand_trucks](https://www.ento.com.au/magliner_aluminum_hand_trucks.htm)
+### 682. [Ento Sales Equipment - magliner_aluminum_hand_trucks](https://www.ento.com.au/magliner_aluminum_hand_trucks.htm)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, Magliner marka endüstriyel taşıma sistemlerinin teknik dokümanı olup, istenen gaz tüpü taşıma arabasının benzer konfigürasyonlarını ve fonksiyonel mekanizmalarını içermektedir.
@@ -7457,7 +7512,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 678. [UNI 1+3RD Wheel Gas Cylinder Trolley - Enhanced Maneuverability & Quick ...](https://www.theoxygenstore.com/uni-1-3rd-wheel-gas-cylinder-trolley.html)
+### 683. [UNI 1+3RD Wheel Gas Cylinder Trolley - Enhanced Maneuverability & Quick ...](https://www.theoxygenstore.com/uni-1-3rd-wheel-gas-cylinder-trolley.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, talep edilen zincirli emniyet kilidi, ergonomik tutamak ve gaz tüpü taşıma özelliklerini referans görseldeki endüstriyel tasarım standartlarıyla tam olarak karşılamaktadır.
@@ -7468,7 +7523,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 679. [PPT - Compressed Gas Cylinder Safety Procedures PowerPoint Presentation ...](https://www.slideserve.com/jamesv/compressed-gas-cylinder-safety-powerpoint-ppt-presentation)
+### 684. [PPT - Compressed Gas Cylinder Safety Procedures PowerPoint Presentation ...](https://www.slideserve.com/jamesv/compressed-gas-cylinder-safety-powerpoint-ppt-presentation)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki gaz tüpü taşıma arabasının kullanım amacını ve iş güvenliği kurallarını içeren teknik bir dokümantasyon görselidir.
@@ -7479,7 +7534,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 680. [Magliner Aluminium Hand Truck with Horizontal Loop Handle with ...](https://www.doverco.ca/product/D411181)
+### 685. [Magliner Aluminium Hand Truck with Horizontal Loop Handle with ...](https://www.doverco.ca/product/D411181)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, Magliner marka profesyonel bir el arabası olup, talep edilen gaz tüpü taşıma gereksinimlerini karşılayan endüstriyel standartta bir ekipmandır.
@@ -7490,7 +7545,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 681. [Magliner Aluminium Hand Truck with Double Grip Handle 116G11060](https://www.doverco.ca/product/D401442)
+### 686. [Magliner Aluminium Hand Truck with Double Grip Handle 116G11060](https://www.doverco.ca/product/D401442)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini taşımak için tasarlanmış profesyonel taşıma arabalarıdır, ancak görseldeki Magliner standart el arabası konfigürasyonundadır.
@@ -7501,7 +7556,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 682. [Get Yours — Magliner Standard Hand Trucks for Sale | Atlanta Caster](https://atlantacaster.com/magliner-standard-hand-trucks/)
+### 687. [Get Yours — Magliner Standard Hand Trucks for Sale | Atlanta Caster](https://atlantacaster.com/magliner-standard-hand-trucks/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki taşıma arabaları, endüstriyel gaz tüplerini güvenli bir şekilde taşımak için gerekli olan sağlam gövde yapısına, yük platformuna ve tekerlek sistemine sahip standart endüstriyel el arabalarıdır.
@@ -7512,7 +7567,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 683. [Welding cart blueprints stock vector. Illustration of technology ...](https://www.dreamstime.com/welding-cart-blueprints-stylized-vector-illustrations-image250367581)
+### 688. [Welding cart blueprints stock vector. Illustration of technology ...](https://www.dreamstime.com/welding-cart-blueprints-stylized-vector-illustrations-image250367581)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, sanayi tipi gaz tüplerinin taşınması için tasarlanmış profesyonel bir taşıma arabasının teknik çizimini göstermektedir ve belirtilen gereksinimlerle tam uyumludur.
@@ -7523,7 +7578,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 684. [Welding Cylinder Carts, Cylinder Hand Trucks, Cylinder Trucks, Hand ...](https://www.fsindustries.com/cylinder-handling-all-types/cylinder-hand-trucks/welding-cylinder-carts.html)
+### 689. [Welding Cylinder Carts, Cylinder Hand Trucks, Cylinder Trucks, Hand ...](https://www.fsindustries.com/cylinder-handling-all-types/cylinder-hand-trucks/welding-cylinder-carts.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, istenen sanayi tipi gaz tüpü taşıma arabasının tüm temel fonksiyonel gereksinimlerini (zincirli kilit, çelik konstrüksiyon, tekerlekli tasarım) karşılayan endüstriyel bir üründür.
@@ -7534,7 +7589,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 685. [Gas Bottle Caddy - 6 Gas Bottles - Steel Construction - Forklift Accessible](https://www.denios-us.com/gas-bottle-caddy-6-gas-bottles-steel-construction-forklift-accessible-K521195/K521195)
+### 690. [Gas Bottle Caddy - 6 Gas Bottles - Steel Construction - Forklift Accessible](https://www.denios-us.com/gas-bottle-caddy-6-gas-bottles-steel-construction-forklift-accessible-K521195/K521195)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenli taşımak için tasarlanmış zincirli emniyet kilitlerine ve kaynaklı çelik konstrüksiyona sahip profesyonel endüstriyel taşıma ekipmanlarıdır.
@@ -7545,7 +7600,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 686. [Luggage Cart Cad Block at Sherita Lawson blog](https://storage.googleapis.com/dhfdqrxouftjbe/luggage-cart-cad-block.html)
+### 691. [Luggage Cart Cad Block at Sherita Lawson blog](https://storage.googleapis.com/dhfdqrxouftjbe/luggage-cart-cad-block.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, sanayi tipi gaz tüpü taşıma arabasının teknik çizimlerini içerdiği için referans ürünle yapısal olarak uyumludur.
@@ -7556,7 +7611,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 687. [Solved 3-3. The two-wheeled hand truck shown in Figure P3-3 | Chegg.com](https://www.chegg.com/homework-help/questions-and-answers/3-3-two-wheeled-hand-truck-shown-figure-p3-3-car-ries-rectangular-box-weighing-280-lb-whos-q10287817)
+### 692. [Solved 3-3. The two-wheeled hand truck shown in Figure P3-3 | Chegg.com](https://www.chegg.com/homework-help/questions-and-answers/3-3-two-wheeled-hand-truck-shown-figure-p3-3-car-ries-rectangular-box-weighing-280-lb-whos-q10287817)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşımak için kullanılan el arabasının iki tekerlekli temel mekanik ve statik analizini gösteren teknik bir çizimidir.
@@ -7567,7 +7622,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 688. [2-Wheel Drum Hand Truck, Aluminum, Pneumatic Wheels, Hand Brake, Plastic Drum Chime Hook ...](https://valleycraft.com/product/2-wheel-drum-hand-truck-aluminum-pneumatic-wheels-hand-brake-plastic-drum-chime-hook/)
+### 693. [2-Wheel Drum Hand Truck, Aluminum, Pneumatic Wheels, Hand Brake, Plastic Drum Chime Hook ...](https://valleycraft.com/product/2-wheel-drum-hand-truck-aluminum-pneumatic-wheels-hand-brake-plastic-drum-chime-hook/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüpü taşıma arabasının teknik çizimini yansıtmakta olup, referans ürünün gerektirdiği temel fonksiyonel özelliklere ve yapısal mekanizmaya sahiptir.
@@ -7578,7 +7633,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 689. [Welding Cart, 2 Tiers Heavy Duty 360 Rolling Welding Australia | Ubuy](https://www.u-buy.com.au/product/MDOCK3X0G-welding-cart-2-tiers-heavy-duty-360-rolling-welding-trolley-with-4-drawers-and-tank-storage-safety-chains-welder-cart-for-tig-mig-welder-and)
+### 694. [Welding Cart, 2 Tiers Heavy Duty 360 Rolling Welding Australia | Ubuy](https://www.u-buy.com.au/product/MDOCK3X0G-welding-cart-2-tiers-heavy-duty-360-rolling-welding-trolley-with-4-drawers-and-tank-storage-safety-chains-welder-cart-for-tig-mig-welder-and)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini güvenli şekilde taşımak için gerekli olan zincirli emniyet kilidi, sağlam çelik gövde ve ergonomik tutamak özelliklerini karşılayan geliştirilmiş bir atölye taşıma arabasıdır.
@@ -7589,7 +7644,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 690. [3-tier Commercial Level Welding Cart Trolley – Tool Plus](https://toolplus.com.au/products/3-tier-commercial-level-welding-cart-trolley)
+### 695. [3-tier Commercial Level Welding Cart Trolley – Tool Plus](https://toolplus.com.au/products/3-tier-commercial-level-welding-cart-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüpü taşıma arabasının temel güvenlik gereksinimi olan zincirli emniyet sistemini başarıyla sergilemektedir.
@@ -7600,7 +7655,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 691. [Dropship Welding Workhorse: Heavy-Duty 3-Tier Welder Trolley Cart With Safety Chain, Black to ...](https://www.doba.com/product/PoQcVzByEJvH/dropshipping-welding-workhorse-heavy-duty-3-tier-welder-trolley-cart-with-safety-chain-black.html)
+### 696. [Dropship Welding Workhorse: Heavy-Duty 3-Tier Welder Trolley Cart With Safety Chain, Black to ...](https://www.doba.com/product/PoQcVzByEJvH/dropshipping-welding-workhorse-heavy-duty-3-tier-welder-trolley-cart-with-safety-chain-black.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tüp taşıma gereksinimlerini karşılayan, güvenlik zinciri ve tekerlekli yapısı ile referans ürünle aynı işlevselliğe sahip bir kaynakçı arabasıdır.
@@ -7611,7 +7666,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 692. [Heavy-Duty 3-Tier Welding Cart with 360° Swivel Wheels and Safety Chains - Rolling Trolley for ...](https://www.amazon.com/Heavy-Duty-3-Tier-Welding-Swivel-Wheels/dp/B0GX5XKRL2)
+### 697. [Heavy-Duty 3-Tier Welding Cart with 360° Swivel Wheels and Safety Chains - Rolling Trolley for ...](https://www.amazon.com/Heavy-Duty-3-Tier-Welding-Swivel-Wheels/dp/B0GX5XKRL2)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, kaynak atölyesi gereksinimlerini karşılayan, zincirli emniyet kilidi ve tekerlekli yapısı ile sanayi tipi tüp taşıma arabası işlevine sahip alternatif bir modeldir.
@@ -7622,7 +7677,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 693. [Double Gas Cylinder Trolley at ₹ 11000/piece | Double Cylinder Trolley in Pune | ID: 2856122683073](https://www.indiamart.com/proddetail/double-gas-cylinder-trolley-2856122683073.html)
+### 698. [Double Gas Cylinder Trolley at ₹ 11000/piece | Double Cylinder Trolley in Pune | ID: 2856122683073](https://www.indiamart.com/proddetail/double-gas-cylinder-trolley-2856122683073.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilitli, çelik konstrüksiyonlu ve tüp taşımaya uygun endüstriyel tip gaz tüpü arabası spesifikasyonlarını tam olarak karşılamaktadır.
@@ -7633,7 +7688,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 694. [CANBUILT GT-100KD Gas Cylinder Truck – Wide Truck Design (8″ Wheels) – Hernick Automotive ...](https://www.hernick.com/product/canbuilt-gt-100kd-gas-cylinder-truck-wide-truck-design-8″-wheels/)
+### 699. [CANBUILT GT-100KD Gas Cylinder Truck – Wide Truck Design (8″ Wheels) – Hernick Automotive ...](https://www.hernick.com/product/canbuilt-gt-100kd-gas-cylinder-truck-wide-truck-design-8″-wheels/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, kullanıcı gereksinimlerini karşılayan, sanayi tipi gaz tüplerini taşımak için tasarlanmış standart bir çelik konstrüksiyonlu tüp arabasıdır.
@@ -7644,7 +7699,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 695. [4 Wheel Gas Cylinder Trolley | Oxygen Acetylene Steel Cylinder Transport Cart 500KG](https://www.sientechnology.com/products/gas-cylinder-trolley/)
+### 700. [4 Wheel Gas Cylinder Trolley | Oxygen Acetylene Steel Cylinder Transport Cart 500KG](https://www.sientechnology.com/products/gas-cylinder-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, belirtilen kullanıcı gereksinimlerini karşılayan, endüstriyel tip gaz tüplerini güvenle taşımaya yönelik tasarlanmış, mekanik kilitli ve tekerlekli bir tüp taşıma arabasıdır.
@@ -7655,7 +7710,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 696. [Industrial Chain Hard Double Gas Cylinder Trolley for Bottle Cart - Utility Cart and Welding Trolley](https://workercare.en.made-in-china.com/product/xFZTUzBGnXRd/China-Industrial-Chain-Hard-Double-Gas-Cylinder-Trolley-for-Bottle-Cart.html)
+### 701. [Industrial Chain Hard Double Gas Cylinder Trolley for Bottle Cart - Utility Cart and Welding Trolley](https://workercare.en.made-in-china.com/product/xFZTUzBGnXRd/China-Industrial-Chain-Hard-Double-Gas-Cylinder-Trolley-for-Bottle-Cart.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, çelik kaynaklı gövde ve ergonomik tutamak özelliklerine sahip standart bir endüstriyel tüp taşıma arabasıdır.
@@ -7666,7 +7721,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 697. [4x 'G' SIZE OXY 2x 'G' SIZE ACET GAS BOTTLE FRAME » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-frames/4-g-size-oxy-2-g-size-acet-gas-bottle-frame/)
+### 702. [4x 'G' SIZE OXY 2x 'G' SIZE ACET GAS BOTTLE FRAME » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-frames/4-g-size-oxy-2-g-size-acet-gas-bottle-frame/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel gaz tüplerini güvenli bir şekilde taşımak ve depolamak için tasarlanmış, zincir emniyet sistemi ve kaynaklı çelik konstrüksiyon içeren profesyonel bir teknik çizimdir.
@@ -7677,7 +7732,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 698. [2-Wheel Commercial Hand Truck, Hand Brake - Valley Craft](https://valleycraft.com/product/2-wheel-commercial-hand-truck-hand-brake/)
+### 703. [2-Wheel Commercial Hand Truck, Hand Brake - Valley Craft](https://valleycraft.com/product/2-wheel-commercial-hand-truck-hand-brake/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, sanayi tipi gaz tüplerinin taşınması için tasarlanmış standart bir tüp taşıma arabasının teknik çizimini yansıtmaktadır ve kullanıcı gereksinimleriyle tam uyumludur.
@@ -7688,7 +7743,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 699. [2-Wheel Pallet Hand Truck, Steel, Pneumatic Wheels, Hand Brake - Valley Craft](https://valleycraft.com/product/2-wheel-pallet-hand-truck-steel-pneumatic-wheels-hand-brake/)
+### 704. [2-Wheel Pallet Hand Truck, Steel, Pneumatic Wheels, Hand Brake - Valley Craft](https://valleycraft.com/product/2-wheel-pallet-hand-truck-steel-pneumatic-wheels-hand-brake/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, talep edilen sanayi tipi gaz tüpü taşıma arabasının teknik çizimini ve ölçülendirilmiş tasarım detaylarını tam olarak temsil etmektedir.
@@ -7699,7 +7754,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 700. [Gas Bottle Trolley | Hand Trucks | Astrolift](https://www.astrolift.co.nz/product/407-Gas-Bottle-Trolley)
+### 705. [Gas Bottle Trolley | Hand Trucks | Astrolift](https://www.astrolift.co.nz/product/407-Gas-Bottle-Trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini güvenli bir şekilde taşımak, sabitlemek ve desteklemek için tasarlanmış, talep edilen zincirli/kemerli emniyet kilit sistemine sahip işlevsel bir taşıma arabasıdır.
@@ -7710,7 +7765,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 701. [Oxy Propane Twin Cylinder Trolley](https://www.migtigarc.co.uk/oxy-propane--twin-cylinder-trolley)
+### 706. [Oxy Propane Twin Cylinder Trolley](https://www.migtigarc.co.uk/oxy-propane--twin-cylinder-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, istenen sanayi tipi gaz tüplerini taşıma, zincirli emniyet kilidi ve tekerlekli şasi gereksinimlerini tam olarak karşılayan endüstriyel bir tüp arabasıdır.
@@ -7721,7 +7776,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 702. [Double Gas Cylinder Trolley at ₹ 6800/piece | Double Gas Cylinder ...](https://www.indiamart.com/proddetail/double-gas-cylinder-trolley-2856403510348.html)
+### 707. [Double Gas Cylinder Trolley at ₹ 6800/piece | Double Gas Cylinder ...](https://www.indiamart.com/proddetail/double-gas-cylinder-trolley-2856403510348.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerini taşımak için tasarlanmış, emniyet zinciri ve tekerlekli mekanizmaya sahip, talep edilen teknik gereksinimleri karşılayan endüstriyel taşıma arabası varyasyonlarını içermektedir.
@@ -7732,7 +7787,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 703. [Magliner - Gemini Manual | PDF](https://es.scribd.com/document/787970695/Magliner-Gemini-Manual)
+### 708. [Magliner - Gemini Manual | PDF](https://es.scribd.com/document/787970695/Magliner-Gemini-Manual)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlarda bir taşıma arabası olan Magliner Gemini modeline ait teknik montaj kılavuzudur ve talep edilen gaz tüpü taşıma arabası fonksiyonel gereksinimlerini karşılayan profesyonel bir sistemdir.
@@ -7743,7 +7798,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 704. [Gas bottle cart Ripack | Move your packaging station | Ripack](https://ripack.com/en/produits/gas-bottle-trolley/)
+### 709. [Gas bottle cart Ripack | Move your packaging station | Ripack](https://ripack.com/en/produits/gas-bottle-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenle taşımak üzere tasarlanmış, zincirli emniyet kilitleri, tekerlekli mekanizmaları ve dikey taşıma gövdeleri ile birbirini karşılayan endüstriyel taşıma çözümleridir.
@@ -7754,7 +7809,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 705. [Mild Steel Double Gas Cylinder Trolley at ₹ 7600/piece | Moshi | Pune | ID: 27256198662](https://www.indiamart.com/proddetail/mild-steel-double-gas-cylinder-trolley-27256198662.html)
+### 710. [Mild Steel Double Gas Cylinder Trolley at ₹ 7600/piece | Moshi | Pune | ID: 27256198662](https://www.indiamart.com/proddetail/mild-steel-double-gas-cylinder-trolley-27256198662.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, kullanıcı gereksinimlerini karşılayan, zincirli emniyet kilidine ve ergonomik tasarıma sahip, endüstriyel tip gaz tüpü taşıma arabası standardıyla tam uyumludur.
@@ -7765,7 +7820,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 706. [Ss Double Gas Cylinder Trolley - Application: Industrial at Best Price in Vadodara | Hv Engineering](https://www.tradeindia.com/products/ss-double-gas-cylinder-trolley-c9638673.html)
+### 711. [Ss Double Gas Cylinder Trolley - Application: Industrial at Best Price in Vadodara | Hv Engineering](https://www.tradeindia.com/products/ss-double-gas-cylinder-trolley-c9638673.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerinin taşınması için gerekli olan zincirli emniyet kilidi, tutamak ve tekerlek mekanizması ile kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -7776,7 +7831,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 707. [VEVOR 440LBS Capacity Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart, 10-Inch Solid ...](https://www.bestbuy.ca/en-ca/product/vevor-440lbs-capacity-dual-welding-cylinder-cart-oxygen-acetylene-tank-cart-10-inch-solid-wheels-and-tank-storage-safety-chains-suitable-for-double-12-5in-dia-gas-cylinders/19388841)
+### 712. [VEVOR 440LBS Capacity Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart, 10-Inch Solid ...](https://www.bestbuy.ca/en-ca/product/vevor-440lbs-capacity-dual-welding-cylinder-cart-oxygen-acetylene-tank-cart-10-inch-solid-wheels-and-tank-storage-safety-chains-suitable-for-double-12-5in-dia-gas-cylinders/19388841)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi tüplerin güvenli taşınması için gerekli olan zincirli emniyet kilidi, çelik konstrüksiyon ve taşıma platformu özelliklerini tam olarak karşılayan bir gaz tüpü taşıma arabasıdır.
@@ -7787,7 +7842,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 708. [100kg 'e size' gas bottle trolley](https://theliftingcompany.com.au/products/100kg-e-size-gas-bottle-trolley)
+### 713. [100kg 'e size' gas bottle trolley](https://theliftingcompany.com.au/products/100kg-e-size-gas-bottle-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görseli, sanayi tipi gaz tüplerinin taşınması için gerekli tüm mekanik gereksinimleri ve güvenlik standartlarını karşılayan endüstriyel bir teknik çizimdir.
@@ -7798,7 +7853,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 709. [Oxygen And Acetylene Welding Tanks The Norwegian Standard](https://www.thenorwegianstandard.com/article/oxygen-and-acetylene-welding-tanks/)
+### 714. [Oxygen And Acetylene Welding Tanks The Norwegian Standard](https://www.thenorwegianstandard.com/article/oxygen-and-acetylene-welding-tanks/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, kaynak ekipmanları için kullanılan endüstriyel tip gaz tüpü taşıma arabasının teknik şemasını ve ekipman kurulumunu içermektedir.
@@ -7809,7 +7864,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 710. [DNA Motoring Welding Cart for TIG MIG Welder and Plasma Cutter, Heavy ...](https://www.sintesis.med.uchile.cl/products/dna-motoring-welding-cart-for-tig-mig-welder-and-plasma-cutter-heavy-duty-3-tiers-rolling-welding-cart-rolling-welding-trolley-w360-swivel-wheels-tank-storage-safety-chains-handle-tools-00465/211762807/)
+### 715. [DNA Motoring Welding Cart for TIG MIG Welder and Plasma Cutter, Heavy ...](https://www.sintesis.med.uchile.cl/products/dna-motoring-welding-cart-for-tig-mig-welder-and-plasma-cutter-heavy-duty-3-tiers-rolling-welding-cart-rolling-welding-trolley-w360-swivel-wheels-tank-storage-safety-chains-handle-tools-00465/211762807/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, kaynak makinesi taşıma ve gaz tüpü depolama fonksiyonlarını birleştiren çok amaçlı bir atölye arabasıdır ve gaz tüpü taşıma gereksinimini zincirli emniyet kilidi ile karşılamaktadır.
@@ -7820,7 +7875,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 711. [250kg Rated Handtruck Hand Trolley Oxygen Gas Acetylene Trolley - 2 x ...](https://www.reflexequip.com.au/250kg-rated-handtruck-hand-trolley-oxygen-gas-acet)
+### 716. [250kg Rated Handtruck Hand Trolley Oxygen Gas Acetylene Trolley - 2 x ...](https://www.reflexequip.com.au/250kg-rated-handtruck-hand-trolley-oxygen-gas-acet)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de endüstriyel gaz tüplerini güvenli bir şekilde taşımak için tasarlanmış, zincirli veya kayışlı emniyet kilidine sahip, tekerlekli çelik gövdeli profesyonel taşıma sistemleridir.
@@ -7831,7 +7886,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 712. [Large Liquid Gas Cylinder Truck LCC – Steel, 30″, 48-5/8″, 31″, 1000 ...](https://imasltd.ca/product/large-liquid-gas-cylinder-truck-lcc-010-lpr679/)
+### 717. [Large Liquid Gas Cylinder Truck LCC – Steel, 30″, 48-5/8″, 31″, 1000 ...](https://imasltd.ca/product/large-liquid-gas-cylinder-truck-lcc-010-lpr679/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürün olan gaz tüpü arabasının ölçülendirilmiş teknik resmini göstermektedir.
@@ -7842,7 +7897,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 713. [Build Your Own Hand Truck Online - Wide Selection with Great Pricing](https://handtrucks2go.com/Design-Your-Own-Hand-Trucks/)
+### 718. [Build Your Own Hand Truck Online - Wide Selection with Great Pricing](https://handtrucks2go.com/Design-Your-Own-Hand-Trucks/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış benzer fonksiyon ve şasi yapısına sahip modüler bir el arabası varyasyonunu göstermektedir.
@@ -7853,7 +7908,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 714. [Gas Bottle Trolley and Gas Cylinder Handling Equipment | DENIOS](https://www.denios.co.uk/shop/handling-hazardous-materials/gas-cylinder-handling/)
+### 719. [Gas Bottle Trolley and Gas Cylinder Handling Equipment | DENIOS](https://www.denios.co.uk/shop/handling-hazardous-materials/gas-cylinder-handling/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 91` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -7864,7 +7919,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 715. [Steel hand truck - RITM Industry](https://ritmindustry.com/catalog/hand-trucks/steel-hand-truck-2/)
+### 720. [Steel hand truck - RITM Industry](https://ritmindustry.com/catalog/hand-trucks/steel-hand-truck-2/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini güvenle taşımak için gerekli olan zincirli emniyet kilidi, çelik yapı ve tekerlekli mekanizma gereksinimlerini karşılayan endüstriyel bir taşıma arabasıdır.
@@ -7875,7 +7930,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 716. [Gas Cylinder Push Trolleys - Manually Manoeuvred - LiftingSafety](https://www.liftingsafety.co.uk/jacking-and-moving/other-handling-equipment/cylinder-handling-equipment/cylinder-push-trolleys)
+### 721. [Gas Cylinder Push Trolleys - Manually Manoeuvred - LiftingSafety](https://www.liftingsafety.co.uk/jacking-and-moving/other-handling-equipment/cylinder-handling-equipment/cylinder-push-trolleys)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, sanayi tipi tüplerin güvenli taşınması ve sabitlenmesi için gerekli olan zincirli emniyet kilit mekanizmasına ve çelik konstrüksiyon yapısına sahip, belirtilen teknik gereksinimlerle tam uyumlu endüstriyel bir taşıma arabasıdır.
@@ -7886,7 +7941,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 717. [Magliner 1500 lb Utility Cart in Caledonia, Michigan, United States ...](https://www.ironplanet.com/for-sale/Utility-Carts-Magliner-1500-lb-Utility-Cart-Michigan/7152666)
+### 722. [Magliner 1500 lb Utility Cart in Caledonia, Michigan, United States ...](https://www.ironplanet.com/for-sale/Utility-Carts-Magliner-1500-lb-Utility-Cart-Michigan/7152666)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Magliner marka ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan emniyetli taşıma ve ergonomik tasarım standartlarını tam olarak karşılayan profesyonel bir endüstriyel çözümüdür.
@@ -7897,7 +7952,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 718. [Mobile Medical Cylinder Storage Caddy For 4 Cylinders](https://www.maxxbuild.com/cn/medical-cylinder-cabby/)
+### 723. [Mobile Medical Cylinder Storage Caddy For 4 Cylinders](https://www.maxxbuild.com/cn/medical-cylinder-cabby/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenli bir şekilde taşımak üzere tasarlanmış, emniyet kilitli ve çelik konstrüksiyonlu endüstriyel taşıma arabalarıdır.
@@ -7908,7 +7963,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 719. [Gas Cylinder Cart with Semi-Pneumatic Wheels – XPart Supply Ltd.](https://xpartsupply.com/products/gas-cylinder-carts-semi-pneumatic-wheels-12-w-x-16-l-base-1000-lbs)
+### 724. [Gas Cylinder Cart with Semi-Pneumatic Wheels – XPart Supply Ltd.](https://xpartsupply.com/products/gas-cylinder-carts-semi-pneumatic-wheels-12-w-x-16-l-base-1000-lbs)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen sanayi tipi gaz tüplerini taşımak için gerekli olan çelik gövde, güvenlik zinciri ve ergonomik tutamak özelliklerine sahip standart bir tüp taşıma arabasını tam olarak karşılamaktadır.
@@ -7919,7 +7974,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 720. [CCOHS: Welding - Storage and Handling of Compressed Gas Cylinders](https://www.ccohs.ca/oshanswers/safety_haz/welding/storage.html)
+### 725. [CCOHS: Welding - Storage and Handling of Compressed Gas Cylinders](https://www.ccohs.ca/oshanswers/safety_haz/welding/storage.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerinin taşınması için tasarlanmış mekanizmaları şematize eden teknik bir çizim olup kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -7930,7 +7985,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 721. [Heavy-Duty Dual Welding Cylinder Cart – Carbon Steel, 440 lb - Import ...](https://www.importitall.co.za/HeavyDuty-Dual-Welding-Cylinder-Cart--Carbon-Steel-440-lb-Capacity-10-Wheels-Handle-Safety-Chains-Ideal-Hand-T-ap-B0GS5N3KK1.html)
+### 726. [Heavy-Duty Dual Welding Cylinder Cart – Carbon Steel, 440 lb - Import ...](https://www.importitall.co.za/HeavyDuty-Dual-Welding-Cylinder-Cart--Carbon-Steel-440-lb-Capacity-10-Wheels-Handle-Safety-Chains-Ideal-Hand-T-ap-B0GS5N3KK1.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerinin taşınması için gerekli olan çelik gövde, güvenlik zinciri ve ergonomik tutamak gibi temel kullanıcı gereksinimlerini karşılayan endüstriyel bir taşıma arabasıdır.
@@ -7941,7 +7996,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 722. [Magliner Gemini Truck Trolly - hand truck trolley - convertable- Good ...](https://www.ebay.com/itm/304347493912)
+### 727. [Magliner Gemini Truck Trolly - hand truck trolley - convertable- Good ...](https://www.ebay.com/itm/304347493912)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Magliner marka ürün, sanayi tipi tüp taşıma gereksinimlerini karşılayan, zincirli emniyet kilidi ve sağlam şasi yapısına sahip endüstriyel bir tüp arabasıdır.
@@ -7952,7 +8007,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 723. [TGC2 Gas Cylinder Trolley | Industry Update Manufacturing Media](https://www.industryupdate.com.au/products-details/dangerous-goods-storage/50305/tgc2-gas-cylinder-trolley)
+### 728. [TGC2 Gas Cylinder Trolley | Industry Update Manufacturing Media](https://www.industryupdate.com.au/products-details/dangerous-goods-storage/50305/tgc2-gas-cylinder-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini güvenle taşımak için tasarlanmış, emniyet kilitli ve ağır hizmet tipi şaseye sahip profesyonel bir endüstriyel taşıma arabasıdır.
@@ -7963,7 +8018,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 724. [Engineering Assembly Drawings 2 Solved You Are Now Working As An](https://fity.club/lists/e/engineering-assembly-drawings-2/)
+### 729. [Engineering Assembly Drawings 2 Solved You Are Now Working As An](https://fity.club/lists/e/engineering-assembly-drawings-2/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan endüstriyel tip gaz tüpü taşıma arabasının teknik çizimini ve montaj şemasını temsil etmektedir.
@@ -7974,7 +8029,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 725. [Heavy Duty Gas Cylinder Trolley | Shopee Malaysia](https://shopee.com.my/Heavy-Duty-Gas-Cylinder-Trolley-i.244786076.27461669055)
+### 730. [Heavy Duty Gas Cylinder Trolley | Shopee Malaysia](https://shopee.com.my/Heavy-Duty-Gas-Cylinder-Trolley-i.244786076.27461669055)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tüp taşıma gereksinimlerini karşılayan, çelik konstrüksiyonlu ve tekerlekli mekanik bir tüp arabası sistemidir.
@@ -7985,7 +8040,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 726. [Compressed gas cylinder cabinets accessories - Industry and trade ...](https://www.inertec.ch/en/collections/pressurized-gas-cylinder-cabinet-accessories)
+### 731. [Compressed gas cylinder cabinets accessories - Industry and trade ...](https://www.inertec.ch/en/collections/pressurized-gas-cylinder-cabinet-accessories)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini taşımak için tasarlanmış polimer gövdeli profesyonel bir taşıma arabası olup, talep edilen zincirli emniyet ve ergonomik kullanım gereksinimlerini karşılayan işlevsel bir alternatiftir.
@@ -7996,7 +8051,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 727. [Steel Cart, Made by tube bending, welding, and product assembly ...](https://www.csmfg.com/MetalFabrication-Logs3.html)
+### 732. [Steel Cart, Made by tube bending, welding, and product assembly ...](https://www.csmfg.com/MetalFabrication-Logs3.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, kullanıcının talep ettiği sanayi tipi gaz tüplerini taşımak üzere tasarlanmış, tekerlekli ve emniyet kilitli mekanik bir taşıma sistemidir.
@@ -8007,7 +8062,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 728. [PERT Engineering Ltd | Material Handling Systems specialist](https://www.pert.com.hk/productdetail.php?ID=136&subcat=Magliner+Trolley+鋁質手推車&desc2=3Bottled+Watertray+Truck+運水車)
+### 733. [PERT Engineering Ltd | Material Handling Systems specialist](https://www.pert.com.hk/productdetail.php?ID=136&subcat=Magliner+Trolley+鋁質手推車&desc2=3Bottled+Watertray+Truck+運水車)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, endüstriyel standartlara sahip Magliner marka bir tüp taşıma arabası olup, talep edilen zincirli emniyet kilidi ve sağlam taşıma yapısı gereksinimlerini tam olarak karşılamaktadır.
@@ -8018,7 +8073,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 729. [D-TYPE Medical Oxygen Gas Cylinder Trolley / Industrial Gas Cylinder ...](https://www.indiamart.com/proddetail/d-type-medical-oxygen-gas-cylinder-trolley-industrial-gas-cylinder-trolley-2850571500673.html)
+### 734. [D-TYPE Medical Oxygen Gas Cylinder Trolley / Industrial Gas Cylinder ...](https://www.indiamart.com/proddetail/d-type-medical-oxygen-gas-cylinder-trolley-industrial-gas-cylinder-trolley-2850571500673.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, istenen teknik özelliklere (çelik gövde, tekerlekler, emniyet zinciri ve tüp taşıma mekanizması) sahip endüstriyel tip bir gaz tüpü taşıma arabasının kullanım talimatlarını ve yapısını eksiksiz olarak karşılamaktadır.
@@ -8029,7 +8084,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 730. [The Workplace Depot Propane Cylinder Trolley, For 47 kg Bottles ...](https://www.amazon.co.uk/Workplace-Depot-Propane-Cylinder-Trolley/dp/B0FJFWSTSP)
+### 735. [The Workplace Depot Propane Cylinder Trolley, For 47 kg Bottles ...](https://www.amazon.co.uk/Workplace-Depot-Propane-Cylinder-Trolley/dp/B0FJFWSTSP)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, kullanıcı gereksinimlerini karşılayan, zincirli emniyet kilitlerine, ergonomik tutamağa ve sanayi tipi tüplerin taşınması için gerekli yapısal özelliklere sahip profesyonel bir gaz tüpü taşıma arabasının teknik detaylarını içermektedir.
@@ -8040,7 +8095,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 731. [Gas Bottle Holder with Clamps | Secure & Convenient Storage](https://cookout.com.au/product/gas-bottle-holder-with-clamps/)
+### 736. [Gas Bottle Holder with Clamps | Secure & Convenient Storage](https://cookout.com.au/product/gas-bottle-holder-with-clamps/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, tüp arabalarında kullanılan emniyet sabitleme mekanizmasının teknik detayını (kelepçe ve halka sistemi) yansıtan bir mühendislik çizimi olduğu için kabul edilmiştir.
@@ -8051,7 +8106,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 732. [150 Kg Double Cylinder Trolley at ₹ 3800/piece | Double Gas Cylinder ...](https://www.indiamart.com/proddetail/150-kg-double-cylinder-trolley-12299960012.html)
+### 737. [150 Kg Double Cylinder Trolley at ₹ 3800/piece | Double Gas Cylinder ...](https://www.indiamart.com/proddetail/150-kg-double-cylinder-trolley-12299960012.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, talep edilen gaz tüpü taşıma arabası özelliklerini (çelik gövde, zincirli emniyet kilitleri ve endüstriyel tekerlek yapısı) tam olarak karşılayan profesyonel bir endüstriyel ekipmandır.
@@ -8062,7 +8117,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 733. [Oxygen and Acetylene Gas Bottle Trolley](https://www.migtigarc.co.uk/oxygen-and-acetylene-gas-bottle-trolley)
+### 738. [Oxygen and Acetylene Gas Bottle Trolley](https://www.migtigarc.co.uk/oxygen-and-acetylene-gas-bottle-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel oksijen ve asetilen tüplerini taşımak için tasarlanmış standart bir çelik tüp arabası olup referans ürünle işlevsel olarak aynı amaca hizmet etmektedir.
@@ -8073,7 +8128,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 734. [Homemade Motoblock Dump Truck: Modifications & Design](https://modelist-konstruktor.org/design/tractor-dump-truck-small-but-mighty)
+### 739. [Homemade Motoblock Dump Truck: Modifications & Design](https://modelist-konstruktor.org/design/tractor-dump-truck-small-but-mighty)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans verilen gaz silindiri taşıma arabasının detaylı teknik resim ve imalat ölçülerini içermektedir.
@@ -8084,7 +8139,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 735. [Cart Dual Cylinder Kit Lincoln - Josef Gas](https://josefgases.com/shop/cylinder-carts/cylinder-carts-and-tank-totes/cart-dual-cylinder-kit-lincoln/)
+### 740. [Cart Dual Cylinder Kit Lincoln - Josef Gas](https://josefgases.com/shop/cylinder-carts/cylinder-carts-and-tank-totes/cart-dual-cylinder-kit-lincoln/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma işlevini yerine getiren ve zincirli emniyet kilidi ile desteklenmiş, kaynak atölyeleri için tasarlanmış profesyonel bir tüp taşıma platformudur.
@@ -8095,7 +8150,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 736. [Gas Cylinder Rolling Cart | LabX.com](https://www.labx.com/item/gas-cylinder-rolling-cart/DIS-50372-405188)
+### 741. [Gas Cylinder Rolling Cart | LabX.com](https://www.labx.com/item/gas-cylinder-rolling-cart/DIS-50372-405188)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi tüplerin güvenli taşınması için tasarlanmış, emniyet kemerli ve ağır hizmet tipi çelik konstrüksiyona sahip profesyonel bir gaz tüp taşıma arabasıdır.
@@ -8106,7 +8161,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 737. [G Size Oxy-Oxy Trolley » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/g-size-oxy-trolley/)
+### 742. [G Size Oxy-Oxy Trolley » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/g-size-oxy-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, sanayi tipi gaz tüplerinin taşınması için tasarlanmış profesyonel bir tüp arabasının detaylı teknik üretim projesini ve parçalarını içermektedir.
@@ -8117,7 +8172,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 738. [Cylinder Handling | PDF](https://www.scribd.com/document/750893453/Cylinder-handling)
+### 743. [Cylinder Handling | PDF](https://www.scribd.com/document/750893453/Cylinder-handling)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerinin taşınması için gerekli olan zincirli emniyet kilidi, sağlam tekerlek yapısı ve ergonomik tutamak özelliklerine sahip endüstriyel bir tüp taşıma arabasını tam olarak yansıtmaktadır.
@@ -8128,7 +8183,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 739. [Part No. 240250, Hydraulic Large Liquid Gas Cylinder Cart No Brake On ...](https://catalog.wescomfg.com/item/hand-trucks/cylinder-lifts-carts-and-trucks/240250)
+### 744. [Part No. 240250, Hydraulic Large Liquid Gas Cylinder Cart No Brake On ...](https://catalog.wescomfg.com/item/hand-trucks/cylinder-lifts-carts-and-trucks/240250)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerini taşımak için tasarlanmış, emniyet kilit sistemine sahip teknik bir taşıma arabasının detaylı mühendislik çizimidir ve kullanıcı gereksinimlerini teknik olarak karşılamaktadır.
@@ -8139,7 +8194,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 740. [Gas Cylinder Hand Truck with Hoist | Bottle Trolley — Safe Drum ...](https://www.safedrumhandling.com/gas-cylinder-trolley-with-lifting-hoist)
+### 745. [Gas Cylinder Hand Truck with Hoist | Bottle Trolley — Safe Drum ...](https://www.safedrumhandling.com/gas-cylinder-trolley-with-lifting-hoist)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, zincirli emniyet kilidine ve endüstriyel tip gaz tüpü taşıma tasarımına sahip standart bir çelik tüp arabasıdır.
@@ -8150,7 +8205,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 741. [MOKLYF Cylinder Tank Holder Universal Gas Cylinder Cart Trolley ...](https://www.amazon.co.uk/Cylinder-Universal-Trolley-Portable-Laboratory/dp/B0FKT1RR5K)
+### 746. [MOKLYF Cylinder Tank Holder Universal Gas Cylinder Cart Trolley ...](https://www.amazon.co.uk/Cylinder-Universal-Trolley-Portable-Laboratory/dp/B0FKT1RR5K)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenli bir şekilde taşımak için tasarlanmış, zincir emniyet sistemi ve taşıma tekerleklerine sahip endüstriyel taşıma arabası standartlarını karşılamaktadır.
@@ -8161,7 +8216,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 742. [Magliner Cart – Camera Ambassador Rentals](https://cameraambassador.com/products/magliner-cart)
+### 747. [Magliner Cart – Camera Ambassador Rentals](https://cameraambassador.com/products/magliner-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, gaz tüplerini güvenli taşımak için tasarlanmış endüstriyel standartlara uygun, tekerlekli ve ergonomik tutamaklı bir taşıma arabasıdır.
@@ -8172,7 +8227,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 743. [Sturdy Acetylene Oxygen Cylinder Hand Truck for Heavy-Lifting - Gas ...](https://lylishan.en.made-in-china.com/product/RESUzNrYHsVW/China-Sturdy-Acetylene-Oxygen-Cylinder-Hand-Truck-for-Heavy-Lifting.html)
+### 748. [Sturdy Acetylene Oxygen Cylinder Hand Truck for Heavy-Lifting - Gas ...](https://lylishan.en.made-in-china.com/product/RESUzNrYHsVW/China-Sturdy-Acetylene-Oxygen-Cylinder-Hand-Truck-for-Heavy-Lifting.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenli şekilde taşımak üzere tasarlanmış, zincirli emniyet kilidi ve tekerlekli şasi yapısına sahip, kullanıcı gereksinimlerini karşılayan endüstriyel taşıma arabalarıdır.
@@ -8183,7 +8238,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 744. [Lifting Equipment Sydney - Materials Handling Equipment in Sydney | Oxy ...](https://lifting-equipment-sydney.com.au/welding-trolley-for-oxy-acetylene-bottles)
+### 749. [Lifting Equipment Sydney - Materials Handling Equipment in Sydney | Oxy ...](https://lifting-equipment-sydney.com.au/welding-trolley-for-oxy-acetylene-bottles)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenle taşımak üzere tasarlanmış, zincir emniyetli ve ergonomik tutamak özelliklerini taşıyan endüstriyel taşıma arabalarıdır.
@@ -8194,7 +8249,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 745. [Vishnu Prasad | Mechanical Engineer Portfolio](https://www.vishnuprasad.org/experience/desert-line)
+### 750. [Vishnu Prasad | Mechanical Engineer Portfolio](https://www.vishnuprasad.org/experience/desert-line)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, çoklu tüp taşıma kapasitesine sahip endüstriyel tip bir gaz tüpü taşıma arabasının teknik çizimidir ve kullanıcı gereksinimlerini teknik açıdan karşılamaktadır.
@@ -8205,7 +8260,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 746. [Solved A hand truck is used to move an oxygen cylinder. | Chegg.com](https://www.chegg.com/homework-help/questions-and-answers/hand-truck-used-move-oxygen-cylinder-knowing-combined-weight-truck-cylinder-180-mathrm-lbs-q104455389)
+### 751. [Solved A hand truck is used to move an oxygen cylinder. | Chegg.com](https://www.chegg.com/homework-help/questions-and-answers/hand-truck-used-move-oxygen-cylinder-knowing-combined-weight-truck-cylinder-180-mathrm-lbs-q104455389)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma arabasının statik analizini gösteren teknik bir çizim ve problem şemasıdır.
@@ -8216,7 +8271,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 747. [Major Parts of an Oxyacetylene Welding and Cutting Unit Diagram | Quizlet](https://quizlet.com/363890698/major-parts-of-an-oxyacetylene-welding-and-cutting-unit-diagram/)
+### 752. [Major Parts of an Oxyacetylene Welding and Cutting Unit Diagram | Quizlet](https://quizlet.com/363890698/major-parts-of-an-oxyacetylene-welding-and-cutting-unit-diagram/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış farklı bir gaz tüpü arabası şemasını göstermektedir.
@@ -8227,7 +8282,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 748. [TRACTOR-TRUCK: A SMALL, BUT VALIANT | DIY | HOBBY | DESIGN](https://modelist-konstruktor.org/small-scale-mechanization/tractor-truck-a-small-but-valiant)
+### 753. [TRACTOR-TRUCK: A SMALL, BUT VALIANT | DIY | HOBBY | DESIGN](https://modelist-konstruktor.org/small-scale-mechanization/tractor-truck-a-small-but-valiant)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki gaz silindiri taşıma arabasının detaylı teknik resim ve ölçülendirme şemasını sunmaktadır.
@@ -8238,7 +8293,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 749. [Double Gas Cylinder Trolley at Rs 5600 | Industrial Trolley in Indore ...](https://www.indiamart.com/proddetail/double-gas-cylinder-trolley-12532865591.html)
+### 754. [Double Gas Cylinder Trolley at Rs 5600 | Industrial Trolley in Indore ...](https://www.indiamart.com/proddetail/double-gas-cylinder-trolley-12532865591.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, kullanıcının talep ettiği sanayi tipi gaz tüpü taşıma arabalarının çeşitli konfigürasyonlarını içeren teknik bir ürün kataloğudur ve beklenen işlevselliği tam olarak karşılamaktadır.
@@ -8249,7 +8304,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 750. [Strong Hand Tools Gas Cylinder Cart - GCC200 | Heavy duty gas lift ...](https://www.pinterest.com/pin/576953402300116267/)
+### 755. [Strong Hand Tools Gas Cylinder Cart - GCC200 | Heavy duty gas lift ...](https://www.pinterest.com/pin/576953402300116267/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, belirtilen sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, çelik yapı ve tekerlekli sistem özelliklerini tam olarak karşılayan bir taşıma arabasıdır.
@@ -8260,7 +8315,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 751. [CT10 Steel Bottle Trolley Single Steel Cylinder Handling Trolley With ...](https://www.drumhandlingequipments.com/sale-12957548-ct10-steel-bottle-trolley-single-steel-cylinder-handling-trolley-with-chain-protection-device-load-c.html)
+### 756. [CT10 Steel Bottle Trolley Single Steel Cylinder Handling Trolley With ...](https://www.drumhandlingequipments.com/sale-12957548-ct10-steel-bottle-trolley-single-steel-cylinder-handling-trolley-with-chain-protection-device-load-c.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, çelik konstrüksiyon gövde ve ergonomik tutamak özelliklerine sahip, hedeflenen tüp taşıma arabası ile tam uyumlu bir endüstriyel ekipmandır.
@@ -8271,7 +8326,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 752. [Welding Cylinder Trolley | Hilco Global APAC](https://auctions.hilcoapac.com/lot-details/index/catalog/2073/lot/192266/21-2839-Welding-Cylinder-Trolley)
+### 757. [Welding Cylinder Trolley | Hilco Global APAC](https://auctions.hilcoapac.com/lot-details/index/catalog/2073/lot/192266/21-2839-Welding-Cylinder-Trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenle taşımak üzere tasarlanmış, zincirli emniyet mekanizmasına ve sağlam şasi yapısına sahip endüstriyel taşıma arabalarıdır.
@@ -8282,7 +8337,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 753. [Lifting Equipment Perth - Stock ready in Perth | Gas Cylinder Welding ...](https://www.liftingequipmentperth.com.au/gas-cylinder-welding-trolley-perth)
+### 758. [Lifting Equipment Perth - Stock ready in Perth | Gas Cylinder Welding ...](https://www.liftingequipmentperth.com.au/gas-cylinder-welding-trolley-perth)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülenen ürün, endüstriyel tip gaz tüplerini sabitlemek için kullanılan emniyet kemeri mekanizmasına sahip, kaynaklı çelik konstrüksiyonlu bir taşıma arabası parçasıdır ve kullanıcı gereksinimlerini karşılamaktadır.
@@ -8293,7 +8348,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 754. [GCC200, StrongHand Gas Cylinder Cart | Welding projects, Welding cart ...](https://www.pinterest.com/pin/gcc200-stronghand-gas-cylinder-cart--582864376758504696/)
+### 759. [GCC200, StrongHand Gas Cylinder Cart | Welding projects, Welding cart ...](https://www.pinterest.com/pin/gcc200-stronghand-gas-cylinder-cart--582864376758504696/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için tasarlanmış, zincir emniyet sistemi ve ergonomik tutamağa sahip, kullanıcı gereksinimlerini karşılayan fonksiyonel bir tüp taşıma arabasıdır.
@@ -8304,7 +8359,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 755. [VEVOR Welding Cart, 2-Tier Heavy Duty Welder Cart with Anti-Theft ...](https://www.vevor.com.au/welding-cart-c_12105/vevor-welding-cart-2-tier-heavy-duty-welder-cart-with-anti-theft-lockable-cabinet-265lbs-weight-capacity-360-swivel-wheels-tank-storage-safety-chains-welding-cabinet-for-tig-arc-plasma-cutter-p_010837084026)
+### 760. [VEVOR Welding Cart, 2-Tier Heavy Duty Welder Cart with Anti-Theft ...](https://www.vevor.com.au/welding-cart-c_12105/vevor-welding-cart-2-tier-heavy-duty-welder-cart-with-anti-theft-lockable-cabinet-265lbs-weight-capacity-360-swivel-wheels-tank-storage-safety-chains-welding-cabinet-for-tig-arc-plasma-cutter-p_010837084026)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma ve kaynak ekipmanı depolama fonksiyonlarını birleştiren, sanayi tipi kullanım gereksinimlerini karşılayan gelişmiş bir kaynak arabası varyasyonudur.
@@ -8315,7 +8370,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 756. [VEVOR Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart with ...](https://www.amazon.com/VEVOR-Cylinder-Acetylene-12-5-Inch-Cylinders/dp/B0DQY3FHQS)
+### 761. [VEVOR Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart with ...](https://www.amazon.com/VEVOR-Cylinder-Acetylene-12-5-Inch-Cylinders/dp/B0DQY3FHQS)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, kullanıcı gereksinimlerini karşılayan, çelik konstrüksiyonlu, zincirli emniyet kilitli ve sanayi tipi gaz tüpleri için tasarlanmış standart bir taşıma arabası teknik dokümantasyonudur.
@@ -8326,7 +8381,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 757. [Why Choose Anthony Carts for Your Gas Cylinder Dolly Needs - Anthony ...](https://www.anthonycarts.com/news/why-choose-anthony-carts-for-your-gas-cylinder-dolly-needs/)
+### 762. [Why Choose Anthony Carts for Your Gas Cylinder Dolly Needs - Anthony ...](https://www.anthonycarts.com/news/why-choose-anthony-carts-for-your-gas-cylinder-dolly-needs/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini taşımak için tasarlanmış, zincirli emniyet kilidi ve tekerlekli yapısı ile kullanıcı gereksinimlerini tam olarak karşılayan endüstriyel bir taşıma arabasıdır.
@@ -8337,7 +8392,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 758. [Double Gas Cylinder Carrier | Oxygen & Acetylene | The Workplace Depot](https://www.theworkplacedepot.co.uk/gas-bottle-carrier)
+### 763. [Double Gas Cylinder Carrier | Oxygen & Acetylene | The Workplace Depot](https://www.theworkplacedepot.co.uk/gas-bottle-carrier)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel tüp taşıma arabasının tüm teknik gereksinimlerini, zincirli emniyet sistemi ve çelik konstrüksiyon yapısı ile tam olarak karşılayan teknik bir şemadır.
@@ -8348,7 +8403,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 759. [Find Answers to Frequently Asked Questions | Welding Carts & More - All ...](https://www.all-a-cart.com/faqs)
+### 764. [Find Answers to Frequently Asked Questions | Welding Carts & More - All ...](https://www.all-a-cart.com/faqs)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel gaz tüpü taşıma arabasının teknik çizimini göstermektedir ve belirtilen emniyetli taşıma gereksinimlerini karşılayan mekanik bir yapıya sahiptir.
@@ -8359,7 +8414,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 760. [Mig TIG ARC Plasma Cutter Welding Cart Welding Cart with Storage for ...](https://www.ebay.com/itm/373933676556)
+### 765. [Mig TIG ARC Plasma Cutter Welding Cart Welding Cart with Storage for ...](https://www.ebay.com/itm/373933676556)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel kaynak arabası olarak tasarlanmış olup gaz tüpü taşıma özelliği, emniyet zinciri ve tekerlekli yapısı ile talep edilen taşıma sistemi fonksiyonlarını karşılayan bir teknik şemadır.
@@ -8370,7 +8425,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 761. [Industrial Trolleys South Africa | Material Handling Solutions](https://www.dynamicsupply.co.za/industrial-trolleys)
+### 766. [Industrial Trolleys South Africa | Material Handling Solutions](https://www.dynamicsupply.co.za/industrial-trolleys)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, talep edilen sanayi tipi tüp taşıma arabası kriterlerini (zincirli kilit, çelik konstrüksiyon, ergonomik tutamak) tam olarak karşılamaktadır.
@@ -8381,7 +8436,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 762. [Gas Bottle Sack Truck, Large Heavy Duty Red Steel Double Gas Cylinder ...](https://www.amazon.co.uk/Transport-Ergonomic-Restraints-Workplace-Warehouses/dp/B0DPKWJYKZ)
+### 767. [Gas Bottle Sack Truck, Large Heavy Duty Red Steel Double Gas Cylinder ...](https://www.amazon.co.uk/Transport-Ergonomic-Restraints-Workplace-Warehouses/dp/B0DPKWJYKZ)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen endüstriyel standartlara uygun, zincirli emniyet kilidine sahip ve gaz tüpü taşımak için tasarlanmış profesyonel bir çelik taşıma arabasının teknik ölçümlendirilmiş modelidir.
@@ -8392,7 +8447,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 763. [Oxy-Acetylene Gas Cylinder Trolley with Four wheels - BIL Group](https://www.bilgroup.co.uk/product/four-wheeled-oxy-acetylene-cylinder-trolley/)
+### 768. [Oxy-Acetylene Gas Cylinder Trolley with Four wheels - BIL Group](https://www.bilgroup.co.uk/product/four-wheeled-oxy-acetylene-cylinder-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini güvenle taşımak için gerekli olan zincirli emniyet kilidi, sağlam çelik konstrüksiyon ve taşıma tekerlekleri ile kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -8403,7 +8458,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 764. [Welding Trolley Tiers Rolling Universal Gas Cylinder Steel Welding Cart ...](https://flyingdragon.en.made-in-china.com/product/imWpnKkjHcUb/China-Welding-Trolley-Tiers-Rolling-Universal-Gas-Cylinder-Steel-Welding-Cart-with-4-Wheels.html)
+### 769. [Welding Trolley Tiers Rolling Universal Gas Cylinder Steel Welding Cart ...](https://flyingdragon.en.made-in-china.com/product/imWpnKkjHcUb/China-Welding-Trolley-Tiers-Rolling-Universal-Gas-Cylinder-Steel-Welding-Cart-with-4-Wheels.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, talep edilen gaz tüpü taşıma fonksiyonuna ek olarak kaynak makinesi taşıma platformu içeren çok amaçlı bir endüstriyel araba olup, zincirli emniyet kilidi ve tekerlekli yapısı ile gereksinimleri karşılamaktadır.
@@ -8414,7 +8469,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 765. [150 lb Capacity Steel Welding Cylinder Hand Truck – CYHT-1 – Vestil ...](https://www.industrialproshop.com/products/150-lb-capacity-steel-welding-cylinder-hand-truck-model-cyht-1-vestil)
+### 770. [150 lb Capacity Steel Welding Cylinder Hand Truck – CYHT-1 – Vestil ...](https://www.industrialproshop.com/products/150-lb-capacity-steel-welding-cylinder-hand-truck-model-cyht-1-vestil)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilidi, çelik gövde ve gaz tüpü taşıma fonksiyonuna sahip endüstriyel tüp arabası ile tam uyumludur.
@@ -8425,7 +8480,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 766. [Welding Cylinder Hand Truck (AL8100) – MichaelPro](https://gomichaelpro.com/products/welding-cylinder-hand-truck)
+### 771. [Welding Cylinder Hand Truck (AL8100) – MichaelPro](https://gomichaelpro.com/products/welding-cylinder-hand-truck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, sağlam çelik gövde ve ergonomik tasarım gereksinimlerini tam olarak karşılayan standart bir endüstriyel tüp taşıma arabasıdır.
@@ -8436,7 +8491,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 767. [Tcbosik Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart with 10 ...](https://www.walmart.com/ip/Tcbosik-Dual-Welding-Cylinder-Cart-Oxygen-Acetylene-Tank-Cart-10-Inch-Solid-Wheels-Safety-Chains-Suitable-9-5-Dia-Gas-Cylinders-440-lbs-Weight-Capaci/18963869677)
+### 772. [Tcbosik Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart with 10 ...](https://www.walmart.com/ip/Tcbosik-Dual-Welding-Cylinder-Cart-Oxygen-Acetylene-Tank-Cart-10-Inch-Solid-Wheels-Safety-Chains-Suitable-9-5-Dia-Gas-Cylinders-440-lbs-Weight-Capaci/18963869677)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini güvenli şekilde taşımak için gerekli olan çelik gövde, zincirli emniyet kilidi ve ergonomik tutamak özelliklerine tam olarak sahiptir.
@@ -8447,7 +8502,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 768. [Strong Hand Gas Cylinder Cart| Penn Tool Co., Inc](https://www.penntoolco.com/strong-hand-gas-cylinder-cart/)
+### 773. [Strong Hand Gas Cylinder Cart| Penn Tool Co., Inc](https://www.penntoolco.com/strong-hand-gas-cylinder-cart/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerini taşımak için tasarlanmış, zincirli emniyet kilidine ve ergonomik tutamağa sahip endüstriyel standartlara uygun bir tüp taşıma arabasının teknik çizimini yansıtmaktadır.
@@ -8458,7 +8513,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 769. [Lot-(1) Oxygen/Acetylene Tank Cart with Torches, Hose, Gages, (1 ...](https://www.bidspotter.com/en-us/auction-catalogues/bscwes/catalogue-id-bscwes10066/lot-1a52b11e-06c9-4c07-af27-b0ff00dff33c)
+### 774. [Lot-(1) Oxygen/Acetylene Tank Cart with Torches, Hose, Gages, (1 ...](https://www.bidspotter.com/en-us/auction-catalogues/bscwes/catalogue-id-bscwes10066/lot-1a52b11e-06c9-4c07-af27-b0ff00dff33c)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerini taşımak için tasarlanmış, tekerlekli ve ergonomik tutamağa sahip endüstriyel bir tüp taşıma arabası olup kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -8469,7 +8524,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 770. [Gas Cylinder Trolleys - Arc Welded Tubular Steel Design | Easily ...](https://www.tradeindia.com/products/gas-cylinder-trolleys-5281611.html)
+### 775. [Gas Cylinder Trolleys - Arc Welded Tubular Steel Design | Easily ...](https://www.tradeindia.com/products/gas-cylinder-trolleys-5281611.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, zincirli emniyet kilidi, ergonomik tutamak ve gaz tüpü taşıma fonksiyonuna sahip endüstriyel tip bir tüp arabasıdır.
@@ -8480,7 +8535,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 771. [CYLINDERS TROLLEY WELDING ACCESSORIES - MTS MAYANK](https://mtsinternationals.com/product/cylinders-trolley-welding-accessories/)
+### 776. [CYLINDERS TROLLEY WELDING ACCESSORIES - MTS MAYANK](https://mtsinternationals.com/product/cylinders-trolley-welding-accessories/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, talep edilen sanayi tipi tüp taşıma gereksinimlerini karşılayan, zincirli emniyet kilidine ve ergonomik tutamak yapısına sahip endüstriyel kaynaklı çelik taşıma arabalarını içermektedir.
@@ -8491,7 +8546,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 772. [Lot-(1) Oxygen/Acetylene Tank Cart with Torches, Gauges, Hose, and Fire ...](https://www.bidspotter.com/en-us/auction-catalogues/asset-management-group/catalogue-id-bscas10023/lot-6b09c9d5-47d2-4bcb-953c-b0f30126f534)
+### 777. [Lot-(1) Oxygen/Acetylene Tank Cart with Torches, Gauges, Hose, and Fire ...](https://www.bidspotter.com/en-us/auction-catalogues/asset-management-group/catalogue-id-bscas10023/lot-6b09c9d5-47d2-4bcb-953c-b0f30126f534)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görüntüdeki ürün, belirtilen sanayi tipi gaz tüplerini taşıma, zincirli emniyet kilidi ve çelik yapı gereksinimlerini karşılayan işlevsel bir atölye taşıma arabasıdır.
@@ -8502,7 +8557,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 773. [66TW50 / Gas-Cylinder Truck](https://www.standardshelving.com/66TW50-Gas-Cylinder-Truck-p/66tw50.htm)
+### 778. [66TW50 / Gas-Cylinder Truck](https://www.standardshelving.com/66TW50-Gas-Cylinder-Truck-p/66tw50.htm)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, istenen teknik gereksinimleri karşılayan, sanayi tipi gaz tüplerini taşımak için tasarlanmış zincirli emniyet kilitli ve güçlendirilmiş çelik konstrüksiyona sahip profesyonel bir gaz tüpü taşıma arabasıdır.
@@ -8513,7 +8568,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 774. [Gas Cylinder Trucks - Little Giant](https://www.littlegiant-usa.com/product-category/products/material-transport/gas-cylinder-trucks/)
+### 779. [Gas Cylinder Trucks - Little Giant](https://www.littlegiant-usa.com/product-category/products/material-transport/gas-cylinder-trucks/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenli bir şekilde taşımak, sabitlemek ve devrilmeyi önlemek amacıyla zincirli emniyet kilitleri ve tekerlekli şasi yapısı ile tasarlanmış endüstriyel taşıma ekipmanlarıdır.
@@ -8524,7 +8579,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 775. [Sulfur hexafluoride gas cylinder transportation trolley - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN103640600A)
+### 780. [Sulfur hexafluoride gas cylinder transportation trolley - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN103640600A)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü arabasının bileşen numaralandırılmış teknik çizimidir ve ana ürün özelliklerini doğrulamaktadır.
@@ -8535,7 +8590,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 776. [Hand Trucks](https://www.doverco.ca/category/D01_MatHand/D01_MatHand_Mglnr/D01_MatHand_Mglnr_Hndtrcks)
+### 781. [Hand Trucks](https://www.doverco.ca/category/D01_MatHand/D01_MatHand_Mglnr/D01_MatHand_Mglnr_Hndtrcks)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşımaya uygun endüstriyel tip bir el arabası (Magliner sistem) göstermektedir ancak referanstaki özel üç tekerlekli şasi tasarımından farklıdır.
@@ -8546,7 +8601,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 777. [Oxy-Acetylene Welding](https://peridis.net.au/ebooks/engineering_lo/eng_06_lo/)
+### 782. [Oxy-Acetylene Welding](https://peridis.net.au/ebooks/engineering_lo/eng_06_lo/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma arabasının (trolley) teknik bir şematik çizimini ve sistem bileşenlerini başarıyla temsil etmektedir.
@@ -8557,7 +8612,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 778. [If you want to build a welding cart for MIG, TIG, or ARC welding then this tutorial and ...](https://www.pinterest.com/pin/454441418631811180/)
+### 783. [If you want to build a welding cart for MIG, TIG, or ARC welding then this tutorial and ...](https://www.pinterest.com/pin/454441418631811180/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerinin taşınması için gerekli olan emniyet mekanizmalarına, tekerlek yapısına ve taşıma gövdesine sahip teknik bir tasarım çizimini temsil etmektedir.
@@ -8568,7 +8623,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 779. [Rotatruck: Single Aluminium Gas Cylinder Bottle Trolley – Custom Trolleys Australia](https://www.customtrolleys.com.au/product/single-aluminium-gas-cylinder-bottle-trolley-rotatruck/)
+### 784. [Rotatruck: Single Aluminium Gas Cylinder Bottle Trolley – Custom Trolleys Australia](https://www.customtrolleys.com.au/product/single-aluminium-gas-cylinder-bottle-trolley-rotatruck/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerinin taşınması için tasarlanmış, emniyet kemerli, tekerlekli ve ergonomik tutamağa sahip profesyonel bir tüp taşıma arabasını tam olarak karşılamaktadır.
@@ -8579,7 +8634,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 780. [Customized Four-wheel Oxygen Acetylene Cylinder Trolley Gas Cylinder Liquid Oxygen Cylinder ...](https://www.aliexpress.com/item/1005009074848287.html)
+### 785. [Customized Four-wheel Oxygen Acetylene Cylinder Trolley Gas Cylinder Liquid Oxygen Cylinder ...](https://www.aliexpress.com/item/1005009074848287.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülenen ürün, sanayi tipi gaz tüplerini güvenli bir şekilde taşımak için tasarlanmış, tekerlekli ve kilit mekanizmalı endüstriyel bir tüp taşıma arabasıdır.
@@ -8590,7 +8645,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 781. [Amazon.com: Dual Welding Cylinder Cart, Oxygen Acetylene Tank Hand Truck with 440 lbs Capacity ...](https://www.amazon.com/Welding-Cylinder-Acetylene-Capacity-Storage/dp/B0FN7T6QJV)
+### 786. [Amazon.com: Dual Welding Cylinder Cart, Oxygen Acetylene Tank Hand Truck with 440 lbs Capacity ...](https://www.amazon.com/Welding-Cylinder-Acetylene-Capacity-Storage/dp/B0FN7T6QJV)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, istenen sanayi tipi gaz tüpü taşıma arabasının tüm fonksiyonel gereksinimlerini (zincirli emniyet kilidi, sağlam çelik gövde ve ergonomik tutamak) karşılayan endüstriyel bir üründür.
@@ -8601,7 +8656,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 782. [Safe handling of steel gas cylinder trolleys](https://www.trolleymanufacturers.com/safe-handling-of-steel-gas-cylinder-trolleys/)
+### 787. [Safe handling of steel gas cylinder trolleys](https://www.trolleymanufacturers.com/safe-handling-of-steel-gas-cylinder-trolleys/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, kullanıcı gereksinimlerini karşılayan zincirli emniyet kilidine, ergonomik tutamağa ve sanayi tipi gaz tüplerini taşımaya uygun yapısal özelliklere sahip bir tüp taşıma arabasıdır.
@@ -8612,7 +8667,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 783. [Oxy Fuel Cutting PNG Transparent Images Free Download | Vector Files | Pngtree](https://pngtree.com/so/oxy-fuel-cutting)
+### 788. [Oxy Fuel Cutting PNG Transparent Images Free Download | Vector Files | Pngtree](https://pngtree.com/so/oxy-fuel-cutting)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip gaz tüplerini taşımak için tasarlanmış, güvenlik zinciri ve tekerlekli şasi yapısına sahip benzer fonksiyonel taşıma arabalarıdır.
@@ -8623,7 +8678,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 784. [LPG Bottle Rack Model | PDF](https://www.scribd.com/document/959122062/Lpg-Bottle-Rack-Model-1)
+### 789. [LPG Bottle Rack Model | PDF](https://www.scribd.com/document/959122062/Lpg-Bottle-Rack-Model-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de sanayi tipi gaz tüplerinin güvenle taşınması için tasarlanmış, zincir emniyet sistemi ve çelik konstrüksiyon gibi temel gereksinimleri karşılayan teknik ekipman çözümleridir.
@@ -8634,7 +8689,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 785. [KFFKFF Twin Cylinder Welding Cart, Gas Tank Carrier with Static Load Limit of 440LBS, Equipped ...](https://metalfabricationscentrallondon.co.uk/product/kffkff-twin-cylinder-welding-cart-gas-tank-carrier-with-static-load-limit-of-440lbs-equipped-with-10-inch-robust-wheels-and-safety-chains-for-gas-cylinder-storage)
+### 790. [KFFKFF Twin Cylinder Welding Cart, Gas Tank Carrier with Static Load Limit of 440LBS, Equipped ...](https://metalfabricationscentrallondon.co.uk/product/kffkff-twin-cylinder-welding-cart-gas-tank-carrier-with-static-load-limit-of-440lbs-equipped-with-10-inch-robust-wheels-and-safety-chains-for-gas-cylinder-storage)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini güvenli taşımak için gerekli olan zincirli emniyet kilidi, sağlam çelik gövde ve tekerlekli yapısı ile referans ürünün teknik gereksinimlerini tam olarak karşılamaktadır.
@@ -8645,7 +8700,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 786. [Portable Oxy Acetylene Gas Cylinder Trolley](https://www.migtigarc.co.uk/portable-oxy-acetylene--gas-cylinder-trolley)
+### 791. [Portable Oxy Acetylene Gas Cylinder Trolley](https://www.migtigarc.co.uk/portable-oxy-acetylene--gas-cylinder-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, oksijen ve asetilen tüplerini taşımak için tasarlanmış farklı bir konfigürasyona sahip eşdeğer bir endüstriyel tüp arabasıdır.
@@ -8656,7 +8711,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 787. [Gas Cutting and Welding Systems - Pipe Cutting Machine Orbital Saw ...](https://www.mehtasanghvi.net/gas-cutting-and-welding-systems.html)
+### 792. [Gas Cutting and Welding Systems - Pipe Cutting Machine Orbital Saw ...](https://www.mehtasanghvi.net/gas-cutting-and-welding-systems.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun farklı bir çift tüp taşıma arabası tasarımını ve teknik ölçülerini göstermektedir.
@@ -8667,7 +8722,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 788. [Maintaining Safety: The Purpose of the Industrial Gas Cylinder Trolley ...](https://www.purposeof.com.au/maintaining-safety-industrial-cylinder-trolley/)
+### 793. [Maintaining Safety: The Purpose of the Industrial Gas Cylinder Trolley ...](https://www.purposeof.com.au/maintaining-safety-industrial-cylinder-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerinin güvenli taşınması için gerekli olan emniyet zinciri, tekerlek mekanizması ve ergonomik tutamak tasarımına sahip, talep edilen teknik standartlarla tam uyumlu bir tüp taşıma arabasıdır.
@@ -8678,7 +8733,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 789. [Water Bottle Carrying Trolley SS202 Capacity 4 Jar, Load Capacity: 300Kg](https://www.racknsell.com/product/productdetails/258425-standard-make-water-bottle-carrying-trolley-ss202-capacity-4-jar-load-capacity-300kg)
+### 794. [Water Bottle Carrying Trolley SS202 Capacity 4 Jar, Load Capacity: 300Kg](https://www.racknsell.com/product/productdetails/258425-standard-make-water-bottle-carrying-trolley-ss202-capacity-4-jar-load-capacity-300kg)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüpü taşıma arabasının teknik çizimini içermekte olup, talep edilen zincirli emniyet kilitli ve sağlam konstrüksiyon gerekliliklerini teknik detaylarıyla karşılamaktadır.
@@ -8689,7 +8744,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 790. [Welding Cart with Safety Chain and Wheels](https://www.tradebuildstore.com/product/welding-cart-with-safety-chain-and-wheels/)
+### 795. [Welding Cart with Safety Chain and Wheels](https://www.tradebuildstore.com/product/welding-cart-with-safety-chain-and-wheels/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, kaynak makinesi taşıma işleviyle birlikte gaz tüpü taşıma ve emniyet zinciri özelliklerini barındıran, atölye ortamına uygun çok fonksiyonlu bir taşıma sistemidir.
@@ -8700,7 +8755,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 791. [Тележки для строителя | Diy hand truck assembly tips, Old-fashioned ...](https://www.pinterest.com/pin/estructuras-metalicas--2955556000300241/)
+### 796. [Тележки для строителя | Diy hand truck assembly tips, Old-fashioned ...](https://www.pinterest.com/pin/estructuras-metalicas--2955556000300241/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, genel amaçlı yük taşıma ve dönüştürülebilir el arabası teknik çizimi olup, kullanıcı gereksinimindeki gaz tüpü taşıma arabasının temel mekanik şasisini ve operatör işlevselliğini teknik olarak desteklemektedir.
@@ -8711,7 +8766,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 792. [Snapklik.com : SuZhi Hand Truck Dolly Heavy Duty & 2 Wheel Dolly Hand ...](https://snapklik.com/en-ca/product/suzhi-hand-truck-dolly-heavy-duty-and-2-wheel-dolly-hand-truck-cart-aluminum-hand-truck-dolly-600lbs-capacity-moving-truck-for-furniture-electrical-appliances-large-cartons/0PC74PU7AEFD5)
+### 797. [Snapklik.com : SuZhi Hand Truck Dolly Heavy Duty & 2 Wheel Dolly Hand ...](https://snapklik.com/en-ca/product/suzhi-hand-truck-dolly-heavy-duty-and-2-wheel-dolly-hand-truck-cart-aluminum-hand-truck-dolly-600lbs-capacity-moving-truck-for-furniture-electrical-appliances-large-cartons/0PC74PU7AEFD5)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntülenen doküman, sanayi tipi gaz tüplerini taşımak için tasarlanmış bir el arabasının teknik montaj kılavuzu ve şemasıdır; talep edilen teknik özellikler ve mekanik gereksinimlerle tam uyumludur.
@@ -8722,7 +8777,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 793. [2-Wheel Drum Hand Truck, Steel, Pneumatic Wheels, Hand Brake - Valley Craft](https://valleycraft.com/product/2-wheel-drum-hand-truck-steel-pneumatic-wheels-hand-brake/)
+### 798. [2-Wheel Drum Hand Truck, Steel, Pneumatic Wheels, Hand Brake - Valley Craft](https://valleycraft.com/product/2-wheel-drum-hand-truck-steel-pneumatic-wheels-hand-brake/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerini taşımak için tasarlanmış, zincirli emniyet kilidi ve tekerlekli şasi yapısı ile kullanıcı gereksinimlerini karşılayan teknik bir çizimdir.
@@ -8733,7 +8788,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 794. [2-Wheel Curved Back Commercial Hand Truck - Valley Craft](https://valleycraft.com/product/2-wheel-curved-back-commercial-hand-truck/)
+### 799. [2-Wheel Curved Back Commercial Hand Truck - Valley Craft](https://valleycraft.com/product/2-wheel-curved-back-commercial-hand-truck/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, sanayi tipi gaz tüplerinin taşınması için tasarlanmış standart bir el arabasının teknik boyutlarını ve konstrüksiyon yapısını gösteren bir çizimdir.
@@ -8744,7 +8799,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 795. [Welding Cart, Welding Carts with 4 Drawers for MIG TIG ARC Welding Plasma Cutter Tank Storage ...](https://www.amazon.com/Welding-Drawers-Plasma-Cutter-Storage/dp/B0B6FYGT5D)
+### 800. [Welding Cart, Welding Carts with 4 Drawers for MIG TIG ARC Welding Plasma Cutter Tank Storage ...](https://www.amazon.com/Welding-Drawers-Plasma-Cutter-Storage/dp/B0B6FYGT5D)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma işlevini barındıran ancak kaynak makineleri ve ekipmanları için entegre depolama alanları ve çekmeceler sunan çok fonksiyonlu endüstriyel bir taşıma arabasıdır.
@@ -8755,7 +8810,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 796. [Welding Cart Design – Physics Anonymous](http://www.physanon.com/welding-cart/)
+### 801. [Welding Cart Design – Physics Anonymous](http://www.physanon.com/welding-cart/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma bölmesine sahip profesyonel bir kaynak arabasının teknik çizimidir ve temel tüp taşıma fonksiyonunu karşılayan bir çalışma varyasyonudur.
@@ -8766,7 +8821,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 797. [Magliner Complete Hand Truck with Curved Back - Superior Material ...](https://www.hall-fast.com/magliner-complete-magliner-hand-truck-curved-back)
+### 802. [Magliner Complete Hand Truck with Curved Back - Superior Material ...](https://www.hall-fast.com/magliner-complete-magliner-hand-truck-curved-back)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüplerini güvenle taşımak için tasarlanmış, zincirli emniyet kilidi ve uygun gövde yapısına sahip standart bir gaz tüpü taşıma arabasıdır.
@@ -8777,7 +8832,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 798. [Gas Cylinder Hand Trucks - Helium Tanks](https://www.hetanks.com/products/gas-cylinder-hand-trucks.html)
+### 803. [Gas Cylinder Hand Trucks - Helium Tanks](https://www.hetanks.com/products/gas-cylinder-hand-trucks.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, talep edilen teknik özelliklere (zincirli emniyet kilidi, çelik gövde ve ergonomik taşıma yapısı) sahip endüstriyel tip bir tüp taşıma arabasıdır.
@@ -8788,7 +8843,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 799. [Cylinder Storage Cabinets & Gas Accessories, High-Durability Cylinder ...](https://pcianalytics.in/cylinder-trolley-and-cylinder-mounting-bracket)
+### 804. [Cylinder Storage Cabinets & Gas Accessories, High-Durability Cylinder ...](https://pcianalytics.in/cylinder-trolley-and-cylinder-mounting-bracket)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilidi, çelik gövde ve tekerlekli yapısı ile sanayi tipi tüp taşıma arabasının birebir karşılığıdır.
@@ -8799,7 +8854,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 800. [Gas cylinder trolley with automatic clamps: for 1 cylinder with Ø 200 ...](https://www.export.kaiserkraft.com/transport-dollies/gas-cylinder-trolleys/gas-cylinder-trolley-with-automatic-clamps/for-1-cylinder-with-o-200-300-mm/p/M26181226/)
+### 805. [Gas cylinder trolley with automatic clamps: for 1 cylinder with Ø 200 ...](https://www.export.kaiserkraft.com/transport-dollies/gas-cylinder-trolleys/gas-cylinder-trolley-with-automatic-clamps/for-1-cylinder-with-o-200-300-mm/p/M26181226/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerinin taşınması için gerekli olan emniyet kemeri, ergonomik tutamak ve çok tekerlekli şasi yapısı ile kullanıcı gereksinimlerini tam olarak karşılayan endüstriyel bir tüp taşıma arabasıdır.
@@ -8810,7 +8865,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 801. [Vestil CYL-2-FP | Cylinder Cart | HOF Equipment Company](https://hofequipment.com/Vestil-CYL-2-FP-Cylinder-Torch-Carts-w-Fire-Protection-p658.html)
+### 806. [Vestil CYL-2-FP | Cylinder Cart | HOF Equipment Company](https://hofequipment.com/Vestil-CYL-2-FP-Cylinder-Torch-Carts-w-Fire-Protection-p658.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerinin taşınması için tasarlanmış, emniyet kilitli ve profesyonel kullanıma uygun endüstriyel taşıma arabalarıdır.
@@ -8821,7 +8876,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 802. [2-Wheel Commercial Hand Truck - Valley Craft](https://valleycraft.com/product/2-wheel-commercial-hand-truck/)
+### 807. [2-Wheel Commercial Hand Truck - Valley Craft](https://valleycraft.com/product/2-wheel-commercial-hand-truck/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tüp taşıma arabasının teknik çizimini temsil etmekte olup, temel fonksiyonel yapısı ve tasarım gereksinimleri ile tam uyumludur.
@@ -8832,7 +8887,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 803. [Stainless Double Cylinder Fold-down Hand Truck- Wuxi tongyang machinery ...](https://www.yinglift.com/product/HandT/47.html)
+### 808. [Stainless Double Cylinder Fold-down Hand Truck- Wuxi tongyang machinery ...](https://www.yinglift.com/product/HandT/47.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürünle aynı mekanik tasarıma sahip gaz tüpü taşıma arabasının teknik ölçülendirme çizimidir.
@@ -8843,7 +8898,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 804. [HULIFT Dual Cylinder Trolley AC20A – Durable Cart for 40L & 50L ...](https://www.proairductus.com/Gas-cylinder-trolley/1030952-hulift-dual-cylinder-trolley-ac20a-cylinders-suitable-for-40-50l-diameter-210-250mm-1-unit.html)
+### 809. [HULIFT Dual Cylinder Trolley AC20A – Durable Cart for 40L & 50L ...](https://www.proairductus.com/Gas-cylinder-trolley/1030952-hulift-dual-cylinder-trolley-ac20a-cylinders-suitable-for-40-50l-diameter-210-250mm-1-unit.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilidi, çelik gövde ve ergonomik tasarım özelliklerini birebir karşılayan endüstriyel tip bir tüp taşıma arabasıdır.
@@ -8854,7 +8909,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 805. [Anthony Welded Products 55-3B Heavy-Duty Dual Cylinder Delivery Cart ...](https://www.medicalgassupplier.com/product/anthony-welded-products-55-3b-heavy-duty-dual-cylinder-delivery-cart/)
+### 810. [Anthony Welded Products 55-3B Heavy-Duty Dual Cylinder Delivery Cart ...](https://www.medicalgassupplier.com/product/anthony-welded-products-55-3b-heavy-duty-dual-cylinder-delivery-cart/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Her iki görsel de sanayi tipi gaz tüplerini taşımak için tasarlanmış, zincirli emniyet mekanizmasına ve çelik gövde yapısına sahip standart endüstriyel tüp taşıma arabasıdır.
@@ -8865,7 +8920,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 806. [Familia- Steel Heavy Duty LPG Gas Cylinder Trolley with Wheels & Hooks ...](https://pricehistory.app/p/familia-steel-heavy-duty-lpg-gas-cylinder-Box2FkG5)
+### 811. [Familia- Steel Heavy Duty LPG Gas Cylinder Trolley with Wheels & Hooks ...](https://pricehistory.app/p/familia-steel-heavy-duty-lpg-gas-cylinder-Box2FkG5)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun tüp taşıma arabasını detaylı teknik açıklamalarla tam olarak temsil etmektedir.
@@ -8876,7 +8931,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 807. [Safety chain for plastic drum trolley BK-60, for 33 kg gas cylinders](https://www.denios.co.uk/safety-chain-for-model-bk-60-for-33-litre-gas-cylinders-133938/133938)
+### 812. [Safety chain for plastic drum trolley BK-60, for 33 kg gas cylinders](https://www.denios.co.uk/safety-chain-for-model-bk-60-for-33-litre-gas-cylinders-133938/133938)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, istenen kriterlere uygun endüstriyel tip gaz tüpü taşıma arabasının zincirli emniyet kilidi mekanizmasını ve gövde yapısını tam olarak yansıtmaktadır.
@@ -8887,7 +8942,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 808. [Stylized vector illustrations of isometric blueprints of welding cart ...](https://www.alamy.com/stylized-vector-illustrations-of-isometric-blueprints-of-welding-cart-image473585199.html)
+### 813. [Stylized vector illustrations of isometric blueprints of welding cart ...](https://www.alamy.com/stylized-vector-illustrations-of-isometric-blueprints-of-welding-cart-image473585199.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüpü taşıma arabasının teknik çizimini içermektedir ve gereksinimlerde belirtilen fonksiyonel taşıma özelliklerini (tekerlekli yapı, tüp sabitleme alanı) karşılamaktadır.
@@ -8898,7 +8953,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 809. [Single Gas Cylinder Trolley - (WGA020) – My Store](https://mehireuk.com/products/single-gas-cylinder-trolley-wga020)
+### 814. [Single Gas Cylinder Trolley - (WGA020) – My Store](https://mehireuk.com/products/single-gas-cylinder-trolley-wga020)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel standartlara uygun, gaz tüpü taşıma gereksinimlerini (zincirli kilitleme, çelik gövde) karşılayan aynı tip taşıma arabasını temsil etmektedir.
@@ -8909,7 +8964,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 810. [Cylinder Hand Truck (CYHT) | Vestil Product Family Page](https://www.vestil.com/product.php?FID=880)
+### 815. [Cylinder Hand Truck (CYHT) | Vestil Product Family Page](https://www.vestil.com/product.php?FID=880)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, zincirli emniyet kilidi, çelik kaynaklı gövde ve tekerlekli yapısı ile sanayi tipi gaz tüpü taşıma arabası gereksinimlerini tam olarak karşılamaktadır.
@@ -8920,7 +8975,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 811. [Oxygen Acetylene Cylinder Trolley c/w Rear Wheel Attachment – Storage Bins](https://www.storagebins.co.uk/products/oxygen-acetylene-cylinder-trolley-cw-rear-wheel-attachment?variant=39870823891149)
+### 816. [Oxygen Acetylene Cylinder Trolley c/w Rear Wheel Attachment – Storage Bins](https://www.storagebins.co.uk/products/oxygen-acetylene-cylinder-trolley-cw-rear-wheel-attachment?variant=39870823891149)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen endüstriyel standartlara uygun, zincirli emniyet kilidi ve çoklu tüp taşıma kapasitesine sahip profesyonel bir sanayi tipi gaz tüpü taşıma arabasını temsil etmektedir.
@@ -8931,7 +8986,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 812. [1:43 Welder Gas Cylinder Trolley - 3Dprintingcorner](https://3dprintingcorner.co.uk/product/143-welder-gas-cylinder-trolley/)
+### 817. [1:43 Welder Gas Cylinder Trolley - 3Dprintingcorner](https://3dprintingcorner.co.uk/product/143-welder-gas-cylinder-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerinin taşınması için tasarlanmış, zincirli emniyet kilidi ve tekerlekli yapısı ile kullanıcı gereksinimlerini karşılayan teknik bir çizimdir.
@@ -8942,7 +8997,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 813. ['G' SIZE OXY-ACET GAS BOTTLE LIFTING FRAME » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-frames/g-size-oxy-acet-gas-bottle-lifting-frame/)
+### 818. ['G' SIZE OXY-ACET GAS BOTTLE LIFTING FRAME » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-frames/g-size-oxy-acet-gas-bottle-lifting-frame/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel standartlara uygun, zincirli emniyet mekanizmasına sahip bir gaz tüpü taşıma arabasının teknik çizimini ve yapısal detaylarını başarıyla yansıtmaktadır.
@@ -8953,7 +9008,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 814. [Gas Cylinder Trolley, For Industrial, Model Name/Number: Skew-oct at ...](https://www.indiamart.com/proddetail/gas-cylinder-trolley-7668702462.html)
+### 819. [Gas Cylinder Trolley, For Industrial, Model Name/Number: Skew-oct at ...](https://www.indiamart.com/proddetail/gas-cylinder-trolley-7668702462.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, istenen sanayi tipi gaz tüplerini taşıma işlevini tam olarak karşılayan, çift tüp kapasiteli ve emniyet zincirine sahip endüstriyel bir taşıma arabasıdır.
@@ -8964,7 +9019,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 815. [Oxygen Cylinder Trolley at Best Price in India](https://dir.indiamart.com/impcat/oxygen-cylinder-trolley.html)
+### 820. [Oxygen Cylinder Trolley at Best Price in India](https://dir.indiamart.com/impcat/oxygen-cylinder-trolley.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, ergonomik tutamak ve tekerlekli şasi yapısı ile kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -8975,7 +9030,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 816. [Mild Steel Oxygen Cylinder Trolley, For Industrial Price ...](https://www.aajjo.com/product/mild-steel-oxygen-cylinder-trolley-for-industrial-in-ahmedabad-py-engineering-co)
+### 821. [Mild Steel Oxygen Cylinder Trolley, For Industrial Price ...](https://www.aajjo.com/product/mild-steel-oxygen-cylinder-trolley-for-industrial-in-ahmedabad-py-engineering-co)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, sağlam çelik gövde ve dengeyi sağlayan tekerlekli sisteme sahip, talep edilen teknik gereksinimlerle tam uyumlu bir taşıma arabasıdır.
@@ -8986,7 +9041,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 817. [Spill 911 Inc. Pucel Tubular Hand Truck w/ 12" x 3" Wheels - Shop](https://shop.app/products/5446460702880/pucel-tubular-hand-truck-w-12-x-3-wheels)
+### 822. [Spill 911 Inc. Pucel Tubular Hand Truck w/ 12" x 3" Wheels - Shop](https://shop.app/products/5446460702880/pucel-tubular-hand-truck-w-12-x-3-wheels)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, istenen sanayi tipi gaz tüplerini güvenle taşımak için tasarlanmış, zincirli emniyet kilit sistemine sahip endüstriyel tip çelik tüp taşıma arabasının birebir karşılığıdır.
@@ -8997,7 +9052,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 818. [Olympia Tools 600 Lb Steel Hand Truck Model 91-053 Instruction Manual](https://manuals.plus/ja/asin/B0CL4S6RF3)
+### 823. [Olympia Tools 600 Lb Steel Hand Truck Model 91-053 Instruction Manual](https://manuals.plus/ja/asin/B0CL4S6RF3)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip tüp taşıma arabasının temel yapısını ve şase özelliklerini gösteren teknik bir parça görseli olup, istenen fonksiyonel gereksinimlerle uyumludur.
@@ -9008,7 +9063,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 819. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/trolley-heavy-duty-full-weld-1)
+### 824. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/trolley-heavy-duty-full-weld-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürünün teknik özelliklerini ve geometrik yapısını detaylandıran bir teknik çizim/ölçülendirme şemasıdır.
@@ -9019,7 +9074,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 820. [Magliner Gemini Sr Convertible Hand Truck (unassembled) - Oahu Auctions](https://bid.oahuauctions.com/Magliner-Gemini-Sr-Convertible-Hand-Truck-unassembled_i60119534)
+### 825. [Magliner Gemini Sr Convertible Hand Truck (unassembled) - Oahu Auctions](https://bid.oahuauctions.com/Magliner-Gemini-Sr-Convertible-Hand-Truck-unassembled_i60119534)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntülenen belge, endüstriyel taşıma ekipmanları konusunda dünya lideri olan Magliner markasına ait teknik montaj talimatlarını ve bileşen şemasını içermektedir.
@@ -9030,7 +9085,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 821. [Ergonomic Acetylene Oxygen Cylinder Hand Truck with Folding Handle - Gas Cylinder and Seamless ...](https://lylishan.en.made-in-china.com/product/UnvproiDJskm/China-Ergonomic-Acetylene-Oxygen-Cylinder-Hand-Truck-with-Folding-Handle.html)
+### 826. [Ergonomic Acetylene Oxygen Cylinder Hand Truck with Folding Handle - Gas Cylinder and Seamless ...](https://lylishan.en.made-in-china.com/product/UnvproiDJskm/China-Ergonomic-Acetylene-Oxygen-Cylinder-Hand-Truck-with-Folding-Handle.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan çelik konstrüksiyon, emniyet zinciri ve ergonomik taşıma yapısına sahip endüstriyel bir tüp taşıma arabasıdır.
@@ -9041,7 +9096,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 822. [Double Oxygen Cylinder Hand Truck-Stainless Type - Hand Truck and Cylinder Hand Truck](https://yinglift.en.made-in-china.com/product/GdItyHcKEoWU/China-Double-Oxygen-Cylinder-Hand-Truck-Stainless-Type.html)
+### 827. [Double Oxygen Cylinder Hand Truck-Stainless Type - Hand Truck and Cylinder Hand Truck](https://yinglift.en.made-in-china.com/product/GdItyHcKEoWU/China-Double-Oxygen-Cylinder-Hand-Truck-Stainless-Type.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, istenen sanayi tipi gaz tüpü taşıma arabasının tüm temel özelliklerini (zincirli emniyet kilidi, sağlam çelik yapı ve hareket kabiliyeti) tam olarak karşılamaktadır.
@@ -9052,7 +9107,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 823. [PPT - The Best Magliner Products for the Safe Delivery of Gas and Industrial Fluids PowerPoint ...](https://www.slideserve.com/magliner/the-best-magliner-products-for-the-safe-delivery-of-gas-and-industrial-fluids-powerpoint-ppt-presentation)
+### 828. [PPT - The Best Magliner Products for the Safe Delivery of Gas and Industrial Fluids PowerPoint ...](https://www.slideserve.com/magliner/the-best-magliner-products-for-the-safe-delivery-of-gas-and-industrial-fluids-powerpoint-ppt-presentation)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel gaz tüplerinin taşınması için tasarlanmış, Magliner marka motorize bir taşıma sistemini göstermektedir ve temel kullanıcı gereksinimleri olan güvenli taşıma ve tüp sabitleme işlevlerini profesyonel bir düzeyde karşılamaktadır.
@@ -9063,7 +9118,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 824. [Cylinder Hand Trucks & Lifts | Compressed Gas | Transport Safety | Secure Tanks](https://www.cisco-eagle.com/category/4285/cylinder-hand-trucks-lifts)
+### 829. [Cylinder Hand Trucks & Lifts | Compressed Gas | Transport Safety | Secure Tanks](https://www.cisco-eagle.com/category/4285/cylinder-hand-trucks-lifts)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki cihaz da endüstriyel tüp taşıma fonksiyonuna sahip olup, aday ürün vinç mekanizmasıyla dikey kaldırma özelliğine sahip gelişmiş bir tüp taşıma sistemidir.
@@ -9074,7 +9129,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 825. [Gas Bottle Trolleys Archives – Custom Trolleys Australia](https://www.customtrolleys.com.au/shop/hand-trucks-trolleys/gas-bottle-trolleys/)
+### 830. [Gas Bottle Trolleys Archives – Custom Trolleys Australia](https://www.customtrolleys.com.au/shop/hand-trucks-trolleys/gas-bottle-trolleys/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, talep edilen sanayi tipi tüp taşıma gereksinimlerini karşılayan, güvenlik zinciri, ergonomik tutamak ve sağlam şasi yapısına sahip endüstriyel standartta bir gaz tüpü taşıma arabasıdır.
@@ -9085,7 +9140,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 826. [1:32 Welder Gas Cylinder Trolley - 3Dprintingcorner](https://3dprintingcorner.co.uk/product/132-welder-gas-cylinder-trolley/)
+### 831. [1:32 Welder Gas Cylinder Trolley - 3Dprintingcorner](https://3dprintingcorner.co.uk/product/132-welder-gas-cylinder-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüplerini güvenli şekilde taşımak üzere tasarlanmış, tekerlekli ve yapısal olarak referans ürünle uyumlu teknik bir tasarım şemasıdır.
@@ -9096,7 +9151,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 827. [Welding Gas Bottle Trolleys – Workshop & Site Equipment | East Coast ...](https://eastcoastweldingsupplies.com.au/collections/trolleys)
+### 832. [Welding Gas Bottle Trolleys – Workshop & Site Equipment | East Coast ...](https://eastcoastweldingsupplies.com.au/collections/trolleys)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, kaynak makineleri ve tüplerin birlikte taşınmasını sağlayan endüstriyel bir taşıma arabası olup, talep edilen güvenlik zinciri ve ergonomik yapıyı barındıran eşdeğer bir sistemdir.
@@ -9107,7 +9162,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 828. [Hand Truck Parts Diagram at Michael Tirado blog](https://storage.googleapis.com/ddrlerrcjcmkqe/hand-truck-parts-diagram.html)
+### 833. [Hand Truck Parts Diagram at Michael Tirado blog](https://storage.googleapis.com/ddrlerrcjcmkqe/hand-truck-parts-diagram.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel tip gaz tüpü taşıma arabasının montaj şemasını ve teknik bileşenlerini içeren bir teknik çizim olup talep edilen ürün gereksinimleriyle tam uyumludur.
@@ -9118,7 +9173,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 829. [Welding Cylinder Cart, 780 lb Capacity - USA TOOLS](https://usatoolsinc.com/welding-cylinder-cart-780-lb-capacity/)
+### 834. [Welding Cylinder Cart, 780 lb Capacity - USA TOOLS](https://usatoolsinc.com/welding-cylinder-cart-780-lb-capacity/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerinin güvenle taşınması için gerekli zincirli emniyet kilidi, sağlam gövde yapısı ve taşıma mekanizması özelliklerini tam olarak karşılamaktadır.
@@ -9129,7 +9184,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 830. [Discover 10 Fabrication Drawings and mechanical design ideas ...](https://uk.pinterest.com/infojensen/fabrication-drawings/)
+### 835. [Discover 10 Fabrication Drawings and mechanical design ideas ...](https://uk.pinterest.com/infojensen/fabrication-drawings/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerini taşımak için tasarlanmış, zincir mekanizmalı ve çelik konstrüksiyonlu endüstriyel bir taşıma arabasının teknik detaylarını ve montaj parçalarını içeren teknik çizimdir.
@@ -9140,7 +9195,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 831. [Welding Cart Design](https://animalia-life.club/qa/pictures/welding-cart-design)
+### 836. [Welding Cart Design](https://animalia-life.club/qa/pictures/welding-cart-design)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüpü taşıma arabasının yapısal iskeletini ve montaj detaylarını içeren teknik bir çizimdir, referans ürünle aynı amaca yönelik mekanik tasarımı temsil etmektedir.
@@ -9151,7 +9206,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 832. [1:24 Welder Gas Cylinder Trolley - 3Dprintingcorner](https://3dprintingcorner.co.uk/product/124-welder-gas-cylinder-trolley/)
+### 837. [1:24 Welder Gas Cylinder Trolley - 3Dprintingcorner](https://3dprintingcorner.co.uk/product/124-welder-gas-cylinder-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, istenen sanayi tipi gaz tüpü taşıma arabasının teknik çizimini ve ölçülerini içeren standart bir endüstriyel tasarım dokümanıdır.
@@ -9162,7 +9217,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 833. [1:50 Welder Gas Cylinder Trolley - 3Dprintingcorner](https://3dprintingcorner.co.uk/product/150-welder-gas-cylinder-trolley/)
+### 838. [1:50 Welder Gas Cylinder Trolley - 3Dprintingcorner](https://3dprintingcorner.co.uk/product/150-welder-gas-cylinder-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, sanayi tipi gaz tüplerini taşımak için tasarlanmış, tekerlekli ve yapısal gereksinimleri karşılayan teknik bir çizimdir.
@@ -9173,7 +9228,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 834. [2-Wheel Drum Hand Truck, Steel, Pneumatic Wheels - Valley Craft](https://valleycraft.com/product/2-wheel-drum-hand-truck-steel-pneumatic-wheels/)
+### 839. [2-Wheel Drum Hand Truck, Steel, Pneumatic Wheels - Valley Craft](https://valleycraft.com/product/2-wheel-drum-hand-truck-steel-pneumatic-wheels/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, istenen sanayi tipi gaz tüpü taşıma arabasının teknik çizimini temsil etmekte olup, zincir kilitli emniyet sistemi ve tekerlekli yapısıyla gereksinimleri karşılamaktadır.
@@ -9184,7 +9239,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 835. [4-Wheel Drum Hand Truck, Steel, Solid Rubber Wheels, Hand Brake ...](https://valleycraft.com/product/4-wheel-drum-hand-truck-steel-solid-rubber-wheels-hand-brake-security-cable-chime-hook/)
+### 840. [4-Wheel Drum Hand Truck, Steel, Solid Rubber Wheels, Hand Brake ...](https://valleycraft.com/product/4-wheel-drum-hand-truck-steel-solid-rubber-wheels-hand-brake-security-cable-chime-hook/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, referans ürünle aynı amaca hizmet eden gaz tüpü taşıma arabasının teknik çizimini göstermektedir ve gerekli güvenlik donanımlarına sahiptir.
@@ -9195,7 +9250,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 836. [Double Propane Gas Bottle Trolley with Support Castor 300kg | PARRS](https://www.parrs.co.uk/double-propane-gas-bottle-trolley-with-support-castor-300kg-p13769/s87940)
+### 841. [Double Propane Gas Bottle Trolley with Support Castor 300kg | PARRS](https://www.parrs.co.uk/double-propane-gas-bottle-trolley-with-support-castor-300kg-p13769/s87940)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidine, ergonomik tutamağa ve taşıma mekanizmasına sahip standart endüstriyel tüp taşıma arabasıdır.
@@ -9206,7 +9261,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 837. [Dual Welding Cylinder Cart for Oxygen & Acetylene - 440 lbs Capacity ...](https://business.walmart.com/ip/Dual-Welding-Cylinder-Cart-Oxygen-Acetylene-440-lbs-Capacity-Carbon-Steel-Safety-Chains-10-Wheels-Handle-Gas-Cylinder-Push-Cart-Cutting-Welding/19884568250)
+### 842. [Dual Welding Cylinder Cart for Oxygen & Acetylene - 440 lbs Capacity ...](https://business.walmart.com/ip/Dual-Welding-Cylinder-Cart-Oxygen-Acetylene-440-lbs-Capacity-Carbon-Steel-Safety-Chains-10-Wheels-Handle-Gas-Cylinder-Push-Cart-Cutting-Welding/19884568250)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, talep edilen teknik özelliklere (zincirli emniyet kilitli, sanayi tipi tüpler için çelik taşıma arabası) tam olarak uymakta ve endüstriyel gaz tüpü taşıma arabası gereksinimlerini karşılamaktadır.
@@ -9217,7 +9272,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 838. [VEVOR Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart with ...](https://www.bestbuy.com/product/vevor-dual-welding-cylinder-cart-oxygen-acetylene-tank-cart-with-440lbs-static-weight-capacity-black/JJGHKKZLZH)
+### 843. [VEVOR Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart with ...](https://www.bestbuy.com/product/vevor-dual-welding-cylinder-cart-oxygen-acetylene-tank-cart-with-440lbs-static-weight-capacity-black/JJGHKKZLZH)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilidi, çelik konstrüksiyon ve taşıma arabası özelliklerini tam olarak karşılayan sanayi tipi bir ikili tüp taşıma arabasıdır.
@@ -9228,7 +9283,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 839. [PowerWeld Large Oxygen-Acetylene Cylinder Cart - Industrial Solutions ...](https://www.buildcoretool.com/product/powerweld-large-oxygen-acetylene-cylinder-cart/)
+### 844. [PowerWeld Large Oxygen-Acetylene Cylinder Cart - Industrial Solutions ...](https://www.buildcoretool.com/product/powerweld-large-oxygen-acetylene-cylinder-cart/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan çelik gövde, güvenlik zinciri ve ergonomik tutamak özelliklerini tam olarak karşılayan endüstriyel bir taşıma arabasıdır.
@@ -9239,7 +9294,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 840. [Trolley for transporting oxygen cylinder and acetylene cylinder - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN105329270A)
+### 845. [Trolley for transporting oxygen cylinder and acetylene cylinder - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN105329270A)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, talep edilen endüstriyel tip gaz tüpü taşıma arabasının temel konstrüksiyonunu ve teknik bileşenlerini tanımlayan teknik bir çizimdir.
@@ -9250,7 +9305,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 841. [10+ Welding Cart Plans Stock Photos, Pictures & Royalty-Free Images - iStock](https://www.istockphoto.com/photos/welding-cart-plans)
+### 846. [10+ Welding Cart Plans Stock Photos, Pictures & Royalty-Free Images - iStock](https://www.istockphoto.com/photos/welding-cart-plans)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, gaz tüpü taşıma işlevine sahip ve üzerinde entegre depolama rafları bulunan çok amaçlı bir kaynak arabası teknik çizimidir, bu nedenle ana taşıma işlevini karşılayan bir varyasyondur.
@@ -9261,7 +9316,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 842. [Magliner Self Stabilizing C-Stand Cart | BACKSTAGE JAPAN](https://www.backstageweb.jp/products/maglinerselfstabilizingcstandcart/)
+### 847. [Magliner Self Stabilizing C-Stand Cart | BACKSTAGE JAPAN](https://www.backstageweb.jp/products/maglinerselfstabilizingcstandcart/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, sanayi tipi tüplerin taşınması için tasarlanmış profesyonel bir gaz tüpü taşıma arabasının teknik ölçülendirilmiş çizimini temsil etmektedir.
@@ -9272,7 +9327,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 843. [Bilevel, cantilevered, angled platform welding cart with cylinder rack - Eureka | Patsnap](https://eureka.patsnap.com/patent-US7374185B1)
+### 848. [Bilevel, cantilevered, angled platform welding cart with cylinder rack - Eureka | Patsnap](https://eureka.patsnap.com/patent-US7374185B1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntülenen teknik çizim, sanayi tipi tüp taşıma arabasının temel mekanik bileşenlerini, tekerlek sistemini ve zincirli emniyet kilidi mekanizmasını detaylandıran bir endüstriyel tasarım şemasıdır.
@@ -9283,7 +9338,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 844. [CQSXDA 440lbs Cylinder Cart, Welding Tank Hand Truck for Oxygen & Acetylene, Large Dual 9.5 ...](https://www.walmart.com/ip/CQSXDA-440lbs-Cylinder-Cart-Welding-Tank-Hand-Truck-for-Oxygen-Acetylene-Large-Dual-9-5-Dolly-with-10-Inch-Pneumatic-Wheels-Green/19697550510)
+### 849. [CQSXDA 440lbs Cylinder Cart, Welding Tank Hand Truck for Oxygen & Acetylene, Large Dual 9.5 ...](https://www.walmart.com/ip/CQSXDA-440lbs-Cylinder-Cart-Welding-Tank-Hand-Truck-for-Oxygen-Acetylene-Large-Dual-9-5-Dolly-with-10-Inch-Pneumatic-Wheels-Green/19697550510)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, sağlam çelik gövde ve ergonomik taşıma tasarımı gerekliliklerini tam olarak karşılayan profesyonel bir endüstriyel tüp taşıma arabasıdır.
@@ -9294,7 +9349,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 845. [PPT - How Magliner Products Make Your Packaged Gas Deliveries Easier PowerPoint Presentation ...](https://www.slideserve.com/magliner/how-magliner-products-make-your-packaged-gas-deliveries-easier-powerpoint-ppt-presentation)
+### 850. [PPT - How Magliner Products Make Your Packaged Gas Deliveries Easier PowerPoint Presentation ...](https://www.slideserve.com/magliner/how-magliner-products-make-your-packaged-gas-deliveries-easier-powerpoint-ppt-presentation)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel gaz tüplerini güvenli bir şekilde taşımak üzere tasarlanmış, zincirli emniyet kilidi ve tekerlekli yapısı ile talep edilen taşıma arabası gereksinimlerini tam olarak karşılayan profesyonel bir üründür.
@@ -9305,7 +9360,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 846. [Torch Cylinder Cart](https://www.caldwellinc.com/products/rig-master/special-applications-rig-master/model-TCC)
+### 851. [Torch Cylinder Cart](https://www.caldwellinc.com/products/rig-master/special-applications-rig-master/model-TCC)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, sanayi tipi gaz tüplerinin taşınması için tasarlanmış profesyonel bir endüstriyel taşıma arabasının teknik çizimini göstermektedir ve belirtilen gereksinimleri karşılamaktadır.
@@ -9316,7 +9371,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 847. [LARGE CYLINDER CART OXY/ ACET - OE Meyer Co. | Industrial-Supplies-Welding-Gases-Propane](https://www.oemeyer.com/large-cylinder-cart-oxy-acet--2)
+### 852. [LARGE CYLINDER CART OXY/ ACET - OE Meyer Co. | Industrial-Supplies-Welding-Gases-Propane](https://www.oemeyer.com/large-cylinder-cart-oxy-acet--2)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma arabasının teknik çizim ve ölçülendirme şemasını göstermektedir.
@@ -9327,7 +9382,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 848. [Magliner Motorised Handtruck - Warequip : Warequip](https://warequip.com.au/product/magliner-motorised-handtruck/)
+### 853. [Magliner Motorised Handtruck - Warequip : Warequip](https://warequip.com.au/product/magliner-motorised-handtruck/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, sanayi tipi tüplerin güvenli taşınması için gerekli olan emniyet kemeri, tekerlekli şasi ve ergonomik tutamak özelliklerine sahip, Magliner markalı endüstriyel bir tüp taşıma sistemidir.
@@ -9338,7 +9393,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 849. [Gas Bottle Trolley - Double Canister - 24 x 55 x 110 cm - Load Capacity 200kg - AF12-WSR ...](https://safetyboot4u.co.za/?product=heavy-duty-trolley)
+### 854. [Gas Bottle Trolley - Double Canister - 24 x 55 x 110 cm - Load Capacity 200kg - AF12-WSR ...](https://safetyboot4u.co.za/?product=heavy-duty-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, farklı bir tekerlek ve şasi konfigürasyonuna sahip olsa da aynı işlevi gören endüstriyel tüp taşıma arabasıdır.
@@ -9349,7 +9404,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 850. [Torch Cylinder Cart With Fork Pockets](https://www.caldwellinc.com/products/rig-master/special-applications-rig-master/model-TCC-FP)
+### 855. [Torch Cylinder Cart With Fork Pockets](https://www.caldwellinc.com/products/rig-master/special-applications-rig-master/model-TCC-FP)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış bir tüp arabasının teknik çizimini göstermektedir ve temel işlevsellik açısından hedef ürünle uyumludur.
@@ -9360,7 +9415,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 851. [Product Guide - MAGLINER - PDF Catalogs | Technical Documentation ...](https://pdf.directindustry.com/pdf/magliner/product-guide/11613-349669.html)
+### 856. [Product Guide - MAGLINER - PDF Catalogs | Technical Documentation ...](https://pdf.directindustry.com/pdf/magliner/product-guide/11613-349669.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara sahip Magliner marka bir taşıma sisteminin teknik kataloğunu içermekte olup, talep edilen zincirli emniyet kilitli ve çelik kaynaklı tüp taşıma arabası gereksinimlerini tam olarak karşılamaktadır.
@@ -9371,7 +9426,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 852. [Magliner BWT4 Hand Truck & Dolly - OEM Parts - eReplacementParts.com](https://www.ereplacementparts.com/models/hand-truck-!26-dolly/magliner/id768442/bwt4/)
+### 857. [Magliner BWT4 Hand Truck & Dolly - OEM Parts - eReplacementParts.com](https://www.ereplacementparts.com/models/hand-truck-!26-dolly/magliner/id768442/bwt4/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüpü taşıma arabasının montaj şemasını ve teknik bileşenlerini detaylandıran bir teknik çizimdir.
@@ -9382,7 +9437,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 853. [2x 'S' Size Propane Gas Bottle Lifting Frame » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-frames/2xs-size-propane-gas-bottle-lifting-frame/)
+### 858. [2x 'S' Size Propane Gas Bottle Lifting Frame » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-frames/2xs-size-propane-gas-bottle-lifting-frame/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun zincirli emniyet kilitli gaz tüpü taşıma arabasının teknik üretim çizimini yansıtmaktadır.
@@ -9393,7 +9448,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 854. [20x50 Gas bundle](https://pwent.eu/en/products/products/gas-cylinder-bundles/20x50-gas-cylinders-bundle-vertical/)
+### 859. [20x50 Gas bundle](https://pwent.eu/en/products/products/gas-cylinder-bundles/20x50-gas-cylinders-bundle-vertical/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel tip gaz tüplerini sabitlemek ve taşımak için tasarlanmış, zincirli kilitleme mekanizmasına sahip, teknik standartlara uygun profesyonel bir gaz tüp taşıma sisteminin detaylı teknik çizimidir.
@@ -9404,7 +9459,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 855. [Gas Cylinders on Trolley v2 – SafetyImages.com](https://safetyimages.com/en-us/products/gas-cylinders-on-trolley-v2)
+### 860. [Gas Cylinders on Trolley v2 – SafetyImages.com](https://safetyimages.com/en-us/products/gas-cylinders-on-trolley-v2)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel standartlara uygun, oksijen ve asetilen tüplerini taşımak için tasarlanmış, zincir emniyetli ve tekerlekli, işlevsel bir gaz tüpü taşıma arabasını temsil etmektedir.
@@ -9415,7 +9470,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 856. [SIP 05719 Large Gas Cylinder Welding Trolley available online ...](https://www.caulfieldindustrial.com/p/sip-05719-large-gas-cylinder-welding-trolley/e20839)
+### 861. [SIP 05719 Large Gas Cylinder Welding Trolley available online ...](https://www.caulfieldindustrial.com/p/sip-05719-large-gas-cylinder-welding-trolley/e20839)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilitleri, sağlam kaynaklı çelik gövde ve ergonomik taşıma sistemi ile istenen standartlara tam uyum sağlamaktadır.
@@ -9426,7 +9481,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 857. [Build Your Own Magliner Hand Truck-Only $204.99 Free Shipping](https://handtrucks2go.com/Design-A-Magliner-Hand-Truck.html)
+### 862. [Build Your Own Magliner Hand Truck-Only $204.99 Free Shipping](https://handtrucks2go.com/Design-A-Magliner-Hand-Truck.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Magliner marka ürün, kullanıcı gereksinimlerinde belirtilen gaz tüpü taşıma arabası özelliklerini tam olarak karşılayan endüstriyel standart bir ekipmandır.
@@ -9437,7 +9492,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 858. [Crane Lifting Gas Bottle Handler. Fully Assembled £799](https://metalcagesandpallets.co.uk/products/crane-lifting-gas-bottle-handler)
+### 863. [Crane Lifting Gas Bottle Handler. Fully Assembled £799](https://metalcagesandpallets.co.uk/products/crane-lifting-gas-bottle-handler)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel tip gaz tüplerinin güvenle taşınması ve depolanması için tasarlanmış, zincir emniyet sistemi ve çelik yapı gerekliliklerini karşılayan teknik bir çizimdir.
@@ -9448,7 +9503,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 859. [176 best welding cart images on Pinterest | Welding cart, Welding ...](https://www.pinterest.com/bartlettvern/welding-cart/)
+### 864. [176 best welding cart images on Pinterest | Welding cart, Welding ...](https://www.pinterest.com/bartlettvern/welding-cart/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 82` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüpleri ve kaynak ekipmanlarını taşımak için tasarlanmış dört tekerlekli teknik bir çizim varyasyonudur.
@@ -9459,7 +9514,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 860. [Stainless Steel Double Gas Cylinder Trolley at ₹ 15000/piece in Pune ...](https://www.indiamart.com/proddetail/double-gas-cylinder-trolley-2853320938288.html)
+### 865. [Stainless Steel Double Gas Cylinder Trolley at ₹ 15000/piece in Pune ...](https://www.indiamart.com/proddetail/double-gas-cylinder-trolley-2853320938288.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel tüp taşıma arabasının farklı varyasyonlarını (2 ve 3 tekerlekli) teknik özellikleriyle birlikte sunan eşdeğer bir ürün kataloğudur.
@@ -9470,7 +9525,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 861. [MAGO Gas Cylinder Cart Single/Double Cylinder | Lazada PH](https://www.lazada.com.ph/products/mago-gas-cylinder-cart-singledouble-cylinder-i2654911487-s12626899258.html)
+### 866. [MAGO Gas Cylinder Cart Single/Double Cylinder | Lazada PH](https://www.lazada.com.ph/products/mago-gas-cylinder-cart-singledouble-cylinder-i2654911487-s12626899258.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, iki tüp taşıma kapasitesine sahip, destek ayaklı ve zincirli emniyet kilitli benzer bir endüstriyel tüp arabasını göstermektedir.
@@ -9481,7 +9536,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 862. [DIY Welding Cart for Garage Workshop Organization | Forge cart, Off ...](https://www.pinterest.com/pin/welding-carts--1477812368581108/)
+### 867. [DIY Welding Cart for Garage Workshop Organization | Forge cart, Off ...](https://www.pinterest.com/pin/welding-carts--1477812368581108/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüpü taşıma ve kaynak istasyonu için detaylı teknik bir çizimdir ve istenen taşıma güvenliği fonksiyonlarını karşılamaktadır.
@@ -9492,7 +9547,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 863. [Patented Load-N-Roll Cylinder Carts with Built in Firewall, Pneumatic ...](https://www.uis-safety.com/shop/patented-load-n-roll-cylinder-carts-with-built-in-firewall-pneumatic-wheels/)
+### 868. [Patented Load-N-Roll Cylinder Carts with Built in Firewall, Pneumatic ...](https://www.uis-safety.com/shop/patented-load-n-roll-cylinder-carts-with-built-in-firewall-pneumatic-wheels/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerinin güvenle taşınması için gerekli olan tekerlekli, emniyet kilitli ve çelik gövdeli endüstriyel taşıma arabası gereksinimlerini tam olarak karşılamaktadır.
@@ -9503,7 +9558,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 864. [2 Cylinder Cart With 24” x 6” Auto Pneumatic Wheels And Continuous Handle](https://www.creativecoatingsolutions.com/2-cylindercart-with-24-x-6-auto-pneumatic-wheels-and-continuous-handle.aspx)
+### 869. [2 Cylinder Cart With 24” x 6” Auto Pneumatic Wheels And Continuous Handle](https://www.creativecoatingsolutions.com/2-cylindercart-with-24-x-6-auto-pneumatic-wheels-and-continuous-handle.aspx)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, çelik konstrüksiyon gövde ve ergonomik tutamak özelliklerine sahip, talep edilen standartlara uygun bir tüp taşıma arabasıdır.
@@ -9514,7 +9569,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 865. [DIY Mig + Tig Welding CART Plans [Inches + Metric Units] - Multipurpos](https://www.rathaprecisiondesign.com/products/diy-mig-tig-welding-cart-plans-inches-metric-units-multipurpose-cart-build-plans)
+### 870. [DIY Mig + Tig Welding CART Plans [Inches + Metric Units] - Multipurpos](https://www.rathaprecisiondesign.com/products/diy-mig-tig-welding-cart-plans-inches-metric-units-multipurpose-cart-build-plans)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüpleri ve kaynak makinelerini taşımak üzere tasarlanmış, zincir/klamp emniyet sistemli gelişmiş bir teknik çizim olup, referans ürünle aynı endüstriyel taşıma amacı ve mekanik prensibi paylaşmaktadır.
@@ -9525,7 +9580,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 866. [Gas Bottle Lifting Cage - Frame - Drawings | TEAM Group (Aust)](https://www.teamgroup.net.au/shop/15130-000-gas-bottle-lifting-cage-frame-drawings-108)
+### 871. [Gas Bottle Lifting Cage - Frame - Drawings | TEAM Group (Aust)](https://www.teamgroup.net.au/shop/15130-000-gas-bottle-lifting-cage-frame-drawings-108)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel gaz tüplerini güvenli bir şekilde taşımak ve depolamak için tasarlanmış teknik bir çizimdir; referans üründeki temel güvenlik gereksinimlerini (tüp sabitleme mekanizmaları) kapsamaktadır.
@@ -9536,7 +9591,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 867. [Cylinder Truck - 1500 lbs Capacity, Easy Movement, Double Welded Const ...](https://www.source4industries.com/products/cylinder-truck-1500-lbs-capacity-easy-movement-double-welded-construction)
+### 872. [Cylinder Truck - 1500 lbs Capacity, Easy Movement, Double Welded Const ...](https://www.source4industries.com/products/cylinder-truck-1500-lbs-capacity-easy-movement-double-welded-construction)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, talep edilen teknik özelliklere (zincirli emniyet kilidi, çelik konstrüksiyon ve tüp taşıma kapasitesi) sahip endüstriyel tip bir gaz tüpü taşıma arabasıdır.
@@ -9547,7 +9602,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 868. [First Mats launches enhanced range of gas cylinder trolleys](https://www.heatingandventilating.net/first-mats-launches-enhanced-range-of-gas-cylinder-trolleys)
+### 873. [First Mats launches enhanced range of gas cylinder trolleys](https://www.heatingandventilating.net/first-mats-launches-enhanced-range-of-gas-cylinder-trolleys)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, talep edilen sanayi tipi tüp taşıma arabasının tüm teknik özelliklerini (zincirli emniyet kilidi, ergonomik tutamak ve çelik konstrüksiyon) eksiksiz karşılamaktadır.
@@ -9558,7 +9613,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 869. [Lifting Spreader Beams | Gas Cylinder Welding Trolley 4 Wheel](https://www.liftingspreaderbeams.com.au/gas-cylinder-welding-trolley-4-wheel)
+### 874. [Lifting Spreader Beams | Gas Cylinder Welding Trolley 4 Wheel](https://www.liftingspreaderbeams.com.au/gas-cylinder-welding-trolley-4-wheel)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış farklı bir konfigürasyona sahip benzer bir tüp arabası sistemidir.
@@ -9569,7 +9624,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 870. [Steel Bottle Truck for 2 Gas Cylinder](https://www.salesbridges.ae/steel-bottle-truck-for-2-gas-cylinder.html)
+### 875. [Steel Bottle Truck for 2 Gas Cylinder](https://www.salesbridges.ae/steel-bottle-truck-for-2-gas-cylinder.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel ortamda kullanılan, gaz tüplerini güvenle taşımak için tasarlanmış tüp arabası gereksinimlerini tam olarak karşılayan bir üründür.
@@ -9580,7 +9635,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 871. [Welding Short Shorts - Welding for Beginners](https://in.pinterest.com/pin/577727458483750884/)
+### 876. [Welding Short Shorts - Welding for Beginners](https://in.pinterest.com/pin/577727458483750884/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans gaz tüpü arabasının boyutlandırılmış teknik çizimidir ve aynı işlevsel ürünü temsil etmektedir.
@@ -9591,7 +9646,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 872. [Magliner Hand Truck & Dolly GM-81UAB - OEM Parts & Repair Help ...](https://www.ereplacementparts.com/models/hand-truck-!26-dolly/magliner/id777576/gm-81uab/)
+### 877. [Magliner Hand Truck & Dolly GM-81UAB - OEM Parts & Repair Help ...](https://www.ereplacementparts.com/models/hand-truck-!26-dolly/magliner/id777576/gm-81uab/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel taşıma arabaları için teknik parça çizimi ve montaj şeması içermektedir.
@@ -9602,7 +9657,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 873. [Design Your Own Magliner](https://www.handtrucksdirect.co.uk/design-your-own-magliner-11-c.asp)
+### 878. [Design Your Own Magliner](https://www.handtrucksdirect.co.uk/design-your-own-magliner-11-c.asp)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel tip gaz tüpü arabasının parçalı montaj şemasını (patlatılmış görünüm) göstermektedir.
@@ -9613,7 +9668,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 874. [Gas Bottle Trolley BENEK II – stair climber - Agromech Europe](https://agromech-eu.com/product/gas-bottle-trolley-benek-ii-stair-climber/)
+### 879. [Gas Bottle Trolley BENEK II – stair climber - Agromech Europe](https://agromech-eu.com/product/gas-bottle-trolley-benek-ii-stair-climber/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, zincirli emniyet kilidi, ergonomik tutamak ve ağır hizmet tipi tekerlek yapısına sahip endüstriyel bir gaz tüpü taşıma arabasıdır.
@@ -9624,7 +9679,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 875. [Welding machine and cylinder cart blueprint: смотрите и скачивайте ...](https://yandex.kz/images/search?text=welding+machine+and+cylinder+cart+blueprint)
+### 880. [Welding machine and cylinder cart blueprint: смотрите и скачивайте ...](https://yandex.kz/images/search?text=welding+machine+and+cylinder+cart+blueprint)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, kaynak makinesi ve tüp taşıma ünitesini birleştiren teknik bir çizim olup, sanayi tipi tüp taşıma gereksinimlerini karşılayan işlevsel bir mekanizmayı temsil etmektedir.
@@ -9635,7 +9690,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 876. [3 wheeled Oxygen And Acetylene Trolley](https://www.migtigarc.co.uk/3-wheeled-oxygen-and-acetylene-trolley)
+### 881. [3 wheeled Oxygen And Acetylene Trolley](https://www.migtigarc.co.uk/3-wheeled-oxygen-and-acetylene-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerinin taşınması için gerekli olan zincirli emniyet kilidine, ergonomik tutamak yapısına ve 3 tekerlekli şasi tasarımına sahip endüstriyel bir taşıma arabasıdır.
@@ -9646,7 +9701,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 877. [Ergonomic Acetylene Oxygen Cylinder Hand Truck for Easy Maneuvering - Gas Cylinder and Seamless ...](https://lylishan.en.made-in-china.com/product/oQYpHaDbgNVc/China-Ergonomic-Acetylene-Oxygen-Cylinder-Hand-Truck-for-Easy-Maneuvering.html)
+### 882. [Ergonomic Acetylene Oxygen Cylinder Hand Truck for Easy Maneuvering - Gas Cylinder and Seamless ...](https://lylishan.en.made-in-china.com/product/oQYpHaDbgNVc/China-Ergonomic-Acetylene-Oxygen-Cylinder-Hand-Truck-for-Easy-Maneuvering.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen sanayi tipi gaz tüplerini taşıma, çelik konstrüksiyon, emniyet kelepçesi ve tekerlekli yapı standartlarına tam uyum sağlamaktadır.
@@ -9657,7 +9712,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 878. [Oxygen Cylinder Cart for Industrial Transport - Accommodates 40 D/E Oxygen Cylinders](https://www.rehabmart.com/product/oxygen-cylinder-carts-for-industrial-transport-46803.html)
+### 883. [Oxygen Cylinder Cart for Industrial Transport - Accommodates 40 D/E Oxygen Cylinders](https://www.rehabmart.com/product/oxygen-cylinder-carts-for-industrial-transport-46803.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerinin güvenli taşınması için tasarlanmış endüstriyel taşıma arabası gereksinimlerini karşılamaktadır.
@@ -9668,7 +9723,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 879. [Kleton 25" x 13" Gas Cylinder Cart - Preston Hardware](https://www.prestonhardware.com/product/kleton-25-x-13-gas-cylinder-cart/)
+### 884. [Kleton 25" x 13" Gas Cylinder Cart - Preston Hardware](https://www.prestonhardware.com/product/kleton-25-x-13-gas-cylinder-cart/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan çelik konstrüksiyon, tekerlekli yapı ve emniyet zinciri gereksinimlerini tam olarak karşılamaktadır.
@@ -9679,7 +9734,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 880. [Trolley Cart Axle Design Calculations | PDF](https://www.scribd.com/document/598421007/Axle-design-for-trolley-cart-2)
+### 885. [Trolley Cart Axle Design Calculations | PDF](https://www.scribd.com/document/598421007/Axle-design-for-trolley-cart-2)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, tüp taşıma arabasının dingil tasarımı ve statik yük analizini içeren teknik bir mühendislik hesaplamasıdır.
@@ -9690,7 +9745,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 881. [Gas / Oxygen Cylinder Cart | National Cart](https://nationalcart.com/products/gas-oxygen-cylinder-cart/)
+### 886. [Gas / Oxygen Cylinder Cart | National Cart](https://nationalcart.com/products/gas-oxygen-cylinder-cart/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel tüp taşıma gereksinimlerini karşılayan, güvenlik zinciri ve tekerlekli sistem ile donatılmış, teknik çizim formatında doğrulanmış bir gaz tüpü taşıma arabasıdır.
@@ -9701,7 +9756,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 882. [Custom Hand Trucks - High Quality Material Handling Equipment](https://www.unitran.ca/equipment/custom-products/hand-trucks-custom-products/)
+### 887. [Custom Hand Trucks - High Quality Material Handling Equipment](https://www.unitran.ca/equipment/custom-products/hand-trucks-custom-products/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, kullanıcı gereksinimlerini karşılayan 2 tekerlekli ve emniyet zincirli bir sanayi tipi gaz tüpü taşıma arabasının teknik çizimidir.
@@ -9712,7 +9767,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 883. [3 Tier Trolley Welding Cart w/ Chains Welding Trolley MIG TIG Welders ...](https://quildinc.co.uk/products/3-tier-trolley-welding-cart-w-chains-welding-trolley-mig-tig-welders-heavy-duty)
+### 888. [3 Tier Trolley Welding Cart w/ Chains Welding Trolley MIG TIG Welders ...](https://quildinc.co.uk/products/3-tier-trolley-welding-cart-w-chains-welding-trolley-mig-tig-welders-heavy-duty)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, kaynak makinesi için entegre raflara sahip benzer bir tüp taşıma arabası varyasyonunu göstermektedir ve ölçülendirme detayları içermektedir.
@@ -9723,7 +9778,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 884. [Wesco Industrial Products - Hand Trucks: Type: Vending Truck; Wheel ...](https://www.mscdirect.com/product/details/06447858)
+### 889. [Wesco Industrial Products - Hand Trucks: Type: Vending Truck; Wheel ...](https://www.mscdirect.com/product/details/06447858)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürün olan gaz tüpü taşıma arabasının endüstriyel standartlara uygun teknik resim ve ölçülendirme çizimidir.
@@ -9734,7 +9789,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 885. [Wesco Industrial Products - Hand Trucks: Type: Vending Truck; Wheel ...](https://www.mscdirect.com/product/details/84746643)
+### 890. [Wesco Industrial Products - Hand Trucks: Type: Vending Truck; Wheel ...](https://www.mscdirect.com/product/details/84746643)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki gaz tüpü taşıma arabasının detaylı teknik çizimi ve ölçülendirilmiş şemasıdır.
@@ -9745,7 +9800,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 886. [Can You Store Gas Cylinders Indoors? - Anthony Carts - Welding Carts ...](https://www.anthonycarts.com/news/can-you-store-gas-cylinders-indoors/)
+### 891. [Can You Store Gas Cylinders Indoors? - Anthony Carts - Welding Carts ...](https://www.anthonycarts.com/news/can-you-store-gas-cylinders-indoors/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, gaz tüplerini güvenli bir şekilde taşımak için gerekli olan tekerlekli şasi, ergonomik tutamak ve sabitleme yapısına sahip, endüstriyel tip bir gaz tüpü taşıma arabasıdır.
@@ -9756,7 +9811,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 887. [PowerWeld Inc. :: Gas Welding Products :: Cylinder Carts](https://www.powerweldinc.com/catalog/gas-welding-products/cylinder-carts)
+### 892. [PowerWeld Inc. :: Gas Welding Products :: Cylinder Carts](https://www.powerweldinc.com/catalog/gas-welding-products/cylinder-carts)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, farklı model ve renk seçeneklerine sahip endüstriyel tüp arabası katalog çizimlerini göstermektedir ve temel işlevleri hedef ürüne tam olarak uymaktadır.
@@ -9767,7 +9822,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 888. [Mild Steel Gas Cylinder Trolley at 8500.00 INR in Bengaluru | Forcelift ...](https://www.tradeindia.com/products/mild-steel-gas-cylinder-trolley-c6972046.html)
+### 893. [Mild Steel Gas Cylinder Trolley at 8500.00 INR in Bengaluru | Forcelift ...](https://www.tradeindia.com/products/mild-steel-gas-cylinder-trolley-c6972046.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara tam uygun, üzerinde gaz tüpü bulunan 3 tekerlekli ve güvenlik kelepçeli bir tüp taşıma arabasını göstermektedir.
@@ -9778,7 +9833,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 889. [Build Plans Welding Trolley, English in Inch - Etsy](https://www.etsy.com/listing/1590790586/build-plans-welding-trolley-english-in)
+### 894. [Build Plans Welding Trolley, English in Inch - Etsy](https://www.etsy.com/listing/1590790586/build-plans-welding-trolley-english-in)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, kaynak tüpü taşıma arabası işlevini yerine getiren farklı bir tasarımın teknik çizim planını göstermektedir.
@@ -9789,7 +9844,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 890. [Heavy Duty Welding Cart - 3-Tier Mig Tig Welder Cart for Plasma Machine ...](https://www.walmart.com/ip/Welding-Cart-Heavy-Duty-Mig-Tig-Welder-Cart-for-Plasma-Cutting-Machine-with-3-Tier-Shelf-Side-Hooks-and-Tank-Storage-Black/1527803319)
+### 895. [Heavy Duty Welding Cart - 3-Tier Mig Tig Welder Cart for Plasma Machine ...](https://www.walmart.com/ip/Welding-Cart-Heavy-Duty-Mig-Tig-Welder-Cart-for-Plasma-Cutting-Machine-with-3-Tier-Shelf-Side-Hooks-and-Tank-Storage-Black/1527803319)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülenen ürün, sanayi tipi gaz tüpü taşıma gereksinimlerini karşılayan, zincirli emniyet kilidi ve tekerlekli yapısı ile fonksiyonel bir kaynak atölye taşıma arabasıdır.
@@ -9800,7 +9855,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 891. [MGMT Dual Cylinder Trolley at Rs 8400 in Patan - ID: 671909 | MGMT ...](https://www.exportersindia.com/product-detail/dual-cylinder-trolley-2868272431.htm)
+### 896. [MGMT Dual Cylinder Trolley at Rs 8400 in Patan - ID: 671909 | MGMT ...](https://www.exportersindia.com/product-detail/dual-cylinder-trolley-2868272431.htm)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, sağlam çelik gövde ve ergonomik taşıma tasarımı ile referans ürüne tam uyum sağlamaktadır.
@@ -9811,7 +9866,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 892. [Mild Steel Double Cylinder Trolley, For Industrial at ₹ 12000/piece in ...](https://www.indiamart.com/proddetail/double-cylinder-trolley-2713376788.html)
+### 897. [Mild Steel Double Cylinder Trolley, For Industrial at ₹ 12000/piece in ...](https://www.indiamart.com/proddetail/double-cylinder-trolley-2713376788.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini güvenle taşımak için gerekli olan zincirli emniyet kilidi, sağlam çelik gövde ve tekerlekli taşıma mekanizması ile istenen teknik gereksinimleri tam olarak karşılamaktadır.
@@ -9822,7 +9877,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 893. [Gas Bottle Trolley - Single Cylinder, Rear Support Wheels](https://www.rh-products.co.uk/storage-and-handling/cylinder-handling/gas-bottle-trolley-single-cylinder-trolley-double-rear-wheel.html)
+### 898. [Gas Bottle Trolley - Single Cylinder, Rear Support Wheels](https://www.rh-products.co.uk/storage-and-handling/cylinder-handling/gas-bottle-trolley-single-cylinder-trolley-double-rear-wheel.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, talep edilen zincirli emniyet kilidi, ergonomik tutamak ve gaz tüpü taşıma özelliklerini tam olarak karşılayan endüstriyel tip bir tüp taşıma arabasıdır.
@@ -9833,7 +9888,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 894. [Myhomekeepers Multi Function 3 Tier Welding Cart. Gas Bottle And ...](https://www.wayfair.ca/outdoor/pdp/myhomekeepers-multi-function-3-tier-welding-cart-gas-bottle-and-accessory-storagewelding-heavy-duty-cart-for-tig-mig-welder-and-plasma-cutter-with-upgrade-handles-and-increase-storage-space-tank-storage-mhep4635.html)
+### 899. [Myhomekeepers Multi Function 3 Tier Welding Cart. Gas Bottle And ...](https://www.wayfair.ca/outdoor/pdp/myhomekeepers-multi-function-3-tier-welding-cart-gas-bottle-and-accessory-storagewelding-heavy-duty-cart-for-tig-mig-welder-and-plasma-cutter-with-upgrade-handles-and-increase-storage-space-tank-storage-mhep4635.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, kaynak makineleri için ek raf bölmelerine sahip olsa da, talep edilen zincirli emniyet kilidi ve gaz tüpü taşıma platformu özelliklerini tam olarak karşılayan endüstriyel bir kaynak arabasıdır.
@@ -9844,7 +9899,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 895. [weixunguang Multi Function 3 Tier Welding Cart. Gas Bottle And ...](https://www.wayfair.ca/home-improvement/pdp/weixunguang-multi-function-3-tier-welding-cart-gas-bottle-and-accessory-storagewelding-heavy-duty-cart-for-tig-mig-welder-and-plasma-cutter-with-upgrade-handles-and-increase-storage-space-tank-storage-wixu7211.html)
+### 900. [weixunguang Multi Function 3 Tier Welding Cart. Gas Bottle And ...](https://www.wayfair.ca/home-improvement/pdp/weixunguang-multi-function-3-tier-welding-cart-gas-bottle-and-accessory-storagewelding-heavy-duty-cart-for-tig-mig-welder-and-plasma-cutter-with-upgrade-handles-and-increase-storage-space-tank-storage-wixu7211.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini sabitlemek için emniyet zinciri ve taşımayı kolaylaştıran tekerlekli yapısı ile talep edilen taşıma arabası gereksinimlerini karşılayan işlevsel bir varyasyondur.
@@ -9855,7 +9910,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 896. [Gas Cylinder Hand Trucks - Grwan Group](https://grwangroup.com/product/gas-cylinder-hand-trucks/)
+### 901. [Gas Cylinder Hand Trucks - Grwan Group](https://grwangroup.com/product/gas-cylinder-hand-trucks/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, talep edilen sanayi tipi tüp taşıma arabası özelliklerini (çelik konstrüksiyon, zincirli emniyet kilidi, ergonomik tutamak) tam olarak karşılayan endüstriyel bir üründür.
@@ -9866,7 +9921,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 897. [40lOxygen Bottle Cart Acetylene Nitrogen Cans Argon Truck Industrial ...](https://shopee.com.my/40lOxygen-Bottle-Cart-Acetylene-Nitrogen-Cans-Argon-Truck-Industrial-Gas-Liquefied-Cylinder-TrolleyMulti-Functional-Drum-i.410377091.18037105102)
+### 902. [40lOxygen Bottle Cart Acetylene Nitrogen Cans Argon Truck Industrial ...](https://shopee.com.my/40lOxygen-Bottle-Cart-Acetylene-Nitrogen-Cans-Argon-Truck-Industrial-Gas-Liquefied-Cylinder-TrolleyMulti-Functional-Drum-i.410377091.18037105102)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini tam olarak karşılayan zincirli emniyet kilidi, destek tekerlekleri ve çelik konstrüksiyona sahip endüstriyel tip bir gaz tüpü taşıma arabasıdır.
@@ -9877,7 +9932,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 898. [SUWAS TROLLEYSTRORE](http://www.suwastrolleystore.com/argon-cylinder-trolley.html)
+### 903. [SUWAS TROLLEYSTRORE](http://www.suwastrolleystore.com/argon-cylinder-trolley.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilidi, çelik şasi ve sanayi tipi tüp taşıma işlevini tam olarak karşılayan standart bir gaz tüpü taşıma arabasıdır.
@@ -9888,7 +9943,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 899. [Lifting Equipment Perth - Stock ready in Perth | Gas Cylinder Welding ...](https://www.liftingequipmentperth.com.au/gas-cylinder-welding-trolley-4-wheel)
+### 904. [Lifting Equipment Perth - Stock ready in Perth | Gas Cylinder Welding ...](https://www.liftingequipmentperth.com.au/gas-cylinder-welding-trolley-4-wheel)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenli bir şekilde taşımak üzere tasarlanmış, emniyet kilit sistemine ve ağır hizmet tipi şasi yapısına sahip aynı endüstriyel taşıma ekipmanı kategorisindedir.
@@ -9899,7 +9954,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 900. [Toolland QT118: Gas cylinder trolley blue 100 kg capacity adjustable ...](https://www.velleman.eu/products/view/gas-cylinder-trolley-qt118/?id=437416&lang=en)
+### 905. [Toolland QT118: Gas cylinder trolley blue 100 kg capacity adjustable ...](https://www.velleman.eu/products/view/gas-cylinder-trolley-qt118/?id=437416&lang=en)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, ergonomik tutamak ve çelik gövde standartlarını tam olarak karşılayan bir tüp taşıma arabasıdır.
@@ -9910,7 +9965,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 901. [SAF T CART 870-14 Dual Cylinder Cart for Oxygen & Acetylene Cylinders](https://weldfabulous.com/saf-t-cart-870-14-dual-cylinder-cart-for-oxygen-acetylene-cylinders/)
+### 906. [SAF T CART 870-14 Dual Cylinder Cart for Oxygen & Acetylene Cylinders](https://weldfabulous.com/saf-t-cart-870-14-dual-cylinder-cart-for-oxygen-acetylene-cylinders/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Her iki görsel de sanayi tipi gaz tüplerini taşımak için tasarlanmış, zincirli emniyet kilitli ve kaynaklı çelik gövdeli taşıma arabası gereksinimlerini tam olarak karşılamaktadır.
@@ -9921,7 +9976,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 902. [Major Parts of an Oxyacetylene Welding and Cutting Unit Diagram | Quizlet](https://quizlet.com/247124524/major-parts-of-an-oxyacetylene-welding-and-cutting-unit-diagram/)
+### 907. [Major Parts of an Oxyacetylene Welding and Cutting Unit Diagram | Quizlet](https://quizlet.com/247124524/major-parts-of-an-oxyacetylene-welding-and-cutting-unit-diagram/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de sanayi tipi gaz tüplerini güvenle taşımak üzere tasarlanmış, emniyet zinciri ve taşıma platformu içeren endüstriyel tüp taşıma arabalarını temsil etmektedir.
@@ -9932,7 +9987,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 903. [convertible hand truck parts - Kam Edgar](https://peterlaughringer.blogspot.com/2022/03/convertible-hand-truck-parts.html)
+### 908. [convertible hand truck parts - Kam Edgar](https://peterlaughringer.blogspot.com/2022/03/convertible-hand-truck-parts.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, referans üründeki gaz tüpü taşıma arabasının montaj şemasını ve teknik bileşenlerini detaylandıran bir teknik çizimdir.
@@ -9943,7 +9998,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 904. [Gas Cylinder Transport - Trolleys and Bundles](https://www.lronning.com/collections/gas-cylinder-transport)
+### 909. [Gas Cylinder Transport - Trolleys and Bundles](https://www.lronning.com/collections/gas-cylinder-transport)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 89` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -9954,7 +10009,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 905. [Saf-T-Cart 401-14FW PT Dual Cylinder Cart with Firewall Divider ...](https://www.gequip.com/products/saf-t-cart-401-14fw-pt-dual-bottle-cylinder-cart-with-firewall-divider-reconditioned)
+### 910. [Saf-T-Cart 401-14FW PT Dual Cylinder Cart with Firewall Divider ...](https://www.gequip.com/products/saf-t-cart-401-14fw-pt-dual-bottle-cylinder-cart-with-firewall-divider-reconditioned)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, kullanıcı gereksinimlerine uygun sanayi tipi bir gaz tüpü taşıma arabasının ölçülendirilmiş teknik çizimidir.
@@ -9965,7 +10020,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 906. [Steira Mild Steel Oxygen Cylinder Trolly, For Hospital, Model Name ...](https://www.indiamart.com/proddetail/oxygen-cylinder-trolly-23489919233.html)
+### 911. [Steira Mild Steel Oxygen Cylinder Trolly, For Hospital, Model Name ...](https://www.indiamart.com/proddetail/oxygen-cylinder-trolly-23489919233.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel oksijen tüpü taşımak için tasarlanmış, tekerlekli ve şasi yapısıyla referans tüp arabasıyla yüksek oranda eşleşen bir ürün broşürüdür.
@@ -9976,7 +10031,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 907. [Manutec LARGE ADJUSTABLE GAS BOTTLE HOLDER A-FRAME KIT Trailer Caravan ...](https://towingproject.com.au/product/manutec-large-adjustable-gas-bottle-holder-a-frame-kit-trailer-caravan-part/)
+### 912. [Manutec LARGE ADJUSTABLE GAS BOTTLE HOLDER A-FRAME KIT Trailer Caravan ...](https://towingproject.com.au/product/manutec-large-adjustable-gas-bottle-holder-a-frame-kit-trailer-caravan-part/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de endüstriyel gaz tüplerini güvenli bir şekilde sabitleme ve taşıma temel fonksiyonuna sahip olup, teknik gereksinimleri karşılayan farklı konfigürasyonlara sahip taşıma arabalarıdır.
@@ -9987,7 +10042,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 908. [Cylinder Transport Rack – Strong Hand Europe](https://stronghand.eu/cs/products/cylinder-transport-rack)
+### 913. [Cylinder Transport Rack – Strong Hand Europe](https://stronghand.eu/cs/products/cylinder-transport-rack)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerini güvenli bir şekilde taşımak için zincirli emniyet kilidi ve sağlam taşıma yapısı ile gereksinimleri karşılayan teknik bir çizimdir.
@@ -9998,7 +10053,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 909. [Gas Cylinder Cart For Cylinder Size 215-230mm GCC200](https://www.nationalwelding.com.au/gas-cylinder-cart-for-cylinder-size-215-230mm-gcc2)
+### 914. [Gas Cylinder Cart For Cylinder Size 215-230mm GCC200](https://www.nationalwelding.com.au/gas-cylinder-cart-for-cylinder-size-215-230mm-gcc2)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerinin güvenli taşınması için gerekli olan emniyet zinciri, tekerlekli şasi ve tutamak tasarımına sahip teknik bir çizimdir.
@@ -10009,7 +10064,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 910. [Heavy-Duty Dual Oxygen & Acetylene Cylinder Cart - 12" Solid Rubber Wh ...](https://www.usaweldingsupply.com/products/carts-double-bottle-cylinder-welding-cart-12chf)
+### 915. [Heavy-Duty Dual Oxygen & Acetylene Cylinder Cart - 12" Solid Rubber Wh ...](https://www.usaweldingsupply.com/products/carts-double-bottle-cylinder-welding-cart-12chf)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, çelik konstrüksiyonlu, zincir emniyetli ve sanayi tipi gaz tüplerini taşımaya uygun endüstriyel bir taşıma arabasıdır.
@@ -10020,7 +10075,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 911. [Where To Fill Oxygen And Acetylene Tanks | Gas Furnace](https://naturalgasfurnace.us/where-to-fill-oxygen-and-acetylene-tanks/)
+### 916. [Where To Fill Oxygen And Acetylene Tanks | Gas Furnace](https://naturalgasfurnace.us/where-to-fill-oxygen-and-acetylene-tanks/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma arabasının endüstriyel kaynak ekipmanı kurulumu içerisindeki teknik diyagramını içermektedir ve talep edilen ürünle tam uyumludur.
@@ -10031,7 +10086,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 912. [Drawing Trolley at PaintingValley.com | Explore collection of Drawing ...](https://paintingvalley.com/drawing-trolley)
+### 917. [Drawing Trolley at PaintingValley.com | Explore collection of Drawing ...](https://paintingvalley.com/drawing-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel tip gaz tüplerini taşımak üzere tasarlanmış, tekerlekli ve şaseli bir taşıma arabasının teknik çizimlerini içermektedir; referans ürünle aynı amaca hizmet eden alternatif bir yapıdadır.
@@ -10042,7 +10097,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 913. [782385 Sumner Cylinder Cart with 10" Wheels and Safety Chain - Model ...](https://collinstools.com.au/product/gas-cylinder-trolley-112-10s-sumner-782385/)
+### 918. [782385 Sumner Cylinder Cart with 10" Wheels and Safety Chain - Model ...](https://collinstools.com.au/product/gas-cylinder-trolley-112-10s-sumner-782385/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan çelik gövde, güvenlik zinciri ve ergonomik tutamak özelliklerine sahip, endüstriyel standartlarda bir tüp taşıma arabasıdır.
@@ -10053,7 +10108,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 914. [Twin cylinder truck 14 lt - Carmeccanica S.r.l. - PDF Catalogs | Technical Documentation](https://pdf.medicalexpo.com/pdf/carmeccanica-srl/twin-cylinder-truck-14-lt/78948-289141.html)
+### 919. [Twin cylinder truck 14 lt - Carmeccanica S.r.l. - PDF Catalogs | Technical Documentation](https://pdf.medicalexpo.com/pdf/carmeccanica-srl/twin-cylinder-truck-14-lt/78948-289141.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, kullanıcı gereksinimlerini karşılayan, endüstriyel standartlarda, gaz tüpü taşıma işlevine sahip profesyonel bir ürün kataloğu sayfasıdır.
@@ -10064,7 +10119,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 915. [Cylinder truck lt. 5/7 aluminium - Carmeccanica S.r.l. - PDF Catalogs | Technical Documentation](https://pdf.medicalexpo.com/pdf/carmeccanica-srl/cylinder-truck-lt-5-7-aluminium/78948-289145.html)
+### 920. [Cylinder truck lt. 5/7 aluminium - Carmeccanica S.r.l. - PDF Catalogs | Technical Documentation](https://pdf.medicalexpo.com/pdf/carmeccanica-srl/cylinder-truck-lt-5-7-aluminium/78948-289145.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerini güvenle taşımak için tasarlanmış, zincirli emniyet kilidine ve ergonomik tutamağa sahip endüstriyel bir tüp taşıma arabasını temsil etmektedir.
@@ -10075,7 +10130,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 916. [JUSTRITE Double Cylinder Hand Truck W/ Firewall & Hoist Ring, 16" Pneumatic Wheels, Rear Casters ...](https://www.ensafeco.com/justrite-double-cylinder-hand-truck-w-firewall-hoist-ring-16-pneumatic-wheels-rear-casters-tool-box-35052/)
+### 921. [JUSTRITE Double Cylinder Hand Truck W/ Firewall & Hoist Ring, 16" Pneumatic Wheels, Rear Casters ...](https://www.ensafeco.com/justrite-double-cylinder-hand-truck-w-firewall-hoist-ring-16-pneumatic-wheels-rear-casters-tool-box-35052/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen sanayi tipi gaz tüpü taşıma arabası gereksinimlerini (zincirli emniyet kilidi, çelik yapı, tekerlekli tasarım) tam olarak karşılayan profesyonel bir endüstriyel ekipmandır.
@@ -10086,7 +10141,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 917. [Figure 3 from Design and fabrication of a multipurpose railroad hand truck | Semantic Scholar](https://www.semanticscholar.org/paper/Design-and-fabrication-of-a-multipurpose-railroad-Nwogu-Nwankwojike/7cc9120c53cef12787ee3a0e903a7d7521d238c6/figure/4)
+### 922. [Figure 3 from Design and fabrication of a multipurpose railroad hand truck | Semantic Scholar](https://www.semanticscholar.org/paper/Design-and-fabrication-of-a-multipurpose-railroad-Nwogu-Nwankwojike/7cc9120c53cef12787ee3a0e903a7d7521d238c6/figure/4)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerinin taşınması için gerekli olan emniyet kilitli ve tekerlekli yapıyı detaylandıran teknik bir üretim çizimidir.
@@ -10097,7 +10152,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 918. [Cylinder Hand Truck - Double Cylinder - Aluminum - Ultra-Heavy Duty - – Industrial ProShop](https://www.industrialproshop.com/products/cylinder-hand-truck-double-cylinder-aluminum-ultra-heavy-duty-valley-craft)
+### 923. [Cylinder Hand Truck - Double Cylinder - Aluminum - Ultra-Heavy Duty - – Industrial ProShop](https://www.industrialproshop.com/products/cylinder-hand-truck-double-cylinder-aluminum-ultra-heavy-duty-valley-craft)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüpü taşıma arabasının teknik çizimini ve ölçülerini detaylı bir şekilde göstermekte olup kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -10108,7 +10163,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 919. [Solid Rubber Wheels Hand Trolley For Gas Cylinder- Wuxi tongyang machinery technology co.,ltd ...](https://www.yinglift.com/product/HandT/44.html)
+### 924. [Solid Rubber Wheels Hand Trolley For Gas Cylinder- Wuxi tongyang machinery technology co.,ltd ...](https://www.yinglift.com/product/HandT/44.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürün olan gaz tüpü taşıma arabasının teknik ölçülerini ve çizimini göstermektedir.
@@ -10119,7 +10174,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 920. [MAGLINER, Hand Truck,600lb,15-1/2"D,66-1/2" - 69ZL65|HDARB5CM1EC11RLS - Grainger](https://www.grainger.com/product/MAGLINER-Hand-Truck-69ZL65)
+### 925. [MAGLINER, Hand Truck,600lb,15-1/2"D,66-1/2" - 69ZL65|HDARB5CM1EC11RLS - Grainger](https://www.grainger.com/product/MAGLINER-Hand-Truck-69ZL65)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, Magliner marka sanayi tipi gaz tüp taşıma arabasının tüm temel fonksiyonlarını (zincirli emniyet kilidi, çoklu tekerlek sistemi ve ergonomik tutamak) karşılayan profesyonel bir endüstriyel ekipmandır.
@@ -10130,7 +10185,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 921. [Design and Assembly of Hand Truck in Solidworks - YouTube](https://www.youtube.com/watch?v=ph3qGA23DLw)
+### 926. [Design and Assembly of Hand Truck in Solidworks - YouTube](https://www.youtube.com/watch?v=ph3qGA23DLw)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerini taşımak için tasarlanmış standart bir tüp arabasının teknik çizimini ve parçalarını göstermektedir.
@@ -10141,7 +10196,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 922. [Solved Hand truckA hand truck is used to move a compressed | Chegg.com](https://www.chegg.com/homework-help/questions-and-answers/hand-truck-hand-truck-used-move-compressed-air-cylinder-knowing-combined-weight-truck-cyli-q201972522)
+### 927. [Solved Hand truckA hand truck is used to move a compressed | Chegg.com](https://www.chegg.com/homework-help/questions-and-answers/hand-truck-hand-truck-used-move-compressed-air-cylinder-knowing-combined-weight-truck-cyli-q201972522)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel bir gaz tüpü taşıma arabasının fiziksel prensiplerini ve statik analizini gösteren teknik bir mühendislik çizimidir.
@@ -10152,7 +10207,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 923. [How To Make An Electric Hand Truck at Ebony Butters blog](https://storage.googleapis.com/dfevzgdamvqwve/how-to-make-an-electric-hand-truck.html)
+### 928. [How To Make An Electric Hand Truck at Ebony Butters blog](https://storage.googleapis.com/dfevzgdamvqwve/how-to-make-an-electric-hand-truck.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerini taşımak için tasarlanmış, emniyetli ve ergonomik yapıya sahip teknik bir gaz tüpü taşıma arabası çizimidir.
@@ -10163,7 +10218,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 924. [OSHA compliant cylinder storage Archives - Anthony Carts - Welding Carts & Cages](https://www.anthonycarts.com/news/tag/osha-compliant-cylinder-storage/)
+### 929. [OSHA compliant cylinder storage Archives - Anthony Carts - Welding Carts & Cages](https://www.anthonycarts.com/news/tag/osha-compliant-cylinder-storage/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerini güvenli bir şekilde taşımak için gerekli olan sağlam çelik gövde, tekerlekli sistem ve tüp sabitleme mekanizmasına sahip endüstriyel bir taşıma arabasıdır.
@@ -10174,7 +10229,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 925. [Universal Welder Trolley WTU 500 - Hare & Forbes Machineryhouse](https://www.machineryhouse.com.au/w241)
+### 930. [Universal Welder Trolley WTU 500 - Hare & Forbes Machineryhouse](https://www.machineryhouse.com.au/w241)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilitli, tekerlekli ve kaynaklı çelik konstrüksiyonlu sanayi tipi gaz tüp taşıma arabası standartlarını tam olarak karşılamaktadır.
@@ -10185,7 +10240,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 926. [Custom Cylinder Truck | Unitran Manufacturers LTD](https://www.unitran.ca/product/custom-products/hand-trucks-custom-products/custom-cylinder-truck/)
+### 931. [Custom Cylinder Truck | Unitran Manufacturers LTD](https://www.unitran.ca/product/custom-products/hand-trucks-custom-products/custom-cylinder-truck/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüplerini sabitlemek için zincir düzeneğine ve ergonomik tutamağa sahip standart bir taşıma arabasının teknik çizimidir.
@@ -10196,7 +10251,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 927. [YINGLIFT Stainless Steel Gas Cylinder Trolley TY120B – Durable ...](https://www.proairductus.com/Gas-cylinder-trolley/1031033-yinglift-stainless-steel-gas-cylinder-trolley-ty120b-dimensions-1010430mm-diameter-140300mm-1-unit.html)
+### 932. [YINGLIFT Stainless Steel Gas Cylinder Trolley TY120B – Durable ...](https://www.proairductus.com/Gas-cylinder-trolley/1031033-yinglift-stainless-steel-gas-cylinder-trolley-ty120b-dimensions-1010430mm-diameter-140300mm-1-unit.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki gaz silindiri taşıma arabasının temel boyutlarını ve yapısal özelliklerini gösteren teknik bir çizimdir.
@@ -10207,7 +10262,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 928. [Welding Cart](https://www.pinterest.com/pin/welding-cart--441563938461184169/)
+### 933. [Welding Cart](https://www.pinterest.com/pin/welding-cart--441563938461184169/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel kaynak makinesi ve tüp taşıma sisteminin teknik çizimini içermekte olup, kullanıcı gereksinimlerini teknik düzeyde karşılayan bir tasarımdır.
@@ -10218,7 +10273,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 929. [Osha Gas Cylinder Storage Requirements](https://animalia-life.club/qa/pictures/osha-gas-cylinder-storage-requirements)
+### 934. [Osha Gas Cylinder Storage Requirements](https://animalia-life.club/qa/pictures/osha-gas-cylinder-storage-requirements)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 91` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10229,7 +10284,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 930. [Gas Cylinder Storage Racks - Materials Handling](https://www.materialshandling.com.au/products/gas-cylinder-storage-racks/)
+### 935. [Gas Cylinder Storage Racks - Materials Handling](https://www.materialshandling.com.au/products/gas-cylinder-storage-racks/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 88` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10240,7 +10295,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 931. [Heavy Duty Gas Cylinder Bottle Cage - Argon Gas. Fully Assembled £310](https://metalcagesandpallets.co.uk/products/heavy-duty-gas-bottle-cylinder-cage-for-4-argon-gas-bottle-cylinders)
+### 936. [Heavy Duty Gas Cylinder Bottle Cage - Argon Gas. Fully Assembled £310](https://metalcagesandpallets.co.uk/products/heavy-duty-gas-bottle-cylinder-cage-for-4-argon-gas-bottle-cylinders)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 93` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10251,7 +10306,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 932. [Gas Cylinder Metal Cage - Free CAD Drawings](https://freecadfloorplans.com/gas-cylinder-metal-cage/)
+### 937. [Gas Cylinder Metal Cage - Free CAD Drawings](https://freecadfloorplans.com/gas-cylinder-metal-cage/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 93` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10262,7 +10317,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 933. [Gas Cylinder Carts, Racks, Stands & Holders | MSC Industrial Supply Co.](https://www.mscdirect.com/browse/tn/Welding-Soldering/Welders-Welding-Equipment/Gas-Cylinder-Valves-Gauges-Holders-Regulators-Accessories/Gas-Cylinder-Holders-Accessories/Gas-Cylinder-Carts-Racks-Stands-Holders?navid=2100767)
+### 938. [Gas Cylinder Carts, Racks, Stands & Holders | MSC Industrial Supply Co.](https://www.mscdirect.com/browse/tn/Welding-Soldering/Welders-Welding-Equipment/Gas-Cylinder-Valves-Gauges-Holders-Regulators-Accessories/Gas-Cylinder-Holders-Accessories/Gas-Cylinder-Carts-Racks-Stands-Holders?navid=2100767)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10273,7 +10328,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 934. [Gas Cylinder & Bottle Storage Brackets | RS](https://uk.rs-online.com/web/c/access-storage-material-handling/storage-shelving/gas-cylinder-storage-brackets/)
+### 939. [Gas Cylinder & Bottle Storage Brackets | RS](https://uk.rs-online.com/web/c/access-storage-material-handling/storage-shelving/gas-cylinder-storage-brackets/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 91` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10284,7 +10339,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 935. [GUARDIT Mounted Chain Bracket for Secure Gas Bottle Storage | Gas Cage Shop](https://www.gascageshop.co.uk/high-security-gas-cylinder-enclosures/optional-guardit-gas-cylinder-bracket)
+### 940. [GUARDIT Mounted Chain Bracket for Secure Gas Bottle Storage | Gas Cage Shop](https://www.gascageshop.co.uk/high-security-gas-cylinder-enclosures/optional-guardit-gas-cylinder-bracket)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 92` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10295,7 +10350,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 936. [Acetylene Gas Cylinder Safety](https://qaqooking.wiki/all/how-to/acetylene-gas-cylinder-safety)
+### 941. [Acetylene Gas Cylinder Safety](https://qaqooking.wiki/all/how-to/acetylene-gas-cylinder-safety)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, talep edilen zincirli emniyet kilidine ve gaz tüpü taşıma özelliklerine sahip, sanayi tipi gaz tüpü taşıma arabasının birebir fonksiyonel karşılığıdır.
@@ -10306,7 +10361,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 937. [Wesco Hydraulic Large Liquid Gas Cylinder Carts](https://materialflow.com/p/hydraulic-large-liquid-gas-cylinder-carts/)
+### 942. [Wesco Hydraulic Large Liquid Gas Cylinder Carts](https://materialflow.com/p/hydraulic-large-liquid-gas-cylinder-carts/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüplerini güvenle taşımak için tasarlanmış mekanik bir kaldırma ve taşıma arabasının teknik çizimini yansıtmaktadır.
@@ -10317,7 +10372,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 938. [Rough Terrain Lift Trolley - Gas Bottle Holder - Spacepac Industries](https://www.spacepac.com.au/product/rough-terrain-lift-trolley-with-options)
+### 943. [Rough Terrain Lift Trolley - Gas Bottle Holder - Spacepac Industries](https://www.spacepac.com.au/product/rough-terrain-lift-trolley-with-options)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, gaz tüpü taşımak için tasarlanmış farklı bir mekanik konfigürasyona sahip eşdeğer bir tüp arabasıdır.
@@ -10328,7 +10383,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 939. [Valley Craft Cylinder Hand Truck, Single – Source 4 Industries](https://www.source4industries.com/products/valley-craft-cylinder-hand-truck-single)
+### 944. [Valley Craft Cylinder Hand Truck, Single – Source 4 Industries](https://www.source4industries.com/products/valley-craft-cylinder-hand-truck-single)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü arabasının boyutlandırma ve ölçülerini gösteren teknik bir çizimdir.
@@ -10339,7 +10394,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 940. [Universal MIG Welding Cart for Gas Cylinder - Welding and Cart](https://jhyahu.en.made-in-china.com/product/xZFQuVejrtky/China-Universal-MIG-Welding-Cart-for-Gas-Cylinder.html)
+### 945. [Universal MIG Welding Cart for Gas Cylinder - Welding and Cart](https://jhyahu.en.made-in-china.com/product/xZFQuVejrtky/China-Universal-MIG-Welding-Cart-for-Gas-Cylinder.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 88` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10350,7 +10405,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 941. [LPG Gas Cylinder/Tanks Circumference Seam MIG Welding /Girth Welding ...](http://www.longtermmachinery.com/LPG-Gas-Cylinder-Tanks-Circumference-Seam-MIG-Welding-Girth-Welding-Machine-pd40542660.html)
+### 946. [LPG Gas Cylinder/Tanks Circumference Seam MIG Welding /Girth Welding ...](http://www.longtermmachinery.com/LPG-Gas-Cylinder-Tanks-Circumference-Seam-MIG-Welding-Girth-Welding-Machine-pd40542660.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10361,7 +10416,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 942. [Oxygen/Acetylene welding cart with steel wheels Aerobonus 320037](https://jp.super-hobby.com/products/Oxygen-Acetylene-welding-cart-with-steel-wheels.html)
+### 947. [Oxygen/Acetylene welding cart with steel wheels Aerobonus 320037](https://jp.super-hobby.com/products/Oxygen-Acetylene-welding-cart-with-steel-wheels.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış farklı konfigürasyonlardaki tüp arabalarını gösteren teknik çizim ve modelleme şemasıdır.
@@ -10372,7 +10427,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 943. [Magliner Hand Truck Manual at Joanne Bender blog](https://storage.googleapis.com/dyuddwceboreee/magliner-hand-truck-manual.html)
+### 948. [Magliner Hand Truck Manual at Joanne Bender blog](https://storage.googleapis.com/dyuddwceboreee/magliner-hand-truck-manual.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, Magliner marka el arabaları ve dönüştürülebilir taşıma sistemleri kataloğunu gösteren teknik bir dokümandır.
@@ -10383,7 +10438,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 944. [VEVOR Welding Cart User Manual](https://manuals.plus/asin/B0C8476CPZ)
+### 949. [VEVOR Welding Cart User Manual](https://manuals.plus/asin/B0C8476CPZ)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, kaynak makinesi taşıma rafı entegre edilmiş çok katlı bir tüp arabası olup, temel işlev ve güvenlik kriterlerini karşılayan işlevsel bir varyasyondur.
@@ -10394,7 +10449,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 945. [Magliner NN-1D2N5N9 Double Handle Hand Truck & Dolly - OEM Parts ...](https://www.ereplacementparts.com/models/hand-truck-!26-dolly/magliner/id783481/nn-1d2n5n9-double+handle/)
+### 950. [Magliner NN-1D2N5N9 Double Handle Hand Truck & Dolly - OEM Parts ...](https://www.ereplacementparts.com/models/hand-truck-!26-dolly/magliner/id783481/nn-1d2n5n9-double+handle/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans gaz tüpü arabasının montaj şemasını ve parça listesini gösteren teknik bir çizimdir.
@@ -10405,7 +10460,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 946. [Cylinder Cart with Firewall and Lifting Eye – Welding Equipment Plus LLC](https://weldingequipmentplus.com/products/bs782496)
+### 951. [Cylinder Cart with Firewall and Lifting Eye – Welding Equipment Plus LLC](https://weldingequipmentplus.com/products/bs782496)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış farklı bir konfigürasyona (yangın duvarlı ve çift tüp bölmeli) sahip eşdeğer bir endüstriyel tüp arabası teknik çizimidir.
@@ -10416,7 +10471,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 947. [Magliner Sack Trucks - Authorised Distributor](https://www.handtrucksdirect.co.uk/)
+### 952. [Magliner Sack Trucks - Authorised Distributor](https://www.handtrucksdirect.co.uk/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel bir taşıma sistemi olan Magliner modüler el arabasının teknik montaj şemasını içermektedir ve talep edilen gaz tüpü taşıma aracı standartlarıyla işlevsel olarak örtüşmektedir.
@@ -10427,7 +10482,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 948. [PPT - Safety In Welding PowerPoint Presentation, free download - ID:2986982](https://www.slideserve.com/sugar/safety-in-welding)
+### 953. [PPT - Safety In Welding PowerPoint Presentation, free download - ID:2986982](https://www.slideserve.com/sugar/safety-in-welding)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel standartlara uygun zincir emniyet sistemine sahip bir gaz tüpü taşıma ve sabitleme ünitesini göstermektedir.
@@ -10438,7 +10493,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 949. [Compressed Gas | Office of Environmental Health and Safety | ECU](https://oehs.ecu.edu/industrial-hygiene/compressed-gas/)
+### 954. [Compressed Gas | Office of Environmental Health and Safety | ECU](https://oehs.ecu.edu/industrial-hygiene/compressed-gas/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerinin güvenli taşınması için gerekli olan emniyet zinciri ve tekerlekli şasi mekanizmasını içeren endüstriyel teknik çizimleri temsil etmektedir.
@@ -10449,7 +10504,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 950. [Welding Cart Welder Trolley with Safety Chains and Wheels for Gas Bottles - Black](https://directhomefurniture.co.uk/products/welding-cart-welder-trolley-with-safety-chains-and-wheels-for-gas-bottles-black)
+### 955. [Welding Cart Welder Trolley with Safety Chains and Wheels for Gas Bottles - Black](https://directhomefurniture.co.uk/products/welding-cart-welder-trolley-with-safety-chains-and-wheels-for-gas-bottles-black)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerinin güvenle taşınması için tasarlanmış, zincirli emniyet kilitlerine sahip ve kullanıcı gereksinimlerini karşılayan işlevsel bir tüp taşıma arabasıdır.
@@ -10460,7 +10515,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 951. [Welding Cart - Double Bottle / Cylinder Cart - 6SH – USA Welding Supply](https://www.usaweldingsupply.com/products/welding-cart-bottle-cylinder-cart-6sh)
+### 956. [Welding Cart - Double Bottle / Cylinder Cart - 6SH – USA Welding Supply](https://www.usaweldingsupply.com/products/welding-cart-bottle-cylinder-cart-6sh)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, zincirli emniyet kilidi ve kaynaklı çelik konstrüksiyona sahip endüstriyel bir gaz tüpü taşıma arabasının teknik dokümanıdır.
@@ -10471,7 +10526,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 952. [EWE 2 Cylinder Gas Bottle Trolley - Lifting Gear AU](https://liftinggear.com.au/products/2-cylinder-gas-bottle-trolley?variant=39397947834567)
+### 957. [EWE 2 Cylinder Gas Bottle Trolley - Lifting Gear AU](https://liftinggear.com.au/products/2-cylinder-gas-bottle-trolley?variant=39397947834567)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 93` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10482,7 +10537,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 953. [A tilt cab truck in which the cab is partially supported by the tilting cylinders while in the ...](https://data.epo.org/publication-server/rest/v1.0/publication-dates/19840314/patents/EP0102676NWA2/document.html)
+### 958. [A tilt cab truck in which the cab is partially supported by the tilting cylinders while in the ...](https://data.epo.org/publication-server/rest/v1.0/publication-dates/19840314/patents/EP0102676NWA2/document.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 89` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10493,7 +10548,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 954. [Large Manual Liquid Gas Cylinder Cart](https://uniquetruck.com/large-manual-liquid-gas-cylinder-cart/)
+### 959. [Large Manual Liquid Gas Cylinder Cart](https://uniquetruck.com/large-manual-liquid-gas-cylinder-cart/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip gaz tüplerini taşımak için tasarlanmış, zincir emniyet kilitli ve tekerlekli şasi yapısına sahip aynı mekanik taşıma arabası sistemini temsil etmektedir.
@@ -10504,7 +10559,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 955. [MS Gas Cylinder Trolley - Durable & Ergonomic Design, Affordable Price](https://www.rudraindustrial.com/ms-gas-cylinder-trolley-10133450.html)
+### 960. [MS Gas Cylinder Trolley - Durable & Ergonomic Design, Affordable Price](https://www.rudraindustrial.com/ms-gas-cylinder-trolley-10133450.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 93` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10515,7 +10570,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 956. [Double Wheel Barrow Hand Trolley Manufacturer, Gas Cylinder Trolley ...](https://www.balajitrolleyindia.com/)
+### 961. [Double Wheel Barrow Hand Trolley Manufacturer, Gas Cylinder Trolley ...](https://www.balajitrolleyindia.com/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 93` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10526,7 +10581,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 957. [Barton Oxygen Acetylene Cylinder Trolley with Rear Wheels - Machine Mart](https://www.machinemart.co.uk/p/barton-oxygen-acetylene-cylinder-trolley-with/)
+### 962. [Barton Oxygen Acetylene Cylinder Trolley with Rear Wheels - Machine Mart](https://www.machinemart.co.uk/p/barton-oxygen-acetylene-cylinder-trolley-with/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan ve gaz tüplerini güvenle taşımak için zincirli emniyet kilitli, tekerlekli çelik tüp arabası mekanizmasıyla tam uyumludur.
@@ -10537,7 +10592,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 958. [Gas Cylinder Frame Holder With Equipment, Garage, Metric, Build Plans, Dwg, Pdf, Drawings - Etsy](https://www.etsy.com/listing/1284333821/gas-cylinder-frame-holder-with-equipment)
+### 963. [Gas Cylinder Frame Holder With Equipment, Garage, Metric, Build Plans, Dwg, Pdf, Drawings - Etsy](https://www.etsy.com/listing/1284333821/gas-cylinder-frame-holder-with-equipment)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10548,7 +10603,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 959. [Vergo Industrial Convertible Hand Truck AS7A2 User Manual](https://manuals.plus/asin/B082VP6QHJ)
+### 964. [Vergo Industrial Convertible Hand Truck AS7A2 User Manual](https://manuals.plus/asin/B082VP6QHJ)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, gaz tüpü taşıma arabasının demonte halini ve teknik montaj bileşenlerini gösteren bir dokümantasyon olup, kullanıcı gereksinimlerini karşılayan endüstriyel bir taşıma sistemi yapısını temsil etmektedir.
@@ -10559,7 +10614,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 960. [Mig + Tig Welding CART Plans [inches + Metric Units] - Multipurpose ...](https://www.etsy.com/uk/listing/1157014834/mig-tig-welding-cart-plans-inches-metric)
+### 965. [Mig + Tig Welding CART Plans [inches + Metric Units] - Multipurpose ...](https://www.etsy.com/uk/listing/1157014834/mig-tig-welding-cart-plans-inches-metric)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel tip gaz tüplerinin taşınması için gerekli olan teknik tasarım detaylarını, emniyet zinciri ve gövde yapısı dahil olmak üzere bir mühendislik çizimi formatında başarılı bir şekilde temsil etmektedir.
@@ -10570,7 +10625,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 961. [Welding Cylinder Truck - Milwaukee Hand Trucks](https://www.milwaukeehandtrucks.com/product/welding-cylinder-truck-40757/)
+### 966. [Welding Cylinder Truck - Milwaukee Hand Trucks](https://www.milwaukeehandtrucks.com/product/welding-cylinder-truck-40757/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 93` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10581,7 +10636,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 962. [Electric High Lift Pallet Truck Double Cylinders Type with Sensor ...](https://www.dqjdm.com/products/electric-high-lift-pallet-truck-double-cylinders-type-with-sensor-dgb1-y/)
+### 967. [Electric High Lift Pallet Truck Double Cylinders Type with Sensor ...](https://www.dqjdm.com/products/electric-high-lift-pallet-truck-double-cylinders-type-with-sensor-dgb1-y/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10592,7 +10647,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 963. [Customized Heavy Duty Storage Gas Cylinder Pallet Rack](https://www.alibaba.com/product-detail/Customized-Heavy-Duty-Storage-Gas-Cylinder_1600627298505.html)
+### 968. [Customized Heavy Duty Storage Gas Cylinder Pallet Rack](https://www.alibaba.com/product-detail/Customized-Heavy-Duty-Storage-Gas-Cylinder_1600627298505.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10603,7 +10658,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 964. [Gas Bottle Rack for Forklifts and Cranes — Crane Gear](https://cranegear.net/forklift-gear/p/gas-bottle-rack-for-forklifts-and-cranes)
+### 969. [Gas Bottle Rack for Forklifts and Cranes — Crane Gear](https://cranegear.net/forklift-gear/p/gas-bottle-rack-for-forklifts-and-cranes)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tüplerin güvenli taşınması ve depolanması için tasarlanmış teknik bir çizim olup, zincirli emniyet kilidi ve kaynaklı çelik konstrüksiyon gereksinimlerini karşılayan profesyonel bir sistemdir.
@@ -10614,7 +10669,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 965. [GasCaddy Twin E-Size Cylinder Trolley - Cigweld](https://www.cigweld.com.au/products/gas-caddy-twin-e-size-cylinder-trolley/)
+### 970. [GasCaddy Twin E-Size Cylinder Trolley - Cigweld](https://www.cigweld.com.au/products/gas-caddy-twin-e-size-cylinder-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, talep edilen sanayi tipi tüp taşıma gereksinimlerini karşılayan, zincirli emniyet kilidi ve sağlam çelik konstrüksiyona sahip endüstriyel bir gaz tüpü taşıma arabasıdır.
@@ -10625,7 +10680,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 966. [Double gas bottle trolley B50 with pneumatic tires incl. tool case ...](https://www.welda.be/en/double-gas-bottle-trolley-b50-with-pneumatic-tires-incl-tool-case)
+### 971. [Double gas bottle trolley B50 with pneumatic tires incl. tool case ...](https://www.welda.be/en/double-gas-bottle-trolley-b50-with-pneumatic-tires-incl-tool-case)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, çelik kaynaklı gövde ve ergonomik tasarım gereksinimlerini tam olarak karşılayan bir tüp taşıma arabasıdır.
@@ -10636,7 +10691,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 967. [Toolland QT118: Gas cylinder trolley blue 100 kg capacity adjustable ...](https://www.velleman.eu/products/view/gas-cylinder-trolley-qt118/?id=437416)
+### 972. [Toolland QT118: Gas cylinder trolley blue 100 kg capacity adjustable ...](https://www.velleman.eu/products/view/gas-cylinder-trolley-qt118/?id=437416)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilidi, sağlam çelik konstrüksiyon ve endüstriyel tüp taşıma işlevini tam olarak karşılayan bir gaz tüpü taşıma arabasıdır.
@@ -10647,7 +10702,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 968. [Eichinger® Gas Bottle Carrier | Lifting365](https://lifting365.com/products/eichinger-gas-bottle-carrier)
+### 973. [Eichinger® Gas Bottle Carrier | Lifting365](https://lifting365.com/products/eichinger-gas-bottle-carrier)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel gaz tüplerinin güvenli taşınması ve depolanması için tasarlanmış, emniyet sistemlerine sahip ekipmanları temsil etmektedir.
@@ -10658,7 +10713,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 969. [Magliner Gas Bottle - Warequip : Warequip](https://warequip.com.au/product/magliner-gas-bottle-handtruck/)
+### 974. [Magliner Gas Bottle - Warequip : Warequip](https://warequip.com.au/product/magliner-gas-bottle-handtruck/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görüntüdeki ürün, belirtilen sanayi tipi gaz tüpü taşıma gereksinimlerini karşılayan, zincir emniyet sistemi ve tekerlekli yapısı ile endüstriyel standartlara uygun bir tüp taşıma arabasıdır.
@@ -10669,7 +10724,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 970. [Gas Cylinder Handling | Material Handling Solutions for Riyadh, Saudi](https://fenatek.com/Saudi/gas-cylinder-handling/)
+### 975. [Gas Cylinder Handling | Material Handling Solutions for Riyadh, Saudi](https://fenatek.com/Saudi/gas-cylinder-handling/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen sanayi tipi gaz tüplerini güvenle taşımak için tasarlanmış, tekerlekli ve emniyet kilitli mekanizmaya sahip standart bir tüp taşıma arabasıdır.
@@ -10680,7 +10735,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 971. [Gas cylinder cages and trolleys](https://theliftingcompany.com.au/collections/gas-cylinder-cages-and-trolleys)
+### 976. [Gas cylinder cages and trolleys](https://theliftingcompany.com.au/collections/gas-cylinder-cages-and-trolleys)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartlara uygun, ağır hizmet tipi çoklu gaz tüpü taşıma arabası olup, talep edilen zincirli emniyet ve ergonomik taşıma kriterlerini karşılayan profesyonel bir ekipmandır.
@@ -10691,7 +10746,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 972. [Gemini Hand Truck Parts at Hugo Carter blog](https://storage.googleapis.com/dufwmnzhgqyxce/gemini-hand-truck-parts.html)
+### 977. [Gemini Hand Truck Parts at Hugo Carter blog](https://storage.googleapis.com/dufwmnzhgqyxce/gemini-hand-truck-parts.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, sanayi tipi tüp taşıma arabasının montaj şemasını ve bileşenlerini gösteren teknik bir dokümandır ve kullanıcı gereksinimlerini teknik düzeyde karşılamaktadır.
@@ -10702,7 +10757,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 973. [Oxygen Acetylene Cart](https://www.walmart.com/c/kp/oxygen-acetylene-cart)
+### 978. [Oxygen Acetylene Cart](https://www.walmart.com/c/kp/oxygen-acetylene-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilidi, çelik konstrüksiyon ve ergonomik tutamağa sahip sanayi tipi gaz tüpü taşıma arabası ile tam uyumludur.
@@ -10713,7 +10768,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 974. [DIY Welding CART Plans [standard & Metric] | Multipurpose Cart | Build ...](https://www.etsy.com/listing/870770336/diy-welding-cart-plans-standard-metric)
+### 979. [DIY Welding CART Plans [standard & Metric] | Multipurpose Cart | Build ...](https://www.etsy.com/listing/870770336/diy-welding-cart-plans-standard-metric)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, kaynak atölyeleri için tasarlanmış gaz tüpü taşıma ve kaynak makinesi istasyonu için hazırlanmış detaylı imalat teknik çizimlerini içermektedir.
@@ -10724,7 +10779,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 975. [Gas Cylinder Welding Truck, 500 lb Load Capacity - Grainger](https://www.grainger.com/product/Gas-Cylinder-Welding-Truck-19G950)
+### 980. [Gas Cylinder Welding Truck, 500 lb Load Capacity - Grainger](https://www.grainger.com/product/Gas-Cylinder-Welding-Truck-19G950)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenle taşımak için tasarlanmış, zincirli emniyet kilitlerine ve tekerlekli şasi yapısına sahip endüstriyel taşıma arabalarıdır.
@@ -10735,7 +10790,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 976. [Versatile Acetylene Oxygen Cylinder Transport Cart with Telescoping ...](https://lylishan.en.made-in-china.com/product/JEURywXDAsVe/China-Versatile-Acetylene-Oxygen-Cylinder-Transport-Cart-with-Telescoping-Handle.html)
+### 981. [Versatile Acetylene Oxygen Cylinder Transport Cart with Telescoping ...](https://lylishan.en.made-in-china.com/product/JEURywXDAsVe/China-Versatile-Acetylene-Oxygen-Cylinder-Transport-Cart-with-Telescoping-Handle.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini güvenle taşımak için tasarlanmış, emniyet zincirli ve çelik konstrüksiyonlu endüstriyel tüp taşıma arabası gereksinimlerini tam olarak karşılamaktadır.
@@ -10746,7 +10801,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 977. [Design and fabrication of Automatic Trolley | PDF](https://www.slideshare.net/slideshow/design-and-fabrication-of-automatic-trolley/234786807)
+### 982. [Design and fabrication of Automatic Trolley | PDF](https://www.slideshare.net/slideshow/design-and-fabrication-of-automatic-trolley/234786807)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, sanayi tipi gaz tüpü taşıma arabasının gereksinimlerini karşılayan teknik bir çizim ve mühendislik dokümantasyonunu içermektedir.
@@ -10757,7 +10812,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 978. [20L Mild Steel Argon Gas Cylinder Trolley at ₹ 5000/piece in Bengaluru ...](https://www.indiamart.com/proddetail/argon-gas-cylinder-trolley-2854681107397.html)
+### 983. [20L Mild Steel Argon Gas Cylinder Trolley at ₹ 5000/piece in Bengaluru ...](https://www.indiamart.com/proddetail/argon-gas-cylinder-trolley-2854681107397.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan çelik gövde, zincirli emniyet kilidi ve tekerlekli sistem özelliklerini tam olarak karşılamaktadır.
@@ -10768,7 +10823,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 979. [Magliner Convertible Hand Truck Parts at Brandon Acosta blog](https://storage.googleapis.com/dhjfcgcpnuqfoe/magliner-convertible-hand-truck-parts.html)
+### 984. [Magliner Convertible Hand Truck Parts at Brandon Acosta blog](https://storage.googleapis.com/dhjfcgcpnuqfoe/magliner-convertible-hand-truck-parts.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Magliner Gemini serisi, referans üründeki gaz tüpü taşıma arabasının fonksiyonel gereksinimlerini karşılayan, endüstriyel standartlarda dönüştürülebilir bir taşıma sistemi teknik kataloğudur.
@@ -10779,7 +10834,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 980. [GasCaddy Twin D-Size Cylinder Trolley - Cigweld](https://www.cigweld.com.au/products/gas-caddy-twin-d-size-trolley/)
+### 985. [GasCaddy Twin D-Size Cylinder Trolley - Cigweld](https://www.cigweld.com.au/products/gas-caddy-twin-d-size-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, kullanıcı gereksinimlerini karşılayan, çift tüp taşıma kapasitesine sahip, zincir emniyetli ve sanayi tipi çelik gaz tüpü taşıma arabasıdır.
@@ -10790,7 +10845,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 981. [GasCaddy Twin G-Size Cylinder Trolley - Cigweld](https://www.cigweld.com.au/products/gas-caddy-twin-g-size-cylinder-trolley/)
+### 986. [GasCaddy Twin G-Size Cylinder Trolley - Cigweld](https://www.cigweld.com.au/products/gas-caddy-twin-g-size-cylinder-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilitli, çelik gövdeli ve sanayi tipi tüplerin taşınması için tasarlanmış profesyonel bir gaz tüpü taşıma arabasıdır.
@@ -10801,7 +10856,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 982. [Justrite Double Cylinder Hand Truck w/ Firewall & Hoist Ring, 16 ...](https://safetypluspro.ca/products/justrite-double-cylinder-hand-truck-w-firewall-hoist-ring-16-wheels-tool-box)
+### 987. [Justrite Double Cylinder Hand Truck w/ Firewall & Hoist Ring, 16 ...](https://safetypluspro.ca/products/justrite-double-cylinder-hand-truck-w-firewall-hoist-ring-16-wheels-tool-box)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerini taşımak için tasarlanmış, zincir emniyet sistemi ve çelik gövde yapısı ile kullanıcı gereksinimlerini karşılayan endüstriyel bir taşıma arabasıdır.
@@ -10812,7 +10867,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 983. [440lbs Capacity Welding Cylinder Hand Truck - Heavy Nepal | Ubuy](https://www.nepal.ubuy.com/en/product/PGQWL2K4A-440lbs-capacity-welding-cylinder-hand-truck-heavy-duty-dual-oxygen-acetylene-tank-dolly-with-10-solid-rubber-wheels-tool-box)
+### 988. [440lbs Capacity Welding Cylinder Hand Truck - Heavy Nepal | Ubuy](https://www.nepal.ubuy.com/en/product/PGQWL2K4A-440lbs-capacity-welding-cylinder-hand-truck-heavy-duty-dual-oxygen-acetylene-tank-dolly-with-10-solid-rubber-wheels-tool-box)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerinin güvenli taşınması için gerekli olan zincirli emniyet kilidi, sağlam çelik gövde ve ergonomik tasarım gereksinimlerini karşılayan endüstriyel bir taşıma arabasıdır.
@@ -10823,7 +10878,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 984. [Welding Cart | 3D Warehouse](https://embed-3dwarehouse-classic.sketchup.com/model/346afc82-d06c-4343-958f-69199124d249/Welding-Cart)
+### 989. [Welding Cart | 3D Warehouse](https://embed-3dwarehouse-classic.sketchup.com/model/346afc82-d06c-4343-958f-69199124d249/Welding-Cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel kaynak makinesi ve tüp taşıma arabası için teknik bir montaj tasarımı sunmakta olup, belirtilen güvenlik gereksinimlerini karşılayan fonksiyonel bir varyasyon niteliğindedir.
@@ -10834,7 +10889,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 985. [Ergonomic Carts and Worktables - Ergonomic Concepts 713-880-3605](https://ergonomicconcepts.com/ergonomic-carts/)
+### 990. [Ergonomic Carts and Worktables - Ergonomic Concepts 713-880-3605](https://ergonomicconcepts.com/ergonomic-carts/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenli bir şekilde taşımak için tasarlanmış, emniyet kilit mekanizmasına sahip profesyonel taşıma sistemleridir.
@@ -10845,7 +10900,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 986. [TGC2 Gas Cylinder Trolley | Industry Update Manufacturing Media](https://www.industryupdate.com.au/products-details/cranes-related-equipment/49896/tgc2-gas-cylinder-trolley)
+### 991. [TGC2 Gas Cylinder Trolley | Industry Update Manufacturing Media](https://www.industryupdate.com.au/products-details/cranes-related-equipment/49896/tgc2-gas-cylinder-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüplerini güvenle taşımak ve depolamak için tasarlanmış, zincir/kayış emniyet kilitli, çelik konstrüksiyonlu bir taşıma arabasıdır ve belirtilen gereksinimleri karşılamaktadır.
@@ -10856,7 +10911,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 987. [Magliner 111-AA-830-C522RFN Hand Truck & Dolly - OEM Parts ...](https://www.ereplacementparts.com/models/hand-truck-!26-dolly/magliner/id739873/111-aa-830-c522rfn/)
+### 992. [Magliner 111-AA-830-C522RFN Hand Truck & Dolly - OEM Parts ...](https://www.ereplacementparts.com/models/hand-truck-!26-dolly/magliner/id739873/111-aa-830-c522rfn/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel bir taşıma arabasının teknik parça listesini ve montaj şemasını içermektedir, bu da sistemin teknik altyapısını ve mekanik yapısını doğrulamaktadır.
@@ -10867,7 +10922,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 988. [Magliner Parts Gemini Hand Truck | Welding cart, Hand trucks, Gemini](https://www.pinterest.com/pin/774971048393544247/)
+### 993. [Magliner Parts Gemini Hand Truck | Welding cart, Hand trucks, Gemini](https://www.pinterest.com/pin/774971048393544247/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, referans üründeki gaz tüpü taşıma arabasının montaj şemasını ve yedek parça teknik detaylarını içeren teknik bir çizimdir.
@@ -10878,7 +10933,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 989. [Welders Gas Bottle Trolley - LiftMate](https://www.liftmate.co.uk/product/welders-trolley/)
+### 994. [Welders Gas Bottle Trolley - LiftMate](https://www.liftmate.co.uk/product/welders-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun, zincir emniyet kilitli ve sanayi tipi gaz tüplerini taşımak için tasarlanmış kaynaklı çelik taşıma arabası ile tam uyum sağlamaktadır.
@@ -10889,7 +10944,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 990. [Welding Gas Cylinder Trolley — Manufacturers, Suppliers, Exporters from ...](https://www.testinglabinstruments.com/welding-gas-cylinder-trolley)
+### 995. [Welding Gas Cylinder Trolley — Manufacturers, Suppliers, Exporters from ...](https://www.testinglabinstruments.com/welding-gas-cylinder-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerini güvenle taşımak için tasarlanmış, zincirli emniyet kilidi ve çok tekerlekli yapısı ile kullanıcı gereksinimlerini tam olarak karşılayan endüstriyel bir tüp taşıma arabasıdır.
@@ -10900,7 +10955,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 991. [Amazon.com: Dual Cylinder Cart Dolly with 2 Chains, Heavy-Duty Oxygen ...](https://www.amazon.com/Dual-Cylinder-Cart-Dolly-Heavy-Duty/dp/B0DRX2QJHF)
+### 996. [Amazon.com: Dual Cylinder Cart Dolly with 2 Chains, Heavy-Duty Oxygen ...](https://www.amazon.com/Dual-Cylinder-Cart-Dolly-Heavy-Duty/dp/B0DRX2QJHF)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, çelik gövde ve taşıma platformu özelliklerini tam olarak karşılamaktadır.
@@ -10911,7 +10966,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 992. [Cylinder Dolly - Pneumatic Wheels - Tilt Back Unit - Restraint Chains ...](https://www.denios-us.com/cylinder-dolly-pneumatic-wheels-tilt-back-unit-restraint-chains-blue-M750017/M750017)
+### 997. [Cylinder Dolly - Pneumatic Wheels - Tilt Back Unit - Restraint Chains ...](https://www.denios-us.com/cylinder-dolly-pneumatic-wheels-tilt-back-unit-restraint-chains-blue-M750017/M750017)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, istenen sanayi tipi gaz tüpü taşıma arabasının tüm temel fonksiyonlarını (zincirli emniyet kilidi, çelik konstrüksiyon ve tekerlekli mekanizma) karşılayan endüstriyel bir üründür.
@@ -10922,7 +10977,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 993. [Argon Cylinder | PDF](https://www.scribd.com/document/947495377/Argon-Cylinder)
+### 998. [Argon Cylinder | PDF](https://www.scribd.com/document/947495377/Argon-Cylinder)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referans gaz tüpü arabasıyla aynı mekanik fonksiyona ve üç tekerlekli şasi tasarımına sahip, ölçülandırılmış imalat veya teknik çizim varyasyonudur.
@@ -10933,7 +10988,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 994. [Can a Welding Cart Hold a Gas Cylinder? Essential Safety Tips ...](https://toolsgearlab.com/can-a-welding-cart-hold-a-gas-cylinder/)
+### 999. [Can a Welding Cart Hold a Gas Cylinder? Essential Safety Tips ...](https://toolsgearlab.com/can-a-welding-cart-hold-a-gas-cylinder/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 92` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10944,7 +10999,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 995. [SX Blue Gas Cylinder Transport Cart Model B with Double Cylinders and ...](https://www.proairductus.com/Gas-cylinder-trolley/1031005-sx-blue-gas-cylinder-transport-cart-model-b-with-double-cylinders-and-stand-stc08-6060130cm-1-unit.html)
+### 1000. [SX Blue Gas Cylinder Transport Cart Model B with Double Cylinders and ...](https://www.proairductus.com/Gas-cylinder-trolley/1031005-sx-blue-gas-cylinder-transport-cart-model-b-with-double-cylinders-and-stand-stc08-6060130cm-1-unit.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, referans üründeki tüm mekanik özelliklere ve boyut ölçülerine sahip, tüp taşımaya uygun katlanabilir çok tekerlekli tüp arabasını tam olarak göstermektedir.
@@ -10955,7 +11010,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 996. [Steel Folding-down Cylinder Hand Truck 120kg - Hand Truck Supplier in ...](https://www.pumpup.com.my/product/steel-folding-down-cylinder-hand-truck-120kg/)
+### 1001. [Steel Folding-down Cylinder Hand Truck 120kg - Hand Truck Supplier in ...](https://www.pumpup.com.my/product/steel-folding-down-cylinder-hand-truck-120kg/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 91` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10966,7 +11021,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 997. [Gas Bottle Trolley | Gas Cylinder Trolley | The Workplace Depot](https://www.theworkplacedepot.co.uk/gas-trolley)
+### 1002. [Gas Bottle Trolley | Gas Cylinder Trolley | The Workplace Depot](https://www.theworkplacedepot.co.uk/gas-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 88` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10977,7 +11032,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 998. [Portable Gas Cylinder Trolley Wire Base - Everyday Kitchen Storage ...](https://everyday-india.com/product/portable-gas-cylinder-trolley-wire-base/)
+### 1003. [Portable Gas Cylinder Trolley Wire Base - Everyday Kitchen Storage ...](https://everyday-india.com/product/portable-gas-cylinder-trolley-wire-base/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 89` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10988,7 +11043,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 999. [Lifting & Handling Gas Cylinders | PDF](https://www.slideshare.net/slideshow/lifting-handling-gas-cylinders/9529140)
+### 1004. [Lifting & Handling Gas Cylinders | PDF](https://www.slideshare.net/slideshow/lifting-handling-gas-cylinders/9529140)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 91` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -10999,7 +11054,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1000. [GAS CYLINDER CAGE (CRANE) #301350 | LIFT and SHIFT > CAGES & SKIPS ...](https://www.hireexpress.com.au/product.view&pid=689)
+### 1005. [GAS CYLINDER CAGE (CRANE) #301350 | LIFT and SHIFT > CAGES & SKIPS ...](https://www.hireexpress.com.au/product.view&pid=689)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 92` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11010,7 +11065,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1001. [Lifting Equipment Perth - Stock ready in Perth | Gas Cylinder Storage ...](https://www.liftingequipmentperth.com.au/cage-for-transporting-gas-cylinders-with-ramp-flat-packed-perth)
+### 1006. [Lifting Equipment Perth - Stock ready in Perth | Gas Cylinder Storage ...](https://www.liftingequipmentperth.com.au/cage-for-transporting-gas-cylinders-with-ramp-flat-packed-perth)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 89` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11021,7 +11076,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1002. [Lifting Equipment Australia | East West Engineering. East West TGC2 Gas ...](https://www.lifting-equipment.com.au/dual-gas-cylinder-welding-trolley-east-west-tgc2)
+### 1007. [Lifting Equipment Australia | East West Engineering. East West TGC2 Gas ...](https://www.lifting-equipment.com.au/dual-gas-cylinder-welding-trolley-east-west-tgc2)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 92` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11032,7 +11087,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1003. [Part No. 240251, Hydraulic Large Liquid Gas Cylinder Cart with Brake On ...](https://catalog.wescomfg.com/item/hand-trucks/cylinder-lifts-carts-and-trucks/240251)
+### 1008. [Part No. 240251, Hydraulic Large Liquid Gas Cylinder Cart with Brake On ...](https://catalog.wescomfg.com/item/hand-trucks/cylinder-lifts-carts-and-trucks/240251)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11043,7 +11098,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1004. [Forklift Gas Cylinder Holder for Spare Gas Bottles | Safety Products ...](https://www.safetyproductsaustralia.com.au/news-reviews-blog/2019/7/29/forklift-gas-cylinder-holder-for-spare-gas-bottles-6mkyp)
+### 1009. [Forklift Gas Cylinder Holder for Spare Gas Bottles | Safety Products ...](https://www.safetyproductsaustralia.com.au/news-reviews-blog/2019/7/29/forklift-gas-cylinder-holder-for-spare-gas-bottles-6mkyp)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 89` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11054,7 +11109,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1005. [Welding Machine Cart - Free CAD Drawings](https://freecadfloorplans.com/welding-machine-cart/)
+### 1010. [Welding Machine Cart - Free CAD Drawings](https://freecadfloorplans.com/welding-machine-cart/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 82` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, arkasında gaz tüpü taşıma bölmesi bulunan mobil bir kaynak makinesi arabasının iki boyutlu teknik çizim görünümlerini içermektedir.
@@ -11065,7 +11120,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1006. [Lpg Gas Cylinder Diameter _ Design & Materials of Domestic LPG Cylinders – DKKAB](https://huxw.councilhousescandal.co.uk/lpg-gas-cylinder-diameter-design-materials-of-domestic-lpg-cylinders/)
+### 1011. [Lpg Gas Cylinder Diameter _ Design & Materials of Domestic LPG Cylinders – DKKAB](https://huxw.councilhousescandal.co.uk/lpg-gas-cylinder-diameter-design-materials-of-domestic-lpg-cylinders/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 89` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11076,7 +11131,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1007. [Oxy Acetylene - Gas Cylinder Restraint System | Safety Products Australia](https://www.safetyproductsaustralia.com.au/gas-cylinder-restraints/p/oxy-acetylene-kit-gas-cylinder-restraint-holder-bottlechock)
+### 1012. [Oxy Acetylene - Gas Cylinder Restraint System | Safety Products Australia](https://www.safetyproductsaustralia.com.au/gas-cylinder-restraints/p/oxy-acetylene-kit-gas-cylinder-restraint-holder-bottlechock)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 89` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11087,7 +11142,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1008. [Professional-Grade Acetylene Oxygen Cylinder Hand Truck for Contractors ...](https://lylishan.en.made-in-china.com/product/EmMUKedrnChV/China-Professional-Grade-Acetylene-Oxygen-Cylinder-Hand-Truck-for-Contractors.html)
+### 1013. [Professional-Grade Acetylene Oxygen Cylinder Hand Truck for Contractors ...](https://lylishan.en.made-in-china.com/product/EmMUKedrnChV/China-Professional-Grade-Acetylene-Oxygen-Cylinder-Hand-Truck-for-Contractors.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini güvenli bir şekilde taşımak için zincirleme emniyet sistemine ve çelik konstrüksiyona sahip, istenen fonksiyonel gereksinimleri karşılayan benzer bir tüp taşıma arabasıdır.
@@ -11098,7 +11153,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1009. [Medical Cylinder Truck with Retractable Casters - 1 Gas Cylinder ...](https://www.milwaukeehandtrucks.com/product/medical-cylinder-truck-with-retractable-casters-1-gas-cylinder/)
+### 1014. [Medical Cylinder Truck with Retractable Casters - 1 Gas Cylinder ...](https://www.milwaukeehandtrucks.com/product/medical-cylinder-truck-with-retractable-casters-1-gas-cylinder/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 93` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11109,7 +11164,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1010. [Gas cylinder carts with patented engineered steel fire barriers compliance with 1926.350(a)(10 ...](https://www.osha.gov/laws-regs/standardinterpretations/2004-01-23-1)
+### 1015. [Gas cylinder carts with patented engineered steel fire barriers compliance with 1926.350(a)(10 ...](https://www.osha.gov/laws-regs/standardinterpretations/2004-01-23-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun, gaz tüplerini emniyetli şekilde taşımak için tasarlanmış profesyonel bir tüp arabası sistemi olup kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -11120,7 +11175,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1011. [YESWELDER HJC-03 Welding Cart with 4 Drawers Instruction Manual](https://manuals.plus/asin/B0CD26VY6B)
+### 1016. [YESWELDER HJC-03 Welding Cart with 4 Drawers Instruction Manual](https://manuals.plus/asin/B0CD26VY6B)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, sağlam çelik gövde ve tekerlekli sistem özelliklerini tam olarak karşılayan bir endüstriyel tüp taşıma arabasıdır.
@@ -11131,7 +11186,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1012. [Accurate Blue 134B Gas Cylinder Trolley, For Industrial, Load Capacity: One Oxygen and One LPG ...](https://www.indiamart.com/proddetail/134b-gas-cylinder-trolley-23938981362.html)
+### 1017. [Accurate Blue 134B Gas Cylinder Trolley, For Industrial, Load Capacity: One Oxygen and One LPG ...](https://www.indiamart.com/proddetail/134b-gas-cylinder-trolley-23938981362.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerinin taşınması için gerekli olan emniyet zinciri, tekerlekli şasi ve tutamak yapısına sahip, kullanıcı gereksinimlerini karşılayan endüstriyel bir taşıma arabasıdır.
@@ -11142,7 +11197,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1013. [Stainless Steel Industrial Gas Cylinder Trolley at ₹ 9000/piece in Ahmedabad](https://www.indiamart.com/proddetail/industrial-gas-cylinder-trolley-2849733748862.html)
+### 1018. [Stainless Steel Industrial Gas Cylinder Trolley at ₹ 9000/piece in Ahmedabad](https://www.indiamart.com/proddetail/industrial-gas-cylinder-trolley-2849733748862.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, talep edilen zincirli emniyet kilidi, çelik iskelet yapısı ve gaz tüpü taşıma işlevselliği ile sanayi tipi tüp arabası gereksinimlerini tam olarak karşılamaktadır.
@@ -11153,7 +11208,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1014. [Mild Steel GAS CYLINDER TROLLEY : For Industrial Load Capacity at ₹ 4000/piece in Raipur](https://www.indiamart.com/proddetail/gas-cylinder-trolley-for-industrial-load-capacity-2851071087897.html)
+### 1019. [Mild Steel GAS CYLINDER TROLLEY : For Industrial Load Capacity at ₹ 4000/piece in Raipur](https://www.indiamart.com/proddetail/gas-cylinder-trolley-for-industrial-load-capacity-2851071087897.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülenen ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, sağlam çelik gövde ve ergonomik tutamak özelliklerine sahip, talep edilen endüstriyel tüp arabası gereksinimlerini tam olarak karşılamaktadır.
@@ -11164,7 +11219,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1015. [Welding Shop Plans](https://fity.club/lists/suggestions/Welding-Shop-Plans/)
+### 1020. [Welding Shop Plans](https://fity.club/lists/suggestions/Welding-Shop-Plans/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, gaz tüpü taşıma arabasının teknik planlarını ve parça listesini detaylandıran kapsamlı bir tasarım çizimidir.
@@ -11175,7 +11230,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1016. [HV Engineering MS Double Gas Cylinder Trolley, For Industrial, Capacity: One Oxygen and One LPG ...](https://www.aajjo.com/product/hv-engineering-ms-double-gas-cylinder-trolley-for-industrial-capacity-one-oxygen-and-one-lpg-in-vadodara-hv-engineering)
+### 1021. [HV Engineering MS Double Gas Cylinder Trolley, For Industrial, Capacity: One Oxygen and One LPG ...](https://www.aajjo.com/product/hv-engineering-ms-double-gas-cylinder-trolley-for-industrial-capacity-one-oxygen-and-one-lpg-in-vadodara-hv-engineering)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, kullanıcı gereksinimlerini karşılayan, çelik konstrüksiyonlu, zincirli emniyet kilidine ve gaz tüplerini taşımak için uygun ergonomik tasarıma sahip endüstriyel tip bir tüp taşıma arabasıdır.
@@ -11186,7 +11241,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1017. [200KG Oxy-Acet Trolley with Ramp & Jockey Wheel » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/200kg-oxy-acet-trolley-with-ramp-jockey-wheel/)
+### 1022. [200KG Oxy-Acet Trolley with Ramp & Jockey Wheel » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/200kg-oxy-acet-trolley-with-ramp-jockey-wheel/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerini güvenle taşımak için tasarlanmış, rampa ve emniyet sistemlerine sahip profesyonel bir endüstriyel taşıma arabasının detaylı teknik çizimidir.
@@ -11197,7 +11252,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1018. [Trolley Weld | PDF](https://www.scribd.com/document/595078126/Trolley-Weld)
+### 1023. [Trolley Weld | PDF](https://www.scribd.com/document/595078126/Trolley-Weld)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma gereksinimlerini karşılayan, kaynak makinesi ve alet kutusu entegreli profesyonel bir atölye taşıma arabasının teknik çizimidir.
@@ -11208,7 +11263,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1019. [Hand Trolley - Free CAD Drawings](https://freecadfloorplans.com/hand-trolley/)
+### 1024. [Hand Trolley - Free CAD Drawings](https://freecadfloorplans.com/hand-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, sanayi tipi gaz tüpü taşıma arabasının teknik çizimini içermekte olup, referans üründeki temel tasarım gereksinimlerini ve mekanik yapıyı teknik bir şema olarak doğrulamaktadır.
@@ -11219,7 +11274,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1020. [Hand Trolley Technical Drawing](https://studylib.net/doc/26037965/hand-trolly)
+### 1025. [Hand Trolley Technical Drawing](https://studylib.net/doc/26037965/hand-trolly)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürün ile aynı işlevselliğe sahip endüstriyel tip bir gaz tüpü taşıma arabasının teknik çizimini (blueprint) temsil etmektedir.
@@ -11230,7 +11285,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1021. [Gas Cylinder Hand Trucks - Heavy Duty Models | Sitecraft](https://www.sitecraft.net.au/product/3241003-cylinder-handtrucks-single-oxy-handtruck/)
+### 1026. [Gas Cylinder Hand Trucks - Heavy Duty Models | Sitecraft](https://www.sitecraft.net.au/product/3241003-cylinder-handtrucks-single-oxy-handtruck/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel tüp taşımacılığı için zincirli emniyet kilidine sahip iki tekerlekli alternatif bir tüp arabası modelini göstermektedir.
@@ -11241,7 +11296,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1022. [Welding Cylinder Carts, Cylinder Hand Trucks, Cylinder Trucks, Hand Trucks, Cylinder/Gas Trucks](https://www.lkgoodwin.com/cylinder-handling-all-types/cylinder-hand-trucks/welding-cylinder-carts.html)
+### 1027. [Welding Cylinder Carts, Cylinder Hand Trucks, Cylinder Trucks, Hand Trucks, Cylinder/Gas Trucks](https://www.lkgoodwin.com/cylinder-handling-all-types/cylinder-hand-trucks/welding-cylinder-carts.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini tam olarak karşılayan, zincirli emniyet kilitli ve sanayi tipi gaz tüplerini taşımaya uygun standart bir endüstriyel tüp taşıma arabasıdır.
@@ -11252,7 +11307,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1023. [Double Cylinder Lifting Trolley | Gas Cylinder Handling | Forklift](https://www.forklift-attachments.co.uk/double-cylinder-lifting-trolley.html)
+### 1028. [Double Cylinder Lifting Trolley | Gas Cylinder Handling | Forklift](https://www.forklift-attachments.co.uk/double-cylinder-lifting-trolley.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 94` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11263,7 +11318,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1024. [Cylinder Hand Truck - Single Cylinder - Aluminum - Ultra-Heavy Duty - – Industrial ProShop](https://www.industrialproshop.com/products/cylinder-hand-truck-aluminum-ultra-heavy-duty-valley-craft)
+### 1029. [Cylinder Hand Truck - Single Cylinder - Aluminum - Ultra-Heavy Duty - – Industrial ProShop](https://www.industrialproshop.com/products/cylinder-hand-truck-aluminum-ultra-heavy-duty-valley-craft)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 92` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11274,7 +11329,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1025. [Gas Cylinder Sizes Thoroughbred Replacement Cylinder Cap — Fits Select Argon ...](https://fity.club/lists/g/gas-cylinder-sizes/)
+### 1030. [Gas Cylinder Sizes Thoroughbred Replacement Cylinder Cap — Fits Select Argon ...](https://fity.club/lists/g/gas-cylinder-sizes/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 89` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11285,7 +11340,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1026. [High Quality No Dismantling Cylinder Valve Oil Seal Replacement Tool Gas and Diesel ...](https://www.alibaba.com/product-detail/High-Quality-No-Dismantling-Cylinder-Valve_1601683400171.html)
+### 1031. [High Quality No Dismantling Cylinder Valve Oil Seal Replacement Tool Gas and Diesel ...](https://www.alibaba.com/product-detail/High-Quality-No-Dismantling-Cylinder-Valve_1601683400171.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11296,7 +11351,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1027. [HULIFT Simple Steel Gas Cylinder Trolley AC10A – Transport Cylinders Safely and Easily, Suitable ...](https://www.proairductus.com/Gas-cylinder-trolley/1030949-hulift-simple-steel-gas-cylinder-trolley-ac10a-single-suitable-for-cylinders-10-20-40-50l-diameter-140400mm-1-piece.html)
+### 1032. [HULIFT Simple Steel Gas Cylinder Trolley AC10A – Transport Cylinders Safely and Easily, Suitable ...](https://www.proairductus.com/Gas-cylinder-trolley/1030949-hulift-simple-steel-gas-cylinder-trolley-ac10a-single-suitable-for-cylinders-10-20-40-50l-diameter-140400mm-1-piece.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 91` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11307,7 +11362,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1028. [Industrial Gas Cylinder Trolley for 2 Cylinders | CE Certified](https://www.salesbridges.ae/gas-cylinder-trolley-for-double-cylinders.html)
+### 1033. [Industrial Gas Cylinder Trolley for 2 Cylinders | CE Certified](https://www.salesbridges.ae/gas-cylinder-trolley-for-double-cylinders.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 91` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11318,7 +11373,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1029. [Gas Cylinder Trolleys | Trolleys | Manual Handling & Storage | Blackwoods](https://www.blackwoods.com.au/manual-handling-storage/trolleys/gas-cylinder-trolleys/c/312470747/207920299/variants)
+### 1034. [Gas Cylinder Trolleys | Trolleys | Manual Handling & Storage | Blackwoods](https://www.blackwoods.com.au/manual-handling-storage/trolleys/gas-cylinder-trolleys/c/312470747/207920299/variants)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 93` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11329,7 +11384,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1030. [TY130A Cylinder Hand Truck All steel metal construction Load capacity 200kg](https://www.drumhandlingequipments.com/sale-12952452-ty130a-cylinder-hand-truck-all-steel-metal-construction-load-capacity-200kg.html)
+### 1035. [TY130A Cylinder Hand Truck All steel metal construction Load capacity 200kg](https://www.drumhandlingequipments.com/sale-12952452-ty130a-cylinder-hand-truck-all-steel-metal-construction-load-capacity-200kg.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 93` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11340,7 +11395,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1031. [Stylized vector illustrations of blueprints of welding cart Stock ...](https://www.alamy.com/stylized-vector-illustrations-of-blueprints-of-welding-cart-image473585034.html)
+### 1036. [Stylized vector illustrations of blueprints of welding cart Stock ...](https://www.alamy.com/stylized-vector-illustrations-of-blueprints-of-welding-cart-image473585034.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerinin güvenli taşınması için tasarlanmış tekerlekli ve emniyet zincirli bir taşıma arabasının detaylı teknik çizimlerini ve izometrik görünüşlerini içermektedir.
@@ -11351,7 +11406,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1032. [Gas Cylinder Truck - Zero Hand Truck](https://zerohandtruck.com/zgcht)
+### 1037. [Gas Cylinder Truck - Zero Hand Truck](https://zerohandtruck.com/zgcht)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11362,7 +11417,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1033. [Gas Cylinder Holder Bench Mount Argon Gas Cylinder Bracket Helium Tank ...](https://www.amazon.ca/Laboratory-Cylinder-nitrogen-Equipment-Universal/dp/B082B79PPD)
+### 1038. [Gas Cylinder Holder Bench Mount Argon Gas Cylinder Bracket Helium Tank ...](https://www.amazon.ca/Laboratory-Cylinder-nitrogen-Equipment-Universal/dp/B082B79PPD)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 89` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11373,7 +11428,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1034. [Gas Cylinder Holder Bench Mount - Secure Your Tanks Safely](https://www.retailmarket.net/products/gas-cylinder-holder-bench-mount-gas-cylinder-bracket-helium-tank-strap-mounting-bracket-reinforced-casting-steel-brackets-safety-mount-quick-fist-clamps-nitrogen-tank-co2-cylinder-propane-tank-holder/)
+### 1039. [Gas Cylinder Holder Bench Mount - Secure Your Tanks Safely](https://www.retailmarket.net/products/gas-cylinder-holder-bench-mount-gas-cylinder-bracket-helium-tank-strap-mounting-bracket-reinforced-casting-steel-brackets-safety-mount-quick-fist-clamps-nitrogen-tank-co2-cylinder-propane-tank-holder/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 91` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11384,7 +11439,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1035. [HVAC Blue Hand Truck - Valley Craft](https://valleycraft.com/product/hvac-hand-truck-blue/)
+### 1040. [HVAC Blue Hand Truck - Valley Craft](https://valleycraft.com/product/hvac-hand-truck-blue/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki gaz silindiri taşıma arabasının teknik çizim ve ölçülendirme şemasıdır.
@@ -11395,7 +11450,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1036. [Gas Cylinder Clamp Solution - L. Ronning](https://www.lronning.com/products/ronning-clamping-device-self-centering)
+### 1041. [Gas Cylinder Clamp Solution - L. Ronning](https://www.lronning.com/products/ronning-clamping-device-self-centering)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 91` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11406,7 +11461,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1037. [Welding Gas Cylinder Dimensions – DKCICX](https://services.adventistdaily.com/welding-gas-cylinder-dimensions/)
+### 1042. [Welding Gas Cylinder Dimensions – DKCICX](https://services.adventistdaily.com/welding-gas-cylinder-dimensions/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11417,7 +11472,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1038. [Oxyacetylene Welding Cart with Pressure Gauges and Hoses](https://www.pinterest.com/pin/oxyacetylene-welding-cart-with-pressure-gauges-and-hoses--486740672237082519/)
+### 1043. [Oxyacetylene Welding Cart with Pressure Gauges and Hoses](https://www.pinterest.com/pin/oxyacetylene-welding-cart-with-pressure-gauges-and-hoses--486740672237082519/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, oksijen ve asetilen tüplerini taşımak için kullanılan çift tüplü bir gaz tüpü arabasını (bottle cart) göstermektedir.
@@ -11428,7 +11483,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1039. [Oxygen Acetylene Cart | PDF | Forklift | Equipment](https://www.scribd.com/document/538049251/Oxygen-acetylene-cart)
+### 1044. [Oxygen Acetylene Cart | PDF | Forklift | Equipment](https://www.scribd.com/document/538049251/Oxygen-acetylene-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel oksijen ve asetilen tüplerini taşımak için tasarlanmış farklı bir gaz tüpü arabası modeli ve teknik özellik tablosunu içermektedir.
@@ -11439,7 +11494,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1040. [👽 WELDING FIXTURE TABLE・ STEP File for CNC machining - Laser cutting・Cults](https://cults3d.com/en/3d-model/various/welding-fixture-table)
+### 1045. [👽 WELDING FIXTURE TABLE・ STEP File for CNC machining - Laser cutting・Cults](https://cults3d.com/en/3d-model/various/welding-fixture-table)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli 3D kaynak ve fikstür masasının detaylı teknik resim projesini ve montaj şemalarını göstermektedir.
@@ -11450,7 +11505,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1041. [100*100 mm Diagonal Grid 3D Weld Tables with Clamping Accessories ...](https://lemarwelding.en.made-in-china.com/product/xQurRBCvHNhY/China-100-100-mm-Diagonal-Grid-3D-Weld-Tables-with-Clamping-Accessories.html)
+### 1046. [100*100 mm Diagonal Grid 3D Weld Tables with Clamping Accessories ...](https://lemarwelding.en.made-in-china.com/product/xQurRBCvHNhY/China-100-100-mm-Diagonal-Grid-3D-Weld-Tables-with-Clamping-Accessories.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, istenen D28/D16 delikli modüler 3D kaynak ve fikstür masası özelliklerini ve endüstriyel standartları birebir karşılamaktadır.
@@ -11461,7 +11516,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1042. [Welding Table Design at James Daulton blog](https://storage.googleapis.com/dajqjlkxvbvnme/welding-table-design.html)
+### 1047. [Welding Table Design at James Daulton blog](https://storage.googleapis.com/dajqjlkxvbvnme/welding-table-design.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans verilen delikli 3D kaynak masasının teknik resim (CAD/blueprint) formatındaki imalat çizimidir.
@@ -11472,7 +11527,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1043. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-1500x1000-1)
+### 1048. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-1500x1000-1)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, hedef ürüne tam uygun modüler 3D kaynak ve fikstür masasının detaylı patlatılmış montaj çizimini ve parça listesini sunmaktadır.
@@ -11483,7 +11538,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1044. [Latest Design Lpg Gas Cylinder 12.5kg - Buy Lpg Gas Cylinder,Lpg Gas Tank,Lpg Gas Pressure ...](https://www.alibaba.com/product-detail/Latest-Design-Lpg-Gas-cylinder-12_60814495927.html)
+### 1049. [Latest Design Lpg Gas Cylinder 12.5kg - Buy Lpg Gas Cylinder,Lpg Gas Tank,Lpg Gas Pressure ...](https://www.alibaba.com/product-detail/Latest-Design-Lpg-Gas-cylinder-12_60814495927.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 88` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11494,7 +11549,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1045. [Gas cylinders blueprints set 45683474 Vector Art at Vecteezy](https://www.vecteezy.com/vector-art/45683474-gas-cylinders-blueprints-set)
+### 1050. [Gas cylinders blueprints set 45683474 Vector Art at Vecteezy](https://www.vecteezy.com/vector-art/45683474-gas-cylinders-blueprints-set)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 87` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11505,7 +11560,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1046. [Four-cylinder mounting bracket of full-integral CNG (Compressed Natural Gas) vehicle - Eureka ...](https://eureka.patsnap.com/patent-CN105599598A)
+### 1051. [Four-cylinder mounting bracket of full-integral CNG (Compressed Natural Gas) vehicle - Eureka ...](https://eureka.patsnap.com/patent-CN105599598A)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11516,7 +11571,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1047. [CRP325-00-50 120 L (Drawing of Gas Cylinder) | PDF | Gas Technologies | Building Engineering](https://www.scribd.com/document/412665208/CRP325-00-50-120-L-drawing-of-gas-cylinder-1)
+### 1052. [CRP325-00-50 120 L (Drawing of Gas Cylinder) | PDF | Gas Technologies | Building Engineering](https://www.scribd.com/document/412665208/CRP325-00-50-120-L-drawing-of-gas-cylinder-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11527,7 +11582,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1048. [Gas Cylinder Design Standards at Lynda Bowman blog](https://storage.googleapis.com/dwbzqiwkjbvaae/gas-cylinder-design-standards.html)
+### 1053. [Gas Cylinder Design Standards at Lynda Bowman blog](https://storage.googleapis.com/dwbzqiwkjbvaae/gas-cylinder-design-standards.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 88` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11538,7 +11593,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1049. [Gas Cylinder Outline](https://fity.club/lists/suggestions/Gas-Cylinder-Outline/)
+### 1054. [Gas Cylinder Outline](https://fity.club/lists/suggestions/Gas-Cylinder-Outline/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11549,7 +11604,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1050. [Truck Cylinders at Alexander Jarrett blog](https://storage.googleapis.com/dkrykcinionxxe/truck-cylinders.html)
+### 1055. [Truck Cylinders at Alexander Jarrett blog](https://storage.googleapis.com/dkrykcinionxxe/truck-cylinders.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11560,7 +11615,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1051. [Oxygen And Acetylene Tanks For Cutting Metal Vector Image, 58% OFF](https://www.oceanproperty.co.th/en/News/?q=oxygen-and-acetylene-tanks-for-cutting-metal-vector-image-ee-NPrExGuN)
+### 1056. [Oxygen And Acetylene Tanks For Cutting Metal Vector Image, 58% OFF](https://www.oceanproperty.co.th/en/News/?q=oxygen-and-acetylene-tanks-for-cutting-metal-vector-image-ee-NPrExGuN)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, kaynak ekipmanı kurulumu şeması içinde bir tüp arabası (gas cylinder truck) teknik çizimini ve bileşenlerini göstermektedir.
@@ -11571,7 +11626,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1052. [Oxygen Acetylene Welding Torch Kit Portable Oxy-Acetylene Welding & Cutting Torch Kit - Complete ...](https://thejacobsen.com/Portable-Oxy-Acetylene-Welding-Cutting-Torch-Kit-Complete-o-716695)
+### 1057. [Oxygen Acetylene Welding Torch Kit Portable Oxy-Acetylene Welding & Cutting Torch Kit - Complete ...](https://thejacobsen.com/Portable-Oxy-Acetylene-Welding-Cutting-Torch-Kit-Complete-o-716695)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de tüp taşıma arabasını temsil etse de, aday görsel plastik gövdeli taşınabilir bir kaynak seti varyasyonudur.
@@ -11582,7 +11637,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1053. [Motorized heavy duty stair climbing hand truck-handtrucks2go.com](https://handtrucks2go.com/Motorized-Heavy-Duty-Stair-Climber-Hand-Truck.html)
+### 1058. [Motorized heavy duty stair climbing hand truck-handtrucks2go.com](https://handtrucks2go.com/Motorized-Heavy-Duty-Stair-Climber-Hand-Truck.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntüdeki teknik çizim, referans görseldeki katlanabilir tüp taşıma arabasının yapısal ölçülerini ve mekanik detaylarını net bir şekilde temsil etmektedir.
@@ -11593,7 +11648,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1054. [100kg low head room 'e size' gas bottle trolley](https://theliftingcompany.com.au/products/100kg-low-head-room-e-size-gas-bottle-trolley)
+### 1059. [100kg low head room 'e size' gas bottle trolley](https://theliftingcompany.com.au/products/100kg-low-head-room-e-size-gas-bottle-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki tüp taşıma arabasının benzer bir işlevsel konfigürasyona sahip farklı bir teknik çizim varyantıdır.
@@ -11604,7 +11659,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1055. [Lpg Cylinder Trolley For Staircase Collection Cheap | www.oceanproperty.co.th](https://www.oceanproperty.co.th/?q=lpg-cylinder-trolley-for-staircase-e-nYYDj5fA)
+### 1060. [Lpg Cylinder Trolley For Staircase Collection Cheap | www.oceanproperty.co.th](https://www.oceanproperty.co.th/?q=lpg-cylinder-trolley-for-staircase-e-nYYDj5fA)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de tüp taşıma arabası fonksiyonuna sahiptir, ancak aday görsel merdiven tırmanma özellikli farklı bir varyasyonu temsil etmektedir.
@@ -11615,7 +11670,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1056. [An Innovative Solution for Stair Climbing: A Conceptual Design and Analysis of a Tri-Wheeled ...](https://www.mdpi.com/2411-5134/10/4/57)
+### 1061. [An Innovative Solution for Stair Climbing: A Conceptual Design and Analysis of a Tri-Wheeled ...](https://www.mdpi.com/2411-5134/10/4/57)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma arabasının daha gelişmiş ve katlanabilir mekanizmalara sahip tasarım aşamasındaki teknik çizimidir.
@@ -11626,7 +11681,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1057. [Gas Cylinders on Trolley v2 – SafetyImages.com](https://safetyimages.com/products/gas-cylinders-on-trolley-v2)
+### 1062. [Gas Cylinders on Trolley v2 – SafetyImages.com](https://safetyimages.com/products/gas-cylinders-on-trolley-v2)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış farklı bir konfigürasyona sahip olsa da aynı temel işlevsel amaca hizmet eden bir tüp taşıma arabasıdır.
@@ -11637,7 +11692,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1058. [Welding Cart Isometric Blueprints Stock Vector - Illustration of ...](https://www.dreamstime.com/welding-cart-isometric-blueprints-stylized-vector-illustrations-image250367589)
+### 1063. [Welding Cart Isometric Blueprints Stock Vector - Illustration of ...](https://www.dreamstime.com/welding-cart-isometric-blueprints-stylized-vector-illustrations-image250367589)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, gaz tüpü taşıma arabasının teknik çizimlerini (üç görünüş ve izometrik) içeren bir dokümantasyondur, dolayısıyla referans ürünle aynı mekanik işlevselliğe sahiptir.
@@ -11648,7 +11703,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1059. [Ergonomic Gas Cylinder Trolley Design | PDF | Force | Pipe (Fluid ...](https://www.scribd.com/document/595605414/Novel-Gas-Cylinder-Trolley-With-Ergonomic-Lifting-and-Placement-Adjustments)
+### 1064. [Ergonomic Gas Cylinder Trolley Design | PDF | Force | Pipe (Fluid ...](https://www.scribd.com/document/595605414/Novel-Gas-Cylinder-Trolley-With-Ergonomic-Lifting-and-Placement-Adjustments)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görseldeki tüp taşıma arabasının geliştirilmiş mekanik tasarımları ve ergonomik iyileştirmeleri üzerine odaklanan akademik bir teknik dokümandır.
@@ -11659,7 +11714,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1060. [Trolley Wheel - Trolley Wheel w/ Bearing - Saginaw Products](https://saginawproducts.com/product/trolley-wheel-trolley-wheel-w-bearing-3/)
+### 1065. [Trolley Wheel - Trolley Wheel w/ Bearing - Saginaw Products](https://saginawproducts.com/product/trolley-wheel-trolley-wheel-w-bearing-3/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2'deki teknik çizim, referans görseldeki tüp taşıma arabasının tekerlek montaj bileşeni olan rulmanlı bir taşıma tekerleğine aittir.
@@ -11670,7 +11725,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1061. [Welding Cart DXF CNC PDF - Project for Welding Station, Gas Tank Holder ...](https://www.etsy.com/listing/1808311082/welding-cart-dxf-cnc-pdf-project-for)
+### 1066. [Welding Cart DXF CNC PDF - Project for Welding Station, Gas Tank Holder ...](https://www.etsy.com/listing/1808311082/welding-cart-dxf-cnc-pdf-project-for)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürünün teknik çizimlerini ve montaj şemasını içeren bir dokümantasyon olduğu için amaçla uyumludur.
@@ -11681,7 +11736,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1062. [Following figure shows the cart wheel assembly. | Chegg.com](https://www.chegg.com/homework-help/questions-and-answers/following-figure-shows-cart-wheel-assembly-assume-manually-assembling-cart-wheel-assembly--q77669605)
+### 1067. [Following figure shows the cart wheel assembly. | Chegg.com](https://www.chegg.com/homework-help/questions-and-answers/following-figure-shows-cart-wheel-assembly-assume-manually-assembling-cart-wheel-assembly--q77669605)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referans görseldeki tüp taşıma arabasının tekerlek düzeneğine ait teknik bir analiz ve montaj kılavuzunu içermektedir.
@@ -11692,7 +11747,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1063. [Baggage Cart Dwg at Amy Kates blog](https://storage.googleapis.com/dipdvvnpnmexte/baggage-cart-dwg.html)
+### 1068. [Baggage Cart Dwg at Amy Kates blog](https://storage.googleapis.com/dipdvvnpnmexte/baggage-cart-dwg.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürünün teknik çizimlerini (üst, yan ve ön görünüş) içeren bir mühendislik planıdır.
@@ -11703,7 +11758,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1064. [Detailed Cart Design in DWG (147.56 KB) | CAD Library](https://libreriacad.com/en/dwg/detailed-cart-design/)
+### 1069. [Detailed Cart Design in DWG (147.56 KB) | CAD Library](https://libreriacad.com/en/dwg/detailed-cart-design/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans görseldeki tüp taşıma arabasının teknik ölçülerini ve yapısal tasarımını detaylandıran bir mühendislik çizimidir.
@@ -11714,7 +11769,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1065. [Welders gas cylinder trolleys with 400mm dia. wheels](https://view.publitas.com/hc-slingsby-ireland/slingbsy-2026-roi/product/58621801)
+### 1070. [Welders gas cylinder trolleys with 400mm dia. wheels](https://view.publitas.com/hc-slingsby-ireland/slingbsy-2026-roi/product/58621801)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü, hedef ürüne benzer fonksiyonel özelliklere sahip, sanayi tipi çeşitli tüp taşıma arabalarının yer aldığı teknik bir ürün kataloğu sayfasıdır.
@@ -11725,7 +11780,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1066. [Gas Cylinder Trolleys Aluminium - Materials Handling](https://www.materialshandling.com.au/products/gas-cylinder-trolleys-aluminium/)
+### 1071. [Gas Cylinder Trolleys Aluminium - Materials Handling](https://www.materialshandling.com.au/products/gas-cylinder-trolleys-aluminium/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de gaz silindiri taşıma fonksiyonuna sahip endüstriyel tip tekerlekli taşıma araçlarını (tüp arabası) temsil etmektedir.
@@ -11736,7 +11791,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1067. [Gas Tank Size On A Semi Truck at Katie Jenkins blog](https://storage.googleapis.com/dgfihvwpbkfzpe/gas-tank-size-on-a-semi-truck.html)
+### 1072. [Gas Tank Size On A Semi Truck at Katie Jenkins blog](https://storage.googleapis.com/dgfihvwpbkfzpe/gas-tank-size-on-a-semi-truck.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11747,7 +11802,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1068. [Domestic Gas Cylinder – CAE Analysis Report - PLM CAD PTC Software ...](https://www.cmscomputer.in/blog/domestic-gas-cylinder/)
+### 1073. [Domestic Gas Cylinder – CAE Analysis Report - PLM CAD PTC Software ...](https://www.cmscomputer.in/blog/domestic-gas-cylinder/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 88` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11758,7 +11813,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1069. [Gas cylinder Design with 2d, 3d and simulation - download free 3D model ...](https://www.cadcrowd.com/3d-models/gas-cylinder-design-with-2d-3d-and-simulation)
+### 1074. [Gas cylinder Design with 2d, 3d and simulation - download free 3D model ...](https://www.cadcrowd.com/3d-models/gas-cylinder-design-with-2d-3d-and-simulation)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 91` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11769,7 +11824,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1070. [How To Find Gas Cylinders at William Ashbolt blog](https://storage.googleapis.com/dhlidzkxsnxuhe/how-to-find-gas-cylinders.html)
+### 1075. [How To Find Gas Cylinders at William Ashbolt blog](https://storage.googleapis.com/dhlidzkxsnxuhe/how-to-find-gas-cylinders.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -11780,7 +11835,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1071. [Qualities Product Industrial Gas Cylinder Trolley Platform Hand Truck](https://www.alibaba.com/product-detail/Qualities-product-industrial-gas-cylinder-trolley_62028648055.html)
+### 1076. [Qualities Product Industrial Gas Cylinder Trolley Platform Hand Truck](https://www.alibaba.com/product-detail/Qualities-product-industrial-gas-cylinder-trolley_62028648055.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referanstaki gibi eğimli taşıma sağlayan arka destek tekerleklerine, emniyet zincirine ve taşıma tablasına sahip aynı fonksiyondaki tüp taşıma arabasının ölçülendirilmiş teknik tanıtım şemasıdır.
@@ -11791,7 +11846,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1072. [Double Cylinder Hand Truck, 9" Cylinder - Valley Craft](https://valleycraft.com/product/double-cylinder-hand-truck-9-cylinder/)
+### 1077. [Double Cylinder Hand Truck, 9" Cylinder - Valley Craft](https://valleycraft.com/product/double-cylinder-hand-truck-9-cylinder/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki tüp arabasının teknik çizim ve ölçülendirme görünümünü göstermektedir.
@@ -11802,7 +11857,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1073. [100kg 'd size' gas bottle trolley](https://theliftingcompany.com.au/products/150kg-oxy-acetylene-gas-bottle-trolley)
+### 1078. [100kg 'd size' gas bottle trolley](https://theliftingcompany.com.au/products/150kg-oxy-acetylene-gas-bottle-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz silindiri taşıma amacına hizmet eden tüp arabasının teknik resim çizimidir.
@@ -11813,7 +11868,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1074. [Gas Cylinder Dolly with Tool Trays, 150 kg Load Capacity – Strong Hand ...](https://stronghand.eu/products/gas-cylinder-dolly-with-tool-trays-150-kg-load-capacity)
+### 1079. [Gas Cylinder Dolly with Tool Trays, 150 kg Load Capacity – Strong Hand ...](https://stronghand.eu/products/gas-cylinder-dolly-with-tool-trays-150-kg-load-capacity)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki tüp arabasının teknik çizimini ve ölçülendirmesini göstermektedir.
@@ -11824,7 +11879,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1075. [Portable Oxygen And Acetylene Tanks Clip Art](https://ar.inspiredpencil.com/pictures-2023/portable-oxygen-and-acetylene-tanks-clip-art)
+### 1080. [Portable Oxygen And Acetylene Tanks Clip Art](https://ar.inspiredpencil.com/pictures-2023/portable-oxygen-and-acetylene-tanks-clip-art)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, kaynak ekipmanı ve gaz silindiri arabası sistemini gösteren teknik bir şema içermektedir.
@@ -11835,7 +11890,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1076. ['G' SIZE OXY-OXY GAS BOTTLE LIFTING FRAME » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-frames/g-size-oxy-oxy-gas-bottle-lifting-frame/)
+### 1081. ['G' SIZE OXY-OXY GAS BOTTLE LIFTING FRAME » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-frames/g-size-oxy-oxy-gas-bottle-lifting-frame/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp arabası ürününün farklı açılardan ölçülendirilmiş ve kaynak detaylarını içeren teknik resim çizimidir.
@@ -11846,7 +11901,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1077. [200kg oxy acetylene gas bottle frame](https://theliftingcompany.com.au/products/200kg-oxy-acetylene-gas-bottle-trolley)
+### 1082. [200kg oxy acetylene gas bottle frame](https://theliftingcompany.com.au/products/200kg-oxy-acetylene-gas-bottle-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp arabası ürününün endüstriyel kaldırma çerçevesi olarak tasarlanmış teknik imalat resmidir.
@@ -11857,7 +11912,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1078. [VEVOR Dual Welding Cylinder Cart Oxygen Acetylene Tank Cart with 10 ...](https://www.vevor.ca/welding-cart-c_12105/vevor-dual-welding-cylinder-cart-oxygen-acetylene-tank-cart-with-10-solid-wheel-p_010647925665)
+### 1083. [VEVOR Dual Welding Cylinder Cart Oxygen Acetylene Tank Cart with 10 ...](https://www.vevor.ca/welding-cart-c_12105/vevor-dual-welding-cylinder-cart-oxygen-acetylene-tank-cart-with-10-solid-wheel-p_010647925665)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz silindiri taşıma amacına hizmet eden farklı bir yapı tasarımına sahip alternatif bir tüp arabası modelidir.
@@ -11868,7 +11923,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1079. [Gas bottle trolleys](https://theliftingcompany.com.au/collections/gas-bottle-trolleys-fab)
+### 1084. [Gas bottle trolleys](https://theliftingcompany.com.au/collections/gas-bottle-trolleys-fab)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 82` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki tüp arabasının teknik çizimini ve ölçülendirme detaylarını göstermektedir.
@@ -11879,7 +11934,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1080. [D Size Oxy Acet Trolley » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/d-size-oxy-acet-trolley/)
+### 1085. [D Size Oxy Acet Trolley » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/d-size-oxy-acet-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, referans ürünü olan tüp taşıma arabasının detaylı mühendislik teknik çizimini ve parça listesini içermektedir.
@@ -11890,7 +11945,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1081. [Cylinder Hand Trucks, Cylinder Trucks, Hand Trucks, Cylinder/Gas Trucks](https://www.lkgoodwin.com/carts-all-types/hand-trucks/large-liquid-gas-cylinder-cart.html)
+### 1086. [Cylinder Hand Trucks, Cylinder Trucks, Hand Trucks, Cylinder/Gas Trucks](https://www.lkgoodwin.com/carts-all-types/hand-trucks/large-liquid-gas-cylinder-cart.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp arabası ürününün farklı tipte bir tüp taşıma arabasına ait teknik çizimini göstermektedir.
@@ -11901,7 +11956,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1082. [Gas Bottle Frames Archives » D.O.T. Engineering](https://dotengineering.com.au/product-category/gas-bottle-frames/)
+### 1087. [Gas Bottle Frames Archives » D.O.T. Engineering](https://dotengineering.com.au/product-category/gas-bottle-frames/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, referans ürün ile aynı işlevsel amacı taşıyan tüp taşıma arabasının teknik çizim detaylarını ve yapısal ölçülerini içermektedir.
@@ -11912,7 +11967,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1083. [Fab and Weld: Name the Parts - Oxy-Acetylene Trolley Quiz](https://www.purposegames.com/game/fab-and-weld-name-the-parts-oxy-acetylene-trolley-quiz)
+### 1088. [Fab and Weld: Name the Parts - Oxy-Acetylene Trolley Quiz](https://www.purposegames.com/game/fab-and-weld-name-the-parts-oxy-acetylene-trolley-quiz)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de gaz silindirlerini taşımak için kullanılan taşıma arabalarını göstermektedir; ikinci görsel teknik bir şema olarak benzer fonksiyonel ekipmanı temsil eder.
@@ -11923,7 +11978,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1084. [OxyFuel Assembly Diagram | Quizlet](https://quizlet.com/277538633/oxyfuel-assembly-diagram/)
+### 1089. [OxyFuel Assembly Diagram | Quizlet](https://quizlet.com/277538633/oxyfuel-assembly-diagram/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, tüp taşıma arabasının kaynak ekipmanları ile birlikte kullanıldığı teknik bir şemayı içermektedir.
@@ -11934,7 +11989,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1085. [Gas Bottle Lifting Cage - Frame - Drawings | TEAM Group (Aust)](https://www.teamgroup.net.au/shop/15130000-gas-bottle-lifting-cage-frame-drawings-108)
+### 1090. [Gas Bottle Lifting Cage - Frame - Drawings | TEAM Group (Aust)](https://www.teamgroup.net.au/shop/15130000-gas-bottle-lifting-cage-frame-drawings-108)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Her iki mekanizma da tüp taşıma amaçlı tasarlanmış olsa da, referans görsel bireysel taşıma için kullanılan tekerlekli el arabası iken, aday görsel çoklu tüp depolama ve vinçle kaldırma amaçlı bir endüstriyel taşıma kafesidir.
@@ -11945,7 +12000,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1086. [Valley Craft Double Cylinder Hand Truck | HOF Equipment Company](https://hofequipment.com/valley-craft-double-cylinder-hand-trucks-p3720.html)
+### 1091. [Valley Craft Double Cylinder Hand Truck | HOF Equipment Company](https://hofequipment.com/valley-craft-double-cylinder-hand-trucks-p3720.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki tüp taşıma arabasının teknik ölçülerini ve tasarım detaylarını gösteren teknik bir çizimdir.
@@ -11956,7 +12011,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1087. [Valley Craft Single Cylinder Hand Truck | HOF Equipment Company](https://hofequipment.com/valley-craft-single-cylinder-hand-trucks-p3719.html)
+### 1092. [Valley Craft Single Cylinder Hand Truck | HOF Equipment Company](https://hofequipment.com/valley-craft-single-cylinder-hand-trucks-p3719.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki tüp taşıma arabasının benzer fonksiyonel tasarımına sahip bir teknik çizim örneğidir.
@@ -11967,7 +12022,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1088. [Trolley Wheels - Saginaw Products](https://saginawproducts.com/product-category/trolley-wheels/)
+### 1093. [Trolley Wheels - Saginaw Products](https://saginawproducts.com/product-category/trolley-wheels/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, tüp arabası üzerinde kullanılan bir tekerlek düzeneğinin teknik çizimini temsil eden ilgili bir teknik dokümandır.
@@ -11978,7 +12033,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1089. [G Size Oxy S Size Propane Trolley » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/g-size-oxy-s-size-propane-trolley/)
+### 1094. [G Size Oxy S Size Propane Trolley » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/g-size-oxy-s-size-propane-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, tüp taşıma arabasının teknik resmini ve parça listesini içermekte olup, referans görseldeki mekanizmanın yapısal detaylarını doğrulamaktadır.
@@ -11989,7 +12044,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1090. [Hand Truck Dual Handler - Free CAD Drawings](https://freecadfloorplans.com/hand-truck-dual-handler/)
+### 1095. [Hand Truck Dual Handler - Free CAD Drawings](https://freecadfloorplans.com/hand-truck-dual-handler/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp taşıma arabasının teknik çizimini (görünüşlerini) temsil etmektedir.
@@ -12000,7 +12055,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1091. [Single Cylinder Hand Truck, 14" Cylinder - Valley Craft](https://valleycraft.com/product/single-cylinder-hand-truck-14-cylinder/)
+### 1096. [Single Cylinder Hand Truck, 14" Cylinder - Valley Craft](https://valleycraft.com/product/single-cylinder-hand-truck-14-cylinder/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, referans ürün olan tüp taşıma arabasının teknik çizimini ve ölçülendirme şemasını içermektedir.
@@ -12011,7 +12066,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1092. [Trolley Wheel Assembly | PPTX](https://www.slideshare.net/slideshow/trolley-wheel-assembly/64822411)
+### 1097. [Trolley Wheel Assembly | PPTX](https://www.slideshare.net/slideshow/trolley-wheel-assembly/64822411)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, tüp arabası mekanizmasının bir bileşeni olan tekerlek aksına ait teknik bir çizimdir.
@@ -12022,7 +12077,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1093. [Gas Bottle Trolleys Archives » D.O.T. Engineering](https://dotengineering.com.au/product-category/gas-bottle-trolleys/)
+### 1098. [Gas Bottle Trolleys Archives » D.O.T. Engineering](https://dotengineering.com.au/product-category/gas-bottle-trolleys/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, bir tüp taşıma arabasının teknik çizimini içermektedir ve temel işlevsellik ile yapısal bileşenler bakımından referans ürün ile doğrudan ilişkilidir.
@@ -12033,7 +12088,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1094. [Gas Cylinder Trolley](https://handle-it.com/gas-cylinder-trolley/)
+### 1099. [Gas Cylinder Trolley](https://handle-it.com/gas-cylinder-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki tüp taşıma arabasının benzer bir modeline ait teknik ölçülendirme çizimidir.
@@ -12044,7 +12099,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1095. [Gasoline Tanker Truck Dimensions – NKAXF](https://success.craigrobertdouglas.co.uk/gasoline-tanker-truck-dimensions/)
+### 1100. [Gasoline Tanker Truck Dimensions – NKAXF](https://success.craigrobertdouglas.co.uk/gasoline-tanker-truck-dimensions/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -12055,7 +12110,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1096. [🚚 GAS CYLINDER TRUCK 1/87 HO SCALE・ STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/various/gas-cylinder-truck-1-87-ho-scale)
+### 1101. [🚚 GAS CYLINDER TRUCK 1/87 HO SCALE・ STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/various/gas-cylinder-truck-1-87-ho-scale)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 91` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -12066,7 +12121,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1097. [26 Tons LPG Gas Road Transport Tank Truck Trailer - Fudeng Automobile ...](https://www.fudengtrailer.com/26T-LPG-Gas-Tanker-Trailer-pd43239020.html)
+### 1102. [26 Tons LPG Gas Road Transport Tank Truck Trailer - Fudeng Automobile ...](https://www.fudengtrailer.com/26T-LPG-Gas-Tanker-Trailer-pd43239020.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 89` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -12077,7 +12132,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1098. [gas cylinder dimensions](https://pwent.eu/en/gas-cylinder-dimensions/)
+### 1103. [gas cylinder dimensions](https://pwent.eu/en/gas-cylinder-dimensions/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 89` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -12088,7 +12143,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1099. [Dual Gas Cylinder Hand Truck | 9" Cylinder - Valley Craft](https://valleycraft.com/product/double-cylinder-hand-truck-9-cylinder-hand-brake/)
+### 1104. [Dual Gas Cylinder Hand Truck | 9" Cylinder - Valley Craft](https://valleycraft.com/product/double-cylinder-hand-truck-9-cylinder-hand-brake/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 91` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -12099,7 +12154,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1100. [Stainless Steel Fold-down Cylinder Hand Truck- Wuxi tongyang machinery ...](https://www.yinglift.com/product/HandT/45.html)
+### 1105. [Stainless Steel Fold-down Cylinder Hand Truck- Wuxi tongyang machinery ...](https://www.yinglift.com/product/HandT/45.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki tüp arabasının ölçülendirilmiş teknik resmini göstermektedir.
@@ -12110,7 +12165,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1101. [Bottle Hand Truck With Chain- Wuxi tongyang machinery technology co ...](https://www.yinglift.com/product/HandT/48.html)
+### 1106. [Bottle Hand Truck With Chain- Wuxi tongyang machinery technology co ...](https://www.yinglift.com/product/HandT/48.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki gaz silindiri taşıma arabasının teknik çizimini (ölçülendirilmiş plan ve görünüşlerini) göstermektedir.
@@ -12121,7 +12176,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1102. [Welding Cart](http://www.thompdale.com/weldingcart/weldingcart.htm)
+### 1107. [Welding Cart](http://www.thompdale.com/weldingcart/weldingcart.htm)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp arabasıyla aynı fonksiyona sahip bir kaynak tüpü taşıma arabasının teknik çizimidir.
@@ -12132,7 +12187,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1103. [AJD Gas Cylinder Trolley TY120B – Durable, Compact, and Ergonomic ...](https://www.proairductus.com/Gas-cylinder-trolley/1031029-ajd-gas-cylinder-trolley-ty120b-dimensions-910430mm-1-unit.html)
+### 1108. [AJD Gas Cylinder Trolley TY120B – Durable, Compact, and Ergonomic ...](https://www.proairductus.com/Gas-cylinder-trolley/1031029-ajd-gas-cylinder-trolley-ty120b-dimensions-910430mm-1-unit.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü 2, tüp arabasının teknik çizimlerini, ölçülerini ve farklı modellerini gösteren bir üretici katalog sayfasıdır.
@@ -12143,7 +12198,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1104. [Dan s custom welding tables gibbon mn high quality welding tables ...](https://www.artofit.org/image-gallery/385128205647425078/dan-s-custom-welding-tables-gibbon-mn-high-quality-welding-tables-welder-carts/)
+### 1109. [Dan s custom welding tables gibbon mn high quality welding tables ...](https://www.artofit.org/image-gallery/385128205647425078/dan-s-custom-welding-tables-gibbon-mn-high-quality-welding-tables-welder-carts/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 82` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp arabası ürününün farklı bir tasarımı ve imalat ölçülerini gösteren teknik bir çizimidir.
@@ -12154,7 +12209,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1105. [Build A Hand Truck](https://www.wcwelding.com/hand-truck.html)
+### 1110. [Build A Hand Truck](https://www.wcwelding.com/hand-truck.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp arabasının teknik çizim ve montaj şemasını temsil etmektedir.
@@ -12165,7 +12220,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1106. [Welding cart, Welding cart plans, Welding projects](https://www.pinterest.com/pin/238198267775715950/)
+### 1111. [Welding cart, Welding cart plans, Welding projects](https://www.pinterest.com/pin/238198267775715950/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz silindiri taşıma amacına hizmet eden farklı bir tüp arabası tasarımının teknik çizimidir.
@@ -12176,7 +12231,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1107. [Welding Cart](https://www.thompdale.com/weldingcart/weldingcart.htm)
+### 1112. [Welding Cart](https://www.thompdale.com/weldingcart/weldingcart.htm)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, kaynak tüpleri taşımak için tasarlanmış farklı konfigürasyonda bir tüp arabasının teknik çizimini göstermektedir.
@@ -12187,7 +12242,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1108. [Single G Size Oxy Trolley » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/product-2/)
+### 1113. [Single G Size Oxy Trolley » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/product-2/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp arabasının teknik resmini ve parça listesini göstermektedir.
@@ -12198,7 +12253,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1109. [Single Cylinder Hand Truck, 9" Cylinder - Valley Craft](https://valleycraft.com/product/single-cylinder-hand-truck-9-cylinder/)
+### 1114. [Single Cylinder Hand Truck, 9" Cylinder - Valley Craft](https://valleycraft.com/product/single-cylinder-hand-truck-9-cylinder/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp arabasının teknik çizimini göstermektedir ancak tasarım detayları farklılık göstermektedir.
@@ -12209,7 +12264,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1110. [Laramy Products Plastic Welding: Gas Welding Cart Plans](https://laramyproductsplasticweldingyakurodo.blogspot.com/2018/12/gas-welding-cart-plans.html)
+### 1115. [Laramy Products Plastic Welding: Gas Welding Cart Plans](https://laramyproductsplasticweldingyakurodo.blogspot.com/2018/12/gas-welding-cart-plans.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp arabası ürününün farklı görünümlerini ve ölçülerini içeren teknik bir çizimidir.
@@ -12220,7 +12275,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1111. [Gas Cylinder Lifting Trolley - G Size Oxygen/Acetylene - Arc-i Welding Industries](https://www.weld.com.au/product/gas-cylinder-lifting-trolley/)
+### 1116. [Gas Cylinder Lifting Trolley - G Size Oxygen/Acetylene - Arc-i Welding Industries](https://www.weld.com.au/product/gas-cylinder-lifting-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp arabasının teknik çizimini ve parça listesini detaylı bir şekilde göstermektedir.
@@ -12231,7 +12286,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1112. [4 Water Bottle Hand Truck | jimbosgarage](https://www.jimbosgarage.com/product-page/4-water-bottle-hand-truck)
+### 1117. [4 Water Bottle Hand Truck | jimbosgarage](https://www.jimbosgarage.com/product-page/4-water-bottle-hand-truck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referanstaki tek tüplü eğimli taşıma arabasından farklı olarak çoklu damacana taşıyan dört tekerlekli bir DIY yapım planını göstermektedir.
@@ -12242,7 +12297,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1113. [Cylinder Hand Trucks, Cylinder Trucks, Hand Trucks, Cylinder/Gas Trucks](https://gilmorekramer.com/carts-all-types/hand-trucks/large-liquid-gas-cylinder-cart.html)
+### 1118. [Cylinder Hand Trucks, Cylinder Trucks, Hand Trucks, Cylinder/Gas Trucks](https://gilmorekramer.com/carts-all-types/hand-trucks/large-liquid-gas-cylinder-cart.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görüntü, ilk görüntüdeki gaz tüpü taşıma arabasının benzer bir tasarımına ait teknik ölçümlü mühendislik çizimidir.
@@ -12253,7 +12308,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1114. [Figure 1 from Numerical Modeling of an Innovative Bipolar Plate Design ...](https://www.semanticscholar.org/paper/Numerical-Modeling-of-an-Innovative-Bipolar-Plate-Arbabi-Roshandel/b288a86002b737d1530046477c0f039390244a02/figure/0)
+### 1119. [Figure 1 from Numerical Modeling of an Innovative Bipolar Plate Design ...](https://www.semanticscholar.org/paper/Numerical-Modeling-of-an-Innovative-Bipolar-Plate-Arbabi-Roshandel/b288a86002b737d1530046477c0f039390244a02/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin önemli bir bileşeni olan akış alanı geometrilerini gösteren teknik çizimler içermektedir.
@@ -12264,7 +12319,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1115. [Effect of Terminal Design and Bipolar Plate Material on PEM Fuel Cell ...](https://www.scirp.org/html/6-6401220_28123.htm)
+### 1120. [Effect of Terminal Design and Bipolar Plate Material on PEM Fuel Cell ...](https://www.scirp.org/html/6-6401220_28123.htm)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin farklı bileşenlerini ve tasarım evrimini göstermektedir.
@@ -12275,7 +12330,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1116. [Toyota Hydrogen Fuel Cell Diagram](https://ar.inspiredpencil.com/pictures-2023/toyota-hydrogen-fuel-cell-diagram)
+### 1121. [Toyota Hydrogen Fuel Cell Diagram](https://ar.inspiredpencil.com/pictures-2023/toyota-hydrogen-fuel-cell-diagram)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de bir yakıt hücresi sisteminin temel bileşenlerini ve çalışma prensibini gösteren teknik diyagramlardır; ancak tasarım mimarileri farklı endüstriyel uygulamalara aittir.
@@ -12286,7 +12341,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1117. [China R&D Prototype Development SOLUTIONS For Hydrogen Fuel Cell ...](https://www.hfsinopower.com/hydrogen-fuel-cell-producs-solution)
+### 1122. [China R&D Prototype Development SOLUTIONS For Hydrogen Fuel Cell ...](https://www.hfsinopower.com/hydrogen-fuel-cell-producs-solution)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de bir yakıt hücresi sisteminin yapısal bileşenlerini ve teknik tasarım evrimini açıklayan teknik diyagramlardır.
@@ -12297,7 +12352,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1118. [OEM/ODM Hydrogen Fuel Cell Generator manufacturer, Hydrogen Fuel Cell ...](https://www.hfsinopower.com/hydrogen-fuel-cell-generator)
+### 1123. [OEM/ODM Hydrogen Fuel Cell Generator manufacturer, Hydrogen Fuel Cell ...](https://www.hfsinopower.com/hydrogen-fuel-cell-generator)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de hidrojen yakıt hücresi sisteminin mimarisini ve bileşenlerini teknik düzeyde açıklayan şematik ve yapısal dokümanlardır.
@@ -12308,7 +12363,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1119. [Hydrogen Fuel Cell Cars Diagram](https://ar.inspiredpencil.com/pictures-2023/hydrogen-fuel-cell-cars-diagram)
+### 1124. [Hydrogen Fuel Cell Cars Diagram](https://ar.inspiredpencil.com/pictures-2023/hydrogen-fuel-cell-cars-diagram)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de bir yakıt hücresi sisteminin yapısal bileşenlerini ve teknik tasarım evrimini detaylandıran teknik dokümantasyon niteliğindedir.
@@ -12319,7 +12374,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1120. [Review of Flow Field Designs for Polymer Electrolyte Membrane Fuel Cells](https://www.mdpi.com/1996-1073/16/10/4207)
+### 1125. [Review of Flow Field Designs for Polymer Electrolyte Membrane Fuel Cells](https://www.mdpi.com/1996-1073/16/10/4207)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik tasarım ve akış şemalarını içeren dokümantasyonel içeriklerdir.
@@ -12330,7 +12385,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1121. [Comparative Studies of Three-Dimensional Complex Flow Field Designs in ...](https://www.mdpi.com/1996-1073/18/9/2165)
+### 1126. [Comparative Studies of Three-Dimensional Complex Flow Field Designs in ...](https://www.mdpi.com/1996-1073/18/9/2165)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görseldeki yakıt hücresi sisteminin temel çalışma prensibini ve mikroyapısal bileşenlerini gösteren teknik bir diyagramdır.
@@ -12341,7 +12396,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1122. [Performance and Limitations of 3D-Printed Bipolar Plates in Fuel Cells ...](https://iopscience.iop.org/article/10.1149/2.0091504jss)
+### 1127. [Performance and Limitations of 3D-Printed Bipolar Plates in Fuel Cells ...](https://iopscience.iop.org/article/10.1149/2.0091504jss)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin evrimini gösterirken, aday görsel bu sistemin temel bileşeni olan yakıt hücresi yığınının teknik bir şemasını ve çalışma prensibini sunmaktadır.
@@ -12352,7 +12407,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1123. [Proton Exchange Membrane Fuel Cell, PEMFC, Stack Fuel Cell System](https://www.mr-cfd.com/shop/proton-exchange-membrane-fuel-cell-pemfc/)
+### 1128. [Proton Exchange Membrane Fuel Cell, PEMFC, Stack Fuel Cell System](https://www.mr-cfd.com/shop/proton-exchange-membrane-fuel-cell-pemfc/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik analizini ve bileşen yapısını ele alan mühendislik dokümantasyonlarıdır.
@@ -12363,7 +12418,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1124. [The Building Blocks of Proton Exchange Membrane Fuel Cells | IDTechEx ...](https://www.idtechex.com/ko/research-article/the-building-blocks-of-proton-exchange-membrane-fuel-cells/34036)
+### 1129. [The Building Blocks of Proton Exchange Membrane Fuel Cells | IDTechEx ...](https://www.idtechex.com/ko/research-article/the-building-blocks-of-proton-exchange-membrane-fuel-cells/34036)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, GenCore yakıt hücresi sisteminin genel yapısı ile bu sistemin temelini oluşturan PEMFC yığınının teknik detaylarını ve bileşenlerini temsil etmektedir.
@@ -12374,7 +12429,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1125. [New Patent Innovation Brings Enhanced Reliability to Hydrogen Fuel ...](https://energynews.biz/new-patent-innovation-brings-enhanced-reliability-to-hydrogen-fuel-cells-for-vehicles/)
+### 1130. [New Patent Innovation Brings Enhanced Reliability to Hydrogen Fuel ...](https://energynews.biz/new-patent-innovation-brings-enhanced-reliability-to-hydrogen-fuel-cells-for-vehicles/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip yakıt hücresi sistemi bileşenlerinin teknik yapısını ve tasarım evrimini gösteren mühendislik dokümantasyonudur.
@@ -12385,7 +12440,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1126. [Figure 2 from 3D-printed fuel-cell bipolar plates for evaluating flow ...](https://www.semanticscholar.org/paper/3D-printed-fuel-cell-bipolar-plates-for-evaluating-Piri-Bi/70a5c7eb05727f22633c695e5bb5c6d41e09e2b6/figure/2)
+### 1131. [Figure 2 from 3D-printed fuel-cell bipolar plates for evaluating flow ...](https://www.semanticscholar.org/paper/3D-printed-fuel-cell-bipolar-plates-for-evaluating-Piri-Bi/70a5c7eb05727f22633c695e5bb5c6d41e09e2b6/figure/2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin genel tasarım evrimini gösterirken, aday görsel bu sistemin temelini oluşturan anot plakası ve hücre katmanlarının teknik montaj detaylarını sergilemektedir.
@@ -12396,7 +12451,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1127. [Generative Design Powers Hydrogen Fuel Cell Development](https://www.comsol.it/story/generative-design-puts-hydrogen-fuel-cell-development-in-high-gear-116191)
+### 1132. [Generative Design Powers Hydrogen Fuel Cell Development](https://www.comsol.it/story/generative-design-puts-hydrogen-fuel-cell-development-in-high-gear-116191)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel paket tasarımını gösterirken, Görsel 2 bu sistemin içinde yer alan temel bileşenlerden biri olan katot akış alanı ve membran yapısını detaylandıran teknik bir şemadır.
@@ -12407,7 +12462,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1128. [Generative Design Puts Hydrogen Fuel Cell Development In High Gear ...](https://fuelcellsworks.com/news/generative-design-puts-hydrogen-fuel-cell-development-in-high-gear/)
+### 1133. [Generative Design Puts Hydrogen Fuel Cell Development In High Gear ...](https://fuelcellsworks.com/news/generative-design-puts-hydrogen-fuel-cell-development-in-high-gear/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan hidrojen gaz dağıtım plakası veya bipolar plakayı temsil eden teknik bir mekanik parçadır.
@@ -12418,7 +12473,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1129. [Fuel Cells Jolt Plastics Innovation | Plastics Technology](https://www.ptonline.com/articles/fuel-cells-jolt-plastics-innovation)
+### 1134. [Fuel Cells Jolt Plastics Innovation | Plastics Technology](https://www.ptonline.com/articles/fuel-cells-jolt-plastics-innovation)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin evrimini gösterirken, aday görsel bu sistemin temelini oluşturan yakıt hücresi yığınının teknik bir şemasını sunmaktadır.
@@ -12429,7 +12484,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1130. [Ultra-Thin Stainless Steel Bipolar Plate for PEM Fuel Cells | Materials ...](https://www.huaxiao-ss.com/blogs-news/industry-news/stainless-steel-bipolar-plate-pem-fuel-cell.html)
+### 1135. [Ultra-Thin Stainless Steel Bipolar Plate for PEM Fuel Cells | Materials ...](https://www.huaxiao-ss.com/blogs-news/industry-news/stainless-steel-bipolar-plate-pem-fuel-cell.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Referans görsel yakıt hücresi sisteminin genel yapısını gösterirken, aday görsel bu sistemlerin temel bileşeni olan bipolar plakayı teknik bir detay olarak temsil etmektedir.
@@ -12440,7 +12495,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1131. [Figure 1 from 3D-printed fuel-cell bipolar plates for evaluating flow ...](https://www.semanticscholar.org/paper/3D-printed-fuel-cell-bipolar-plates-for-evaluating-Piri-Bi/70a5c7eb05727f22633c695e5bb5c6d41e09e2b6/figure/0)
+### 1136. [Figure 1 from 3D-printed fuel-cell bipolar plates for evaluating flow ...](https://www.semanticscholar.org/paper/3D-printed-fuel-cell-bipolar-plates-for-evaluating-Piri-Bi/70a5c7eb05727f22633c695e5bb5c6d41e09e2b6/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerinin tasarım evrimini ve teknik geliştirmelerini (bipolar plakalar ve sistem mimarisi) belgelemektedir.
@@ -12451,7 +12506,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1132. [Figure 1 from Flow Field Design for Scaled-Up Proton Exchange Membrane ...](https://www.semanticscholar.org/paper/Flow-Field-Design-for-Scaled-Up-Proton-Exchange-YogeshaS-Ghosh/1154bf46aa1bdb620a5f46548b36838c969b6cb5/figure/0)
+### 1137. [Figure 1 from Flow Field Design for Scaled-Up Proton Exchange Membrane ...](https://www.semanticscholar.org/paper/Flow-Field-Design-for-Scaled-Up-Proton-Exchange-YogeshaS-Ghosh/1154bf46aa1bdb620a5f46548b36838c969b6cb5/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de bir yakıt hücresi sisteminin farklı seviyelerini (biri sistem bütünleşik tasarımı, diğeri ise hücre düzeyindeki teknik şemayı) temsil etmektedir.
@@ -12462,7 +12517,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1133. [How To Prepare Proton Exchange Membrane at Taj Wheatley blog](https://storage.googleapis.com/dwbtmwpvfobfue/how-to-prepare-proton-exchange-membrane.html)
+### 1138. [How To Prepare Proton Exchange Membrane at Taj Wheatley blog](https://storage.googleapis.com/dwbtmwpvfobfue/how-to-prepare-proton-exchange-membrane.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de hidrojen yakıt hücresi sistemlerinin çalışma prensiplerini ve bileşenlerini teknik düzeyde açıklayan şematik anlatımlardır.
@@ -12473,7 +12528,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1134. [The Building Blocks of Proton Exchange Membrane Fuel Cells | IDTechEx ...](https://www.idtechex.com/it/research-article/the-building-blocks-of-proton-exchange-membrane-fuel-cells/34036)
+### 1139. [The Building Blocks of Proton Exchange Membrane Fuel Cells | IDTechEx ...](https://www.idtechex.com/it/research-article/the-building-blocks-of-proton-exchange-membrane-fuel-cells/34036)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de GenCore yakıt hücresi sisteminin temel bileşenlerini ve çalışma prensibini teknik düzeyde açıklamaktadır.
@@ -12484,7 +12539,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1135. [Research on Design and Optimization of Large Metal Bipolar Plate ...](https://www.mdpi.com/2071-1050/15/15/12002)
+### 1140. [Research on Design and Optimization of Large Metal Bipolar Plate ...](https://www.mdpi.com/2071-1050/15/15/12002)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel tasarımını gösterirken, Görsel 2 bu sistemin içerisinde kullanılan bir yakıt hücresi yığını (stack) bileşeni olan conta ve membran düzeneğini detaylandırmaktadır.
@@ -12495,7 +12550,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1136. [Fuel cell stack compression systems, and fuel cell stacks and fuel cell ...](https://eureka.patsnap.com/patent-US20060093890A1)
+### 1141. [Fuel cell stack compression systems, and fuel cell stacks and fuel cell ...](https://eureka.patsnap.com/patent-US20060093890A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sistemi genel tasarımını gösterirken, aday görsel bu sistemin içindeki kritik bir bileşen olan yakıt hücresi yığınının (stack) teknik çizimidir.
@@ -12506,7 +12561,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1137. [Large Series Production Of Metallic Bipolar Plates For Fuel Cell – JENNKR](https://vibe.fotokaltner.de/large-series-production-of-metallic-bipolar-plates-for-fuel-cell/)
+### 1142. [Large Series Production Of Metallic Bipolar Plates For Fuel Cell – JENNKR](https://vibe.fotokaltner.de/large-series-production-of-metallic-bipolar-plates-for-fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2'deki bipolar plakalar, yakıt hücresi sisteminin temel bir bileşeni olup, referans görselindeki yakıt hücresi yığını (stack cells) ile doğrudan ilişkilidir.
@@ -12517,7 +12572,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1138. [Fuel-cell end plate - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20210305616A1)
+### 1143. [Fuel-cell end plate - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20210305616A1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, bir yakıt hücresi sisteminin temelini oluşturan yakıt hücresi yığınına (stack) ait teknik bir patent çizimidir.
@@ -12528,7 +12583,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1139. [Proton Exchange Membrane Fuel Cell Stack Guide](https://www.pureguard.net/proton-exchange-membrane-fuel-cell-9/)
+### 1144. [Proton Exchange Membrane Fuel Cell Stack Guide](https://www.pureguard.net/proton-exchange-membrane-fuel-cell-9/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de GenCore yakıt hücresi sisteminin çalışma prensibine ve PEM (Proton Değişim Membranı) teknolojisine dayalı teknik bileşenlerini temsil etmektedir.
@@ -12539,7 +12594,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1140. [Fuel cell stack redesign and component integration radically increase ...](https://www.cell.com/joule/fulltext/S2542-4351(23)00495-6)
+### 1145. [Fuel cell stack redesign and component integration radically increase ...](https://www.cell.com/joule/fulltext/S2542-4351(23)00495-6)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -12550,7 +12605,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1141. [A Review on the Long-Term Performance of Proton Exchange Membrane Fuel ...](https://www.mdpi.com/1996-1073/15/14/5081)
+### 1146. [A Review on the Long-Term Performance of Proton Exchange Membrane Fuel ...](https://www.mdpi.com/1996-1073/15/14/5081)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sisteminin temelini oluşturan katmanlı yapısal şemayı teknik bir çizim olarak açıklamaktadır.
@@ -12561,7 +12616,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1142. [A Review of Mathematical Modeling of Proton Exchange Membrane and ...](https://www.fuelcellstore.com/blog-section/component-information/mathematical-modeling-pem-membrane-dmfc)
+### 1147. [A Review of Mathematical Modeling of Proton Exchange Membrane and ...](https://www.fuelcellstore.com/blog-section/component-information/mathematical-modeling-pem-membrane-dmfc)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (2D Teknik Çizim / CAD Şeması tespit edildi) + Teknik Kaynak Doğrulaması.
@@ -12572,7 +12627,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1143. [Layout And Operation Of A Typical Pem Fuel Cell Stack - Fuel Cell Stack ...](https://www.pngkey.com/download/u2w7i1i1o0y3t4i1_layout-and-operation-of-a-typical-pem-fuel/)
+### 1148. [Layout And Operation Of A Typical Pem Fuel Cell Stack - Fuel Cell Stack ...](https://www.pngkey.com/download/u2w7i1i1o0y3t4i1_layout-and-operation-of-a-typical-pem-fuel/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, GenCore sisteminin endüstriyel uygulama seviyesinden yakıt hücresi yığınının temel elektrokimyasal çalışma prensibine geçiş yaparak aynı teknolojik altyapıyı farklı teknik seviyelerde temsil etmektedir.
@@ -12583,7 +12638,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1144. [Recent Advances on PEM Fuel Cells: From Key Materials to Membrane ...](https://www.x-mol.com/paper/1692220787262246912?adv)
+### 1149. [Recent Advances on PEM Fuel Cells: From Key Materials to Membrane ...](https://www.x-mol.com/paper/1692220787262246912?adv)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve tasarım evrimini teknik detaylarıyla temsil etmektedir.
@@ -12594,7 +12649,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1145. [Fuel Cell And Chemical Engineering at Bessie Humble blog](https://storage.googleapis.com/dryjkbagszldhe/fuel-cell-and-chemical-engineering.html)
+### 1150. [Fuel Cell And Chemical Engineering at Bessie Humble blog](https://storage.googleapis.com/dryjkbagszldhe/fuel-cell-and-chemical-engineering.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin endüstriyel tasarım evrimini, aday görsel ise bu sistemin temel çalışma prensibini gösteren şematik bir teknik çizimdir; her ikisi de aynı teknolojinin farklı düzeydeki (sistem vs. temel bileşen) temsilidir.
@@ -12605,7 +12660,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1146. [The Building Blocks of Proton Exchange Membrane Fuel Cells | IDTechEx ...](https://www.idtechex.com/en/research-article/the-building-blocks-of-proton-exchange-membrane-fuel-cells/34036)
+### 1151. [The Building Blocks of Proton Exchange Membrane Fuel Cells | IDTechEx ...](https://www.idtechex.com/en/research-article/the-building-blocks-of-proton-exchange-membrane-fuel-cells/34036)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik yapısını ve bileşenlerini detaylandıran ilgili teknik dokümanlardır.
@@ -12616,7 +12671,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1147. [Optimizing High-Temperature PEM Fuel Cell Performance](https://www.pureguard.net/optimizing-pem-fuel-cell-performance/)
+### 1152. [Optimizing High-Temperature PEM Fuel Cell Performance](https://www.pureguard.net/optimizing-pem-fuel-cell-performance/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de GenCore tasarımı ve yüksek sıcaklık PEM yakıt hücresi sistemlerinin teknik bileşenlerini ve gelişim süreçlerini temsil etmektedir.
@@ -12627,7 +12682,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1148. [(PDF) Modeling, Simulation and Experimental Performance Analysis of PEM ...](https://www.researchgate.net/publication/330941021_Modeling_Simulation_and_Experimental_Performance_Analysis_of_PEM_Fuel_Cell)
+### 1153. [(PDF) Modeling, Simulation and Experimental Performance Analysis of PEM ...](https://www.researchgate.net/publication/330941021_Modeling_Simulation_and_Experimental_Performance_Analysis_of_PEM_Fuel_Cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik tasarımını, evrimini ve şematik diyagramlarını içeren dokümantasyonel içeriklerdir.
@@ -12638,7 +12693,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1149. [Hydrogen Fuel Cell Cars Diagram Schematic Diagram Of Reformed Hydrogen](https://narodnatribuna.info/lists/h/hydrogen-fuel-cell-cars-diagram/)
+### 1154. [Hydrogen Fuel Cell Cars Diagram Schematic Diagram Of Reformed Hydrogen](https://narodnatribuna.info/lists/h/hydrogen-fuel-cell-cars-diagram/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sisteminin evrimsel tasarımı ve bileşen yapısı hakkında teknik bilgi sunan profesyonel mühendislik dokümantasyonlarıdır.
@@ -12649,7 +12704,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1150. [30W hydrogen fuel cell electric generator,PEM Fuel Cell Stack](https://www.vet-china.com/30w-hydrogen-fuel-cell-electric-generatorpem-fuel-cell-stack.html/)
+### 1155. [30W hydrogen fuel cell electric generator,PEM Fuel Cell Stack](https://www.vet-china.com/30w-hydrogen-fuel-cell-electric-generatorpem-fuel-cell-stack.html/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin evrimini ve genel yerleşimini gösterirken, aday görsel bu sistemin temelini oluşturan PEM yakıt hücresi yığınının teknik şemasını sunmaktadır.
@@ -12660,7 +12715,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1151. [Fuel Cell Manufacturing | Coherent](https://www.coherent.com/industrial-solutions/automotive-energy-solution/automotive-manufacturing/fuel-cell-manufacturing)
+### 1156. [Fuel Cell Manufacturing | Coherent](https://www.coherent.com/industrial-solutions/automotive-energy-solution/automotive-manufacturing/fuel-cell-manufacturing)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, bir yakıt hücresi sisteminin temel bileşeni olan metal bir bipolar plaka veya akış alanı plakasını göstermektedir, bu da referans görseldeki yakıt hücresi sistemi ile doğrudan ilişkilidir.
@@ -12671,7 +12726,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1152. [Adhesives and Sealants Play Crucial Role in Hydrogen-Based Fuel Cell ...](https://adhesives.org/adhesives-and-sealants-play-crucial-role-in-hydrogen-based-fuel-cell-assembly/)
+### 1157. [Adhesives and Sealants Play Crucial Role in Hydrogen-Based Fuel Cell ...](https://adhesives.org/adhesives-and-sealants-play-crucial-role-in-hydrogen-based-fuel-cell-assembly/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, bir yakıt hücresi sisteminin temelini oluşturan membran elektrot tertibatı ve bipolar plaka bileşenlerini gösteren teknik bir şematiktir.
@@ -12682,7 +12737,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1153. [Technical 3D exploded view of PEM electrolyzer cell showing membrane ...](https://stock.adobe.com/images/technical-3d-exploded-view-of-pem-electrolyzer-cell-showing-membrane-anode-and-cathode-layers-green-hydrogen-production-diagram-minimalist-white-background-8k/1906881948)
+### 1158. [Technical 3D exploded view of PEM electrolyzer cell showing membrane ...](https://stock.adobe.com/images/technical-3d-exploded-view-of-pem-electrolyzer-cell-showing-membrane-anode-and-cathode-layers-green-hydrogen-production-diagram-minimalist-white-background-8k/1906881948)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 shows an exploded technical diagram of a PEM fuel cell internal stack component, whereas Image 1 illustrates the complete GenCore fuel cell system housing and evolution.
@@ -12693,7 +12748,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1154. [Technical 3D exploded view of PEM electrolyzer cell showing membrane ...](https://stock.adobe.com/images/technical-3d-exploded-view-of-pem-electrolyzer-cell-showing-membrane-anode-and-cathode-layers-green-hydrogen-production-diagram-minimalist-white-background-8k/1906881999)
+### 1159. [Technical 3D exploded view of PEM electrolyzer cell showing membrane ...](https://stock.adobe.com/images/technical-3d-exploded-view-of-pem-electrolyzer-cell-showing-membrane-anode-and-cathode-layers-green-hydrogen-production-diagram-minimalist-white-background-8k/1906881999)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing the complete GenCore system design evolution and Image 2 illustrating the internal PEM fuel cell stack components.
@@ -12704,7 +12759,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1155. [Segmented Polymer Electrolyte Membrane Fuel Cells—A Review – FHPIP](https://club-london.de/segmented-polymer-electrolyte-membrane-fuel-cellsa-review/)
+### 1160. [Segmented Polymer Electrolyte Membrane Fuel Cells—A Review – FHPIP](https://club-london.de/segmented-polymer-electrolyte-membrane-fuel-cellsa-review/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** While Image 1 shows a complete GenCore fuel cell system assembly and cabinet design, Image 2 details the internal membrane electrode assembly (MEA) and cell components, making them technologically related parts of the same fuel cell system domain.
@@ -12715,7 +12770,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1156. [Polymer Electrolyte Membrane , Membranes – NIXLI](https://esslinger-fruehling.de/polymer-electrolyte-membrane-membranes/)
+### 1161. [Polymer Electrolyte Membrane , Membranes – NIXLI](https://esslinger-fruehling.de/polymer-electrolyte-membrane-membranes/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** While Image 1 depicts an assembled GenCore fuel cell system unit and table, Image 2 illustrates the fundamental electrochemical working principle and internal membrane structure of a fuel cell.
@@ -12726,7 +12781,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1157. [A Review of Water Management in Polymer Electrolyte Membrane Fuel Cells](https://www.mdpi.com/1996-1073/2/4/1057)
+### 1162. [A Review of Water Management in Polymer Electrolyte Membrane Fuel Cells](https://www.mdpi.com/1996-1073/2/4/1057)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed technical schematic of the internal single cell components (PEM fuel cell) that make up the overall fuel cell system shown in Image 1.
@@ -12737,7 +12792,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1158. [Proton Exchange Membrane Fuel Cell Catalyst Layer Degradation ...](https://www.mdpi.com/2073-4344/15/1/97)
+### 1163. [Proton Exchange Membrane Fuel Cell Catalyst Layer Degradation ...](https://www.mdpi.com/2073-4344/15/1/97)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 1 shows a complete GenCore fuel cell system design evolution, while Image 2 illustrates the internal components and operational principle of a proton exchange membrane fuel cell stack used within such systems.
@@ -12748,7 +12803,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1159. [Proton Exchange Membrane Fuel Cell Diagram](https://www.pinterest.com/pin/proton-exchange-membrane-fuel-cell--479211216591043914/)
+### 1164. [Proton Exchange Membrane Fuel Cell Diagram](https://www.pinterest.com/pin/proton-exchange-membrane-fuel-cell--479211216591043914/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing system-level GenCore design evolution and Image 2 illustrating the fundamental internal components of a PEM fuel cell.
@@ -12759,7 +12814,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1160. [Proton Exchange Membrane Fuel Cell Diagram Poster | Zazzle](https://www.zazzle.com/proton_exchange_membrane_fuel_cell_diagram_poster-228081772213125610)
+### 1165. [Proton Exchange Membrane Fuel Cell Diagram Poster | Zazzle](https://www.zazzle.com/proton_exchange_membrane_fuel_cell_diagram_poster-228081772213125610)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed technical diagram of a proton exchange membrane fuel cell, which is the foundational component of the fuel cell system shown in Image 1.
@@ -12770,7 +12825,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1161. [Mea Fuel Cell Design at Clifton Curran blog](https://storage.googleapis.com/dpsaiqugmhhdke/mea-fuel-cell-design.html)
+### 1166. [Mea Fuel Cell Design at Clifton Curran blog](https://storage.googleapis.com/dpsaiqugmhhdke/mea-fuel-cell-design.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 is an exploded technical diagram of a fuel cell component (PEM fuel cell stack) which is directly related to the GenCore fuel cell system shown in Image 1.
@@ -12781,7 +12836,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1162. [Fuel cell stack redesign and component integration radically increase ...](https://www.cell.com/joule/fulltext/S2542-4351(23)00495-6?uuid=uuid:afc6da46-5468-45ff-8043-dd5bbe16b641)
+### 1167. [Fuel cell stack redesign and component integration radically increase ...](https://www.cell.com/joule/fulltext/S2542-4351(23)00495-6?uuid=uuid:afc6da46-5468-45ff-8043-dd5bbe16b641)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing the evolution of a GenCore fuel cell enclosure system and Image 2 displaying technical micro-structural details of fuel cell components (PEM, GDL, etc.).
@@ -12792,7 +12847,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1163. [PPT - PEM Fuel Cell Stack Sealing PowerPoint Presentation, free ...](https://www.slideserve.com/Mercy/pem-fuel-cell-stack-sealing-powerpoint-ppt-presentation)
+### 1168. [PPT - PEM Fuel Cell Stack Sealing PowerPoint Presentation, free ...](https://www.slideserve.com/Mercy/pem-fuel-cell-stack-sealing-powerpoint-ppt-presentation)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing the complete system enclosure evolution and Image 2 illustrating the internal component breakdown of a fuel cell stack.
@@ -12803,7 +12858,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1164. [İki kutuplu plaka geometri. Projesi](https://dizini.net/proje/83688/index.html)
+### 1169. [İki kutuplu plaka geometri. Projesi](https://dizini.net/proje/83688/index.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 shows a technical CAD drawing of a bipolar plate flow field, which is a core internal component of the fuel cell system shown in Image 1.
@@ -12814,7 +12869,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1165. [Structure Of The PEM Fuel Cell Stack | Best Photoetching Factory 2024](https://tmnetch.com/whats-the-structure-of-the-pem-fuel-cell-stack/)
+### 1170. [Structure Of The PEM Fuel Cell Stack | Best Photoetching Factory 2024](https://tmnetch.com/whats-the-structure-of-the-pem-fuel-cell-stack/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 illustrates an exploded technical diagram of a fuel cell component (membrane electrode assembly and bipolar plates), which is a related sub-system of the overall fuel cell system shown in Image 1.
@@ -12825,7 +12880,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1166. [Labelled Diagram Of Hydrogen Fuel Cell](https://ar.inspiredpencil.com/pictures-2023/labelled-diagram-of-hydrogen-fuel-cell)
+### 1171. [Labelled Diagram Of Hydrogen Fuel Cell](https://ar.inspiredpencil.com/pictures-2023/labelled-diagram-of-hydrogen-fuel-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** While Image 1 depicts a complete GenCore fuel cell system assembly and Image 2 illustrates the internal working diagram of a hydrogen fuel cell, both fundamentally represent the same core technology.
@@ -12836,7 +12891,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1167. [Scheme showing fuel-cell components, unit cell cross-section of the Nth ...](https://www.researchgate.net/figure/Scheme-showing-fuel-cell-components-unit-cell-cross-section-of-the-Nth-unit-cell-in-a_fig4_307912066)
+### 1172. [Scheme showing fuel-cell components, unit cell cross-section of the Nth ...](https://www.researchgate.net/figure/Scheme-showing-fuel-cell-components-unit-cell-cross-section-of-the-Nth-unit-cell-in-a_fig4_307912066)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing the complete GenCore design evolution and system integration, while Image 2 illustrates the underlying component-level technical diagram of a PEM fuel cell unit.
@@ -12847,7 +12902,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1168. [Generative Design Powers Hydrogen Fuel Cell Development](https://www.comsol.com/story/generative-design-puts-hydrogen-fuel-cell-development-in-high-gear-116191)
+### 1173. [Generative Design Powers Hydrogen Fuel Cell Development](https://www.comsol.com/story/generative-design-puts-hydrogen-fuel-cell-development-in-high-gear-116191)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed cross-sectional technical diagram of a fuel cell component, perfectly complementing the system-level overview in Image 1.
@@ -12858,7 +12913,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1169. [Figure 1 - from PEM fuel cell as a membrane reactor](https://www.academia.edu/figures/33443596/figure-1-schematic-representation-of-the-pem-fuel-cell-cross)
+### 1174. [Figure 1 - from PEM fuel cell as a membrane reactor](https://www.academia.edu/figures/33443596/figure-1-schematic-representation-of-the-pem-fuel-cell-cross)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Although Image 1 depicts a complete GenCore fuel cell system enclosure and specifications, and Image 2 shows a microscopic technical diagram of an individual proton-exchange membrane fuel cell stack layer, both fundamentally represent the same overall technology (Yakıt hücresi sistemi).
@@ -12869,7 +12924,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1170. [Proton Exchange Membrane Fuel Cell Bipolar Plate Analyses by GD-OES and ...](https://www.horiba.com/int/scientific/applications/energy/pages/proton-exchange-membrane-fuel-cell-bipolar-plate-analyses-by-gd-oes-and-raman/)
+### 1175. [Proton Exchange Membrane Fuel Cell Bipolar Plate Analyses by GD-OES and ...](https://www.horiba.com/int/scientific/applications/energy/pages/proton-exchange-membrane-fuel-cell-bipolar-plate-analyses-by-gd-oes-and-raman/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 displays a detailed technical schematic of a PEM fuel cell stack, which is the core internal component of the fuel cell system shown in Image 1.
@@ -12880,7 +12935,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1171. [Innovative Fuel Cells Enabled by Ion Exchange Membranes](https://www.nafion.com/en/support/white-papers/membranes-for-fuel-cells-white-paper)
+### 1176. [Innovative Fuel Cells Enabled by Ion Exchange Membranes](https://www.nafion.com/en/support/white-papers/membranes-for-fuel-cells-white-paper)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 displays a schematic diagram of a Proton Exchange Membrane (PEM) fuel cell, which details the core electrochemical components of the fuel cell system shown in Image 1.
@@ -12891,7 +12946,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1172. [Advances in Low Pt Loading Membrane Electrode Assembly for Proton ...](https://www.mdpi.com/1420-3049/28/2/773)
+### 1177. [Advances in Low Pt Loading Membrane Electrode Assembly for Proton ...](https://www.mdpi.com/1420-3049/28/2/773)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed technical schematic of the internal membrane electrode assembly (MEA) of a fuel cell, complementing the system-level design shown in Image 1.
@@ -12902,7 +12957,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1173. [Proton Exchange Membrane Fuel Cell Bipolar Plate Analyses by GD-OES and ...](https://www.horiba.com/deu/scientific/applications/energy/pages/proton-exchange-membrane-fuel-cell-bipolar-plate-analyses-by-gd-oes-and-raman/)
+### 1178. [Proton Exchange Membrane Fuel Cell Bipolar Plate Analyses by GD-OES and ...](https://www.horiba.com/deu/scientific/applications/energy/pages/proton-exchange-membrane-fuel-cell-bipolar-plate-analyses-by-gd-oes-and-raman/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing the complete GenCore system design evolution and Image 2 showing a detailed technical breakdown of a proton exchange membrane (PEM) fuel cell stack.
@@ -12913,7 +12968,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1174. [Fuel Cell Electrolyte Membrane at Leonel Muncy blog](https://storage.googleapis.com/dgthcqveerpwke/fuel-cell-electrolyte-membrane.html)
+### 1179. [Fuel Cell Electrolyte Membrane at Leonel Muncy blog](https://storage.googleapis.com/dgthcqveerpwke/fuel-cell-electrolyte-membrane.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed explanatory technical diagram of the internal components of a fuel cell system, matching the functional domain of the reference system.
@@ -12924,7 +12979,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1175. [PPT - Fuel Cell System Design (1) PowerPoint Presentation, free ...](https://www.slideserve.com/zorana/fuel-cell-system-design-1)
+### 1180. [PPT - Fuel Cell System Design (1) PowerPoint Presentation, free ...](https://www.slideserve.com/zorana/fuel-cell-system-design-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 shows an exploded technical diagram of a fuel cell stack, which is the core internal component of the fuel cell system shown in Image 1.
@@ -12935,7 +12990,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1176. [Hydrogen Fuel Cell Stack](https://animalia-life.club/qa/pictures/hydrogen-fuel-cell-stack)
+### 1181. [Hydrogen Fuel Cell Stack](https://animalia-life.club/qa/pictures/hydrogen-fuel-cell-stack)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** While Image 1 shows a complete GenCore fuel cell system enclosure and evolutionary data, Image 2 provides a detailed technical schematic of the internal fuel cell stack components, making them conceptually and functionally related.
@@ -12946,7 +13001,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1177. [China 12v Pemfc Stack Supplier, Manufacturer - Vet](https://www.vet-china.com/hydrogen-fuel-cell-12v-pemfc-stack-60w-hydrogen-fuel-cell.html/)
+### 1182. [China 12v Pemfc Stack Supplier, Manufacturer - Vet](https://www.vet-china.com/hydrogen-fuel-cell-12v-pemfc-stack-60w-hydrogen-fuel-cell.html/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed technical exploded view of the fuel cell stack internal components, which directly relates to the GenCore fuel cell system shown in the reference image.
@@ -12957,7 +13012,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1178. [Direct Methanol Fuel Cell Hardware](https://www.fuelcellstore.com/direct-methanol-fuel-cell-hardware-test-cell)
+### 1183. [Direct Methanol Fuel Cell Hardware](https://www.fuelcellstore.com/direct-methanol-fuel-cell-hardware-test-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 shows a technical exploded-view diagram of a fuel cell core stack, which represents the internal functional component of the fuel cell system shown in Image 1.
@@ -12968,7 +13023,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1179. [How to Build a Fuel Cell](https://www.fuelcellstore.com/blog-section/how-to-build-a-fuel-cell)
+### 1184. [How to Build a Fuel Cell](https://www.fuelcellstore.com/blog-section/how-to-build-a-fuel-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Both images depict fuel cell technology, with Image 1 showing the complete GenCore system design evolution and Image 2 providing a detailed technical schematic of internal components like the membrane electrode assembly and flow channels.
@@ -12979,7 +13034,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1180. [PEM Fuel Cell Hardware](https://www.fuelcellstore.com/pem-fuel-cell-hardware-test-stack)
+### 1185. [PEM Fuel Cell Hardware](https://www.fuelcellstore.com/pem-fuel-cell-hardware-test-stack)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed technical exploded view of the internal fuel cell stack components, directly supporting the system-level design shown in the reference image.
@@ -12990,7 +13045,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1181. [Bipolar Plate Geometry DWG Block for AutoCAD | Designs CAD](https://designscad.com/downloads/bipolar-plate-geometry-dwg-block-for-autocad/)
+### 1186. [Bipolar Plate Geometry DWG Block for AutoCAD | Designs CAD](https://designscad.com/downloads/bipolar-plate-geometry-dwg-block-for-autocad/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 displays a technical CAD drawing of a serpentine flow field bipolar plate, which is a core internal component of the fuel cell system shown in Image 1.
@@ -13001,7 +13056,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1182. [3-In-1 Pem Fuel Cell/Redox Flow Cell Hardware – BLGQMG](https://cecpu.org/3in1-pem-fuel-cellredox-flow-cell-hardware/)
+### 1187. [3-In-1 Pem Fuel Cell/Redox Flow Cell Hardware – BLGQMG](https://cecpu.org/3in1-pem-fuel-cellredox-flow-cell-hardware/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed schematic and operational principle of a PEM fuel cell, perfectly complementing the system-level design shown in the reference image.
@@ -13012,7 +13067,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1183. [Toyota Fuel Cell Stack Design at Samantha Tennant blog](https://storage.googleapis.com/dqpgyfraoselee/toyota-fuel-cell-stack-design.html)
+### 1188. [Toyota Fuel Cell Stack Design at Samantha Tennant blog](https://storage.googleapis.com/dqpgyfraoselee/toyota-fuel-cell-stack-design.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 illustrates an exploded technical diagram of a fuel cell stack, which is the core internal component belonging to the broader fuel cell system shown in Image 1.
@@ -13023,7 +13078,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1184. [Proton Exchange Membrane Stack Price | OEM & Wholesale Guide](https://heletitaniumhydrogen.com/compare-proton-exchange-membrane-stack-price/)
+### 1189. [Proton Exchange Membrane Stack Price | OEM & Wholesale Guide](https://heletitaniumhydrogen.com/compare-proton-exchange-membrane-stack-price/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing the complete GenCore system design evolution and Image 2 providing a detailed technical diagram of a Membrane Electrode Assembly (MEA) fuel cell stack.
@@ -13034,7 +13089,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1185. [Hydrogen fuel cell and Bipolar plates](https://www.vet-china.com/news/hydrogen-fuel-cell-and-bipolar-plates/)
+### 1190. [Hydrogen fuel cell and Bipolar plates](https://www.vet-china.com/news/hydrogen-fuel-cell-and-bipolar-plates/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** While Image 1 depicts a complete GenCore fuel cell system assembly and cabinet evolution, Image 2 details the internal exploded view of the core fuel cell stack, making it a legitimate related technical diagram of the same overall technology.
@@ -13045,7 +13100,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1186. [The Building Blocks of Proton Exchange Membrane Fuel Cells | IDTechEx ...](https://www.idtechex.com/zh/research-article/the-building-blocks-of-proton-exchange-membrane-fuel-cells/34036)
+### 1191. [The Building Blocks of Proton Exchange Membrane Fuel Cells | IDTechEx ...](https://www.idtechex.com/zh/research-article/the-building-blocks-of-proton-exchange-membrane-fuel-cells/34036)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed exploded technical diagram of the internal PEMFC core components, complementing the system-level design shown in the reference image.
@@ -13056,7 +13111,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1187. [Hydrogen Fuel Cell Schematic Diagram](https://www.circuitdiagram.co/hydrogen-fuel-cell-schematic-diagram/)
+### 1192. [Hydrogen Fuel Cell Schematic Diagram](https://www.circuitdiagram.co/hydrogen-fuel-cell-schematic-diagram/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing a complete GenCore enclosure design evolution and Image 2 illustrating the internal component-level technical diagram of a hydrogen fuel cell.
@@ -13067,7 +13122,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1188. [220w Fuel Cell Stack 24v Pemfc Stack Hydrogen Fuel Cell Stack](https://www.vet-china.com/220w-fuel-cell-stack-24v-pemfc-stack-hydrogen-fuel-cell-stack.html/)
+### 1193. [220w Fuel Cell Stack 24v Pemfc Stack Hydrogen Fuel Cell Stack](https://www.vet-china.com/220w-fuel-cell-stack-24v-pemfc-stack-hydrogen-fuel-cell-stack.html/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed exploded technical diagram of the specific fuel cell stack component used within the broader GenCore fuel cell system shown in Image 1.
@@ -13078,7 +13133,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1189. [Proton Exchange Membrane Fuel Cells (PEMFCs): Advances and Challenges](https://www.mdpi.com/2073-4360/13/18/3064/xml)
+### 1194. [Proton Exchange Membrane Fuel Cells (PEMFCs): Advances and Challenges](https://www.mdpi.com/2073-4360/13/18/3064/xml)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed exploded technical diagram of a fuel cell internal stack, accurately illustrating the core components corresponding to the fuel cell system shown in the reference image.
@@ -13089,7 +13144,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1190. [proton exchange membrane fuel cell ~ Electrical Engineering Pics](http://electrical-engineering-pics.blogspot.com/2014/09/proton-exchange-membrane-fuel-cell.html)
+### 1195. [proton exchange membrane fuel cell ~ Electrical Engineering Pics](http://electrical-engineering-pics.blogspot.com/2014/09/proton-exchange-membrane-fuel-cell.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** While Image 1 depicts an entire GenCore fuel cell system assembly and cabinet evolution, Image 2 shows a detailed technical diagram of the internal PEM fuel cell stack mechanism, making them conceptually related but visually distinct.
@@ -13100,7 +13155,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1191. [Bipolar Plates of Carbon: A Game-Changer in PEM Fuel Cells](https://www.engineering-group.com/pem-fuel-cells-with-carbon-composite-bipolar-plates/)
+### 1196. [Bipolar Plates of Carbon: A Game-Changer in PEM Fuel Cells](https://www.engineering-group.com/pem-fuel-cells-with-carbon-composite-bipolar-plates/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** While Image 1 depicts a complete GenCore fuel cell system cabinet and specifications, Image 2 illustrates the internal exploded view of the fuel cell stack components (MEA, bipolar plates), representing a closely related technical subsystem within the same technology domain.
@@ -13111,7 +13166,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1192. [Composite bipolar plates provide 81% improvement to hydrogen fuel cell ...](https://www.compositesworld.com/articles/composite-bipolar-plates-provide-81-improvement-to-hydrogen-fuel-cell-power-density)
+### 1197. [Composite bipolar plates provide 81% improvement to hydrogen fuel cell ...](https://www.compositesworld.com/articles/composite-bipolar-plates-provide-81-improvement-to-hydrogen-fuel-cell-power-density)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed schematic and exploded technical diagram of a proton exchange membrane fuel cell, which is the foundational core technology of the fuel cell system shown in the reference image.
@@ -13122,7 +13177,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1193. [Solidworks Assembly Drawing Exploded View at PaintingValley.com ...](https://paintingvalley.com/solidworks-assembly-drawing-exploded-view)
+### 1198. [Solidworks Assembly Drawing Exploded View at PaintingValley.com ...](https://paintingvalley.com/solidworks-assembly-drawing-exploded-view)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 is a detailed exploded technical drawing of a compressor/expander sub-assembly used within the fuel cell system shown in Image 1.
@@ -13133,7 +13188,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1194. [Figure 2-1 from Flow visualization in 3D printed PEM fuel cell bipolar ...](https://www.semanticscholar.org/paper/Flow-visualization-in-3D-printed-PEM-fuel-cell-Piri/97bfe973d8cc088ebf6bc7c3442bcf751cf6e855/figure/3)
+### 1199. [Figure 2-1 from Flow visualization in 3D printed PEM fuel cell bipolar ...](https://www.semanticscholar.org/paper/Flow-visualization-in-3D-printed-PEM-fuel-cell-Piri/97bfe973d8cc088ebf6bc7c3442bcf751cf6e855/figure/3)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** While the reference image shows an entire GenCore fuel cell system assembly and cabinet, the candidate image provides a detailed exploded CAD drawing of an individual fuel cell stack component, representing the core technology inside the system.
@@ -13144,7 +13199,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1195. [Pem Fuel Cell Stack Components at Kathryn Serna blog](https://storage.googleapis.com/dktsdgbnevzzme/pem-fuel-cell-stack-components.html)
+### 1200. [Pem Fuel Cell Stack Components at Kathryn Serna blog](https://storage.googleapis.com/dktsdgbnevzzme/pem-fuel-cell-stack-components.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed exploded technical diagram of the internal fuel cell stack component used within the broader GenCore fuel cell system shown in Image 1.
@@ -13155,7 +13210,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1196. [How Fuel Cell Engines Work _ Hydrogen fuel cells, explained – AZZU](https://moment.ebus-wiki.org/how-fuel-cell-engines-work-hydrogen-fuel-cells-explained/)
+### 1201. [How Fuel Cell Engines Work _ Hydrogen fuel cells, explained – AZZU](https://moment.ebus-wiki.org/how-fuel-cell-engines-work-hydrogen-fuel-cells-explained/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed scientific diagram of the internal components of a fuel cell system, matching the overarching technology domain of Image 1.
@@ -13166,7 +13221,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1197. [Electrochemistry Encyclopedia – PEM fuel cells](https://knowledge.electrochem.org/encycl/art-f04-fuel-cells-pem.htm)
+### 1202. [Electrochemistry Encyclopedia – PEM fuel cells](https://knowledge.electrochem.org/encycl/art-f04-fuel-cells-pem.htm)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed technical exploded diagram of a fuel cell stack, which is the core internal component of the fuel cell system shown in Image 1.
@@ -13177,7 +13232,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1198. [Examining Fuel Cells for Transportation - Technical Articles](https://eepower.com/technical-articles/examining-fuel-cells-for-transportation/)
+### 1203. [Examining Fuel Cells for Transportation - Technical Articles](https://eepower.com/technical-articles/examining-fuel-cells-for-transportation/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 shows an exploded schematic diagram of a fuel cell stack components, which directly relates to the underlying technology of the fuel cell system shown in Image 1.
@@ -13188,7 +13243,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1199. [Composite bipolar plates provide 81% improvement to hydrogen fuel cell ...](https://www.gardnerweb.com/articles/composite-bipolar-plates-provide-81-improvement-to-hydrogen-fuel-cell-power-density)
+### 1204. [Composite bipolar plates provide 81% improvement to hydrogen fuel cell ...](https://www.gardnerweb.com/articles/composite-bipolar-plates-provide-81-improvement-to-hydrogen-fuel-cell-power-density)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** The reference image describes a GenCore fuel cell system design evolution, while the candidate image depicts an actual physical PEM fuel cell stack plate assembly that serves as the core functional component within such systems.
@@ -13199,7 +13254,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1200. [Geometries of bipolar plates. in AutoCAD | CAD (18.99 KB) | Bibliocad](https://www.bibliocad.com/en/library/geometries-of-bipolar-plates_81561/)
+### 1205. [Geometries of bipolar plates. in AutoCAD | CAD (18.99 KB) | Bibliocad](https://www.bibliocad.com/en/library/geometries-of-bipolar-plates_81561/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 displays a technical blueprint of a bipolar plate flow field, which is a critical internal component of the fuel cell stack referenced in the GenCore system documentation.
@@ -13210,7 +13265,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1201. [CNC Machining in Metal Bipolar Plates for Fuel Cells - Runsom Precision](https://www.runsom.com/es/blog/cnc-machining-in-metal-bipolar-plates-for-fuel-cells/)
+### 1206. [CNC Machining in Metal Bipolar Plates for Fuel Cells - Runsom Precision](https://www.runsom.com/es/blog/cnc-machining-in-metal-bipolar-plates-for-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** While the reference image depicts a complete GenCore fuel cell system unit and the second image depicts the internal component-level exploded view of a PEM fuel cell stack, both represent the same fundamental fuel cell technology and system architecture.
@@ -13221,7 +13276,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1202. [How To Build A DIY Hydrogen Fuel Cell - Climatebiz](https://climatebiz.com/diy-hydrogen-fuel-cell/)
+### 1207. [How To Build A DIY Hydrogen Fuel Cell - Climatebiz](https://climatebiz.com/diy-hydrogen-fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** While image 1 shows a full GenCore fuel cell cabinet system and image 2 shows a generic schematic diagram of a PEM fuel cell stack, both are technically related to fuel cell system architecture.
@@ -13232,7 +13287,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1203. [Fuel Cell Stack Components | Metal Bipolar Plates | Precision Resource](https://www.precisionresource.com/precision-metal-components/fuel-cell-stack-components/)
+### 1208. [Fuel Cell Stack Components | Metal Bipolar Plates | Precision Resource](https://www.precisionresource.com/precision-metal-components/fuel-cell-stack-components/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Both images illustrate different hierarchical levels of the same GenCore fuel cell system technology, with Image 1 showing the cabinet integration and Image 2 providing an exploded technical view of the core stack assembly.
@@ -13243,7 +13298,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1204. [Principles of Fuel Cell Stack Design and Development | TMNetch](https://tmnetch.com/principles-of-fuel-cell-stack-design-and-development/)
+### 1209. [Principles of Fuel Cell Stack Design and Development | TMNetch](https://tmnetch.com/principles-of-fuel-cell-stack-design-and-development/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Both images illustrate different components of the same GenCore fuel cell system, with image 1 showing the physical enclosure evolution and image 2 providing the technical schematic of the internal stack architecture.
@@ -13254,7 +13309,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1205. [Automatic Pipe Cutting Machine for Conveyor Idler Rollers Manufacturer ...](https://www.tlpathakgroup.com/product/automatic-pipe-cutting-machine-for-conveyor-idler-rollers)
+### 1210. [Automatic Pipe Cutting Machine for Conveyor Idler Rollers Manufacturer ...](https://www.tlpathakgroup.com/product/automatic-pipe-cutting-machine-for-conveyor-idler-rollers)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed technical schematic of an industrial pipe cutting mechanism, which matches the functional description of the reference target.
@@ -13265,7 +13320,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1206. [3d Illustration of Pipe Cutter Stock Illustration - Illustration of ...](https://www.dreamstime.com/stock-illustration-d-illustration-pipe-cutter-above-engineering-drawing-image93482610)
+### 1211. [3d Illustration of Pipe Cutter Stock Illustration - Illustration of ...](https://www.dreamstime.com/stock-illustration-d-illustration-pipe-cutter-above-engineering-drawing-image93482610)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image depicts a detailed technical drawing of a manual tube cutter, which falls under the functional classification of pipe and profile cutting mechanisms.
@@ -13276,7 +13331,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1207. [CNC Pipe Profile Cutting Machine - Plasma Cutting and Pipe Cutting](https://sunrisecnc.en.made-in-china.com/product/sjzJywBdQghU/China-CNC-Pipe-Profile-Cutting-Machine.html)
+### 1212. [CNC Pipe Profile Cutting Machine - Plasma Cutting and Pipe Cutting](https://sunrisecnc.en.made-in-china.com/product/sjzJywBdQghU/China-CNC-Pipe-Profile-Cutting-Machine.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** The reference text describes a pipe and profile cutting machine, and the candidate image is a professional industrial CNC pipe and profile cutting machine matching that description.
@@ -13287,7 +13342,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1208. [CNC Pipe Profile Cutting Machine - Technocrats Plasma | PDF](https://www.slideshare.net/slideshow/cnc-pipe-profile-cutting-machine-technocrats-plasma/263259677)
+### 1213. [CNC Pipe Profile Cutting Machine - Technocrats Plasma | PDF](https://www.slideshare.net/slideshow/cnc-pipe-profile-cutting-machine-technocrats-plasma/263259677)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image is a technical specification brochure for a pipe and profile cutting machine, which matches the target subject matter perfectly.
@@ -13298,7 +13353,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1209. [Pipe Profile Cutting Machine at Beth Meeks blog](https://storage.googleapis.com/dgxsubmuvfonxe/pipe-profile-cutting-machine.html)
+### 1214. [Pipe Profile Cutting Machine at Beth Meeks blog](https://storage.googleapis.com/dgxsubmuvfonxe/pipe-profile-cutting-machine.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** The candidate image shows the professional industrial pipe and profile cutting machine matching the description provided in the reference text.
@@ -13309,7 +13364,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1210. [ProfileCut / Pipe & profile cutting machines / Machines - MicroStep](https://www.microstep.eu/machines/pipe-profile-cutting-machines/profilecut/)
+### 1215. [ProfileCut / Pipe & profile cutting machines / Machines - MicroStep](https://www.microstep.eu/machines/pipe-profile-cutting-machines/profilecut/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** The candidate image shows an industrial profile cutting machine, which directly matches the descriptive intent of the reference text provided.
@@ -13320,7 +13375,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1211. [CNC Pipe Profile Plasma / Gas Cutting Machines - Technocrats Plasma ...](https://www.technocratplasma.com/cnc-plasma-gas-profile-cutting-machines/)
+### 1216. [CNC Pipe Profile Plasma / Gas Cutting Machines - Technocrats Plasma ...](https://www.technocratplasma.com/cnc-plasma-gas-profile-cutting-machines/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** The candidate image depicts an industrial pipe and profile cutting machine that matches the requested mechanical category.
@@ -13331,7 +13386,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1212. [Tube Cutting Cnc Machine at Agnes Hendricks blog](https://storage.googleapis.com/dingfrsnrafmje/tube-cutting-cnc-machine.html)
+### 1217. [Tube Cutting Cnc Machine at Agnes Hendricks blog](https://storage.googleapis.com/dingfrsnrafmje/tube-cutting-cnc-machine.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** The candidate image shows a professional-grade pipe and profile cutting machine with plasma torch assembly and adjustable pipe support cradles, matching the intended industrial classification.
@@ -13342,7 +13397,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1213. [5-axis beveling round pipe plasma cutting machine](https://www.fwincnc.com/5-axis-beveling-round-pipe-plasma-cutting-machine/)
+### 1218. [5-axis beveling round pipe plasma cutting machine](https://www.fwincnc.com/5-axis-beveling-round-pipe-plasma-cutting-machine/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** The reference image contains text identifying a portable industrial pipe and profile cutting machine, and the candidate image is a high-fidelity visual of exactly such an industrial pipe processing machine.
@@ -13353,7 +13408,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1214. [5 axis CNC Plasma Pipe Tube Cutting Beveling Machine from China ...](https://www.eastrisecnc.com/5-axis-CNC-Plasma-Pipe-Tube-Cutting-Beveling-Machine-pd20918067.html)
+### 1219. [5 axis CNC Plasma Pipe Tube Cutting Beveling Machine from China ...](https://www.eastrisecnc.com/5-axis-CNC-Plasma-Pipe-Tube-Cutting-Beveling-Machine-pd20918067.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** The reference input provided text describing an industrial pipe and profile cutting machine, and the candidate image displays an industrial-grade CNC plasma pipe cutting machine that matches that description perfectly.
@@ -13364,7 +13419,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1215. [6 axis Plasma pipe cutting machine](https://pclgroupcncmachine.com/round-pipe-cutting-and-bevel-machine/)
+### 1220. [6 axis Plasma pipe cutting machine](https://pclgroupcncmachine.com/round-pipe-cutting-and-bevel-machine/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image provides a detailed CAD-style technical blueprint of a multi-axis pipe and profile machining system, which aligns with the functional description of the reference product.
@@ -13375,7 +13430,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1216. [Hospital Steel Hand Truck Gas Bottle Cart medical oxygen cylinder ...](https://www.lazada.com.ph/products/hospital-steel-hand-truck-gas-bottle-cart-medical-oxygen-cylinder-trolley-single-double-cylinder-trolley-gas-bottle-cart-lab-hand-truck-dual-pressure-liquid-oxygen-bottle-carrier-i2401396455.html)
+### 1221. [Hospital Steel Hand Truck Gas Bottle Cart medical oxygen cylinder ...](https://www.lazada.com.ph/products/hospital-steel-hand-truck-gas-bottle-cart-medical-oxygen-cylinder-trolley-single-double-cylinder-trolley-gas-bottle-cart-lab-hand-truck-dual-pressure-liquid-oxygen-bottle-carrier-i2401396455.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 represents a double-cylinder variant of the single gas cylinder truck shown in Image 1, sharing the same fundamental wheeled cart and chain-restraint mechanism design.
@@ -13386,7 +13441,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1217. [Oxy / acetylene gas bottle trolley - the lifting company](https://theliftingcompany.com.au/products/oxy-acetylene-gas-bottle-trolley)
+### 1222. [Oxy / acetylene gas bottle trolley - the lifting company](https://theliftingcompany.com.au/products/oxy-acetylene-gas-bottle-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 82` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 is a technical drawing of a heavy-duty gas bottle trolley, which is a related variant of the gas cylinder truck shown in Image 1.
@@ -13397,7 +13452,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1218. [E Size Oxy Acet Trolley » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/product-3/)
+### 1223. [E Size Oxy Acet Trolley » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/product-3/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 is a detailed technical drawing and bill of materials for an oxy-acetylene gas bottle trolley, representing a dual-cylinder variant of the single-cylinder gas truck shown in Image 1.
@@ -13408,7 +13463,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1219. [G Size Oxy Acet Trolley » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/go-size-oxy-acet-trolley/)
+### 1224. [G Size Oxy Acet Trolley » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/go-size-oxy-acet-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 is a detailed engineering technical drawing and parts list for a gas bottle trolley, representing the same general mechanism category as the reference truck.
@@ -13419,7 +13474,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1220. [Oxy Acetylene Gas Bottle Trolley w/ Ramp » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/oxy-acetylene-gas-bottle-trolley-ramp/)
+### 1225. [Oxy Acetylene Gas Bottle Trolley w/ Ramp » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/oxy-acetylene-gas-bottle-trolley-ramp/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 82` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 is a detailed engineering drawing of a heavy-duty gas cylinder trolley with a ramp, sharing the same fundamental application as the reference gas cylinder truck.
@@ -13430,7 +13485,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1221. [Build Plans Welding Trolley, English in Millimeter - Etsy](https://www.etsy.com/listing/1590782514/build-plans-welding-trolley-english-in)
+### 1226. [Build Plans Welding Trolley, English in Millimeter - Etsy](https://www.etsy.com/listing/1590782514/build-plans-welding-trolley-english-in)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 is a construction plan for a welding trolley designed to hold gas cylinders, sharing the same functional purpose and category as the reference gas cylinder truck despite structural differences.
@@ -13441,7 +13496,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1222. [G Size Oxy-Acet Inline Gas bottle Trolley » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/g-size-oxy-acet-inline-gas-bottle-trolley/)
+### 1227. [G Size Oxy-Acet Inline Gas bottle Trolley » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/g-size-oxy-acet-inline-gas-bottle-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 is a detailed engineering technical drawing and bill of materials representing the same gas cylinder truck/trolley mechanism shown in Image 1.
@@ -13452,7 +13507,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1223. [Single S Size Propane Trolley » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/single-s-size-propane-trolley/)
+### 1228. [Single S Size Propane Trolley » D.O.T. Engineering](https://dotengineering.com.au/products/gas-bottle-trolleys/single-s-size-propane-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 is a detailed engineering technical drawing and bill of materials representing the exact same type of gas cylinder truck mechanism shown in the reference image.
@@ -13463,7 +13518,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 1224. [Gas Cylinder Hand Truck | National Cart](https://nationalcart.com/products/gas-cylinder-hand-truck/)
+### 1229. [Gas Cylinder Hand Truck | National Cart](https://nationalcart.com/products/gas-cylinder-hand-truck/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Both images depict gas cylinder hand trucks, although Image 2 is a standard two-wheel upright blueprint whereas Image 1 is a multi-wheel convertible design.
