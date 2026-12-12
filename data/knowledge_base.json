@@ -29094,6 +29094,17 @@
       "variant_type": "technical_drawing",
       "reason": "Görseller, yakıt hücresi sistemlerinde kullanılan bipolar plaka yapıları ve montaj bileşenlerinin teknik incelemesini içerdiği için yakıt hücresi sistemi gereksinimleriyle uyumludur.",
       "discovered_at": "2026-12-11 17:40:19"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Ballard Reports Q3 2025 Results - Ballard",
+      "page_url": "https://www.ballard.com/press-release/ballard-reports-q3-2025-results/",
+      "candidate_image_url": "https://www.ballard.com/wp-content/uploads/2025/11/Q3-Graphic.jpg",
+      "score": 75,
+      "category": "technical_drawing",
+      "variant_type": "working_variation",
+      "reason": "Görüntü, Ballard Power Systems'in endüstriyel yakıt hücresi sistem geliştirme süreçlerini ve kurumsal performans verilerini temsil eden bir finansal rapor içeriğidir.",
+      "discovered_at": "2026-12-12 09:16:31"
     }
   ]
 }
