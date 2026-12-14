@@ -29105,6 +29105,72 @@
       "variant_type": "working_variation",
       "reason": "Görüntü, Ballard Power Systems'in endüstriyel yakıt hücresi sistem geliştirme süreçlerini ve kurumsal performans verilerini temsil eden bir finansal rapor içeriğidir.",
       "discovered_at": "2026-12-12 09:16:31"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Single PEMFC Design and Validation for High-Temperature MEA Testing and ...",
+      "page_url": "https://iopscience.iop.org/article/10.1149/1.2750440",
+      "candidate_image_url": "https://content.cld.iop.org/journals/1944-8775/10/9/B142/revision1/b142_1_016709esl1.jpeg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Her iki görsel de yakıt hücresi sistemi bileşenlerini ve donanım mimarisini temsil etmekte olup, biri sistem seviyesinde entegrasyonu, diğeri ise membran elektrot takımı ve montaj sıkıştırma plakaları gibi kritik iç mekanik yapıları detaylandırmaktadır.",
+      "discovered_at": "2026-12-14 06:06:09"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Clean Vision’s EcoCell Completes Hybrid Fuel Cell Stack Architecture",
+      "page_url": "https://www.ecocell.tech/post/clean-vision-s-ecocell-completes-hybrid-fuel-cell-stack-architecture",
+      "candidate_image_url": "https://static.wixstatic.com/media/3071f3_abca34b430c448d683f83457ad936455~mv2.png/v1/fill/w_704,h_594,al_c,q_90,enc_avif,quality_auto/3071f3_abca34b430c448d683f83457ad936455~mv2.png",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, yakıt hücresi sisteminin temel bileşeni olan PEM yığını montajının detaylı bir CAD modelini göstermektedir ve teknik gereksinimler ile doğrudan uyumludur.",
+      "discovered_at": "2026-12-14 06:06:13"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Progress in Material Development for Low-Temperature Solid Oxide Fuel ...",
+      "page_url": "https://www.mdpi.com/1996-1073/14/5/1280",
+      "candidate_image_url": "https://www.mdpi.com/energies/energies-14-01280/article_deploy/html/images/energies-14-01280-g012.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Her iki görsel de yakıt hücresi sistemlerinin tasarım ve çalışma prensiplerine odaklanmakta olup, görsel 1 tam bir sistem mimarisini, görsel 2 ise katı oksit yakıt hücresi (SOFC) birim hücre ve yığın yapısını teknik detaylarıyla doğrulamaktadır.",
+      "discovered_at": "2026-12-14 06:06:30"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "(PDF) Review: Influence of alloy addition and spinel coatings on Cr ...",
+      "page_url": "https://www.academia.edu/114850168/Review_Influence_of_alloy_addition_and_spinel_coatings_on_Cr_based_metallic_interconnects_of_solid_oxide_fuel_cells",
+      "candidate_image_url": "https://figures.academia-assets.com/111430521/figure_001.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, Katı Oksit Yakıt Hücresi (SOFC) sisteminin teknik bileşenlerini, akış şemalarını ve montaj mekanizmasını şematik olarak detaylandırmaktadır; bu durum kullanıcı gereksinimlerindeki teknik çizim ihtiyacıyla doğrudan örtüşmektedir.",
+      "discovered_at": "2026-12-14 06:06:32"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Fuel Cell Hardware - Ludlow Electrochemical Hardware",
+      "page_url": "https://ludlowech.com/fuel-cell-hardware/",
+      "candidate_image_url": "https://ludlowech.com/wp-content/uploads/2024/09/TS-Hardware.png",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi sisteminin temelini oluşturan bipolar plaka, membran elektrot takımı ve montaj bileşenlerini içeren detaylı bir patlatılmış montaj CAD modelidir.",
+      "discovered_at": "2026-12-14 06:06:34"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "The Development of Current Collection in Micro-Tubular Solid Oxide Fuel ...",
+      "page_url": "https://www.mdpi.com/2076-3417/11/3/1077",
+      "candidate_image_url": "https://www.mdpi.com/applsci/applsci-11-01077/article_deploy/html/images/applsci-11-01077-g002.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, katı oksit yakıt hücresi (SOFC) bileşenlerini ve reaksiyon prensiplerini gösteren teknik bir şema içermektedir.",
+      "discovered_at": "2026-12-14 06:09:49"
     }
   ]
 }
