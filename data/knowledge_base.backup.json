@@ -29314,6 +29314,182 @@
       "variant_type": "technical_drawing",
       "reason": "Referans görsel bir yakıt hücresi sisteminin genel yapısını gösterirken, aday görsel sistemin temelini oluşturan PEM yakıt hücresi yığınının patlatılmış teknik montaj çizimini temsil etmektedir.",
       "discovered_at": "2026-12-15 04:33:38"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Hydrogen Fuel Cell Stack Isolated on Clean White Background with ...",
+      "page_url": "https://www.freepik.com/premium-ai-image/hydrogen-fuel-cell-stack-isolated-clean-white-background-with-detailed-parts_257917405.htm",
+      "candidate_image_url": "https://img.freepik.com/premium-photo/hydrogen-fuel-cell-stack-isolated-clean-white-background-with-detailed-parts_38013-85334.jpg",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, PEM yakıt hücresi yığınının (stack) detaylı bir CAD modelini temsil etmekte olup, kullanıcı gereksinimlerindeki yakıt hücresi sistem donanımı ve montaj yapısı ile teknik olarak doğrudan örtüşmektedir.",
+      "discovered_at": "2026-12-16 01:53:26"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Metallic Bipolar Plate for Hydrogen Fuel Cell Stack - Zenpon",
+      "page_url": "https://www.alibaba.com/product-detail/Metallic-Bipolar-Plate-for-Hydrogen-Fuel_1600585001207.html",
+      "candidate_image_url": "https://sc01.alicdn.com/kf/He4cb1fac259b4b9287e4f9599b73b120d.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, PEM yakıt hücresi sistemlerinin temel bileşeni olan bipolar plakayı ve akış kanalı yapısını teknik detaylarıyla sergilemektedir, bu da kullanıcı gereksinimlerindeki yakıt hücresi donanım teknik özellikleriyle örtüşmektedir.",
+      "discovered_at": "2026-12-16 01:53:43"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Function of bipolar plates in fuel cell",
+      "page_url": "https://tmnetch.com/function-of-bipolar-plate-in-fuel-cell/",
+      "candidate_image_url": "https://tmnetch.com/wp-content/uploads/2024/04/fuel-cell.webp",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, yakıt hücresi sisteminin temelini oluşturan bipolar plaka ve membran elektrot takımı (MEA) katmanlarının teknik yapısını doğru bir şekilde temsil etmektedir.",
+      "discovered_at": "2026-12-16 01:53:47"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "The Porous Titanium Gas Diffusion Layer Material For Fuel Cells ...",
+      "page_url": "https://www.haythink.com/the-porous-titanium-gas-diffusion-layer-material-for-fuel-cells-developed-by-chinas-leading-mmetal-bipolar-plate-and-amorphous-nanocrystalline-strip-manufacturers-has-been-stably-supplied-to-the-inte/",
+      "candidate_image_url": "https://www.haythink.com/wp-content/uploads/2024/01/15991196443434537.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görseller, talep edilen PEM yakıt hücresi sisteminin temel bileşenleri olan bipolar plakalar, yakıt hücresi yığını ve gaz difüzyon katmanlarını teknik detayları ile başarılı bir şekilde tanımlamaktadır.",
+      "discovered_at": "2026-12-16 01:53:49"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Free CAD Designs, Files & 3D Models | The GrabCAD Community Library",
+      "page_url": "https://grabcad.com/library/low-profile-compression-load-cell-1kn-ultra-thin-weight-sensor-100kg-1",
+      "candidate_image_url": "https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/64466dd71112ae44f78dc08a7207ad63/large.png",
+      "score": 75,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 1 bir yakıt hücresi sisteminin genel mimarisini gösterirken, görsel 2 bu sistemlerin temelini oluşturan bipolar plaka veya bir hücre bileşeni için teknik bir CAD tasarımıdır; her ikisi de yakıt hücresi sistemi bileşenleri kapsamındadır.",
+      "discovered_at": "2026-12-16 01:56:48"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Bipolar Plate Laser Welding",
+      "page_url": "https://www.hglaserglobal.com/Bipolar-Plate-Laser-Welding.html",
+      "candidate_image_url": "https://www.hg-star.com/wp-content/uploads/2024/12/Bipolar-Plate-Welding.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Her iki görsel de yakıt hücresi sistemi bileşenlerini ve tasarım evrimini (bipolar plaka akış kanalları dahil) teknik detayları ile göstermektedir.",
+      "discovered_at": "2026-12-16 01:56:51"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Laser Cutting Machine for the Serial Production of Bipolar Plates | Hyfindr",
+      "page_url": "https://hyfindr.com/en/shop/products/laser-cutting-system-for-the-serial-production-of-bipolar-plates",
+      "candidate_image_url": "https://hyfindr.com/wp-content/uploads/2022/03/Laser-Cutting-System.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görüntü 1 yakıt hücresi sisteminin genel konfigürasyonunu gösterirken, Görüntü 2 bu sistemlerin kritik bir bileşeni olan bipolar plakaların lazer kaynak işlemiyle üretimini gerçekleştiren endüstriyel bir makineyi sergilemektedir.",
+      "discovered_at": "2026-12-16 01:56:55"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "A Novel Hybrid Actuator Driven Magnetically in the Bi-Cell PEM Fuel ...",
+      "page_url": "https://www.mdpi.com/2075-4701/7/11/453",
+      "candidate_image_url": "https://www.mdpi.com/metals/metals-07-00453/article_deploy/html/images/metals-07-00453-g004.png",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi sisteminin temelini oluşturan membran elektrot takımı ve bipolar plaka katmanlarının teknik patlatılmış montaj çizimini detaylı bir şekilde göstermektedir.",
+      "discovered_at": "2026-12-16 01:57:38"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Overcoming the Challenges for a Mass Manufacturing Machine for the ...",
+      "page_url": "https://www.mdpi.com/2075-1702/7/4/66",
+      "candidate_image_url": "https://www.mdpi.com/machines/machines-07-00066/article_deploy/html/images/machines-07-00066-g006.png",
+      "score": 90,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, PEM yakıt hücresi yığınının (stack) katmanlı montaj sürecini, bipolar plakalar ve MEA dahil olmak üzere teknik bir şema ile başarıyla göstermektedir.",
+      "discovered_at": "2026-12-16 01:57:40"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Getting over the hump: Researchers boost high-speed laser welding for ...",
+      "page_url": "https://techxplore.com/news/2025-01-hump-boost-high-laser-welding.html",
+      "candidate_image_url": "https://scx1.b-cdn.net/csz/news/800a/2025/getting-over-the-hump.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, yakıt hücresi sistemlerinde kritik bir bileşen olan bipolar plaka kanallarının lazerle işlenmesini veya kaynaklanmasını gösteren teknik bir süreci temsil etmektedir.",
+      "discovered_at": "2026-12-16 01:57:42"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Future Solutions for Fuel Cell Manufacturing! | ASYS Group",
+      "page_url": "https://www.asys-group.com/en/news/detail/future-solutions-for-fuel-cell-manufacturing",
+      "candidate_image_url": "https://www.asys-group.com/fileadmin/_processed_/e/f/csm_POLYPHOS_WL_EN2023_58889a3866.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Referans görsel yakıt hücresi sistem tasarımını ve evrimini gösterirken, aday görsel bu sistemlerin temel bileşeni olan bipolar plakaların üretiminde kullanılan lazer kaynak makinesini temsil etmekte olup yakıt hücresi endüstrisi ile doğrudan ilişkilidir.",
+      "discovered_at": "2026-12-16 01:57:45"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "From Bipolar Plates to Turnkey Hydrogen Manufacturing Solutions ...",
+      "page_url": "https://www.hglaserglobal.com/hglaser-decade-of-innovation-in-hydrogen-intelligent-manufacturing.html",
+      "candidate_image_url": "https://www.hglaserglobal.com/upload/20260821/344eba9f5276de9af96129c94cc808c4.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, yakıt hücresi sistemlerinde kullanılan bipolar plaka yüzey kontrolü ve montaj denetimi için endüstriyel bir cihazı temsil etmekte olup kullanıcı gereksinimlerindeki yakıt hücresi donanım imalat süreçleri ile doğrudan örtüşmektedir.",
+      "discovered_at": "2026-12-16 01:57:48"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Perspective on the Development and Integration of Hydrogen Sensors for ...",
+      "page_url": "https://www.mdpi.com/1996-1073/17/20/5158",
+      "candidate_image_url": "https://www.mdpi.com/energies/energies-17-05158/article_deploy/html/images/energies-17-05158-g005.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Her iki görsel de yakıt hücresi sistemi bileşenlerini (bipolar plaka, uç plaka ve montaj mekanizması) detaylı teknik çizim ve sistem mimarisi seviyesinde temsil etmektedir.",
+      "discovered_at": "2026-12-16 01:57:50"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Free CAD Designs, Files & 3D Models | The GrabCAD Community Library",
+      "page_url": "https://grabcad.com/library/agv-with-lifting-function-1",
+      "candidate_image_url": "https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/ef33c9205bc9166f30444bc90c8a76e7/large.JPG",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, yakıt hücresi sistemleri için montaj ve yerleşim planını içeren profesyonel bir CAD tasarımını temsil etmekte olup, talep edilen montaj plakası ve sistem donanımı gereksinimlerini karşılamaktadır.",
+      "discovered_at": "2026-12-16 01:57:54"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Selected Aspects of Designing Modular PEMFC Stacks as Power Sources for ...",
+      "page_url": "https://www.mdpi.com/2076-3417/11/2/675",
+      "candidate_image_url": "https://pub.mdpi-res.com/applsci/applsci-11-00675/article_deploy/html/images/applsci-11-00675-g002.png?1610451929",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Her iki görsel de yakıt hücresi yığını (stack) mimarisini, hücre modüllerini, soğutma sistemlerini ve kontrol devrelerini içeren endüstriyel standartlara uygun yakıt hücresi sistemlerini temsil etmektedir.",
+      "discovered_at": "2026-12-16 01:58:29"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Fuel Cell | Pressurex-micro | Tactile Pressure Indicating Film ...",
+      "page_url": "https://old.sensorprod.com/news/white-papers/mcp/index.php",
+      "candidate_image_url": "https://old.sensorprod.com/news/white-papers/mcp/figure-1.jpg",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 1 bir yakıt hücresi sisteminin genel entegrasyonunu gösterirken, Görsel 2 bu sistemlerin temelini oluşturan membran elektrot takımı ve montaj sıkıştırma plakası bileşenlerini teknik detaylarıyla doğrulamaktadır.",
+      "discovered_at": "2026-12-16 01:58:51"
     }
   ]
 }
