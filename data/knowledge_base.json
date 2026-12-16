@@ -29490,6 +29490,50 @@
       "variant_type": "technical_drawing",
       "reason": "Görsel 1 bir yakıt hücresi sisteminin genel entegrasyonunu gösterirken, Görsel 2 bu sistemlerin temelini oluşturan membran elektrot takımı ve montaj sıkıştırma plakası bileşenlerini teknik detaylarıyla doğrulamaktadır.",
       "discovered_at": "2026-12-16 01:58:51"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Bipolar Plate Production for Fuel Cells - YouTube",
+      "page_url": "https://www.youtube.com/watch?v=9P8pCTi1ZkQ",
+      "candidate_image_url": "https://i.ytimg.com/vi/9P8pCTi1ZkQ/maxresdefault.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2, yakıt hücresi sisteminin temel bileşeni olan bipolar plakaların teknik tasarımını ve akış kanalı yapısını göstermektedir; bu, talep edilen teknik gereksinimlerle doğrudan uyumludur.",
+      "discovered_at": "2026-12-16 22:09:11"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Custom Bipolar Plates - Elcon Precision LLC",
+      "page_url": "https://www.elconprecision.com/product/bipolar-fuel-cell-plates/",
+      "candidate_image_url": "https://s38038.pcdn.co/wp-content/uploads/2021/04/fuel-cell-plate.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi sistemlerinin temel bileşenlerinden biri olan bipolar plaka (akış plakası) tasarımını göstermektedir ve kullanıcı gereksinimlerinde belirtilen teknik donanım kategorisiyle tam uyumludur.",
+      "discovered_at": "2026-12-16 22:09:14"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Fuel cell end plate - Eureka | Patsnap",
+      "page_url": "https://eureka.patsnap.com/patent-CN111554957A",
+      "candidate_image_url": "https://images-eureka.patsnap.com/patent_img/0230c825-7f6d-4fb6-8fc5-f5b881113971/HDA0002472263310000011.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 1 bir yakıt hücresi sisteminin genel konfigürasyonunu gösterirken, Görsel 2 bu sistemlerin temel bileşeni olan bipolar plaka akış kanallarına ait teknik bir kesit çizimidir; her iki görsel de yakıt hücresi sistemi mimarisi ile doğrudan ilişkilidir.",
+      "discovered_at": "2026-12-16 22:09:26"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "CNC Milling | Precision Metal Group",
+      "page_url": "http://www.precisionmetalgroup.com/cnc-milling/",
+      "candidate_image_url": "http://www.precisionmetalgroup.com/wp-content/uploads/2016/09/iMachining3D_Live_cutting2.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi sistemlerinde kullanılan bipolar plaka akış kanallarının CNC frezeleme işlemi ile imalatını göstermektedir; bu, talep edilen yakıt hücresi yığını donanım üretim süreciyle doğrudan ilişkilidir.",
+      "discovered_at": "2026-12-16 22:13:00"
     }
   ]
 }
