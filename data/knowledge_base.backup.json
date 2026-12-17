@@ -29534,6 +29534,94 @@
       "variant_type": "technical_drawing",
       "reason": "İkinci görsel, yakıt hücresi sistemlerinde kullanılan bipolar plaka akış kanallarının CNC frezeleme işlemi ile imalatını göstermektedir; bu, talep edilen yakıt hücresi yığını donanım üretim süreciyle doğrudan ilişkilidir.",
       "discovered_at": "2026-12-16 22:13:00"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Bipolar graphite plates for pem fuel cell - YouTube",
+      "page_url": "https://www.youtube.com/watch?v=lKGde4cti9c",
+      "candidate_image_url": "https://i.ytimg.com/vi/lKGde4cti9c/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgZShlMA8=&rs=AOn4CLBb-pqQk4fW90WJjtpOzSB6ZEMUIQ",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, yakıt hücresi sisteminin temel bileşenlerinden olan grafit bipolar plakaları ve akış kanallarını göstermektedir, bu da kullanıcı gereksinimlerindeki teknik donanım tanımıyla doğrudan örtüşmektedir.",
+      "discovered_at": "2026-12-17 04:39:16"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Structure and Properties of Carboxylated Carbon Nanotubes@Expanded Graphite/Polyethersulfone ...",
+      "page_url": "https://www.mdpi.com/2079-4991/13/14/2055",
+      "candidate_image_url": "https://pub.mdpi-res.com/nanomaterials/nanomaterials-13-02055/article_deploy/html/images/nanomaterials-13-02055-g002.png?1689153742",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi sistemlerinde kullanılan bipolar plakaların ve gaz difüzyon katmanlarının (GDL) elektriksel direnç karakterizasyonunu gösteren teknik bir şema olup, sistemin bileşen analizi gereksinimleri ile uyumludur.",
+      "discovered_at": "2026-12-17 04:39:21"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "200W Hydrogen Fuel Cell Stack - Efficient and Quiet Power",
+      "page_url": "https://www.alibaba.com/product-detail/Hydrogen-Fuel-cell-Pemfc-stack-200w_1600751526065.html",
+      "candidate_image_url": "https://sc04.alicdn.com/kf/Hf593e252be134fc5aff974bf16b0d9b0L/251166237/Hf593e252be134fc5aff974bf16b0d9b0L.png",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görseller, yakıt hücresi sistemlerinin hem entegre ticari tasarım aşamalarını hem de membran elektrot takımı (MEA) ve bipolar plaka gibi temel teknik bileşenlerini teknik detaylarıyla başarılı bir şekilde eşleştirmektedir.",
+      "discovered_at": "2026-12-17 04:39:33"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Korea Institute Of Machinery And Materials Develops A Quiet And Highly Efficient Hydrogen ...",
+      "page_url": "https://fuelcellsworks.com/subscribers/korea-institute-of-machinery-and-materials-develops-a-quiet-and-highly-efficient-hydrogen-compressor/",
+      "candidate_image_url": "https://img.fuelcellsworks.com/wp-content/uploads/2022/11/2022-11-17_09-42-34.png",
+      "score": 90,
+      "category": "technical_drawing",
+      "variant_type": "working_variation",
+      "reason": "Aday görsel, yakıt hücresi sistemleri ve test düzeneği bileşenlerini tam olarak temsil eden çalışan bir laboratuvar yakıt hücresi yığını (stack) donanımını göstermektedir.",
+      "discovered_at": "2026-12-17 04:40:25"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "PEMFC: Detailed Composition and Performance Testing Methods of Single Cells | TMNetch",
+      "page_url": "https://tmnetch.com/pemfc-detailed-composition-and-performance-testing-methods-of-single-cells/",
+      "candidate_image_url": "https://tmnetch.com/wp-content/uploads/2024/07/The-structure-of-a-typical-PEMFC-single-cell.webp",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Aday görsel, tipik bir PEM yakıt hücresi (PEMFC) hücresinin ve membran elektrot takımının (MEA) teknik şemasını ve bileşenlerini göstermektedir.",
+      "discovered_at": "2026-12-17 04:41:09"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Study of Contact Pressure Distribution in Bolted Encapsulated Proton Exchange Membrane Fuel Cell ...",
+      "page_url": "https://www.mdpi.com/1996-1073/16/18/6487",
+      "candidate_image_url": "https://www.mdpi.com/energies/energies-16-06487/article_deploy/html/images/energies-16-06487-g001.png",
+      "score": 90,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "İkinci görsel, yakıt hücresi sisteminin iç bileşenlerini (bipolar plakalar, MEA, endplate ve cıvatalar) detaylı bir CAD montaj çizimi olarak göstermektedir.",
+      "discovered_at": "2026-12-17 04:41:12"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Lighter, More Compact Energy Solutions with 3D-Printed Gyroidal Solid Oxide Cells – Archyde",
+      "page_url": "https://www.archyde.com/lighter-more-compact-energy-solutions-with-3d-printed-gyroidal-solid-oxide-cells/",
+      "candidate_image_url": "https://scx2.b-cdn.net/gfx/news/2025/3d-gyroidal-solid-oxid.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Aday görsel, katı oksit yakıt hücresi (SOFC) ve monopolik yapıları içeren gyroid geometri analizlerini ve teknik detaylarını göstermektedir.",
+      "discovered_at": "2026-12-17 04:41:31"
+    },
+    {
+      "target_name": "Fuel cell system / Yakıt hücresi sistemi",
+      "title": "Free CAD Designs, Files & 3D Models | The GrabCAD Community Library",
+      "page_url": "https://grabcad.com/library/rc-hydrogen-fuel-cell-1",
+      "candidate_image_url": "https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/302bb6365d2882cfd8ea74dc8a4c4ab2/large.JPG",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "working_variation",
+      "reason": "Aday görsel, yakıt hücresi yığını ve yardımcı donanımları içeren detaylı bir PEM yakıt hücresi sistemi CAD modelidir.",
+      "discovered_at": "2026-12-17 04:44:13"
     }
   ]
 }
