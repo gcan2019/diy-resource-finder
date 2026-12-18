@@ -2,8 +2,8 @@
 > Bu katalog, Otonom Görsel Araştırma Ajanı tarafından taranmış ve **Gemini Vision** ile doğrulanmış kaynakları içerir.
 
 **Hedef Ürün:** `Tüm Ürünler Genel Kataloğu`
-**Doğrulanmış Kaynak Sayısı:** 3078 adet
-**Son Güncelleme:** 2026-12-18 17:35:38
+**Doğrulanmış Kaynak Sayısı:** 3079 adet
+**Son Güncelleme:** 2026-12-18 22:02:08
 
 ---
 
@@ -15366,10 +15366,21 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-## 🖨️ 3D CAD Modelleri & 3D Yazıcı Dosyaları (GrabCAD / STL) (1172 adet)
+## 🖨️ 3D CAD Modelleri & 3D Yazıcı Dosyaları (GrabCAD / STL) (1173 adet)
 _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
-### 1. [3D Flexible Q345 Welding Tables D16 Hole Workstation - 3D Welding ...](https://xintian.china-ecomachinery.com/3d-flexible-q345-welding-tables-d16-hole-workstation.html)
+### 1. [Horizontal Machine Center Vertical Machine Center Cnc Horizontal Boring ...](https://www.pexels.com/search/Horizontal+Machine+Center+Vertical+Machine+Center+CNC+Horizontal+Boring+&+Milling+Machine+CNC+Swiss+Type+Automatic+Lathe+5+axis+machines/)
+- **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
+- **Doğrulama Skoru:** `% 85` (technical_drawing)
+- **AI Teknik İncelemesi:** Görsel, 3D kaynak masalarının hassas frezelenmiş yüzey işleme sürecini temsil eden CNC işleme operasyonunu göstermektedir; bu, teknik üretim aşamasıyla doğrudan uyumludur.
+- **Tarih:** 2026-12-18 21:39:47
+
+![Önizleme](https://images.pexels.com/photos/10406128/pexels-photo-10406128.jpeg?cs=srgb&dl=pexels-daniel-smyth-83914874-10406128.jpg&fm=jpg)
+
+
+---
+
+### 2. [3D Flexible Q345 Welding Tables D16 Hole Workstation - 3D Welding ...](https://xintian.china-ecomachinery.com/3d-flexible-q345-welding-tables-d16-hole-workstation.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, D28 standartlarına uygun modüler kaynak fikstür sistemine ait teknik çizim ve ölçülendirme detaylarını içermektedir.
@@ -15380,7 +15391,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 2. [D16 3D 100 Series Welding Table (1200x1200) - Fixto Welding Tables](https://fixtowelding.com/product/d16-3d-100-series-welding-table-1200x1200)
+### 3. [D16 3D 100 Series Welding Table (1200x1200) - Fixto Welding Tables](https://fixtowelding.com/product/d16-3d-100-series-welding-table-1200x1200)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartlara uygun, modüler 3D kaynak ve fikstür masasının sistem gereksinimlerini (delik ızgara düzeni ve yüzey yapısı) tam olarak karşılayan bir CAD modelidir.
@@ -15391,7 +15402,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 3. [Welding Table Plans - Etsy](https://www.etsy.com/market/welding_table_plans)
+### 4. [Welding Table Plans - Etsy](https://www.etsy.com/market/welding_table_plans)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü, 16mm delik çapı ve 50mm delik aralığı ile D16 standartlarına uygun modüler kaynak fikstür masası tasarım verilerini ve teknik çizim dosyalarını temsil etmektedir.
@@ -15402,7 +15413,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 4. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/preparation-for-welding-profiles-var-b-1)
+### 5. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/preparation-for-welding-profiles-var-b-1)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki parça, 3D kaynak ve fikstür masalarında kullanılan modüler bir köşe sabitleme mekanizması (clamp/fixture) olup, referans ürünün işlevsel bir tamamlayıcı parçasıdır.
@@ -15413,7 +15424,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 5. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-workstation-2)
+### 6. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-workstation-2)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, belirtilen D28/D16 delik ızgaralı modüler kaynak masası gereksinimlerini karşılayan, yan yanaklı ve ayarlanabilir ayak mekanizmasına sahip 3D bir CAD modelidir.
@@ -15424,7 +15435,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 6. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welded-structure-1)
+### 7. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welded-structure-1)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, delikli 3D kaynak ve fikstür masalarının modüler yapısı ile uyumlu, hassas delik dizilimine ve rijit şasi tasarımına sahip teknik bir CAD modelini temsil etmektedir.
@@ -15435,7 +15446,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 7. [welding table examples | Cyclotron fixture table](https://weldingtable.in/welding-table-examples/)
+### 8. [welding table examples | Cyclotron fixture table](https://weldingtable.in/welding-table-examples/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 delik sistemine sahip, modüler kaynak fikstür tablası ve üzerindeki ekipmanlarla birlikte endüstriyel standartlara tam uyumlu bir 3D modelleme örneğidir.
@@ -15446,7 +15457,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 8. [Effect of Welding Gap of Thin Plate Butt Welds on Inherent Strain and ...](https://www.mdpi.com/1996-1944/17/9/1934)
+### 9. [Effect of Welding Gap of Thin Plate Butt Welds on Inherent Strain and ...](https://www.mdpi.com/1996-1944/17/9/1934)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, endüstriyel modüler kaynak masalarının teknik tasarımını ve yapısal analizini gösteren profesyonel bir CAD/FEA modelidir.
@@ -15457,7 +15468,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 9. [TKweld High Quality D16 D28 3D OEM Welding Table 1200*2000*200mm ...](https://www.tkweld.com/product-tkweld-high-quality-d16-d28-3d-oem-welding-table-12002000200mm-nitrides-platform-new-high-precision-measurement-inspection)
+### 10. [TKweld High Quality D16 D28 3D OEM Welding Table 1200*2000*200mm ...](https://www.tkweld.com/product-tkweld-high-quality-d16-d28-3d-oem-welding-table-12002000200mm-nitrides-platform-new-high-precision-measurement-inspection)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 standardına uygun, delikli ızgara sistemine ve yan yanaklara sahip, endüstriyel tip 3D kaynak ve fikstür tablasının fiziksel bir uygulamasını temsil etmektedir.
@@ -15468,7 +15479,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 10. [D28 Steel Cast Iron Modular Welding Table for Precision Fabrication](https://www.tablewelding.com/sale-55466972-d28-steel-cast-iron-modular-welding-table.html)
+### 11. [D28 Steel Cast Iron Modular Welding Table for Precision Fabrication](https://www.tablewelding.com/sale-55466972-d28-steel-cast-iron-modular-welding-table.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, belirtilen D28/D16 delik ızgara sistemine, modüler fikstür aparatlarına ve ağır hizmet tipi yükseklik ayarlı ayaklara sahip endüstriyel standartta bir 3D kaynak ve fikstür masasıdır.
@@ -15479,7 +15490,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 11. [D28 Series Assembly Porous High-Precision Welding Table](https://www.tablewelding.com/sale-54535310-d28-series-assembly-porous-high-precision-welding-table.html)
+### 12. [D28 Series Assembly Porous High-Precision Welding Table](https://www.tablewelding.com/sale-54535310-d28-series-assembly-porous-high-precision-welding-table.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 delik sistemine sahip, modüler kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan endüstriyel bir 3D kaynak masası çözümüdür.
@@ -15490,7 +15501,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 12. [Welding Table Accessories Set – 16 mm Holes - Free 3D Print Model ...](https://makerworld.com/en/models/1954961-welding-table-accessories-set-16-mm-holes)
+### 13. [Welding Table Accessories Set – 16 mm Holes - Free 3D Print Model ...](https://makerworld.com/en/models/1954961-welding-table-accessories-set-16-mm-holes)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntüdeki tabla, D28/D16 standardına uygun delik aralıklarına ve yüzey yapısına sahip profesyonel bir modüler kaynak ve fikstür masası sistemidir.
@@ -15501,7 +15512,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 13. [US288240.XD8PL.25, 5 x 10 foot Siegmund Welding Fixture Table Bundle](https://www.trick-tools.com/US288240.XD8PL.25-5x10-foot-Siegmund-Fixture-Table-Bundle-21008)
+### 14. [US288240.XD8PL.25, 5 x 10 foot Siegmund Welding Fixture Table Bundle](https://www.trick-tools.com/US288240.XD8PL.25-5x10-foot-Siegmund-Fixture-Table-Bundle-21008)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, delikli üst yüzeyi, yan yanakları ve aparat setleriyle tam bir 3D modüler kaynak ve fikstür masası sistemini eksiksiz olarak göstermektedir.
@@ -15512,7 +15523,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 14. [4-280020.XD7, Siegmund Welding Table Jig Fixture](https://www.trick-tools.com/4-280020.XD7-Siegmund-Welding-Table-78x39-inch-16750)
+### 15. [4-280020.XD7, Siegmund Welding Table Jig Fixture](https://www.trick-tools.com/4-280020.XD7-Siegmund-Welding-Table-78x39-inch-16750)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartları karşılayan Siegmund marka modüler 3D kaynak ve fikstür masasının teknik detaylarını ve donanımlarını eksiksiz yansıtmaktadır.
@@ -15523,7 +15534,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 15. [Airgas - QMGUS1681057858 - Siegmund 24" X 36" X 4" Steel And Plasma ...](https://www.airgas.com/product/Welding-Products/Welding-Support-Equipment/Platens-&-Accessories/p/QMGUS1681057858)
+### 16. [Airgas - QMGUS1681057858 - Siegmund 24" X 36" X 4" Steel And Plasma ...](https://www.airgas.com/product/Welding-Products/Welding-Support-Equipment/Platens-&-Accessories/p/QMGUS1681057858)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, BuildPro (Strong Hand Tools) markasına ait modüler kaynak fikstür masasını ve tüm yardımcı aksesuarlarını içeren, referans ürünün teknik gereksinimlerini tam olarak karşılayan bir sistemdir.
@@ -15534,7 +15545,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 16. [2-280107.N: Mounting Square (Nitrided) – Siegmund Welding Tables USA ...](https://weldingtablesandfixtures.com/products/2-280107-n-mounting-square-nitrided)
+### 17. [2-280107.N: Mounting Square (Nitrided) – Siegmund Welding Tables USA ...](https://weldingtablesandfixtures.com/products/2-280107-n-mounting-square-nitrided)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, endüstri standardı olan Siegmund marka modüler kaynak fikstür sistemini ve aksesuarlarını içeren teknik bir CAD modelidir, tanımlanan D28/D16 standartlarıyla tam uyumludur.
@@ -15545,7 +15556,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 17. [50mm 123 Welding Table Fixture Block DXF Files - Etsy](https://www.etsy.com/listing/1583532723/50mm-123-welding-table-fixture-block-dxf)
+### 18. [50mm 123 Welding Table Fixture Block DXF Files - Etsy](https://www.etsy.com/listing/1583532723/50mm-123-welding-table-fixture-block-dxf)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 standartlarına uygun delikli 3D kaynak ve fikstür masasının, yardımcı aparatlarla birlikte tam bir 3D CAD modelini temsil etmektedir.
@@ -15556,7 +15567,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 18. [PLANS FOR WELDING TABLE | Welding table, Table clamp, Table plans](https://www.pinterest.com/pin/plans-for-welding-table--1034983558091938458/)
+### 19. [PLANS FOR WELDING TABLE | Welding table, Table clamp, Table plans](https://www.pinterest.com/pin/plans-for-welding-table--1034983558091938458/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, belirtilen D28/D16 standartlarına uygun modüler kaynak ve fikstür masasının SolidWorks ortamında tasarlanmış 3D CAD modelini içermektedir.
@@ -15567,7 +15578,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 19. [Werkzeughandel, Maschinenhandel und Serviceangebot](https://biehl-systemtechnik.de/)
+### 20. [Werkzeughandel, Maschinenhandel und Serviceangebot](https://biehl-systemtechnik.de/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, Demmeler markasına ait endüstriyel standartlarda, delikli 3D kaynak ve fikstürleme tablasını ve ilgili modüler ekipmanlarını tam olarak temsil etmektedir.
@@ -15578,7 +15589,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 20. [Kit soudage 16mm accessoires Demmeler](http://www.demmeler-tablesdesoudage.be/kit_d16pe.html)
+### 21. [Kit soudage 16mm accessoires Demmeler](http://www.demmeler-tablesdesoudage.be/kit_d16pe.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 standartlarına uygun modüler kaynak fikstür tablası ve üzerindeki hassas delik ızgarası ile kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -15589,7 +15600,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 21. [Accessoire sets lastafel 28mm Demmeler](http://www.demmeler-lastafels.be/set_d28pl.html)
+### 22. [Accessoire sets lastafel 28mm Demmeler](http://www.demmeler-lastafels.be/set_d28pl.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, referans verilen delikli 3D kaynak masası sistemi ve uyumlu modüler fikstür/mengene ekipman setini eksiksiz olarak göstermektedir.
@@ -15600,7 +15611,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 22. [72 pcs Modular Fixture Kit for 16mm hole weld table & 4-12mm Thick Tab ...](https://extramachinery.com/products/72-pcs-modular-fixture-kit-for-16mm-hole-weld-table)
+### 23. [72 pcs Modular Fixture Kit for 16mm hole weld table & 4-12mm Thick Tab ...](https://extramachinery.com/products/72-pcs-modular-fixture-kit-for-16mm-hole-weld-table)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 standartlarına uygun delik ızgaralı modüler kaynak fikstür tablasını ve üzerindeki ilgili ekipmanları tam olarak temsil etmektedir.
@@ -15611,7 +15622,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 23. [Welding Table Plans - Precise DXF Files for Metal Fabrication 30x72 ...](https://www.etsy.com/listing/1796482101/welding-table-plans-precise-dxf-files)
+### 24. [Welding Table Plans - Precise DXF Files for Metal Fabrication 30x72 ...](https://www.etsy.com/listing/1796482101/welding-table-plans-precise-dxf-files)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, D28/D16 standardına uygun, delikli ızgara sistemine ve fikstürleme ekipmanlarına sahip endüstriyel bir 3D kaynak masası örneğidir.
@@ -15622,7 +15633,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 24. [There are just a few days left to save on BuildPro and Siegmund Welding ...](https://www.pinterest.com/pin/van-sant-enterprises-inc-on-instagram-there-are-just-a-few-days-left-to-save-on-buildpro-and-siegmund-weldin--427912402099700764/)
+### 25. [There are just a few days left to save on BuildPro and Siegmund Welding ...](https://www.pinterest.com/pin/van-sant-enterprises-inc-on-instagram-there-are-just-a-few-days-left-to-save-on-buildpro-and-siegmund-weldin--427912402099700764/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, referans alınan delikli 3D modüler kaynak masası ve fikstürleme ekipmanları gereksinimlerini tam olarak karşılayan endüstriyel bir kurulumdur.
@@ -15633,7 +15644,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 25. [Chinese Factory Sales 2D/3D Flexible Welding Platform/Plate - 2026 ...](https://b8235148225d2b02.en.made-in-china.com/product/NQjYzqUObDpR/China-Chinese-Factory-Sales-2D-3D-Flexible-Welding-Platform-Plate.html)
+### 26. [Chinese Factory Sales 2D/3D Flexible Welding Platform/Plate - 2026 ...](https://b8235148225d2b02.en.made-in-china.com/product/NQjYzqUObDpR/China-Chinese-Factory-Sales-2D-3D-Flexible-Welding-Platform-Plate.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 delik sistemine sahip, yan yanakları delikli ve fikstür aksesuarları içeren modüler bir kaynak masasıdır; kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -15644,7 +15655,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 26. [Sanwzb 3D Adjustable Welding Table - Portable Metal Welder Table with ...](https://www.alibaba.com/product-detail/3d-adjustable-welding-table-with-jig_60727089136.html)
+### 27. [Sanwzb 3D Adjustable Welding Table - Portable Metal Welder Table with ...](https://www.alibaba.com/product-detail/3d-adjustable-welding-table-with-jig_60727089136.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel standartlara uygun D28/D16 modüler kaynak masası ve üzerindeki fikstür ekipmanlarını içeren, talep edilen teknik gereksinimlerle tam uyumlu bir üründür.
@@ -15655,7 +15666,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 27. [D28 Modular Welding Jig Table with 28mm Holes for Precision Work](https://www.tablewelding.com/sale-55473674-d28-modular-welding-jig-table-with-28mm-diameter-holes-for-securing-components.html)
+### 28. [D28 Modular Welding Jig Table with 28mm Holes for Precision Work](https://www.tablewelding.com/sale-55473674-d28-modular-welding-jig-table-with-28mm-diameter-holes-for-securing-components.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, delikli 3D kaynak ve fikstür masası gereksinimlerini, yan delikli yanakları ve modüler kelepçe aparatlarını eksiksiz şekilde karşılayan profesyonel bir sistemdir.
@@ -15666,7 +15677,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 28. [Welding Table 100 X 100 X 6mm & Accessories Metric - Laser Cutting DXF ...](https://www.etsy.com/listing/1289685101/welding-table-100-x-100-x-6mm)
+### 29. [Welding Table 100 X 100 X 6mm & Accessories Metric - Laser Cutting DXF ...](https://www.etsy.com/listing/1289685101/welding-table-100-x-100-x-6mm)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen D28/D16 standartlarına uygun, delikli 3D modüler kaynak masasının teknik CAD modelini temsil etmektedir.
@@ -15677,7 +15688,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 29. [Modular Welding Table-Botou Bozhong Precision Machine Tool Co., Ltd.](http://www.bozhong-weldingtable.com/weldingtable/modular_welding_table.html)
+### 30. [Modular Welding Table-Botou Bozhong Precision Machine Tool Co., Ltd.](http://www.bozhong-weldingtable.com/weldingtable/modular_welding_table.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen 3D modüler kaynak masası standartlarına (delikli ızgara sistemi, yan yanaklar ve fikstür donanımı) tam olarak uyan profesyonel bir endüstriyel çözüm sunmaktadır.
@@ -15688,7 +15699,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 30. [🚁 #vbc Welding Table 1to10・Free 3D File for ・Cults](https://cults3d.com/en/3d-model/game/vbc-welding-table-1to10)
+### 31. [🚁 #vbc Welding Table 1to10・Free 3D File for ・Cults](https://cults3d.com/en/3d-model/game/vbc-welding-table-1to10)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 standartlarına uygun delikli yapısı ve modüler fikstür masası tasarım özelliklerini tam olarak karşılayan bir CAD modelidir.
@@ -15699,7 +15710,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 31. [4x4 HD Welding Fixture Table 0.375 Thick Steel Plans and DXF Cut Files ...](https://in.pinterest.com/pin/4x4-hd-welding-fixture-table-0375-thick-steel-plans-and-dxf-cut-files-for-diy-38-48x48-fabrication-table-laser-files-and-pdf-plans-etsy-canada-in-2024--664703226284370866/)
+### 32. [4x4 HD Welding Fixture Table 0.375 Thick Steel Plans and DXF Cut Files ...](https://in.pinterest.com/pin/4x4-hd-welding-fixture-table-0375-thick-steel-plans-and-dxf-cut-files-for-diy-38-48x48-fabrication-table-laser-files-and-pdf-plans-etsy-canada-in-2024--664703226284370866/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, 16mm delik sistemine sahip modüler bir kaynak masasının teknik planlarını içermekte olup, istenen 3D kaynak ve fikstür masası gereksinimlerini karşılayan bir DIY tasarım çözümüdür.
@@ -15710,7 +15721,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 32. [3x4 Welding Fixture Table Laser Cut File, DXF, Cut File - Etsy](https://www.etsy.com/listing/1087751339/3x4-welding-fixture-table-laser-cut-file)
+### 33. [3x4 Welding Fixture Table Laser Cut File, DXF, Cut File - Etsy](https://www.etsy.com/listing/1087751339/3x4-welding-fixture-table-laser-cut-file)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, referans verilen 3D modüler kaynak masasının delik ızgara sistemi ve yanak tasarımı ile tam uyumlu bir CAD modelini temsil etmektedir.
@@ -15721,7 +15732,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 33. [Welding tables and clamping systems Siegmund | Metal Interface](https://www.metal-interface.co.uk/articles-news/c/optimise-your-processes/welding-tables-and-clamping-systems-siegmund)
+### 34. [Welding tables and clamping systems Siegmund | Metal Interface](https://www.metal-interface.co.uk/articles-news/c/optimise-your-processes/welding-tables-and-clamping-systems-siegmund)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, tanımlanan D28/D16 standartlarına uygun, delikli modüler 3D kaynak ve fikstür masasının profesyonel bir 3D tasarım modelini göstermektedir.
@@ -15732,7 +15743,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 34. [System 16 Imperial Series (INCH) Welding Tables and Fixturing Accessor ...](https://weldingtablesandfixtures.com/collections/system-16-imperial-series-inch-welding-tables-and-fixturing-accessories)
+### 35. [System 16 Imperial Series (INCH) Welding Tables and Fixturing Accessor ...](https://weldingtablesandfixtures.com/collections/system-16-imperial-series-inch-welding-tables-and-fixturing-accessories)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, endüstri standardı Siegmund marka modüler kaynak ve fikstür masasını temsil etmekte olup kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -15743,7 +15754,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 35. [Siegmund Welding Table Platform Systems – Siegmund Welding Tables USA ...](https://weldingtablesandfixtures.com/pages/platform-systems)
+### 36. [Siegmund Welding Table Platform Systems – Siegmund Welding Tables USA ...](https://weldingtablesandfixtures.com/pages/platform-systems)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntü, endüstriyel standartlara uygun, modüler kaynak fikstür sistemi ve hassas delik ızgaralı kaynak tablası konseptini tam olarak karşılamaktadır.
@@ -15754,7 +15765,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 36. [System 16 Imperial Series (INCH) Welding Tables and Fixturing ...](https://weldingtablesandfixtures.com/collections/system-16-imperial-series-inch-welding-tables-and-fixturing-accessories/Bolts)
+### 37. [System 16 Imperial Series (INCH) Welding Tables and Fixturing ...](https://weldingtablesandfixtures.com/collections/system-16-imperial-series-inch-welding-tables-and-fixturing-accessories/Bolts)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, endüstri standardı olan Siegmund marka modüler kaynak fikstür masasını ve sistemin delikli ızgara yapısı ile uyumlu aksesuarlarını tam olarak yansıtmaktadır.
@@ -15765,7 +15776,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 37. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-52)
+### 38. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-52)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, istenen delikli 3D kaynak ve fikstür masasının standart delik ızgara sistemine, yan yanaklara ve ayarlanabilir ayak yapısına sahip tam bir CAD modelidir.
@@ -15776,7 +15787,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 38. [Steel Laser Cut Welding Table Plans: DIY Metalworking Blueprint (PDF ...](https://www.etsy.com/listing/1787884014/steel-laser-cut-welding-table-plans-diy)
+### 39. [Steel Laser Cut Welding Table Plans: DIY Metalworking Blueprint (PDF ...](https://www.etsy.com/listing/1787884014/steel-laser-cut-welding-table-plans-diy)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, modüler kaynak masası için talep edilen delikli ızgara sistemi, rijit şasi ve yükseklik ayarlı ayak detaylarını içeren teknik bir CAD modelidir.
@@ -15787,7 +15798,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 39. [3-D clamping system - DEMMELER - PDF Catalogs | Technical Documentation ...](https://pdf.directindustry.com/pdf/demmeler/3-d-clamping-system/14503-456959.html)
+### 40. [3-D clamping system - DEMMELER - PDF Catalogs | Technical Documentation ...](https://pdf.directindustry.com/pdf/demmeler/3-d-clamping-system/14503-456959.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, kullanıcı gereksinimlerinde belirtilen D28/D16 standartlarına tam uyum sağlayan sektör lideri 'Demmeler' marka 3D kaynak ve fikstür tablası sistemini temsil etmektedir.
@@ -15798,7 +15809,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 40. [Svařovací stůl 2400 x 1200 x 850 mm 3D PROFIEcoLINE systém 16 Demmeler ...](https://www.solik.cz/svarovaci-stul-2400x1200x850-mm-3d-profiecoline-system-16-demmeler-pe16-01003-001/)
+### 41. [Svařovací stůl 2400 x 1200 x 850 mm 3D PROFIEcoLINE systém 16 Demmeler ...](https://www.solik.cz/svarovaci-stul-2400x1200x850-mm-3d-profiecoline-system-16-demmeler-pe16-01003-001/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel standartlara sahip Demmeler marka modüler 3D kaynak ve fikstür tablasının teknik özelliklerini ve delik yapısını birebir karşılamaktadır.
@@ -15809,7 +15820,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 41. [🧑🔧 LOW COST - LIGHT - WELDING TABLE 1000X1000X150mm - DXF FILES・ STL ...](https://cults3d.com/en/3d-model/tool/low-cost-welding-table-1000x1000x150mm-dxf-files)
+### 42. [🧑🔧 LOW COST - LIGHT - WELDING TABLE 1000X1000X150mm - DXF FILES・ STL ...](https://cults3d.com/en/3d-model/tool/low-cost-welding-table-1000x1000x150mm-dxf-files)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, D28/D16 standartlarına uygun modüler 3D kaynak fikstür tablası ve üzerindeki kenetleme elemanlarını gösteren profesyonel bir CAD modelidir.
@@ -15820,7 +15831,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 42. [Welding Table DXF File: 6mm Laser Cut Project (digital File) - Etsy](https://www.etsy.com/listing/1609100771/welding-table-dxf-file-6mm-laser-cut)
+### 43. [Welding Table DXF File: 6mm Laser Cut Project (digital File) - Etsy](https://www.etsy.com/listing/1609100771/welding-table-dxf-file-6mm-laser-cut)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, talep edilen D28/D16 delik sistemine sahip, modüler 3D kaynak masasının teknik gereksinimlerini tam olarak karşılayan bir endüstriyel tasarım modelidir.
@@ -15831,7 +15842,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 43. [Strong Hand Siegmund Welding Table Jig Fixture](https://www.pinterest.com/pin/strong-hand-siegmund-welding-table-jig-fixture--95842298306921962/)
+### 44. [Strong Hand Siegmund Welding Table Jig Fixture](https://www.pinterest.com/pin/strong-hand-siegmund-welding-table-jig-fixture--95842298306921962/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 delik sistemine sahip, modüler kaynak fikstür tablası gereksinimlerini tam olarak karşılayan endüstriyel bir 3D modelleme/donanım örneğidir.
@@ -15842,7 +15853,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 44. [3D clamping system, welding table, modular fixturing, weld work table ...](https://www.pinterest.com/pin/3d-clamping-system-welding-table-modular-fixturing-weld-work-table-for-steel-processing-and-stainless-steel-processing--580401470730311824/)
+### 45. [3D clamping system, welding table, modular fixturing, weld work table ...](https://www.pinterest.com/pin/3d-clamping-system-welding-table-modular-fixturing-weld-work-table-for-steel-processing-and-stainless-steel-processing--580401470730311824/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntü 2, talep edilen D16/D28 delik ızgara sistemine sahip, modüler 3D kaynak ve fikstür masasının endüstriyel standartlara uygun bir CAD modelidir.
@@ -15853,7 +15864,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 45. [Welding Table for sale compared to CraigsList | Only 3 left at -60%](https://www.used.forsale/welding-table)
+### 46. [Welding Table for sale compared to CraigsList | Only 3 left at -60%](https://www.used.forsale/welding-table)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartlardaki modüler kaynak masası gereksinimlerini karşılayan, delikli ızgara sistemine sahip teknik bir DIY tasarım modelidir.
@@ -15864,7 +15875,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 46. [Welding Table : Welding Tables with T-slot system > Clamping Elements ...](https://www.pinterest.com/pin/547750373413620494/)
+### 47. [Welding Table : Welding Tables with T-slot system > Clamping Elements ...](https://www.pinterest.com/pin/547750373413620494/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, modüler kaynak ve fikstür masasının tüm temel gereksinimlerini (delikli tabla, rijit şasi, yükseklik ayarlı ayaklar ve fikstürleme ekipmanları) karşılayan profesyonel bir 3D CAD modelidir.
@@ -15875,7 +15886,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 47. [3D welding table -Frame application | PDF](https://www.slideshare.net/slideshow/3d-welding-table-frame-application-86102177/86102177)
+### 48. [3D welding table -Frame application | PDF](https://www.slideshare.net/slideshow/3d-welding-table-frame-application-86102177/86102177)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, istenen modüler kaynak masası sisteminin D28/D16 delik yapısına sahip bir CAD modelini ve bu sistemle uyumlu fikstür/kıskaç ekipmanlarını teknik dokümantasyon formatında göstermektedir.
@@ -15886,7 +15897,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 48. [T54410, Strong Hand BuildPro Eccentric Block](https://www.trick-tools.com/BuildPro_Eccentric_Block_1_1_2_x_1_2_inch_T54410_4216)
+### 49. [T54410, Strong Hand BuildPro Eccentric Block](https://www.trick-tools.com/BuildPro_Eccentric_Block_1_1_2_x_1_2_inch_T54410_4216)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 standartlarına uygun delikli modüler kaynak ve fikstür tablası sistemini, endüstriyel fikstür ekipmanlarıyla birlikte tam olarak temsil etmektedir.
@@ -15897,7 +15908,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 49. [System 16 - Siegmund Welding Tables and Fixturing Accessories In-Stock ...](https://weldingtablesandfixtures.com/collections/system-16-welding-tables/clamps)
+### 50. [System 16 - Siegmund Welding Tables and Fixturing Accessories In-Stock ...](https://weldingtablesandfixtures.com/collections/system-16-welding-tables/clamps)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, Siegmund markasına ait D16/D28 delik ızgaralı modüler kaynak ve fikstür masasının tam bir endüstriyel karşılığını temsil etmektedir.
@@ -15908,7 +15919,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 50. [How to Prepare Surfaces for Welding: Best Practices and Tools ...](https://weldingtablesandfixtures.com/blogs/the-welders-blog/how-to-prepare-surfaces-for-welding-best-practices-and-tools)
+### 51. [How to Prepare Surfaces for Welding: Best Practices and Tools ...](https://weldingtablesandfixtures.com/blogs/the-welders-blog/how-to-prepare-surfaces-for-welding-best-practices-and-tools)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen D28/D16 standartlarına uygun modüler 3D kaynak ve fikstür masalarını, yan yanakları ve bağlama aparatları ile birlikte tam olarak temsil etmektedir.
@@ -15919,7 +15930,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 51. [D16 3D modular welding table with strong hold clamping system](https://www.tablewelding.com/sale-54493534-d16-3d-modular-welding-table-with-strong-hold-clamping-system.html)
+### 52. [D16 3D modular welding table with strong hold clamping system](https://www.tablewelding.com/sale-54493534-d16-3d-modular-welding-table-with-strong-hold-clamping-system.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen D28/D16 delik sistemine ve modüler fikstürleme standartlarına tam uyumlu profesyonel bir 3D kaynak masası çözümünü temsil etmektedir.
@@ -15930,7 +15941,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 52. [Siegmund 1,200x1,200mm 8.7 Series System 16 Welding Table](https://arc-zone.com/siegmund-1-200x1-200mm-8-7-series-system-16-welding-table/)
+### 53. [Siegmund 1,200x1,200mm 8.7 Series System 16 Welding Table](https://arc-zone.com/siegmund-1-200x1-200mm-8-7-series-system-16-welding-table/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 standartlarına uygun, delikli ızgara sistemine sahip, modüler 3D kaynak ve fikstür tablasının teknik bir CAD modelini temsil etmektedir.
@@ -15941,7 +15952,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 53. [SIEGMUND Main catalogue Welding and clamping table systems Vices Table ...](https://www.toolteam.com/en-GB/catalog/siegmund-main-catalogue-welding-and-clamping-table-systems-vices-table-presses-Page-171-21080)
+### 54. [SIEGMUND Main catalogue Welding and clamping table systems Vices Table ...](https://www.toolteam.com/en-GB/catalog/siegmund-main-catalogue-welding-and-clamping-table-systems-vices-table-presses-Page-171-21080)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen endüstriyel standartlara tam uyumlu, Siegmund markalı modüler delikli kaynak masası ve fikstürleme sistemini temsil etmektedir.
@@ -15952,7 +15963,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 54. [System 16 - Siegmund Welding Tables and Fixturing Accessories In-Stock ...](https://weldingtablesandfixtures.com/collections/system-16-welding-tables/Stops-&-Squares)
+### 55. [System 16 - Siegmund Welding Tables and Fixturing Accessories In-Stock ...](https://weldingtablesandfixtures.com/collections/system-16-welding-tables/Stops-&-Squares)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartları belirleyen Siegmund marka modüler 3D kaynak ve fikstür masasının teknik gereksinimleri tam olarak karşılayan bir temsilidir.
@@ -15963,7 +15974,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 55. [D28 Insert Swing Clamp - Fixto Welding Tables](https://fixtowelding.com/product/d28-insert-swing-clamp)
+### 56. [D28 Insert Swing Clamp - Fixto Welding Tables](https://fixtowelding.com/product/d28-insert-swing-clamp)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, delikli 3D kaynak ve fikstür masası sisteminin endüstriyel standartlarına tamamen uygun, kenar delikli tablaları ve modüler kenetleme elemanlarını içeren profesyonel bir CAD modelidir.
@@ -15974,7 +15985,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 56. [3D Welding Table Accessories 28mm Table Locating Clamping Tools - 2026 ...](https://lemarwelding.en.made-in-china.com/product/utSYBjgTvmVx/China-3D-Welding-Table-Accessories-28mm-Table-Locating-Clamping-Tools.html)
+### 57. [3D Welding Table Accessories 28mm Table Locating Clamping Tools - 2026 ...](https://lemarwelding.en.made-in-china.com/product/utSYBjgTvmVx/China-3D-Welding-Table-Accessories-28mm-Table-Locating-Clamping-Tools.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 standartlarına uygun modüler kaynak ve fikstürleme sistemini, tüm gerekli delik ızgaraları ve aksesuar bileşenleriyle tam olarak temsil etmektedir.
@@ -15985,7 +15996,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 57. [3D Welding Table Accessories - Precision and Custom Support](https://www.alibaba.com/product-detail/3D-Welding-Table-Accessories-Position-Angles_1601208915777.html)
+### 58. [3D Welding Table Accessories - Precision and Custom Support](https://www.alibaba.com/product-detail/3D-Welding-Table-Accessories-Position-Angles_1601208915777.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartlara uygun, modüler kaynak fikstür sistemi ve D serisi delik ızgarasına sahip profesyonel bir çalışma tezgahını temsil etmektedir.
@@ -15996,7 +16007,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 58. [D28 Insert Lock Clamp - Fixto Welding Tables](https://fixtowelding.com/product/d28-insert-lock-clamp)
+### 59. [D28 Insert Lock Clamp - Fixto Welding Tables](https://fixtowelding.com/product/d28-insert-lock-clamp)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, istenen D16/D28 standartlarına uygun, delikli 3D kaynak ve fikstür masasının detaylı bir CAD modelini ve bağlantı aksesuarlarını göstermektedir.
@@ -16007,7 +16018,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 59. [D28 Accessory Kits-6](https://www.china-weldingtable.com/accessories-kits-d28/d28-accessory-kits-6.html)
+### 60. [D28 Accessory Kits-6](https://www.china-weldingtable.com/accessories-kits-d28/d28-accessory-kits-6.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 standartlarına uygun, delikli 3D kaynak masası ve beraberinde kullanılan modüler fikstürleme ekipmanlarını tam olarak temsil etmektedir.
@@ -16018,7 +16029,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 60. [Welding Table DXF for Workshop Setup 48/79/6 Inch. Metal Fabrication ...](https://www.etsy.com/listing/1742868847/welding-table-dxf-for-workshop-setup)
+### 61. [Welding Table DXF for Workshop Setup 48/79/6 Inch. Metal Fabrication ...](https://www.etsy.com/listing/1742868847/welding-table-dxf-for-workshop-setup)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, belirtilen D28/D16 delik sistemine, ızgara yapısına ve yan yanaklara sahip, endüstriyel standartlarla uyumlu bir 3D modüler kaynak ve fikstür masasıdır.
@@ -16029,7 +16040,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 61. [Robust Grid Welding Fixture Table D28 3D Welded Steel Table Industrial Use](https://www.tablewelding.com/sale-54594715-robust-grid-welding-fixture-table-d28-3d-welded-steel-table-industrial-use.html)
+### 62. [Robust Grid Welding Fixture Table D28 3D Welded Steel Table Industrial Use](https://www.tablewelding.com/sale-54594715-robust-grid-welding-fixture-table-d28-3d-welded-steel-table-industrial-use.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 delik sistemine sahip, modüler kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan endüstriyel bir çözümdür.
@@ -16040,7 +16051,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 62. [Heavy Fabrication Welding Fixtures at ₹ 65000 | Welding Fixtures in ...](https://www.indiamart.com/proddetail/heavy-fabrication-welding-fixtures-2859078035512.html)
+### 63. [Heavy Fabrication Welding Fixtures at ₹ 65000 | Welding Fixtures in ...](https://www.indiamart.com/proddetail/heavy-fabrication-welding-fixtures-2859078035512.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntüdeki ürün, belirtilen D28/D16 standartlarına uygun modüler kaynak fikstür masası gereksinimlerini tam olarak karşılayan endüstriyel bir yapıdadır.
@@ -16051,7 +16062,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 63. [Durable 100mm*100mm Grid Table with Clamping Fixture and Support Legs ...](https://lemarwelding.en.made-in-china.com/product/umtpFqaPuJUb/China-Durable-100mm-100mm-Grid-Table-with-Clamping-Fixture-and-Support-Legs.html)
+### 64. [Durable 100mm*100mm Grid Table with Clamping Fixture and Support Legs ...](https://lemarwelding.en.made-in-china.com/product/umtpFqaPuJUb/China-Durable-100mm-100mm-Grid-Table-with-Clamping-Fixture-and-Support-Legs.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, belirtilen D28/D16 delik sistemine ve modüler kaynak masası standartlarına sahip endüstriyel bir kaynak ve fikstür masasıdır.
@@ -16062,7 +16073,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 64. [Cyclotron Welding table | Fabrication table](https://cyclotronautomation.com/welding-table/)
+### 65. [Cyclotron Welding table | Fabrication table](https://cyclotronautomation.com/welding-table/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen D28/D16 delik sistemine ve modüler fikstür bileşenlerine sahip endüstriyel standartta bir 3D kaynak masasını teknik olarak tam karşılamaktadır.
@@ -16073,7 +16084,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 65. [2x6 Welding Fixture Table Laser Cut File, DXF, Cut File - Etsy](https://www.etsy.com/listing/1162822451/2x6-welding-fixture-table-laser-cut-file)
+### 66. [2x6 Welding Fixture Table Laser Cut File, DXF, Cut File - Etsy](https://www.etsy.com/listing/1162822451/2x6-welding-fixture-table-laser-cut-file)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki CAD modeli, istenen D28/D16 delik sistemine sahip modüler kaynak masası ve fikstürleme ekipmanlarının endüstriyel tasarım standartlarıyla tam uyumluluk göstermektedir.
@@ -16084,7 +16095,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 66. [4x8 Welding Fixture Table Laser Cut File, DXF, Cut File - Etsy](https://www.etsy.com/listing/1066048926/4x8-welding-fixture-table-laser-cut-file)
+### 67. [4x8 Welding Fixture Table Laser Cut File, DXF, Cut File - Etsy](https://www.etsy.com/listing/1066048926/4x8-welding-fixture-table-laser-cut-file)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, belirtilen D28/D16 delik sistemine sahip modüler kaynak fikstür masasının detaylı bir CAD modelini temsil etmektedir.
@@ -16095,7 +16106,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 67. [D28 Welding Table CNC Machined Precision Hole Pattern](https://www.tablewelding.com/sale-54500546-d28-welding-table-cnc-machined-precision-hole-pattern.html)
+### 68. [D28 Welding Table CNC Machined Precision Hole Pattern](https://www.tablewelding.com/sale-54500546-d28-welding-table-cnc-machined-precision-hole-pattern.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 modüler kaynak fikstür sistemine uygun delik ızgaralı tablası, dikey aparatları ve ağır hizmet tipi destek ayakları ile endüstriyel gereksinimleri tam olarak karşılamaktadır.
@@ -16106,7 +16117,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 68. [Building a Cut-Ready Fixture Table File in under 60 minutes! - YouTube](https://www.youtube.com/watch?v=RKin26lNjgA)
+### 69. [Building a Cut-Ready Fixture Table File in under 60 minutes! - YouTube](https://www.youtube.com/watch?v=RKin26lNjgA)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, endüstriyel standartlara uygun, delikli ızgara sistemine sahip 3D modüler kaynak fikstür masasının teknik CAD tasarım sürecini ve bileşenlerini başarılı bir şekilde sergilemektedir.
@@ -16117,7 +16128,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 69. [Fixture Table Disassembled - Downloadable CAD Representation STEP CAD ...](https://marathon-os.com/library/fixture-table-disassembled-downloadable-6814b421fcc7c6ee36fcf75a)
+### 70. [Fixture Table Disassembled - Downloadable CAD Representation STEP CAD ...](https://marathon-os.com/library/fixture-table-disassembled-downloadable-6814b421fcc7c6ee36fcf75a)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, D28/D16 standartlarına uygun modüler kaynak masasının yan yanak deliklerini, ayak mekanizmasını ve şasi yapısını gösteren teknik bir CAD modelidir.
@@ -16128,7 +16139,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 70. [Many Models, One Custom Modular Fixture - Bluco](https://bluco.com/blog/app-snap/many-models-one-custom-modular-fixture/)
+### 71. [Many Models, One Custom Modular Fixture - Bluco](https://bluco.com/blog/app-snap/many-models-one-custom-modular-fixture/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntü, D28/D16 standartlarına uygun delik ızgaralı bir 3D kaynak ve fikstür tablası üzerindeki modüler bağlama elemanlarını içeren teknik bir CAD modelidir.
@@ -16139,7 +16150,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 71. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/industrial-table-1-1)
+### 72. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/industrial-table-1-1)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, istenen modüler kaynak masası sisteminin rijit şasi, yükseklik ayarlı ayaklar ve tablalı konstrüksiyonunu içeren bir CAD tasarım modelidir.
@@ -16150,7 +16161,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 72. [Rotary Welding Fixture Platform SolidWorks, 3D Exported - EngineeringDL ...](https://engineeringdl.com/project/rotary-welding-fixture-platform-solidworks-3d-exported/)
+### 73. [Rotary Welding Fixture Platform SolidWorks, 3D Exported - EngineeringDL ...](https://engineeringdl.com/project/rotary-welding-fixture-platform-solidworks-3d-exported/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel kaynak operasyonları için tasarlanmış modüler bir fikstür ve şasi sistemi içeren profesyonel bir 3D CAD modelini temsil etmektedir.
@@ -16161,7 +16172,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 73. [Premium Welding table in Bangalore by Cyclotron](https://weldingtable.in/welding-table-in-bangalore/)
+### 74. [Premium Welding table in Bangalore by Cyclotron](https://weldingtable.in/welding-table-in-bangalore/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 delik sistemine sahip modüler kaynak fikstür masasının tüm teknik gereksinimlerini ve endüstriyel tasarım standartlarını birebir karşılayan bir CAD modelidir.
@@ -16172,7 +16183,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 74. [Precision Welding Platform Adjustable Clamping 3D Welding Table D16 ...](https://lemarwelding.en.made-in-china.com/product/UAKpePjofwkl/China-Precision-Welding-Platform-Adjustable-Clamping-3D-Welding-Table-D16-System.html)
+### 75. [Precision Welding Platform Adjustable Clamping 3D Welding Table D16 ...](https://lemarwelding.en.made-in-china.com/product/UAKpePjofwkl/China-Precision-Welding-Platform-Adjustable-Clamping-3D-Welding-Table-D16-System.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 standartlarına uygun, delikli 3D kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan endüstriyel bir uygulamadır.
@@ -16183,7 +16194,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 75. [Welding Table DXF & Blueprints - Etsy](https://www.etsy.com/listing/4337350151/welding-table-dxf-blueprints)
+### 76. [Welding Table DXF & Blueprints - Etsy](https://www.etsy.com/listing/4337350151/welding-table-dxf-blueprints)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, istenen delikli 3D kaynak ve fikstür masası sisteminin ağır hizmet rijit şasi, yan yanaklar ve delikli grid yapısına sahip CAD modelini tam olarak temsil etmektedir.
@@ -16194,7 +16205,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 76. [Welding Table - Fixture Welding Table-2D-3D Trader - Retailer from Pune](https://www.mgsweld.com/welding-table.html)
+### 77. [Welding Table - Fixture Welding Table-2D-3D Trader - Retailer from Pune](https://www.mgsweld.com/welding-table.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görseldeki aday, referans olarak verilen 3D modüler kaynak masası ve fikstür sistemi gereksinimlerini ve D16/D28 delikli ızgara standardını tam olarak karşılayan profesyonel bir CAD/ürün modelidir.
@@ -16205,7 +16216,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 77. [US288030.XD7-1, Siegmund Welding Fixture Table Bundle](https://www.trick-tools.com/US288030XD7-1-Siegmund-Imperial-28-Bundle-17188)
+### 78. [US288030.XD7-1, Siegmund Welding Fixture Table Bundle](https://www.trick-tools.com/US288030XD7-1-Siegmund-Imperial-28-Bundle-17188)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, belirtilen D16/D28 delik sistemi, modüler fikstür yapısı ve endüstriyel kaynak masası gereksinimlerini tam olarak karşılayan bir 3D kaynak ve fikstür masası setidir.
@@ -16216,7 +16227,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 78. [New Siegmund 1200x1200x200mm Special Package Welding Tables & Work ...](https://www.machines4u.com.au/view/advert/Siegmund-Welding-Table-1200x1200x200-Special-Package-750-Professional/828615/)
+### 79. [New Siegmund 1200x1200x200mm Special Package Welding Tables & Work ...](https://www.machines4u.com.au/view/advert/Siegmund-Welding-Table-1200x1200x200-Special-Package-750-Professional/828615/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, endüstriyel standart olan Siegmund markalı modüler kaynak ve fikstür masası olup, D28/D16 gereksinimlerini tam olarak karşılayan profesyonel bir sistemdir.
@@ -16227,7 +16238,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 79. [US288830.XD7, 4 x 8 foot Siegmund Welding Fixture Table Bundle](https://www.trick-tools.com/US288830.XD7-Siegmund-Imperial-28-4x8-Welding-Table-Bundle-20663)
+### 80. [US288830.XD7, 4 x 8 foot Siegmund Welding Fixture Table Bundle](https://www.trick-tools.com/US288830.XD7-Siegmund-Imperial-28-4x8-Welding-Table-Bundle-20663)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, belirtilen standartlara uygun 3D modüler kaynak masası ve ilgili fikstür aksesuarlarını içeren endüstriyel bir setin tam karşılığıdır.
@@ -16238,7 +16249,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 80. [New SIEGMUND Welding Tables Welding Tables | Fabricating Machine ...](https://fabmachtech.com/equipment/7825586-siegmund-welding-tables-welding-tables)
+### 81. [New SIEGMUND Welding Tables Welding Tables | Fabricating Machine ...](https://fabmachtech.com/equipment/7825586-siegmund-welding-tables-welding-tables)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, D28/D16 sistemli, modüler kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan standart bir endüstriyel 3D kaynak masası ve fikstür donanımını temsil etmektedir.
@@ -16249,7 +16260,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 81. [4000*2000 D16, D28 Cast Iron, Steel Welding Table Welding Fixture Work ...](https://btxthb04.en.made-in-china.com/product/QZItlvRUVDGf/China-4000-2000-D16-D28-Cast-Iron-Steel-Welding-Table-Welding-Fixture-Work-Table.html)
+### 82. [4000*2000 D16, D28 Cast Iron, Steel Welding Table Welding Fixture Work ...](https://btxthb04.en.made-in-china.com/product/QZItlvRUVDGf/China-4000-2000-D16-D28-Cast-Iron-Steel-Welding-Table-Welding-Fixture-Work-Table.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntü, talep edilen D28/D16 modüler kaynak masası sisteminin endüstriyel standartlara uygun, delikli ızgara yapısına ve rijit ayak konfigürasyonuna sahip bir CAD modelidir.
@@ -16260,7 +16271,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 82. [3D Welding Table D16 (100mm in height)](https://www.chinasurfaceplate.com/3d_welding_table/3d-welding-table-d16.html)
+### 83. [3D Welding Table D16 (100mm in height)](https://www.chinasurfaceplate.com/3d_welding_table/3d-welding-table-d16.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 standartlarına uygun, delikli ızgara sistemine ve fikstürleme ekipmanlarına sahip endüstriyel bir modüler kaynak masasıdır.
@@ -16271,7 +16282,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 83. [Demmeler 3D D22 PP Welding Table, 2000 x 1000 mm Used machines - Exapro](https://www.exapro.com/demmeler-3d-d22-p260423112/)
+### 84. [Demmeler 3D D22 PP Welding Table, 2000 x 1000 mm Used machines - Exapro](https://www.exapro.com/demmeler-3d-d22-p260423112/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel standartlara sahip Demmeler marka 3D kaynak ve fikstür masasını temsil etmekte olup, talep edilen D28/D16 delik sistemi ve modüler yapı gereksinimlerini tam olarak karşılamaktadır.
@@ -16282,7 +16293,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 84. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-fixture--3)
+### 85. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-fixture--3)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli 3D kaynak tablası üzerinde yapılandırılmış, endüstriyel standartlarla uyumlu bir fikstürleme ve montaj hattı CAD tasarımıdır.
@@ -16293,7 +16304,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 85. [Weld Fixture CAD Model - 3D CAD Browser](https://www.3dcadbrowser.com/3d-model/weld-fixture)
+### 86. [Weld Fixture CAD Model - 3D CAD Browser](https://www.3dcadbrowser.com/3d-model/weld-fixture)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, modüler kaynak masası yüzeyine entegre edilmiş pnömatik bağlama ve fikstürleme ekipmanlarını içeren bir CAD modelini temsil etmektedir.
@@ -16304,7 +16315,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 86. [Welding Jig & Fixture for Seamless Joining - China Sheet Metal and ...](https://shengwometal.en.made-in-china.com/product/yxvRdnMgCjcm/China-Welding-Jig-Fixture-for-Seamless-Joining.html)
+### 87. [Welding Jig & Fixture for Seamless Joining - China Sheet Metal and ...](https://shengwometal.en.made-in-china.com/product/yxvRdnMgCjcm/China-Welding-Jig-Fixture-for-Seamless-Joining.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 standartlarına uygun, delikli ızgara sistemi ve modüler fikstür aparatları ile donatılmış endüstriyel bir 3D kaynak masasını tam olarak karşılamaktadır.
@@ -16315,7 +16326,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 87. [Table BuildPro Max | Hemmis](https://hemmis.eu/table-buildpro-max/)
+### 88. [Table BuildPro Max | Hemmis](https://hemmis.eu/table-buildpro-max/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 sistem standartlarına uygun delik ızgaralı modüler kaynak masası ve fikstürleme ekipmanlarını temsil eden endüstriyel bir uygulamadır.
@@ -16326,7 +16337,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 88. [Buildpro Welding Tables | Welding table design blueprint, 3d welding ...](https://nl.pinterest.com/pin/347692033742331884/)
+### 89. [Buildpro Welding Tables | Welding table design blueprint, 3d welding ...](https://nl.pinterest.com/pin/347692033742331884/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, delikli 3D kaynak masasının modüler yapısını, sistem deliklerini ve montaj bileşenlerini gösteren teknik bir CAD modelidir ve belirtilen tüm gereksinimleri tam olarak karşılamaktadır.
@@ -16337,7 +16348,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 89. [exemple 2 montage table buildpro max | Hemmis](http://hemmis.eu/exemple-2-montage-table-buildpro-max/)
+### 90. [exemple 2 montage table buildpro max | Hemmis](http://hemmis.eu/exemple-2-montage-table-buildpro-max/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, delikli üst tabla yapısı, modüler fikstür aparatları ve ağır hizmet tipi ayaklarıyla tam olarak 3D kaynak ve fikstür masası gereksinimlerini karşılamaktadır.
@@ -16348,7 +16359,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 90. [TMD626125F 2550 x 1250mm BuildPro Max Modular Welding Table Standard ...](https://www.machineryhouse.com.au/w07724a)
+### 91. [TMD626125F 2550 x 1250mm BuildPro Max Modular Welding Table Standard ...](https://www.machineryhouse.com.au/w07724a)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen D28/D16 standartlarına uygun modüler kaynak fikstür masasının ve üzerindeki sabitleme aparatlarının endüstriyel bir CAD modelini temsil etmektedir.
@@ -16359,7 +16370,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 91. [Welding Table 100 X 100 X 6mm Metric Laser Cutting DXF - Etsy](https://www.etsy.com/listing/1246003204/welding-table-100-x-100-x-6mm-metric)
+### 92. [Welding Table 100 X 100 X 6mm Metric Laser Cutting DXF - Etsy](https://www.etsy.com/listing/1246003204/welding-table-100-x-100-x-6mm-metric)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, referans alınan 3D modüler kaynak masası gereksinimlerini (delikli tabla, rijit şasi, yan yanaklar) tam olarak karşılayan bir CAD/teknik çizim modelidir.
@@ -16370,7 +16381,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 92. [Welding Table 240 X 150 X 8mm - Metric - Laser Cutting DXF Files - Etsy](https://www.etsy.com/listing/1505536298/welding-table-240-x-150-x-8mm-metric)
+### 93. [Welding Table 240 X 150 X 8mm - Metric - Laser Cutting DXF Files - Etsy](https://www.etsy.com/listing/1505536298/welding-table-240-x-150-x-8mm-metric)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 sistem standartlarına uygun delikli kaynak masasının alt yapısını, destek şasisini ve modüler tasarımını detaylandıran profesyonel bir CAD modelidir.
@@ -16381,7 +16392,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 93. [Dxf File Fab Table - Etsy](https://www.etsy.com/market/dxf_file_fab_table)
+### 94. [Dxf File Fab Table - Etsy](https://www.etsy.com/market/dxf_file_fab_table)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, istenen modüler kaynak masası sisteminin delikli ızgara yapısına, yan yanaklarına ve fikstür aksesuarlarına sahip teknik bir DXF tasarım modeli içermektedir.
@@ -16392,7 +16403,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 94. [Welding Table Extension Square 90 Degree 500 X 100 X 8mm DXF Laser or ...](https://www.etsy.com/listing/1370785621/welding-table-extension-square-90-degree)
+### 95. [Welding Table Extension Square 90 Degree 500 X 100 X 8mm DXF Laser or ...](https://www.etsy.com/listing/1370785621/welding-table-extension-square-90-degree)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, 3D modüler kaynak masaları için uyumlu bir yan parça/eklenti tasarımı olan teknik CAD çizimini ve yapısal parçalarını göstermektedir.
@@ -16403,7 +16414,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 95. [Kit soudage 16mm accessoires Demmeler](http://www.demmeler-tablesdesoudage.be/kit_d16pl.html)
+### 96. [Kit soudage 16mm accessoires Demmeler](http://www.demmeler-tablesdesoudage.be/kit_d16pl.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, D28/D16 modüler kaynak masaları ile tam uyumlu endüstriyel fikstürleme ekipmanlarını, aparatlarını ve bağlantı sistemlerini içeren standart bir set içeriğini göstermektedir.
@@ -16414,7 +16425,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 96. [1500*3000*100mm D16 Cast Iron Modular Fixture Table - 2026 Modular ...](https://lemarwelding.en.made-in-china.com/product/gEpYmUjDRRrS/China-1500-3000-100mm-D16-Cast-Iron-Modular-Fixture-Table.html)
+### 97. [1500*3000*100mm D16 Cast Iron Modular Fixture Table - 2026 Modular ...](https://lemarwelding.en.made-in-china.com/product/gEpYmUjDRRrS/China-1500-3000-100mm-D16-Cast-Iron-Modular-Fixture-Table.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 delik sistemine sahip, modüler kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan endüstriyel bir uygulamadır.
@@ -16425,7 +16436,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 97. [39.37' Length 39.37' Width Demmeler D16 1000 X 1000 MM WELDING TABLE ...](https://www.machineryvalues.com/inventory/demmeler-d16-1000-x-1000-mm-welding-table/178530/16)
+### 98. [39.37' Length 39.37' Width Demmeler D16 1000 X 1000 MM WELDING TABLE ...](https://www.machineryvalues.com/inventory/demmeler-d16-1000-x-1000-mm-welding-table/178530/16)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, belirtilen D28/D16 delik sistemine, modüler fikstürleme aparatlarına ve endüstriyel standartlara uygun 3D kaynak ve fikstür masasının fiziksel bir örneğidir.
@@ -16436,7 +16447,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 98. [US288530.XD7, 4 x 8 foot Siegmund Welding Fixture Table Bundle](https://www.trick-tools.com/US288530XD7-4x8-foot-Siegmund-Welding-Fixture-Table-Bundle-20033)
+### 99. [US288530.XD7, 4 x 8 foot Siegmund Welding Fixture Table Bundle](https://www.trick-tools.com/US288530XD7-4x8-foot-Siegmund-Welding-Fixture-Table-Bundle-20033)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen D28/D16 standartlarına uygun, delikli ızgara sistemine sahip endüstriyel bir modüler kaynak masası ve ilgili fikstür ekipmanlarını tam olarak temsil etmektedir.
@@ -16447,7 +16458,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 99. [US168150.X7, Siegmund Imperial Welding Fixture Table Bundle](https://www.trick-tools.com/US168150X7-Siegmund-Imperial-Fixture-Table-Bundle-60x60-inch-19737)
+### 100. [US168150.X7, Siegmund Imperial Welding Fixture Table Bundle](https://www.trick-tools.com/US168150X7-Siegmund-Imperial-Fixture-Table-Bundle-60x60-inch-19737)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, BuildPro markasına ait, talep edilen D16/D28 delik ızgara sistemine, modüler yan yanaklara ve hassas fikstür aksesuarlarına sahip endüstriyel bir 3D kaynak masası setini temsil etmektedir.
@@ -16458,7 +16469,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 100. [US168170.X7, Siegmund Welding Fixture Table Bundle 36 x 60 inch](https://www.trick-tools.com/US168170X7-Siegmund-Welding-Fixture-Table-Bundle-36x60-inch-18651)
+### 101. [US168170.X7, Siegmund Welding Fixture Table Bundle 36 x 60 inch](https://www.trick-tools.com/US168170X7-Siegmund-Welding-Fixture-Table-Bundle-36x60-inch-18651)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, BuildPro markasının modüler kaynak fikstür tablası sistemidir ve D16/D28 delik ızgarası, rijit şasi ve gerekli fikstür aksesuarları ile kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -16469,7 +16480,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 101. [US168530.X7, Siegmund Imperial 16 Welding Fixture Table Bundle](https://www.trick-tools.com/US168530X7-Siegmund-Imperial-16-Welding-Fixture-Table-Bundle-20408)
+### 102. [US168530.X7, Siegmund Imperial 16 Welding Fixture Table Bundle](https://www.trick-tools.com/US168530X7-Siegmund-Imperial-16-Welding-Fixture-Table-Bundle-20408)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen D16/D28 delik sistemi gereksinimlerini karşılayan endüstriyel standartta modüler bir 3D kaynak ve fikstür masası setini temsil etmektedir.
@@ -16480,7 +16491,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 102. [US168105.X7, Siegmund Welding Fixture Table Bundle 24 x 36 inch](https://www.trick-tools.com/US168105.X7-Siegmund-Imperial-16-Bundle-24x36-inch-19060)
+### 103. [US168105.X7, Siegmund Welding Fixture Table Bundle 24 x 36 inch](https://www.trick-tools.com/US168105.X7-Siegmund-Imperial-16-Bundle-24x36-inch-19060)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, endüstri standardı olan modüler 3D kaynak ve fikstür masasının (Siegmund tipi) delikli grid sistemi, rijit şasi ve yükseklik ayarlı ayak yapısıyla tam uyumlu bir modelidir.
@@ -16491,7 +16502,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 103. [D28 2D Welding Table (3000x1500) - Fixto Welding Tables](https://fixtowelding.com/product/d28-2d-welding-table-3000x1500)
+### 104. [D28 2D Welding Table (3000x1500) - Fixto Welding Tables](https://fixtowelding.com/product/d28-2d-welding-table-3000x1500)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, delikli 3D kaynak masasının modüler yapısını, yan yanak bağlantılarını ve montaj detaylarını gösteren teknik bir CAD modeli olup kullanıcı gereksinimleri ile tam örtüşmektedir.
@@ -16502,7 +16513,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 104. [A guide to modular fixturing in welding](https://www.thefabricator.com/thewelder/article/cuttingweldprep/a-guide-to-modular-fixturing-in-welding)
+### 105. [A guide to modular fixturing in welding](https://www.thefabricator.com/thewelder/article/cuttingweldprep/a-guide-to-modular-fixturing-in-welding)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, D28/D16 standardına uygun modüler kaynak ve fikstür masasının aksesuarlarıyla birlikte detaylı bir CAD modelini temsil etmektedir.
@@ -16513,7 +16524,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 105. [WELDING TABLE SYSTEM - 3D WELDING TABLE - MODULAR WELDING TABLES, JIGS ...](https://www.pinterest.com/pin/welding-table-system-3d-welding-table-modular-welding-tables-jigs-and-fixtures--56295064065838720/)
+### 106. [WELDING TABLE SYSTEM - 3D WELDING TABLE - MODULAR WELDING TABLES, JIGS ...](https://www.pinterest.com/pin/welding-table-system-3d-welding-table-modular-welding-tables-jigs-and-fixtures--56295064065838720/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 standardına uygun, modüler delikli kaynak fikstür masasının 3D CAD modelini ve sistemin nasıl kullanıldığını gösteren teknik bir simülasyonu temsil etmektedir.
@@ -16524,7 +16535,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 106. [Modular welding table jig table [Video] | Welding table, Metal sheet ...](https://uk.pinterest.com/pin/672162313170103691/)
+### 107. [Modular welding table jig table [Video] | Welding table, Metal sheet ...](https://uk.pinterest.com/pin/672162313170103691/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 sistem standartlarına uygun delik ızgaralı modüler kaynak fikstür masasını ve üzerindeki endüstriyel tip Siegmund marka ekipmanları net bir şekilde temsil etmektedir.
@@ -16535,7 +16546,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 107. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/meja-las-welding-table-1)
+### 108. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/meja-las-welding-table-1)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü, modüler bir kaynak masasının ve fikstürleme ekipmanlarının 3D CAD modellemesini temsil etmekte olup, belirtilen teknik standartlarla uyumlu bir tasarım varyasyonu sunmaktadır.
@@ -16546,7 +16557,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 108. [2000 x 1000 x 150 (6mm&10) Fixture Table DXF files — Symbiotic Engineering](https://www.symbiotic-engineering.com.au/digitalproducts/2000-x-1000-x-150-fixture-table-dxf-files)
+### 109. [2000 x 1000 x 150 (6mm&10) Fixture Table DXF files — Symbiotic Engineering](https://www.symbiotic-engineering.com.au/digitalproducts/2000-x-1000-x-150-fixture-table-dxf-files)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 standartlarına uygun, delikli ızgara sistemine sahip 3D modüler kaynak masasının teknik bir CAD modelidir.
@@ -16557,7 +16568,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 109. [Welding Tables | Clamps | Modular Welding tables | Fixto Manufacturer ...](https://weldingtableandfixtures.com/modular-welding-tables/modular-welding-tables/square-block-111-691.html)
+### 110. [Welding Tables | Clamps | Modular Welding tables | Fixto Manufacturer ...](https://weldingtableandfixtures.com/modular-welding-tables/modular-welding-tables/square-block-111-691.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 standardına uygun modüler kaynak fikstür sistemi bileşenlerini ve tablayı içeren profesyonel bir CAD modelidir.
@@ -16568,7 +16579,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 110. [Welding Tables | Clamps | Modular Welding tables | Fixto Manufacturer](https://www.weldingtableandfixtures.com/modular-welding-fixture-clamps.html)
+### 111. [Welding Tables | Clamps | Modular Welding tables | Fixto Manufacturer](https://www.weldingtableandfixtures.com/modular-welding-fixture-clamps.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartlara uygun delikli 3D kaynak ve fikstür masası modüler sistemini (bloklar ve tabla) temsil eden yüksek kaliteli bir CAD modelidir.
@@ -16579,7 +16590,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 111. [Welding Tables | Clamps | Modular Welding tables | Fixto Manufacturer](https://www.weldingtableandfixtures.com/heavy-duty-welding-fixture-clamps.html)
+### 112. [Welding Tables | Clamps | Modular Welding tables | Fixto Manufacturer](https://www.weldingtableandfixtures.com/heavy-duty-welding-fixture-clamps.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, D serisi standartlarına uygun, delikli 3D kaynak ve fikstür masasının tam bir CAD modelini ve sistemin işlevsel bileşenlerini içermektedir.
@@ -16590,7 +16601,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 112. [Welding Accessories - Fixture Welding Table Exporter & Manufacturer ...](https://www.orpexweldingtable.com/welding-accessories.html)
+### 113. [Welding Accessories - Fixture Welding Table Exporter & Manufacturer ...](https://www.orpexweldingtable.com/welding-accessories.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, belirtilen D28/D16 delik sistemine sahip, modüler 3D kaynak ve fikstür tablası gereksinimlerini tam olarak karşılayan bir endüstriyel çözüm örneğidir.
@@ -16601,7 +16612,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 113. [Pro Welding Fixture Table Kit 4.5' x 2.5' (54" x 30" x ½")](https://www.fireballtool.com/products/diy-table-system-54x30-3-4-system)
+### 114. [Pro Welding Fixture Table Kit 4.5' x 2.5' (54" x 30" x ½")](https://www.fireballtool.com/products/diy-table-system-54x30-3-4-system)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, belirtilen 3D modüler kaynak masası gereksinimlerini (hassas delik ızgarası, fikstür ekipmanları ve rijit yapı) tam olarak karşılayan profesyonel bir endüstriyel çözüm örneğidir.
@@ -16612,7 +16623,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 114. [YAHANDA Precision Machined 3D Welding Table Fixture (D28 System) 1500mm ...](https://www.premierwelding.com/yahanda-precision-machined-3d-welding-table-fixture-d28-system)
+### 115. [YAHANDA Precision Machined 3D Welding Table Fixture (D28 System) 1500mm ...](https://www.premierwelding.com/yahanda-precision-machined-3d-welding-table-fixture-d28-system)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, belirtilen D28/D16 delik sistemi, modüler fikstür aparatları, yan yanaklar ve ağır hizmet tipi ayak yapısıyla referans ürün gereksinimlerini tam olarak karşılayan endüstriyel bir 3D kaynak ve fikstür masasıdır.
@@ -16623,7 +16634,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 115. [3D Welding Table with Modular Tooling Fixture - 2026 Welding Table, 3D ...](https://btxthb04.en.made-in-china.com/product/HnVrMkFcgPpU/China-3D-Welding-Table-with-Modular-Tooling-Fixture.html)
+### 116. [3D Welding Table with Modular Tooling Fixture - 2026 Welding Table, 3D ...](https://btxthb04.en.made-in-china.com/product/HnVrMkFcgPpU/China-3D-Welding-Table-with-Modular-Tooling-Fixture.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, D28/D16 standartlarına uygun, delikli 3D kaynak ve fikstür tablası ile gerekli bağlantı elemanlarını gösteren teknik bir CAD modelidir.
@@ -16634,7 +16645,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 116. [Versatile Demmeler Welding Systems to Maximise Efficiency - Leussink](https://www.leussink.com.au/news/versatile-demmeler-welding-systems/)
+### 117. [Versatile Demmeler Welding Systems to Maximise Efficiency - Leussink](https://www.leussink.com.au/news/versatile-demmeler-welding-systems/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli modüler 3D kaynak masası gereksinimlerini tam olarak karşılayan, profesyonel bir endüstriyel fikstür ve kaynak uygulaması örneğidir.
@@ -16645,7 +16656,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 117. [D16 3D welding fixture demmeler - 上海韦戈技术工程有限公司 | Welding table, Welding ...](https://www.pinterest.com/pin/d16-3d-welding-fixture-demmeler--27373510215363181/)
+### 118. [D16 3D welding fixture demmeler - 上海韦戈技术工程有限公司 | Welding table, Welding ...](https://www.pinterest.com/pin/d16-3d-welding-fixture-demmeler--27373510215363181/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartlara sahip Demmeler marka 3D kaynak ve fikstür masasını temsil etmekte olup, talep edilen D28/D16 delik sistemi ve modüler yapı gereksinimlerini tam olarak karşılamaktadır.
@@ -16656,7 +16667,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 118. [D16 Accessory Kits-3](https://www.china-weldingtable.com/accessories-kits-d16/d16-accessory-kits-3.html)
+### 119. [D16 Accessory Kits-3](https://www.china-weldingtable.com/accessories-kits-d16/d16-accessory-kits-3.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 sistemlerine uygun delikli modüler kaynak masası ve beraberindeki hassas fikstür ekipmanlarını içeren endüstriyel bir setin tam karşılığıdır.
@@ -16667,7 +16678,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 119. [Welding Table Clamps for D16/D28 Modular Fixture Tables](https://kcweldtable.com/welding-accessories/welding-clamps.html)
+### 120. [Welding Table Clamps for D16/D28 Modular Fixture Tables](https://kcweldtable.com/welding-accessories/welding-clamps.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartlara uygun delikli 3D kaynak fikstür tablasını ve modüler sabitleme ekipmanlarını içeren, talep edilen teknik özelliklerle tam örtüşen profesyonel bir sistemdir.
@@ -16678,7 +16689,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 120. [D16 Accessory Kits-6](https://www.china-weldingtable.com/accessories-kits-d16/d16-accessory-kits-6.html)
+### 121. [D16 Accessory Kits-6](https://www.china-weldingtable.com/accessories-kits-d16/d16-accessory-kits-6.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, D28/D16 sistemlerine tam uyumlu modüler kaynak fikstür tablası, gönyeler, hızlı sıkma aparatları ve bağlantı pimlerini içeren profesyonel bir endüstriyel ekipman setini göstermektedir.
@@ -16689,7 +16700,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 121. [Clamping Square Stops for Siegmund System 28 Tables - Arc-Zone.com, Inc](https://arc-zone.com/Sigmund28-Clamping-Stop-S2-280105)
+### 122. [Clamping Square Stops for Siegmund System 28 Tables - Arc-Zone.com, Inc](https://arc-zone.com/Sigmund28-Clamping-Stop-S2-280105)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, 3D modüler kaynak masası ve üzerindeki hassas fikstür aksesuarlarını (D28/D16 standartlarına uygun) içeren profesyonel bir endüstriyel tasarım veya CAD modelidir.
@@ -16700,7 +16711,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 122. [Siegmund S28 Stop & Clamping Square 300 GK – BTH Sales](https://bthsales.ca/products/siegmund-system-28-stop-clamping-square-300gk)
+### 123. [Siegmund S28 Stop & Clamping Square 300 GK – BTH Sales](https://bthsales.ca/products/siegmund-system-28-stop-clamping-square-300gk)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, Siegmund markasına ait modüler bir kaynak fikstür aksesuarıdır (L-tipi dayama) ve talep edilen D28/D16 standartları ile tam uyumlu bir endüstriyel bileşendir.
@@ -16711,7 +16722,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 123. [Siegmund System 28 175mm L Stop and Clamping Square — Weldready](https://weld-ready.com/products/siegmund-system-28175mm-l-stop-clamping-square)
+### 124. [Siegmund System 28 175mm L Stop and Clamping Square — Weldready](https://weld-ready.com/products/siegmund-system-28175mm-l-stop-clamping-square)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartları belirleyen Siegmund marka modüler 3D kaynak ve fikstür masasını göstermektedir; teknik gereksinimleri tam olarak karşılayan profesyonel bir sistemdir.
@@ -16722,7 +16733,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 124. [Welding & Soldering Equipment square Plans Welding Bench Table Fixture ...](https://rsvautomotive.co.uk/libraries/?q=square-Plans-Welding-Bench-Table-Fixture-Jig-DXF-File-24inx-72in-Fix-Chassis-950856)
+### 125. [Welding & Soldering Equipment square Plans Welding Bench Table Fixture ...](https://rsvautomotive.co.uk/libraries/?q=square-Plans-Welding-Bench-Table-Fixture-Jig-DXF-File-24inx-72in-Fix-Chassis-950856)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 sistem standartlarına uygun delikli modüler kaynak ve fikstür masasının, üzerinde fikstürleme ekipmanları ile birlikte kullanıldığı tipik bir endüstriyel uygulamayı temsil etmektedir.
@@ -16733,7 +16744,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 125. [New Heavy Duty Steel 3D Welding Bench Adjustable Welding Platform with ...](https://www.alibaba.com/product-detail/Heavy-Duty-Steel-3D-Welding-Bench_1601787612422.html)
+### 126. [New Heavy Duty Steel 3D Welding Bench Adjustable Welding Platform with ...](https://www.alibaba.com/product-detail/Heavy-Duty-Steel-3D-Welding-Bench_1601787612422.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 delik sistemine, yan yanaklara ve modüler fikstür ekipmanlarına sahip endüstriyel tip 3D kaynak masası gereksinimlerini tam olarak karşılamaktadır.
@@ -16744,7 +16755,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 126. [How to build a basic Welding Bench | Plans included](https://theweldspace.co.uk/the-weld-space-blog/how-to-build-a-basic-diy-welding-bench)
+### 127. [How to build a basic Welding Bench | Plans included](https://theweldspace.co.uk/the-weld-space-blog/how-to-build-a-basic-diy-welding-bench)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, 3D kaynak masasının ağır hizmet tipi rijit şasi yapısını temsil eden teknik bir iskelet çizimidir.
@@ -16755,7 +16766,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 127. [1200x2400x10mm Welding Table Cut Files - 10mm Steel - Etsy](https://www.etsy.com/listing/4328271998/1200x2400x10mm-welding-table-cut-files)
+### 128. [1200x2400x10mm Welding Table Cut Files - 10mm Steel - Etsy](https://www.etsy.com/listing/4328271998/1200x2400x10mm-welding-table-cut-files)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görüntüdeki 16mm delik çapı ve 50mm delik aralığına sahip kaynak masası tasarımı, talep edilen D16 delikli modüler fikstür masası standartlarına ve gereksinimlerine teknik olarak tam uyum sağlamaktadır.
@@ -16766,7 +16777,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 128. [Best Aluminium fabrication services in Pune (2026) | Cyclotron](https://cyclotronindustries.com/aluminium-fabrication-services-in-pune/)
+### 129. [Best Aluminium fabrication services in Pune (2026) | Cyclotron](https://cyclotronindustries.com/aluminium-fabrication-services-in-pune/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, D16/D28 delik ızgara sistemine sahip, modüler 3D kaynak ve fikstür tablası gereksinimlerini tam olarak karşılayan standart bir endüstriyel uygulama örneğidir.
@@ -16777,7 +16788,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 129. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-46)
+### 130. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-46)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen D28/D16 delikli 3D kaynak ve fikstür masası standartlarına uygun olarak tasarlanmış, modüler sisteme sahip bir CAD modelidir.
@@ -16788,7 +16799,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 130. [Welding Table - Carver](https://carver-clamps.com/welding-products/welding-tables/attachment/welding-table/)
+### 131. [Welding Table - Carver](https://carver-clamps.com/welding-products/welding-tables/attachment/welding-table/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görüntü, D28/D16 standartlarına uygun, modüler kaynak fikstür sistemini ve üzerindeki çeşitli sıkıştırma elemanlarını detaylı bir şekilde gösteren endüstriyel bir 3D CAD modelidir.
@@ -16799,7 +16810,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 131. [3D welding table, Fixture table, Modular welding table, jig table ...](https://www.pinterest.com/pin/459859811963837568/)
+### 132. [3D welding table, Fixture table, Modular welding table, jig table ...](https://www.pinterest.com/pin/459859811963837568/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen endüstriyel standartları (Siegmund) tam olarak karşılayan, delikli 3D kaynak ve fikstür masasının tipik bir uygulama örneğini ve kullanılan modüler ekipmanları göstermektedir.
@@ -16810,7 +16821,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 132. [3D welding table, Fixture table, Modular welding table, jig table ...](https://www.pinterest.com/pin/311241024247838521/)
+### 133. [3D welding table, Fixture table, Modular welding table, jig table ...](https://www.pinterest.com/pin/311241024247838521/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartlara uygun D28/D16 delik desenli modüler bir kaynak fikstür masasını ve üzerinde marka tescilli Siegmund aksesuarlarını içermektedir.
@@ -16821,7 +16832,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 133. [, 3D welding table, Fixture table, Modular welding table, jig table ...](https://www.pinterest.com/pin/311241024247497580/)
+### 134. [, 3D welding table, Fixture table, Modular welding table, jig table ...](https://www.pinterest.com/pin/311241024247497580/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, talep edilen D28/D16 modüler kaynak fikstür masası standartlarına, delik ızgarası yapısına ve profesyonel endüstriyel konfigürasyonuna tam olarak uymaktadır.
@@ -16832,7 +16843,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 134. [Welding Table Canada – Complete Buyer’s Guide (2026)](https://www.canadaweldingtable.com/post/welding-table-canada)
+### 135. [Welding Table Canada – Complete Buyer’s Guide (2026)](https://www.canadaweldingtable.com/post/welding-table-canada)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel standartlara uygun, modüler delikli kaynak ve fikstürleme tablasının (D28/D16 tipi) gerçek bir uygulama üzerindeki tam karşılığıdır.
@@ -16843,7 +16854,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 135. [Innovative 3D Precision Welding Tables and Rollovers to Simplify Part ...](https://fabricatingandmetalworking.com/innovative-3d-precision-welding-tables-and-rollovers-to-simplify-part-handling/)
+### 136. [Innovative 3D Precision Welding Tables and Rollovers to Simplify Part ...](https://fabricatingandmetalworking.com/innovative-3d-precision-welding-tables-and-rollovers-to-simplify-part-handling/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görüntüdeki ürün, belirtilen D28/D16 standartlarına uygun, delikli ızgara sistemine sahip endüstriyel bir modüler kaynak ve fikstür masasıdır.
@@ -16854,7 +16865,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 136. [Mastering Precision: A Deep Dive into the 3D Welding Table Fixture for ...](https://www.aliexpress.com/s/wiki-ssr/article/3D-welding-table-fixture)
+### 137. [Mastering Precision: A Deep Dive into the 3D Welding Table Fixture for ...](https://www.aliexpress.com/s/wiki-ssr/article/3D-welding-table-fixture)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, referans verilen D28/D16 modüler kaynak masası sisteminin endüstriyel standartlara uygun yüzey delik yapısını, ölçeklendirilmiş ızgarasını ve hassas fikstür aparatlarını içeren fiziksel bir uygulamasını tam olarak karşılamaktadır.
@@ -16865,7 +16876,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 137. [DCT Precision Welding Table | 3D Welding Table Supplier for Global ...](https://www.precisionweldingtable.com/post/dct-precision-welding-table-3d-welding-table-supplier)
+### 138. [DCT Precision Welding Table | 3D Welding Table Supplier for Global ...](https://www.precisionweldingtable.com/post/dct-precision-welding-table-3d-welding-table-supplier)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 delik sistemine sahip, modüler 3D kaynak masası ve ilgili fikstür ekipmanlarını (dayamalar, kıskaçlar) içeren endüstriyel bir kurulumu tam olarak yansıtmaktadır.
@@ -16876,7 +16887,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 138. [3000mm x 1500mm Demmeler Type 3D 1004 Welding Table with D28 Tooling ...](https://adamsmachinery.com/listing/3000mm-x-1500mm-demmeler-type-3d-1004-welding-table-with-d28-tooling-package-new-2006-equipped-with-angles-spacer-blocks-locating-disks-universal-stops-stop-strips-and-clamping-pins/)
+### 139. [3000mm x 1500mm Demmeler Type 3D 1004 Welding Table with D28 Tooling ...](https://adamsmachinery.com/listing/3000mm-x-1500mm-demmeler-type-3d-1004-welding-table-with-d28-tooling-package-new-2006-equipped-with-angles-spacer-blocks-locating-disks-universal-stops-stop-strips-and-clamping-pins/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, Demmeler markasına ait D28 sistem standartlarında modüler kaynak fikstür tablası ve beraberinde kullanılan yardımcı aparatları (bloklar, dayamalar, pimler) tam olarak yansıtmaktadır.
@@ -16887,7 +16898,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 139. [Demmeler Modular Fixturing System - The Australian Made Campaign](https://australianmade.com.au/licensees/c--m-leussink-engineering-pty-ltd/demmeler-modular-fixturing-system)
+### 140. [Demmeler Modular Fixturing System - The Australian Made Campaign](https://australianmade.com.au/licensees/c--m-leussink-engineering-pty-ltd/demmeler-modular-fixturing-system)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel standart olan Demmeler marka modüler 3D kaynak ve fikstür masalarını ve ilgili sistem bileşenlerini tam olarak temsil etmektedir.
@@ -16898,7 +16909,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 140. [Rail system - Demmeler Maschinenbau - welding table / turntable ...](https://www.demmeler.com/products-shop/original-3d-clamping-systems/rail-system/)
+### 141. [Rail system - Demmeler Maschinenbau - welding table / turntable ...](https://www.demmeler.com/products-shop/original-3d-clamping-systems/rail-system/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki sistem, modüler kaynak fikstürleri için gereken delikli tabla yapısını ve hassas konumlandırma elemanlarını içeren profesyonel bir 3D endüstriyel montaj fikstürüdür.
@@ -16909,7 +16920,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 141. [Modular fixture elements added in solidworks environment](https://www.academia.edu/figures/13318575/figure-13-modular-fixture-elements-added-in-solidworks)
+### 142. [Modular fixture elements added in solidworks environment](https://www.academia.edu/figures/13318575/figure-13-modular-fixture-elements-added-in-solidworks)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, talep edilen D28/D16 modüler kaynak masası sisteminin standart delik ızgarasına ve fikstürleme bileşenlerine sahip tipik bir CAD modelini temsil etmektedir.
@@ -16920,7 +16931,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 142. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-61)
+### 143. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-61)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, SolidWorks ortamında tasarlanmış, delikli ızgara sistemine ve rijit şasi yapısına sahip, hedeflenen 3D modüler kaynak masasının teknik CAD modelidir.
@@ -16931,7 +16942,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 143. [New SunRay Steel 3D Welding Table D16 D18 D22 D28 Modular Flexible ...](https://www.alibaba.com/product-detail/Steel-3D-Welding-Table-D16-D18_1601782409081.html)
+### 144. [New SunRay Steel 3D Welding Table D16 D18 D22 D28 Modular Flexible ...](https://www.alibaba.com/product-detail/Steel-3D-Welding-Table-D16-D18_1601782409081.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 standardına uygun, delikli ızgara sistemine sahip, modüler kaynak ve fikstürleme ekipmanları ile donatılmış endüstriyel bir kaynak masasını tam olarak temsil etmektedir.
@@ -16942,7 +16953,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 144. [Heavy Duty Welding Work Table | Perforated Fabrication Bench DXF ...](https://weldbendcut.com/product/heavy-duty-welding-work-table-perforated-fabrication-bench-dxf/)
+### 145. [Heavy Duty Welding Work Table | Perforated Fabrication Bench DXF ...](https://weldbendcut.com/product/heavy-duty-welding-work-table-perforated-fabrication-bench-dxf/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, talep edilen 3D modüler kaynak masasının delik ızgarası, yan yanakları ve ağır hizmet şasi özelliklerine tam olarak uyan bir CAD modelidir.
@@ -16953,7 +16964,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 145. [Welding Table DXF 800mm * 600mm * 90mm Laser Cut File, Workbench, DXF ...](https://www.etsy.com/listing/1397302993/welding-table-dxf-800mm-600mm-90mm-laser)
+### 146. [Welding Table DXF 800mm * 600mm * 90mm Laser Cut File, Workbench, DXF ...](https://www.etsy.com/listing/1397302993/welding-table-dxf-800mm-600mm-90mm-laser)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntüdeki plaka, belirtilen D28/D16 delik ızgarası sistemine ve 3D kaynak masası gereksinimlerine tam olarak uyan modüler bir kaynak fikstür tablasıdır.
@@ -16964,7 +16975,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 146. [10mm Welding Table Cut File Bundle - DXF Files + PDF Plans - Etsy](https://www.etsy.com/listing/4328285318/10mm-welding-table-cut-file-bundle-dxf)
+### 147. [10mm Welding Table Cut File Bundle - DXF Files + PDF Plans - Etsy](https://www.etsy.com/listing/4328285318/10mm-welding-table-cut-file-bundle-dxf)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, 16mm delik çapı ve 50mm delik aralığına sahip metrik kaynak fikstür masası CAD planlarını göstermektedir ve kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -16975,7 +16986,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 147. [Table legs - Demmeler Maschinenbau - welding table / turntable ...](https://www.demmeler.com/products-shop/original-3d-clamping-systems/table-legs/)
+### 148. [Table legs - Demmeler Maschinenbau - welding table / turntable ...](https://www.demmeler.com/products-shop/original-3d-clamping-systems/table-legs/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen teknik gereksinimlere (delikli 3D kaynak masası, D28/D16 sistemi) tam olarak uyan profesyonel endüstriyel bir modüler fikstür sistemini göstermektedir.
@@ -16986,7 +16997,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 148. [DIY "Stronghand" type modular welding table? | Welding fixture table ...](https://au.pinterest.com/pin/diy-stronghand-type-modular-welding-table-the-garage-journal-board--131871095321680809/)
+### 149. [DIY "Stronghand" type modular welding table? | Welding fixture table ...](https://au.pinterest.com/pin/diy-stronghand-type-modular-welding-table-the-garage-journal-board--131871095321680809/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, D28/D16 standardına uygun modüler kaynak fikstür masasının detaylı bir CAD modelini temsil etmektedir ve belirtilen teknik gereksinimleri tam olarak karşılamaktadır.
@@ -16997,7 +17008,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 149. [D16 3D Grid Hole Modular Welding Table - 5-Sided Perforation](https://www.tablewelding.com/sale-55314621-standard-d16-3d-grid-hole-modular-welding-working-table.html)
+### 150. [D16 3D Grid Hole Modular Welding Table - 5-Sided Perforation](https://www.tablewelding.com/sale-55314621-standard-d16-3d-grid-hole-modular-welding-working-table.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, delikli üst tabla, yan yanaklar ve modüler aparat setleriyle hedeflenen 3D kaynak ve fikstür masası gereksinimlerini tam olarak karşılamaktadır.
@@ -17008,7 +17019,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 150. [Welding Table Plans: CNC Plasma Cut Drawing (PDF Download, 1200x2000 Mm ...](https://www.etsy.com/listing/1785114944/welding-table-plans-cnc-plasma-cut)
+### 151. [Welding Table Plans: CNC Plasma Cut Drawing (PDF Download, 1200x2000 Mm ...](https://www.etsy.com/listing/1785114944/welding-table-plans-cnc-plasma-cut)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen D16/D28 delik aralığına sahip, Strong Hand Tools (BuildPro) markalı modüler bir kaynak fikstür masasını ve aksesuarlarını tam olarak yansıtmaktadır.
@@ -17019,7 +17030,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 151. [M12 3D Welding Fixture Table 50x50 Grid 12mm Thin Cast Iron Top Tilting ...](https://www.tablewelding.com/sale-54576670-m12-3d-welding-fixture-table-50x50-grid-12mm-thin-cast-iron-top-tilting-welding-table.html)
+### 152. [M12 3D Welding Fixture Table 50x50 Grid 12mm Thin Cast Iron Top Tilting ...](https://www.tablewelding.com/sale-54576670-m12-3d-welding-fixture-table-50x50-grid-12mm-thin-cast-iron-top-tilting-welding-table.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntüdeki ürün, belirtilen D28/D16 delik sistemi, modüler yan yanaklar ve yükseklik ayarlı ayaklara sahip endüstriyel tip 3D kaynak ve fikstür tablası gereksinimlerini tam olarak karşılamaktadır.
@@ -17030,7 +17041,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 152. [The Outfeed Torsion Box Table // Digital Plans // Woodworking Plans - Etsy](https://www.etsy.com/listing/1169285158/the-outfeed-torsion-box-table-digital)
+### 153. [The Outfeed Torsion Box Table // Digital Plans // Woodworking Plans - Etsy](https://www.etsy.com/listing/1169285158/the-outfeed-torsion-box-table-digital)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseldeki CAD modeli, talep edilen D28/D16 delik sistemine sahip modüler kaynak masası yapısını ve alt destek şasi konfigürasyonunu teknik düzeyde doğrulamaktadır.
@@ -17041,7 +17052,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 153. [DIY Welding Table Plans DXF Files 2000x1000x200mm D16 8mm Steel ...](https://www.etsy.com/nz/listing/1438439543/diy-welding-table-dxf-files)
+### 154. [DIY Welding Table Plans DXF Files 2000x1000x200mm D16 8mm Steel ...](https://www.etsy.com/nz/listing/1438439543/diy-welding-table-dxf-files)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, 3D modüler kaynak masası sisteminin CAD ortamında oluşturulmuş teknik modelini ve bileşenlerini göstermektedir, kullanıcı gereksinimleriyle tam uyumludur.
@@ -17052,7 +17063,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 154. [D16 3D Welding Table Modular Fixturing System](https://www.tablewelding.com/sale-55293398-d16-3d-welding-table-complete-modular-fixturing-system.html)
+### 155. [D16 3D Welding Table Modular Fixturing System](https://www.tablewelding.com/sale-55293398-d16-3d-welding-table-complete-modular-fixturing-system.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 delik sistemine sahip, modüler kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan endüstriyel bir ekipmandır.
@@ -17063,7 +17074,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 155. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixturing-system-for-welding-application-3-1)
+### 156. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixturing-system-for-welding-application-3-1)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, delikli 3D kaynak ve fikstür tablası sisteminin teknik CAD tasarımı olup, belirtilen D28/D16 delik ızgara gereksinimleri ile uyumlu yapısal bir modeldir.
@@ -17074,7 +17085,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 156. [BuildPro 5/8 Fixturing Kit, 78 Piece – Weldmonger](https://weldmongerstore.com/products/buildpro-5-8-fixturing-kit-78-piece)
+### 157. [BuildPro 5/8 Fixturing Kit, 78 Piece – Weldmonger](https://weldmongerstore.com/products/buildpro-5-8-fixturing-kit-78-piece)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, D28/D16 sistemlerine tam uyumlu modüler kaynak fikstür ekipmanlarını (kilit pimleri, mengeneler ve köşebentler) içermektedir ve sistemin ayrılmaz parçasıdır.
@@ -17085,7 +17096,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 157. [Welding Fixtures | MANUFAI](https://www.manufai.com/welding-fixtures)
+### 158. [Welding Fixtures | MANUFAI](https://www.manufai.com/welding-fixtures)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, modüler kaynak fikstür sistemlerinde kullanılan tipik bir 3D kaynak masası üzerine kurulmuş özel bir fikstür tasarımıdır ve teknik gereksinimlerle uyumludur.
@@ -17096,7 +17107,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 158. [Buildpro Welding at Joshua Calyute blog](https://storage.googleapis.com/daujvoertxygae/buildpro-welding.html)
+### 159. [Buildpro Welding at Joshua Calyute blog](https://storage.googleapis.com/daujvoertxygae/buildpro-welding.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, BuildPro markasına ait modüler kaynak masası ve ilgili fikstür aksesuarlarını içeren, kullanıcı gereksinimlerini tam olarak karşılayan teknik bir ürün setidir.
@@ -17107,7 +17118,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 159. [Build It Plans • DXF Files + PDF Plans](https://www.builditplans.ca/)
+### 160. [Build It Plans • DXF Files + PDF Plans](https://www.builditplans.ca/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, 16mm delik çapı ve 50mm delik aralığına sahip, D16 modüler kaynak masası gereksinimlerini tam olarak karşılayan bir CAD model planı sunmaktadır.
@@ -17118,7 +17129,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 160. [Weekender Top - Welding Fixture Table - DIY Kit – True Focus Fabrication](https://truefocusfab.com/products/weekender-top-welding-fixture-table-diy-kit)
+### 161. [Weekender Top - Welding Fixture Table - DIY Kit – True Focus Fabrication](https://truefocusfab.com/products/weekender-top-welding-fixture-table-diy-kit)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, delikli üst yüzeyi, yan yanakları ve şasi yapısıyla modüler kaynak ve fikstür masası gereksinimlerini karşılayan bir DIY kit CAD çizimidir.
@@ -17129,7 +17140,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 161. [Detailview - Demmeler Maschinenbau - welding table / turntable ...](https://www.demmeler.com/products-shop/original-3d-clamping-systems/clamping-pins/detailview?tx_dxproduktkatalog_pk%25255Baction%25255D=show&tx_dxproduktkatalog_pk%25255Bartikel%25255D=55&tx_dxproduktkatalog_pk%25255Bcontroller%25255D=Artikel&tx_dxproduktkatalog_pk%25255Blist%25255D=1&tx_felogin_pi1[forgot]=1)
+### 162. [Detailview - Demmeler Maschinenbau - welding table / turntable ...](https://www.demmeler.com/products-shop/original-3d-clamping-systems/clamping-pins/detailview?tx_dxproduktkatalog_pk%25255Baction%25255D=show&tx_dxproduktkatalog_pk%25255Bartikel%25255D=55&tx_dxproduktkatalog_pk%25255Bcontroller%25255D=Artikel&tx_dxproduktkatalog_pk%25255Blist%25255D=1&tx_felogin_pi1[forgot]=1)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, delikli 3D kaynak ve fikstür masası gereksinimlerini ve endüstriyel standartları tam olarak karşılayan modüler bir sistem sunmaktadır.
@@ -17140,7 +17151,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 162. [Planned down to the tiniest details – The 3D Clamping System from ...](https://iquip.co.za/planned-down-to-the-tiniest-details-the-3d-clamping-system-from-demmeler/)
+### 163. [Planned down to the tiniest details – The 3D Clamping System from ...](https://iquip.co.za/planned-down-to-the-tiniest-details-the-3d-clamping-system-from-demmeler/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, endüstri standardı olan Demmeler marka modüler kaynak fikstür masasını ve ekipmanlarını temsil etmekte olup, talep edilen D28/D16 delik sistemine ve teknik gereksinimlere tam uyumluluk göstermektedir.
@@ -17151,7 +17162,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 163. [Siegmund System 28 150mm L Universal Stop | Weldready Canada](https://weld-ready.com/products/siegmund-system-28-150mm-l-universal-stop)
+### 164. [Siegmund System 28 150mm L Universal Stop | Weldready Canada](https://weld-ready.com/products/siegmund-system-28-150mm-l-universal-stop)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartları belirleyen Siegmund markasına ait modüler bir kaynak masası ve fikstürleme sistemini temsil etmektedir; teknik gereksinimlerle tam uyumludur.
@@ -17162,7 +17173,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 164. [Siegmund System 28 Professional Screw Clamp (Nitrided) — Weldready](https://weld-ready.com/products/siegmund-system-28-professional-screw-clamp)
+### 165. [Siegmund System 28 Professional Screw Clamp (Nitrided) — Weldready](https://weld-ready.com/products/siegmund-system-28-professional-screw-clamp)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görüntülenen ürün, endüstri standardı olan Siegmund markasına ait D28/D16 3D kaynak ve fikstür masası sistemini tam olarak temsil etmektedir.
@@ -17173,7 +17184,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 165. [2-280646.5: Large Plate for Multi-Clamp Modular Tower – Siegmund ...](https://weldingtablesandfixtures.com/products/2-280646-5-large-plate-for-multi-clamp-modular-tower)
+### 166. [2-280646.5: Large Plate for Multi-Clamp Modular Tower – Siegmund ...](https://weldingtablesandfixtures.com/products/2-280646-5-large-plate-for-multi-clamp-modular-tower)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, sektörün önde gelen markalarından Siegmund'a ait modüler 3D kaynak fikstür sistemini ve ilgili ekipmanlarını içeren tipik bir teknik CAD modelidir.
@@ -17184,7 +17195,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 166. [Steel Welding Table l Siegmund Weld Tables l BTH Sales](https://bthsales.ca/collections/system-28-professional-extreme-8-7)
+### 167. [Steel Welding Table l Siegmund Weld Tables l BTH Sales](https://bthsales.ca/collections/system-28-professional-extreme-8-7)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli üst tabla, yan yanaklar ve üzerindeki sıkıştırma aparatlarıyla hedef tanımlanan modüler 3D kaynak ve fikstür masası sistemini tam olarak doğrulamaktadır.
@@ -17195,7 +17206,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 167. [4-280040.XD8PL, Siegmund Metric Welding Table Jig Fixture](https://www.trick-tools.com/4-280040XD8PL-Siegmund-Fixture-Table-3000x1500mm-18359)
+### 168. [4-280040.XD8PL, Siegmund Metric Welding Table Jig Fixture](https://www.trick-tools.com/4-280040XD8PL-Siegmund-Fixture-Table-3000x1500mm-18359)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen D28/D16 standartlarına uygun, delikli modüler kaynak fikstür masası ve beraberindeki hassas bağlama ekipmanlarını içeren endüstriyel bir 3D CAD modelidir.
@@ -17206,7 +17217,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 168. [System 28 Imperial Series (INCH) Welding Tables and Fixturing Accessor ...](https://weldingtablesandfixtures.com/collections/system-28-imperial-series-inch-welding-tables-and-fixturing-accessories/aluminum)
+### 169. [System 28 Imperial Series (INCH) Welding Tables and Fixturing Accessor ...](https://weldingtablesandfixtures.com/collections/system-28-imperial-series-inch-welding-tables-and-fixturing-accessories/aluminum)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 standartlarına uygun, delikli 3D kaynak ve fikstür masasının modüler ekipmanlarıyla birlikte tam bir CAD modelini temsil etmektedir.
@@ -17217,7 +17228,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 169. [3D 500MM x 500MM x 175MM Modular Weld Table with Gas Nitrided Finish to ...](https://www.weldtables.in/product/modular-weld-table-with-gas-nitrided-finish-affordable-welding-tables-in-india/)
+### 170. [3D 500MM x 500MM x 175MM Modular Weld Table with Gas Nitrided Finish to ...](https://www.weldtables.in/product/modular-weld-table-with-gas-nitrided-finish-affordable-welding-tables-in-india/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen 3D modüler kaynak masası sisteminin teknik ölçülerini ve delik dizilim yapısını içeren detaylı bir CAD çizimini temsil etmektedir.
@@ -17228,7 +17239,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 170. [DIY Welding Table Plans (Free PDF Download) | Welding table dimensions ...](https://ar.pinterest.com/pin/956381670864511543/)
+### 171. [DIY Welding Table Plans (Free PDF Download) | Welding table dimensions ...](https://ar.pinterest.com/pin/956381670864511543/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, delikli kaynak masası sistemi için teknik bir montaj/CAD tasarımı olup, belirtilen D28/D16 standartlarına uygun konfigürasyonu ve şasi yapısını doğrulamaktadır.
@@ -17239,7 +17250,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 171. [1000*1000 CNC Precision Manufactured 3D Steel Welding Table Fixture ...](https://btxthb04.en.made-in-china.com/product/uwCfSvXHLDal/China-1000-1000-CNC-Precision-Manufactured-3D-Steel-Welding-Table-Fixture.html)
+### 172. [1000*1000 CNC Precision Manufactured 3D Steel Welding Table Fixture ...](https://btxthb04.en.made-in-china.com/product/uwCfSvXHLDal/China-1000-1000-CNC-Precision-Manufactured-3D-Steel-Welding-Table-Fixture.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel standartlara uygun, modüler 3D kaynak ve fikstür masasının tüm teknik gereksinimlerini (delikli yüzey, rijit şasi, yükseklik ayarlı ayaklar) karşılayan tipik bir uygulamasıdır.
@@ -17250,7 +17261,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 172. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-49)
+### 173. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-49)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, hedef olarak belirtilen D28/D16 delikli 3D modüler kaynak ve fikstür masası sisteminin eksiksiz bir 3D CAD modelini göstermektedir.
@@ -17261,7 +17272,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 173. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-o16-mm-holes-1)
+### 174. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-o16-mm-holes-1)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, delikli 3D kaynak ve fikstür masası için standartlara uygun bir CAD modelini temsil etmektedir.
@@ -17272,7 +17283,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 174. [Welding Jig Table Plans | Dxf's Included - Etsy](https://www.etsy.com/listing/1412595553/welding-jig-table-plans-dxfs-included)
+### 175. [Welding Jig Table Plans | Dxf's Included - Etsy](https://www.etsy.com/listing/1412595553/welding-jig-table-plans-dxfs-included)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, belirtilen D28/D16 delik sistemine ve modüler kaynak masası gereksinimlerine uygun, yapısal bir iskelet ve tablaya sahip 3D CAD modelini temsil etmektedir.
@@ -17283,7 +17294,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 175. [Welding Table 2018 SolidWorks CAD Model ONLY DIY | Etsy ...](https://www.pinterest.com/pin/697987642250416472/)
+### 176. [Welding Table 2018 SolidWorks CAD Model ONLY DIY | Etsy ...](https://www.pinterest.com/pin/697987642250416472/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, istenen D16/D28 delik ızgarası sistemine sahip, kaynak ve fikstür uygulamaları için tasarlanmış teknik bir DIY kaynak masası projesi ve CAD modelidir.
@@ -17294,7 +17305,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 176. [System 28 3000x1500mm (118"x59") Siegmund Welding Table 4-280040.XD7D ...](https://weldingtablesandfixtures.com/products/4-280015-xd8pl-siegmund-1200x1200mm-8-8-plus-series-system-28-welding-table)
+### 177. [System 28 3000x1500mm (118"x59") Siegmund Welding Table 4-280040.XD7D ...](https://weldingtablesandfixtures.com/products/4-280015-xd8pl-siegmund-1200x1200mm-8-8-plus-series-system-28-welding-table)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, endüstri standardı olan Siegmund markasına ait modüler 3D kaynak ve fikstür masasını göstermektedir; belirtilen delik aralığı, rijit şasi ve yüksekliği ayarlanabilir ayak gereksinimleri ile tam uyumludur.
@@ -17305,7 +17316,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 177. [Welding Table: Extreme 8.8 Series with Precision Specs – BTH Sales](https://bthsales.ca/products/system-28-professional-extreme-8-8-plus-3000x1500x300-plasma-nitrided-diagonal-grid)
+### 178. [Welding Table: Extreme 8.8 Series with Precision Specs – BTH Sales](https://bthsales.ca/products/system-28-professional-extreme-8-8-plus-3000x1500x300-plasma-nitrided-diagonal-grid)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, istenen D28/D16 standartlarına uygun, delikli ızgara sistemine ve yan yanaklara sahip profesyonel bir 3D kaynak ve fikstür masasının dijital tasarımını (CAD) tam olarak karşılamaktadır.
@@ -17316,7 +17327,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 178. [3D Welding Table Top D28 Supplier](https://www.chinasurfaceplate.com/3d_welding_table/3d-welding-table-d28.html)
+### 179. [3D Welding Table Top D28 Supplier](https://www.chinasurfaceplate.com/3d_welding_table/3d-welding-table-d28.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen D28/D16 modüler kaynak masası gereksinimlerini (delik ızgarası, yan yanaklar ve yükseklik ayarlı ayaklar) tam olarak karşılayan teknik bir CAD modelidir.
@@ -17327,7 +17338,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 179. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/weldment-table-5)
+### 180. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/weldment-table-5)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, belirtilen D28/D16 standartlarına uygun delikli ızgara sistemine sahip bir kaynak ve fikstür masasının teknik CAD modelini temsil etmektedir.
@@ -17338,7 +17349,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 180. [TMQA54746, Strong Hand BuildPro Welding Table Jig Fixture](https://www.trick-tools.com/TMQ54746-Q223-BuildPro-Fixture-Table-Bundle-47x46-Nitrided-18868)
+### 181. [TMQA54746, Strong Hand BuildPro Welding Table Jig Fixture](https://www.trick-tools.com/TMQ54746-Q223-BuildPro-Fixture-Table-Bundle-47x46-Nitrided-18868)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, BuildPro markasına ait modüler kaynak ve fikstür masası sistemini, gerekli delik aralığı, rijit şasi ve yükseklik ayarlı ayak standartlarıyla tam olarak karşılamaktadır.
@@ -17349,7 +17360,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 181. [2550 x 1250mm BuildPro Max Modular Welding Table Nitrided Finish ...](https://www.machineryhouse.com.au/w07725a)
+### 182. [2550 x 1250mm BuildPro Max Modular Welding Table Nitrided Finish ...](https://www.machineryhouse.com.au/w07725a)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli 3D kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan profesyonel bir modüler kaynak masası CAD modelini göstermektedir.
@@ -17360,7 +17371,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 182. [Fixture Table Configurations - Fixture Tables - Fireball Forum](https://fireball.discourse.group/t/fixture-table-configurations/3459)
+### 183. [Fixture Table Configurations - Fixture Tables - Fireball Forum](https://fireball.discourse.group/t/fixture-table-configurations/3459)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 standartlarına uygun, delikli modüler yapıda, yükseklik ayarlı ayaklara ve fikstürleme özelliklerine sahip profesyonel bir 3D kaynak masasının teknik çizimini içermektedir.
@@ -17371,7 +17382,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 183. [Rotary tables - Demmeler Maschinenbau - welding table / turntable ...](https://www.demmeler.com/products-shop/automation-technology/rotary-tables/)
+### 184. [Rotary tables - Demmeler Maschinenbau - welding table / turntable ...](https://www.demmeler.com/products-shop/automation-technology/rotary-tables/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntü 2, talep edilen D28/D16 delikli 3D kaynak ve fikstür tablası sistemini modüler fikstürleme ekipmanları ile birlikte gösteren profesyonel bir CAD modelidir.
@@ -17382,7 +17393,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 184. [Fixture Table Plans and DXF Files 48x120 - Etsy](https://www.etsy.com/listing/795028675/fixture-table-plans-and-dxf-files-48x120)
+### 185. [Fixture Table Plans and DXF Files 48x120 - Etsy](https://www.etsy.com/listing/795028675/fixture-table-plans-and-dxf-files-48x120)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, talep edilen D28/D16 modüler kaynak masası sisteminin yan yanaklı, rijit şasili ve yüksekliği ayarlanabilir ayaklı tasarımına tam uyumlu bir 3D CAD modelidir.
@@ -17393,7 +17404,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 185. [Siegmund System 16 Workbenches Canada – BTH Sales](https://bthsales.ca/collections/siegmund-workbench)
+### 186. [Siegmund System 16 Workbenches Canada – BTH Sales](https://bthsales.ca/collections/siegmund-workbench)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, referans verilen delikli 3D kaynak ve fikstür masası gereksinimlerini ve modüler tasarım standartlarını tam olarak karşılamaktadır.
@@ -17404,7 +17415,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 186. [Table de soudage et bridage | KSR](https://www.ksrsoudage.ch/fr/soudage-et-coupage/equipements-de-soudage-et-coupage/table-de-soudage-et-bridage)
+### 187. [Table de soudage et bridage | KSR](https://www.ksrsoudage.ch/fr/soudage-et-coupage/equipements-de-soudage-et-coupage/table-de-soudage-et-bridage)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, belirtilen D28/D16 delik sistemine, modüler fikstür bileşenlerine ve kaynak masası standartlarına tam uyum sağlayan bir 3D modelleme örneğidir.
@@ -17415,7 +17426,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 187. [S1-280010, Strong Hand Siegmund Welding Table Jig Fixture](https://www.trick-tools.com/Siegmund-Welding-Table-39-inch-x-39-inch-Nitrided-S1-280020-6481)
+### 188. [S1-280010, Strong Hand Siegmund Welding Table Jig Fixture](https://www.trick-tools.com/Siegmund-Welding-Table-39-inch-x-39-inch-Nitrided-S1-280020-6481)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen delikli 3D kaynak ve fikstür masası gereksinimlerini (D28/D16 delik sistemi, yanal yüzey delikleri ve modüler aksesuarlar) tam olarak karşılayan bir 3D CAD modelidir.
@@ -17426,7 +17437,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 188. [3D welding table, Fixture table, Modular welding table, jig table ...](https://fr.pinterest.com/pin/311241024247608548/)
+### 189. [3D welding table, Fixture table, Modular welding table, jig table ...](https://fr.pinterest.com/pin/311241024247608548/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntüdeki ürün, belirtilen D28/D16 standartlarına uygun, delikli 3D kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan profesyonel bir endüstriyel çözüm örneğidir.
@@ -17437,7 +17448,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 189. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-fixture-47)
+### 190. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-fixture-47)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü, modüler bir fikstür sistemi üzerine kurulmuş, kullanıcının belirttiği kaynak ve fikstürleme gereksinimlerini karşılayan bir 3D CAD montaj modelidir.
@@ -17448,7 +17459,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 190. [D28 Steel 3D Welding Table](https://www.chinasurfaceplate.com/3d_welding_table/587.html)
+### 191. [D28 Steel 3D Welding Table](https://www.chinasurfaceplate.com/3d_welding_table/587.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 delik sistemine sahip 3D modüler kaynak masasının teknik çizimlerini ve CAD model yapısını tam olarak karşılamaktadır.
@@ -17459,7 +17470,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 191. [D28-3D Welding Table 1500mm x 1000mm x 200mm - SPA Welding Supplies](https://www.spawelding.com/d28-3d-welding-table-1500mm-x-1000mm-x-200mm)
+### 192. [D28-3D Welding Table 1500mm x 1000mm x 200mm - SPA Welding Supplies](https://www.spawelding.com/d28-3d-welding-table-1500mm-x-1000mm-x-200mm)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 sistem standartlarına uygun delik ızgarası, hassas yüzey yapısı ve yan yanaklardaki delik desenleri ile talep edilen 3D modüler kaynak masası özelliklerini tam olarak karşılamaktadır.
@@ -17470,7 +17481,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 192. [DXF PLAN Welding Table, Welding Table Ø16, Hole Diameters 16 ...](https://www.etsy.com/au/listing/1848740573/dxf-plan-welding-table-welding-table-o16)
+### 193. [DXF PLAN Welding Table, Welding Table Ø16, Hole Diameters 16 ...](https://www.etsy.com/au/listing/1848740573/dxf-plan-welding-table-welding-table-o16)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, 3D modüler kaynak masasının yapısal iskeletini, hassas delikli üst tablasını ve şasi bağlantı detaylarını içeren teknik bir CAD tasarımıdır; belirtilen gereksinimler ile tam uyumludur.
@@ -17481,7 +17492,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 193. [WTK-36 - 36PCS Modular Fixture Kit for Weld Table | Extra Machinery Pty Ltd](https://extramachinery.com/products/wtk-36-36pcs-modular-fixture-kit-for-weld-table)
+### 194. [WTK-36 - 36PCS Modular Fixture Kit for Weld Table | Extra Machinery Pty Ltd](https://extramachinery.com/products/wtk-36-36pcs-modular-fixture-kit-for-weld-table)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, D16 delik aralığına sahip modüler kaynak fikstür masaları ve uyumlu bağlantı elemanları kitini göstermektedir.
@@ -17492,7 +17503,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 194. [2-160402.N: Ø 75mm Eccentric Stop with M10 Thread (Nitrided) – Siegmund ...](https://weldingtablesandfixtures.com/products/2-160402-n-o-75mm-eccentric-stop-with-m10-thread-nitrided)
+### 195. [2-160402.N: Ø 75mm Eccentric Stop with M10 Thread (Nitrided) – Siegmund ...](https://weldingtablesandfixtures.com/products/2-160402-n-o-75mm-eccentric-stop-with-m10-thread-nitrided)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, Siegmund marka delikli modüler kaynak ve fikstür masası sistemini ve üzerindeki bağlama elemanlarını tam olarak doğrulamaktadır.
@@ -17503,7 +17514,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 195. [2-280403.N: 100mm Ø Eccentric Stop (Nitrided) – Siegmund Welding Tables ...](https://weldingtablesandfixtures.com/products/2-280403-n-100mm-o-eccentric-stop-nitrided)
+### 196. [2-280403.N: 100mm Ø Eccentric Stop (Nitrided) – Siegmund Welding Tables ...](https://weldingtablesandfixtures.com/products/2-280403-n-100mm-o-eccentric-stop-nitrided)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, sektör standardı olan Siegmund marka modüler kaynak ve fikstür masasını ve ekipmanlarını (kıskaçlar ve delikli sistem) tam olarak temsil etmektedir.
@@ -17514,7 +17525,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 196. [STL file WELDING TABLE - IMPERIAL DIMENSIONS - LASER CUT ...](https://cults3d.com/en/3d-model/tool/welding-table-imperial-dimensions-laser-cut-2200x1200x150-2-inches-betwe)
+### 197. [STL file WELDING TABLE - IMPERIAL DIMENSIONS - LASER CUT ...](https://cults3d.com/en/3d-model/tool/welding-table-imperial-dimensions-laser-cut-2200x1200x150-2-inches-betwe)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, istenen modüler kaynak fikstür masası özelliklerini (delikli ızgara sistemi, fikstür bağlantıları) birebir karşılayan teknik bir CAD modelidir.
@@ -17525,7 +17536,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 197. [DXF Plan, System Welding Tables, Clamping Square Thickness 8 Mm ...](https://www.etsy.com/uk/listing/4342347716/plan-dxf-system-welding-tables-clamping)
+### 198. [DXF Plan, System Welding Tables, Clamping Square Thickness 8 Mm ...](https://www.etsy.com/uk/listing/4342347716/plan-dxf-system-welding-tables-clamping)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans verilen delikli 3D kaynak ve fikstür masası sistemine ait uyumlu bir CAD modelini ve köşe/yan yanak detayını göstermektedir.
@@ -17536,7 +17547,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 198. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/clamp-533)
+### 199. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/clamp-533)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, kaynak fikstür masalarında kullanılan modüler bir toggle klempi temsil eden CAD modelidir; ana ürün olan masanın bir tamamlayıcısı ve parçasıdır.
@@ -17547,7 +17558,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 199. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/clamp-fixture-4)
+### 200. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/clamp-fixture-4)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntüdeki ürün, D28/D16 modüler kaynak sistemleri ile uyumlu kullanılan bir V-blok ve sıkma aparatıdır; ana masanın bir parçası veya tamamlayıcı aksesuarıdır.
@@ -17558,7 +17569,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 200. [Detailview - Demmeler Maschinenbau](https://www.demmeler.com/es/productos-y-tienda/sistemas-de-sujecion-3d-originales/mesas-de-soldadura-3d/detailview?tx_dxproduktkatalog_pk[action]=show&tx_dxproduktkatalog_pk[artikel]=601&tx_dxproduktkatalog_pk[controller]=Artikel)
+### 201. [Detailview - Demmeler Maschinenbau](https://www.demmeler.com/es/productos-y-tienda/sistemas-de-sujecion-3d-originales/mesas-de-soldadura-3d/detailview?tx_dxproduktkatalog_pk[action]=show&tx_dxproduktkatalog_pk[artikel]=601&tx_dxproduktkatalog_pk[controller]=Artikel)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, endüstri standardı olan Demmeler marka modüler kaynak ve fikstür tablasını tam olarak temsil etmekte olup D28/D16 gereksinimlerini karşılamaktadır.
@@ -17569,7 +17580,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 201. [2-220116.N: 300x195mm Stop and Clamping Square (Nitrided) – Siegmund ...](https://weldingtablesandfixtures.com/products/2-220116-n-300x195mm-stop-and-clamping-square-nitrided)
+### 202. [2-220116.N: 300x195mm Stop and Clamping Square (Nitrided) – Siegmund ...](https://weldingtablesandfixtures.com/products/2-220116-n-300x195mm-stop-and-clamping-square-nitrided)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, Siegmund marka modüler kaynak fikstür sistemi bileşenlerini göstermektedir ve talep edilen D16/D28 delik ızgara standardı ile tam uyumludur.
@@ -17580,7 +17591,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 202. [2-160142.N: 500 D Stop and Clamping Square (Nitrided) – Siegmund ...](https://weldingtablesandfixtures.com/products/2-160142-n-500-d-stop-and-clamping-square-nitrided)
+### 203. [2-160142.N: 500 D Stop and Clamping Square (Nitrided) – Siegmund ...](https://weldingtablesandfixtures.com/products/2-160142-n-500-d-stop-and-clamping-square-nitrided)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, sektörün önde gelen markalarından Siegmund'a ait, D28/D16 standartlarına uygun, delikli 3D kaynak ve fikstür masasının profesyonel bir modelidir.
@@ -17591,7 +17602,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 203. [Clamping Squares for Siegmund System 28 Tables - Arc-Zone.com, Inc](https://arc-zone.com/Siegmund28-Clamping-Squares-S2-280109)
+### 204. [Clamping Squares for Siegmund System 28 Tables - Arc-Zone.com, Inc](https://arc-zone.com/Siegmund28-Clamping-Squares-S2-280109)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, Siegmund markasına ait modüler kaynak fikstür sistemini göstermektedir ve belirtilen D28/D16 delik aralığı, hassas yüzey ve fikstürleme gereksinimleri ile tam uyumludur.
@@ -17602,7 +17613,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 204. [US280105.N: 2-15/16" L Stop and Clamping Square (Nitrided) – Siegmund ...](https://weldingtablesandfixtures.com/products/us280105-n-2-15-16-l-stop-and-clamping-square-nitrided)
+### 205. [US280105.N: 2-15/16" L Stop and Clamping Square (Nitrided) – Siegmund ...](https://weldingtablesandfixtures.com/products/us280105-n-2-15-16-l-stop-and-clamping-square-nitrided)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 sistemlerine uygun, delikli 3D kaynak masası ve üzerindeki modüler fikstür aparatlarını içeren bir CAD modelini temsil etmektedir.
@@ -17613,7 +17624,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 205. [US280111.N: 7" WL Stop and Clamping Square (Nitrided) – Siegmund ...](https://weldingtablesandfixtures.com/products/us280111-n-7-wl-stop-and-clamping-square-nitrided)
+### 206. [US280111.N: 7" WL Stop and Clamping Square (Nitrided) – Siegmund ...](https://weldingtablesandfixtures.com/products/us280111-n-7-wl-stop-and-clamping-square-nitrided)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, 3D kaynak ve fikstürleme sistemlerinde kullanılan modüler sabitleme aparatlarını (L-braket ve sıkıştırma mekanizmaları) temsil eden teknik bir modeldir.
@@ -17624,7 +17635,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 206. [2-280109.N: 175mm SL Stop and Clamping Square (Nitrided) – Siegmund ...](https://weldingtablesandfixtures.com/products/2-280109-n-175mm-sl-stop-and-clamping-square-nitrided)
+### 207. [2-280109.N: 175mm SL Stop and Clamping Square (Nitrided) – Siegmund ...](https://weldingtablesandfixtures.com/products/2-280109-n-175mm-sl-stop-and-clamping-square-nitrided)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntü, belirtilen D28/D16 modüler kaynak masası sistemine uygun delik ızgaralı yapıyı ve fikstürleme ekipmanlarını temsil eden yüksek kaliteli bir CAD modelidir.
@@ -17635,7 +17646,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 207. [2-160108.N: 90 X Stop and Clamping Square (Nitrided) – Siegmund Welding ...](https://weldingtablesandfixtures.com/products/2-160108-n-90-x-stop-and-clamping-square-nitrided)
+### 208. [2-160108.N: 90 X Stop and Clamping Square (Nitrided) – Siegmund Welding ...](https://weldingtablesandfixtures.com/products/2-160108-n-90-x-stop-and-clamping-square-nitrided)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel benchmark markalarından olan Siegmund'a ait modüler kaynak masası ve fikstür sistemini temsil eden 3D bir CAD modelidir.
@@ -17646,7 +17657,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 208. [2-280124.N: 300mm GK Left Stop and Clamping Square (Nitrided ...](https://weldingtablesandfixtures.com/products/2-280124-n-300mm-gk-left-stop-and-clamping-square-nitrided)
+### 209. [2-280124.N: 300mm GK Left Stop and Clamping Square (Nitrided ...](https://weldingtablesandfixtures.com/products/2-280124-n-300mm-gk-left-stop-and-clamping-square-nitrided)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standart olan Siegmund markalı modüler 3D kaynak ve fikstür masasının dijital modelini göstermekte olup, talep edilen D28/D16 delik sistemi ve teknik gereksinimlerle tam uyumludur.
@@ -17657,7 +17668,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 209. [Welding Fixture Table Plans and DXF Files – 57Design](https://57design.ca/collections/welding-fixture-table-plans-and-dxf-files)
+### 210. [Welding Fixture Table Plans and DXF Files – 57Design](https://57design.ca/collections/welding-fixture-table-plans-and-dxf-files)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü 2, 16mm delik çapı, 50mm delik aralığı ve modüler yapısıyla hedef ürün gereksinimlerini tam olarak karşılayan bir 3D kaynak ve fikstür masası CAD modelidir.
@@ -17668,7 +17679,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 210. [4'x4' Welding Fixture Table DXF Files - 1/4" Steel – Build It Plans ...](https://www.builditplans.ca/products/4x4-welding-fixture-table-plans-1-4-steel-dxf-cut-files-digital-download)
+### 211. [4'x4' Welding Fixture Table DXF Files - 1/4" Steel – Build It Plans ...](https://www.builditplans.ca/products/4x4-welding-fixture-table-plans-1-4-steel-dxf-cut-files-digital-download)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, 16mm delik aralığı, modüler yan yanaklar ve şasi yapısıyla referans 3D kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan bir CAD modelidir.
@@ -17679,7 +17690,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 211. [Siegmund Welding Table , Siegmund Group WELDING TABLES AND CLAMPING ...](https://scene.motorcycle-training.co.uk/siegmund-welding-table-siegmund-group-welding-tables-and-clamping-systems/)
+### 212. [Siegmund Welding Table , Siegmund Group WELDING TABLES AND CLAMPING ...](https://scene.motorcycle-training.co.uk/siegmund-welding-table-siegmund-group-welding-tables-and-clamping-systems/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, endüstri standardı olan Siegmund marka modüler 3D kaynak ve fikstür masasını, gerekli olan D28/D16 delik sistemi, yan yanaklar ve ağır hizmet şasi özellikleri ile birebir temsil etmektedir.
@@ -17690,7 +17701,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 212. [Welding Table Designs Drawing](https://storage.googleapis.com/cxyiivoycgyftblog/welding-table-designs-drawing.html)
+### 213. [Welding Table Designs Drawing](https://storage.googleapis.com/cxyiivoycgyftblog/welding-table-designs-drawing.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntüdeki teknik çizim, talep edilen D28/D16 modüler kaynak masası sisteminin standartlarına uygun delik ızgaralı yüzey ve rijit şasi tasarımını detaylandırmaktadır.
@@ -17701,7 +17712,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 213. [36" X 60" Modular Welding Table Plans | CNC Fabrication DXF, STEP Files ...](https://www.etsy.com/listing/4640005126/36x60-modular-welding-table-plans-cnc)
+### 214. [36" X 60" Modular Welding Table Plans | CNC Fabrication DXF, STEP Files ...](https://www.etsy.com/listing/4640005126/36x60-modular-welding-table-plans-cnc)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, istenen modüler kaynak masası sisteminin (5/8 inç delik aralıklı, rijit konstrüksiyonlu) FEA analizini içeren teknik bir dijital proje planıdır.
@@ -17712,7 +17723,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 214. [Custom Welding Fixture DXF File | CNC & Laser Cut Design | Precision ...](https://www.etsy.com/listing/1861311641/custom-welding-fixture-dxf-file-cnc)
+### 215. [Custom Welding Fixture DXF File | CNC & Laser Cut Design | Precision ...](https://www.etsy.com/listing/1861311641/custom-welding-fixture-dxf-file-cnc)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 delik sistemine sahip, modüler fikstürleme aparatları ve yan yüzeyleri ile endüstriyel standartları tam olarak karşılayan bir kaynak masası sistemidir.
@@ -17723,7 +17734,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 215. [System 16 Mm - Welding Table 1200x800x150x8mm - Welding Table - DXF ...](https://www.etsy.com/listing/1663153471/system-16-mm-welding-table)
+### 216. [System 16 Mm - Welding Table 1200x800x150x8mm - Welding Table - DXF ...](https://www.etsy.com/listing/1663153471/system-16-mm-welding-table)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntülenen CAD modeli, D28/D16 delik ızgara sistemine sahip modüler bir kaynak masasının iç rijit karkas yapısını ve montaj detaylarını tam olarak yansıtmaktadır.
@@ -17734,7 +17745,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 216. [System 28 Welding Table – Complete Guide & Buying Tips](https://www.canadaweldingtable.com/post/system-28-welding-table)
+### 217. [System 28 Welding Table – Complete Guide & Buying Tips](https://www.canadaweldingtable.com/post/system-28-welding-table)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntülenen ürün, delikli 3D kaynak ve fikstür masası gereksinimlerini karşılayan, standart D16/D28 delik ızgarasına ve modüler bağlama elemanlarına sahip endüstriyel bir kaynak masası sistemidir.
@@ -17745,7 +17756,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 217. [5x10 Cuttable Welding Fixture Table Laser Cut File, DXF, Cut File - Etsy](https://www.etsy.com/listing/1341566212/5x10-cuttable-welding-fixture-table)
+### 218. [5x10 Cuttable Welding Fixture Table Laser Cut File, DXF, Cut File - Etsy](https://www.etsy.com/listing/1341566212/5x10-cuttable-welding-fixture-table)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, delikli 3D kaynak ve fikstür masası için imalat amaçlı detaylı teknik çizimler ve CAD model paketini göstermektedir.
@@ -17756,7 +17767,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 218. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-fixture-41)
+### 219. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-fixture-41)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, modüler kaynak fikstür sistemi için tasarlanmış profesyonel bir 3D CAD modelini ve döner tip işleme/kaynak istasyonu konstrüksiyonunu temsil etmektedir.
@@ -17767,7 +17778,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 219. [Original 3D clamping systems - Demmeler Maschinenbau - welding table ...](https://www.demmeler.com/products-shop/original-3d-clamping-systems/)
+### 220. [Original 3D clamping systems - Demmeler Maschinenbau - welding table ...](https://www.demmeler.com/products-shop/original-3d-clamping-systems/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, D28/D16 delik sistemine sahip 3D modüler kaynak fikstür masasının endüstriyel standartlara uygun bir CAD modelini temsil etmektedir.
@@ -17778,7 +17789,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 220. [siegmund welding table 3D Models | STLFinder](https://www.stlfinder.com/3dmodels/siegmund-welding-table/)
+### 221. [siegmund welding table 3D Models | STLFinder](https://www.stlfinder.com/3dmodels/siegmund-welding-table/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, D28/D16 standartlarına uygun modüler kaynak fikstür masasının detaylı bir CAD modelini ve yapısal iskelet sistemini göstermektedir.
@@ -17789,7 +17800,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 221. [D16 vs. D28 Modular Welding Tables: Which is Right for Your Workshop?](https://www.chinasurfaceplate.com/news/d16-vs.-d28-modular-welding-tables.html)
+### 222. [D16 vs. D28 Modular Welding Tables: Which is Right for Your Workshop?](https://www.chinasurfaceplate.com/news/d16-vs.-d28-modular-welding-tables.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, istenen modüler kaynak fikstür masası özelliklerini, delikli ızgara sistemi, yan yanaklar ve fikstürleme ekipmanları ile tam olarak karşılayan profesyonel bir 3D modelleme tasarımını göstermektedir.
@@ -17800,7 +17811,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 222. [D28 3D Modular Welding Table - Heavy-Duty 5-Sided Workbench](https://www.tablewelding.com/sale-55322329-professional-fabricator-choice-d28-3d-modular-welding-table.html)
+### 223. [D28 3D Modular Welding Table - Heavy-Duty 5-Sided Workbench](https://www.tablewelding.com/sale-55322329-professional-fabricator-choice-d28-3d-modular-welding-table.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 delik sistemine sahip modüler kaynak masası ve ilgili fikstür ekipmanlarını içeren endüstriyel bir ürün çözümünü tam olarak karşılamaktadır.
@@ -17811,7 +17822,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 223. [D28 Casting 3D Welding Table | Heavy-Duty Modular Fixture System for ...](https://www.youtube.com/watch?v=d4JpYUV1sJs)
+### 224. [D28 Casting 3D Welding Table | Heavy-Duty Modular Fixture System for ...](https://www.youtube.com/watch?v=d4JpYUV1sJs)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, D28 delik sistemi, yan yanak yapısı ve modüler fikstür aparatları ile talep edilen 3D kaynak masası spesifikasyonlarını tam olarak karşılayan ticari bir ürünü göstermektedir.
@@ -17822,7 +17833,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 224. [D16 D28 Flexible 3D Welding Table with Welding Fixtures and Accessories ...](https://bttjglj.en.made-in-china.com/product/WFXTONpHkbak/China-D16-D28-Flexible-3D-Welding-Table-with-Welding-Fixtures-and-Accessories.html)
+### 225. [D16 D28 Flexible 3D Welding Table with Welding Fixtures and Accessories ...](https://bttjglj.en.made-in-china.com/product/WFXTONpHkbak/China-D16-D28-Flexible-3D-Welding-Table-with-Welding-Fixtures-and-Accessories.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 delik sistemine sahip, modüler kaynak ve fikstür masasının tüm teknik gereksinimlerini (yüzey ızgarası, yan yanaklar ve destek şasisi) karşılayan profesyonel bir 3D CAD modelini temsil etmektedir.
@@ -17833,7 +17844,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 225. [D28 3D Precision Welding Table Fixture System | Modular Clamping](https://www.tablewelding.com/sale-55073860-d28-3d-precision-welding-table-fixture-system-multiple-sizes-available.html)
+### 226. [D28 3D Precision Welding Table Fixture System | Modular Clamping](https://www.tablewelding.com/sale-55073860-d28-3d-precision-welding-table-fixture-system-multiple-sizes-available.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 standartlarına uygun modüler kaynak masası sistemini, fikstür ekipmanları ve delikli tabla yapısı ile birebir karşılamaktadır.
@@ -17844,7 +17855,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 226. [Three Dimensional Flexible Welding Table D28 and D16](https://www.chinasurfaceplate.com/3d_welding_table/three-dimensional-flexible-welding-table-d28-and-d16.html)
+### 227. [Three Dimensional Flexible Welding Table D28 and D16](https://www.chinasurfaceplate.com/3d_welding_table/three-dimensional-flexible-welding-table-d28-and-d16.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, talep edilen D28/D16 delik sistemine sahip 3D modüler kaynak masasının teknik çizimlerini ve yapısal detaylarını tam olarak yansıtmaktadır.
@@ -17855,7 +17866,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 227. [Fuel Cell Store - Pilon Engineering](https://pilonengineering.com/fuel-cell-store/)
+### 228. [Fuel Cell Store - Pilon Engineering](https://pilonengineering.com/fuel-cell-store/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan PEM yığını donanımının, montaj sıkıştırma plakaları ve bağlantı detaylarını içeren teknik bir CAD modelidir.
@@ -17866,7 +17877,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 228. [Handling of sensitive components](https://www.staubli.com/us/en/robotics/industries/automotive/hydrogen-fuel-cell/automated-production-of-fuel-cells.html)
+### 229. [Handling of sensitive components](https://www.staubli.com/us/en/robotics/industries/automotive/hydrogen-fuel-cell/automated-production-of-fuel-cells.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi sisteminin temelini oluşturan bipolar plaka yığınını (stack) ve sıkıştırma mekanizmasını net bir şekilde göstermekte olup, referans dokümandaki yakıt hücresi sistemi gereksinimleriyle teknik olarak uyumludur.
@@ -17877,7 +17888,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 229. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/base-plate-11)
+### 230. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/base-plate-11)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi yığını montajında kullanılan bir sıkıştırma plakası veya uç plaka bileşeninin CAD modelini göstermektedir ve kullanıcı gereksinimlerindeki teknik donanım tanımıyla uyumludur.
@@ -17888,7 +17899,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 230. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/plate-65)
+### 231. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/plate-65)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığını montajı için kullanılan bir sıkıştırma plakası (end plate) CAD modelini temsil etmekte olup, teknik gereksinimlerle tam uyumludur.
@@ -17899,7 +17910,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 231. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/rc-hydrogen-fuel-cell-1)
+### 232. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/rc-hydrogen-fuel-cell-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi yığını ve yardımcı donanımları içeren detaylı bir PEM yakıt hücresi sistemi CAD modelidir.
@@ -17910,7 +17921,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 232. [Fuel Cell | Pressurex-micro | Tactile Pressure Indicating Film ...](https://old.sensorprod.com/news/white-papers/mcp/index.php)
+### 233. [Fuel Cell | Pressurex-micro | Tactile Pressure Indicating Film ...](https://old.sensorprod.com/news/white-papers/mcp/index.php)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel entegrasyonunu gösterirken, Görsel 2 bu sistemlerin temelini oluşturan membran elektrot takımı ve montaj sıkıştırma plakası bileşenlerini teknik detaylarıyla doğrulamaktadır.
@@ -17921,7 +17932,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 233. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/agv-with-lifting-function-1)
+### 234. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/agv-with-lifting-function-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için montaj ve yerleşim planını içeren profesyonel bir CAD tasarımını temsil etmekte olup, talep edilen montaj plakası ve sistem donanımı gereksinimlerini karşılamaktadır.
@@ -17932,7 +17943,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 234. [A Novel Hybrid Actuator Driven Magnetically in the Bi-Cell PEM Fuel ...](https://www.mdpi.com/2075-4701/7/11/453)
+### 235. [A Novel Hybrid Actuator Driven Magnetically in the Bi-Cell PEM Fuel ...](https://www.mdpi.com/2075-4701/7/11/453)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temelini oluşturan membran elektrot takımı ve bipolar plaka katmanlarının teknik patlatılmış montaj çizimini detaylı bir şekilde göstermektedir.
@@ -17943,7 +17954,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 235. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/low-profile-compression-load-cell-1kn-ultra-thin-weight-sensor-100kg-1)
+### 236. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/low-profile-compression-load-cell-1kn-ultra-thin-weight-sensor-100kg-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel mimarisini gösterirken, görsel 2 bu sistemlerin temelini oluşturan bipolar plaka veya bir hücre bileşeni için teknik bir CAD tasarımıdır; her ikisi de yakıt hücresi sistemi bileşenleri kapsamındadır.
@@ -17954,7 +17965,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 236. [Hydrogen Fuel Cell Stack Isolated on Clean White Background with ...](https://www.freepik.com/premium-ai-image/hydrogen-fuel-cell-stack-isolated-clean-white-background-with-detailed-parts_257917405.htm)
+### 237. [Hydrogen Fuel Cell Stack Isolated on Clean White Background with ...](https://www.freepik.com/premium-ai-image/hydrogen-fuel-cell-stack-isolated-clean-white-background-with-detailed-parts_257917405.htm)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi yığınının (stack) detaylı bir CAD modelini temsil etmekte olup, kullanıcı gereksinimlerindeki yakıt hücresi sistem donanımı ve montaj yapısı ile teknik olarak doğrudan örtüşmektedir.
@@ -17965,7 +17976,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 237. [Fuel Cell Gas Diffusion Layer Material at Edith Drum blog](https://storage.googleapis.com/dwogniwcfwjtme/fuel-cell-gas-diffusion-layer-material.html)
+### 238. [Fuel Cell Gas Diffusion Layer Material at Edith Drum blog](https://storage.googleapis.com/dwogniwcfwjtme/fuel-cell-gas-diffusion-layer-material.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin genel yapısını gösterirken, aday görsel sistemin temelini oluşturan PEM yakıt hücresi yığınının patlatılmış teknik montaj çizimini temsil etmektedir.
@@ -17976,7 +17987,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 238. [COMSOL 6.3 - Fuel Cell Bipolar Plate](https://doc.comsol.com/6.3/doc/com.comsol.help.models.sme.bipolar_plate/bipolar_plate.html)
+### 239. [COMSOL 6.3 - Fuel Cell Bipolar Plate](https://doc.comsol.com/6.3/doc/com.comsol.help.models.sme.bipolar_plate/bipolar_plate.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığınları için gerekli olan montaj sıkıştırma plakası veya bipolar plaka bileşeni için hazırlanmış standart bir CAD modelidir.
@@ -17987,7 +17998,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 239. [Durability of Low-Pt Loading Membrane Electrode Assembly under Dynamic ...](https://iopscience.iop.org/article/10.1149/1945-7111/ac7dcb)
+### 240. [Durability of Low-Pt Loading Membrane Electrode Assembly under Dynamic ...](https://iopscience.iop.org/article/10.1149/1945-7111/ac7dcb)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan membran elektrot takımı ve sıkıştırma plakalarını içeren tipik bir PEM yakıt hücresi yığını CAD modelidir.
@@ -17998,7 +18009,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 240. [BestCADtips 1039 Importing 3D STEP Files to AutoCAD - YouTube](https://www.youtube.com/watch?v=nLr1ohweQqc)
+### 241. [BestCADtips 1039 Importing 3D STEP Files to AutoCAD - YouTube](https://www.youtube.com/watch?v=nLr1ohweQqc)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığını (stack) montajı için gerekli olan soğutma fanları ve yapısal çerçeveyi içeren bir teknik CAD modelidir; yakıt hücresi sistem donanımı gereksinimleri ile uyumludur.
@@ -18009,7 +18020,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 241. [Fuel Cell Hardware - Ludlow Electrochemical Hardware](https://ludlowech.com/fuel-cell-hardware/)
+### 242. [Fuel Cell Hardware - Ludlow Electrochemical Hardware](https://ludlowech.com/fuel-cell-hardware/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temelini oluşturan bipolar plaka, membran elektrot takımı ve montaj bileşenlerini içeren detaylı bir patlatılmış montaj CAD modelidir.
@@ -18020,7 +18031,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 242. [Clean Vision’s EcoCell Completes Hybrid Fuel Cell Stack Architecture](https://www.ecocell.tech/post/clean-vision-s-ecocell-completes-hybrid-fuel-cell-stack-architecture)
+### 243. [Clean Vision’s EcoCell Completes Hybrid Fuel Cell Stack Architecture](https://www.ecocell.tech/post/clean-vision-s-ecocell-completes-hybrid-fuel-cell-stack-architecture)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan PEM yığını montajının detaylı bir CAD modelini göstermektedir ve teknik gereksinimler ile doğrudan uyumludur.
@@ -18031,7 +18042,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 243. [Figure 1 from Nondestructive Testing of the Integrity of Solid Oxide ...](https://www.semanticscholar.org/paper/Nondestructive-Testing-of-the-Integrity-of-Solid-by-Netzelmann-Mross/b94539ed773b02be50b804ef85be49304faa6eff/figure/0)
+### 244. [Figure 1 from Nondestructive Testing of the Integrity of Solid Oxide ...](https://www.semanticscholar.org/paper/Nondestructive-Testing-of-the-Integrity-of-Solid-by-Netzelmann-Mross/b94539ed773b02be50b804ef85be49304faa6eff/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin endüstriyel tasarım ve teknik bileşenlerini (bipolar plakalar, giriş/çıkış portları ve modüler yapı) temsil eden teknik içeriklerdir.
@@ -18042,7 +18053,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 244. [Fuel Cell & Electrolyzer Module Updates - COMSOL® 6.0 Release Highlights](https://www.comsol.it/release/6.0/fuel-cell-and-electrolyzer-module)
+### 245. [Fuel Cell & Electrolyzer Module Updates - COMSOL® 6.0 Release Highlights](https://www.comsol.it/release/6.0/fuel-cell-and-electrolyzer-module)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemlerinin temel bileşeni olan bipolar plaka akış kanalları ve gaz dağılım simülasyonunu teknik bir model olarak detaylandırmaktadır.
@@ -18053,7 +18064,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 245. [Membrane Electrode Assembly (MEA) Electrolyzer with Ti Bipolar Plates ...](https://mtikorea.co.kr/product/membrane-electrode-assembly-mea-electrolyzer-with-ti-bipolar-plates-fo/8459/)
+### 246. [Membrane Electrode Assembly (MEA) Electrolyzer with Ti Bipolar Plates ...](https://mtikorea.co.kr/product/membrane-electrode-assembly-mea-electrolyzer-with-ti-bipolar-plates-fo/8459/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığını için bipolar plakalar, akış kanalları ve montaj sıkıştırma donanımlarının teknik montaj şemasını açıkça göstermektedir.
@@ -18064,7 +18075,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 246. [Fuel Cell Stack Manifold | EHFCV](https://ehfcv.com/fuel-cell-stack-manifold/)
+### 247. [Fuel Cell Stack Manifold | EHFCV](https://ehfcv.com/fuel-cell-stack-manifold/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi sisteminin evrimsel tasarımını ve stack manifold bileşenini içeren teknik dokümantasyon ve donanım çizimleri ile doğrudan uyumludur.
@@ -18075,7 +18086,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 247. [Fuel cell Stack Manifold・Pressure plate | Products & Technology | TAIHO ...](https://www.taihonet.co.jp/e/technology_products/products/electric/manifold_plate/)
+### 248. [Fuel cell Stack Manifold・Pressure plate | Products & Technology | TAIHO ...](https://www.taihonet.co.jp/e/technology_products/products/electric/manifold_plate/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin endüstriyel komponentlerini (bipolar plakalar ve stack montaj donanımları) içermektedir ve teknik gereksinimlerle uyumludur.
@@ -18086,7 +18097,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 248. [Fuel Cell & Electrolyzer Module Updates - COMSOL® 6.0 Release Highlights](https://www.comsol.de/release/6.0/fuel-cell-and-electrolyzer-module)
+### 249. [Fuel Cell & Electrolyzer Module Updates - COMSOL® 6.0 Release Highlights](https://www.comsol.de/release/6.0/fuel-cell-and-electrolyzer-module)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan bipolar plaka üzerindeki akışkan dinamiğini simüle eden teknik bir modeldir ve kullanıcı gereksinimlerinde belirtilen membran elektrot takımı bileşenleri ile teknik olarak örtüşmektedir.
@@ -18097,7 +18108,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 249. [Ballard unveils 8th generation heavy-duty fuel cell module](https://truckandbusbuilder.com/article/2021/09/27/ballard-unveils-8th-generation-heavy-duty-fuel-cell-module)
+### 250. [Ballard unveils 8th generation heavy-duty fuel cell module](https://truckandbusbuilder.com/article/2021/09/27/ballard-unveils-8th-generation-heavy-duty-fuel-cell-module)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, Ballard Power Systems tarafından üretilen endüstriyel standartta bir PEM yakıt hücresi yığını donanımını göstermektedir ve kullanıcı gereksinimlerinde belirtilen yakıt hücresi sistemi bileşenleri ile teknik olarak uyumludur.
@@ -18108,7 +18119,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 250. [Leak testing for fuel cells and electrolyzers | ZELTWANGER](https://www.zeltwanger.de/en/leak-testing-for-fuel-cells-and-electrolyzers/)
+### 251. [Leak testing for fuel cells and electrolyzers | ZELTWANGER](https://www.zeltwanger.de/en/leak-testing-for-fuel-cells-and-electrolyzers/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan PEM yığını ve bipolar plaka tasarımını teknik bir CAD modeli olarak başarıyla göstermektedir.
@@ -18119,7 +18130,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 251. [Numerical and Experimental-Based Framework for Fuel Cell System Fatigue ...](https://www.mdpi.com/2075-1702/13/1/18)
+### 252. [Numerical and Experimental-Based Framework for Fuel Cell System Fatigue ...](https://www.mdpi.com/2075-1702/13/1/18)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, bir yakıt hücresi istifleme (stack) montajında kullanılan bipolar plaka ve bağlantı bileşenlerini gösteren detaylı bir CAD çizimidir ve kullanıcı gereksinimlerinde belirtilen teknik alt bileşenlerle tam uyum sağlar.
@@ -18130,7 +18141,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 252. [Ballard Surges on New Fuel Cell That Uses Less Platinum - Bloomberg](https://www.bloomberg.com/news/articles/2017-09-13/ballard-surges-on-new-lightweight-low-platinum-fuel-cells)
+### 253. [Ballard Surges on New Fuel Cell That Uses Less Platinum - Bloomberg](https://www.bloomberg.com/news/articles/2017-09-13/ballard-surges-on-new-lightweight-low-platinum-fuel-cells)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel sınıf yakıt hücresi sistemi bileşenlerini ve Ballard markalı stack donanımı gibi PEM yakıt hücresi mimarisini yansıtmaktadır.
@@ -18141,7 +18152,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 253. [The Stacks – Cape Stack](https://capestack.co.za/the-stacks/)
+### 254. [The Stacks – Cape Stack](https://capestack.co.za/the-stacks/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve montaj yapısını temsil etmektedir; birinci görsel sistem düzeyinde bir evrimi gösterirken, ikinci görsel bu sistemin temelini oluşturan PEM yakıt hücresi yığınının teknik patlatılmış montaj çizimini sunmaktadır.
@@ -18152,7 +18163,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 254. [CAD Exploded view of Jig Assembly - MTD Precision Engineering](https://tooling.ie/portfolio-items/cad-exploded-view-of-jig-assembly/)
+### 255. [CAD Exploded view of Jig Assembly - MTD Precision Engineering](https://tooling.ie/portfolio-items/cad-exploded-view-of-jig-assembly/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığını montajı için gerekli olan sıkıştırma plakaları, bağlantı elemanları ve yapısal bileşenlerin detaylı bir CAD patlatılmış görünümüdür.
@@ -18163,7 +18174,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 255. [PEM Fuel Cell Test Fixture - Graphite/metal Bipolar Plates](https://www.alibaba.com/product-detail/Fuel-Cell-Test-Fixture-Hydrogen-Fuel_1601320055535.html)
+### 256. [PEM Fuel Cell Test Fixture - Graphite/metal Bipolar Plates](https://www.alibaba.com/product-detail/Fuel-Cell-Test-Fixture-Hydrogen-Fuel_1601320055535.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi stack donanımının (bipolar plakalar ve montaj sıkıştırma plakaları dahil) tipik bir laboratuvar ölçekli örneğidir ve kullanıcının belirttiği teknik gereksinimlerle doğrudan uyumludur.
@@ -18174,7 +18185,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 256. [Innovative Approaches to Enhance the Performance and Durability of ...](https://www.mdpi.com/1996-1073/16/14/5572)
+### 257. [Innovative Approaches to Enhance the Performance and Durability of ...](https://www.mdpi.com/1996-1073/16/14/5572)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi sistemi için kullanıcı gereksinimlerinde belirtilen bipolar plaka akış kanalları ve montaj sıkıştırma plakalarının CAD modelini göstermektedir.
@@ -18185,7 +18196,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 257. [Development of Large-Scale and Quasi Multi-Physics Model for Whole ...](https://www.mdpi.com/2071-1050/10/9/3094)
+### 258. [Development of Large-Scale and Quasi Multi-Physics Model for Whole ...](https://www.mdpi.com/2071-1050/10/9/3094)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik tasarımını ve yapısal mimarisini, birinde sistem entegrasyonu diğerinde ise hücre yığını bileşenleri (bipolar plakalar ve akış kanalları) düzeyinde yansıtmaktadır.
@@ -18196,7 +18207,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 258. [Ballard will BZ-Module für Schiffe in Hobro produzieren - electrive.net](https://www.electrive.net/2019/04/04/ballard-will-bz-module-fuer-schiffe-in-hobro-produzieren/)
+### 259. [Ballard will BZ-Module für Schiffe in Hobro produzieren - electrive.net](https://www.electrive.net/2019/04/04/ballard-will-bz-module-fuer-schiffe-in-hobro-produzieren/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun bir Ballard Power Systems PEM yakıt hücresi yığınını göstermektedir.
@@ -18207,7 +18218,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 259. [Stationary Power Generation - Ballard](https://www.ballard.com/stationary-power-generation/)
+### 260. [Stationary Power Generation - Ballard](https://www.ballard.com/stationary-power-generation/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 88` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, Ballard Power Systems markasına ait ticari bir yakıt hücresi modülünü/kabinini temsil etmekte olup referans görseldeki sistemle endüstriyel olarak eşdeğer bir yakıt hücresi sistemidir.
@@ -18218,7 +18229,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 260. [Resource Hub - Ballard](https://www.ballard.com/publication/fcmove-md/)
+### 261. [Resource Hub - Ballard](https://www.ballard.com/publication/fcmove-md/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlarda bir yakıt hücresi sistemi olan Ballard FCmove-MD PEMFC modülünü göstermektedir ve hedef sistem gereksinimlerini tam olarak karşılamaktadır.
@@ -18229,7 +18240,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 261. [Bjorn’s Corner: The challenges of hydrogen. Part 27. Fuel cell APU ...](https://leehamnews.com/2021/03/05/bjorns-corner-the-challenges-of-hydrogen-part-27-fuel-cell-apu-gains/)
+### 262. [Bjorn’s Corner: The challenges of hydrogen. Part 27. Fuel cell APU ...](https://leehamnews.com/2021/03/05/bjorns-corner-the-challenges-of-hydrogen-part-27-fuel-cell-apu-gains/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun bir Ballard PEM yakıt hücresi yığını CAD modelini göstermektedir ve yakıt hücresi sistemi gereksinimlerini tam olarak karşılamaktadır.
@@ -18240,7 +18251,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 262. [FCgen®-1020ACS - Ballard](https://www.ballard.com/product/fcgen-1020acs/)
+### 263. [FCgen®-1020ACS - Ballard](https://www.ballard.com/product/fcgen-1020acs/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi yığını (fuel cell stack) donanımını ve sıkıştırma plakalarını göstermektedir.
@@ -18251,7 +18262,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 263. [Novel Trends in Proton Exchange Membrane Fuel Cells](https://www.mdpi.com/1996-1073/15/14/4949)
+### 264. [Novel Trends in Proton Exchange Membrane Fuel Cells](https://www.mdpi.com/1996-1073/15/14/4949)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, PEM yakıt hücresi yığınının (stack) bileşenlerini ve montaj yapısını detaylı bir şekilde gösteren patlatılmış CAD modelidir.
@@ -18262,7 +18273,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 264. [80+ SolidWorks Shortcuts: Keyboard And Mouse Cheat Sheet](https://innovation.world/solidworks-shortcuts/)
+### 265. [80+ SolidWorks Shortcuts: Keyboard And Mouse Cheat Sheet](https://innovation.world/solidworks-shortcuts/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki sistemin temel teknolojisi olan proton değişim membranlı (PEM) yakıt hücresi yığınını göstermektedir.
@@ -18273,7 +18284,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 265. [Pt-Based Oxygen Reduction Reaction Catalysts in Proton Exchange ...](https://www.mdpi.com/2079-4991/12/23/4173)
+### 266. [Pt-Based Oxygen Reduction Reaction Catalysts in Proton Exchange ...](https://www.mdpi.com/2079-4991/12/23/4173)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi bileşenlerini (bipolar plakalar, membran elektrot takımı) net bir şekilde gösteren teknik bir şema sunmaktadır.
@@ -18284,7 +18295,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 266. [Ballard Power: Stationary Revenue um 775%](https://www.stock-world.de/ballard-power-stationary-revenue-um-775/)
+### 267. [Ballard Power: Stationary Revenue um 775%](https://www.stock-world.de/ballard-power-stationary-revenue-um-775/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan bipolar plaka ve montaj bloğunu detaylandıran bir CAD modelidir ve belirtilen teknik gereksinimlerle tam uyumludur.
@@ -18295,7 +18306,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 267. ['Streamlining' and 'workforce adjustments' ahead for Ballard ...](https://www.electrive.com/2025/08/01/streamlining-and-workforce-adjustments-ahead-for-ballard/)
+### 268. ['Streamlining' and 'workforce adjustments' ahead for Ballard ...](https://www.electrive.com/2025/08/01/streamlining-and-workforce-adjustments-ahead-for-ballard/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, Ballard Power Systems tarafından üretilen endüstriyel bir PEM yakıt hücresi sistemini göstermektedir ve referans dokümandaki yakıt hücresi teknolojisi gereksinimleriyle tam uyumludur.
@@ -18306,7 +18317,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 268. [Ballard’s new scalable FCmove®-XD fuel cell engine to debut at IAA 2024 ...](https://www.linkedin.com/posts/ballard-power-systems_ballards-new-scalable-fcmove-xd-fuel-cell-activity-7236354601183014912-g9Ae)
+### 269. [Ballard’s new scalable FCmove®-XD fuel cell engine to debut at IAA 2024 ...](https://www.linkedin.com/posts/ballard-power-systems_ballards-new-scalable-fcmove-xd-fuel-cell-activity-7236354601183014912-g9Ae)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, endüstri standardı olan Ballard Power Systems yakıt hücresi yığınını temsil etmekte olup, kullanıcı gereksinimlerindeki PEM yakıt hücresi sistemleri ile tam uyum içerisindedir.
@@ -18317,7 +18328,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 269. [Ballard announce corporate restructuring to due slowdown in hydrogen ...](https://www.powertraininternationalweb.com/components/ballard-announce-corporate-restructuring-to-due-slowdown-in-hydrogen-business/)
+### 270. [Ballard announce corporate restructuring to due slowdown in hydrogen ...](https://www.powertraininternationalweb.com/components/ballard-announce-corporate-restructuring-to-due-slowdown-in-hydrogen-business/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartlarda bir Ballard PEM yakıt hücresi yığını (stack) donanımını temsil etmekte olup, kullanıcının talep ettiği yakıt hücresi sistemi ve stack mimarisi ile teknik olarak uyumludur.
@@ -18328,7 +18339,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 270. [Download Superior Circuit Board Clamping Fixture Drawing - MechStream](https://www.mechstream.com/circuit-board-clamping-fixture-drawing/)
+### 271. [Download Superior Circuit Board Clamping Fixture Drawing - MechStream](https://www.mechstream.com/circuit-board-clamping-fixture-drawing/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için gerekli olan montaj fikstürü veya sıkıştırma mekanizmasının bir CAD modelini temsil etmektedir.
@@ -18339,7 +18350,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 271. [Friction Stir Welding Clamping System - Stirweld](https://stirweld.com/en/friction-stir-welding-clamping-system/)
+### 272. [Friction Stir Welding Clamping System - Stirweld](https://stirweld.com/en/friction-stir-welding-clamping-system/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sistemi evrimini ve mimarisini gösterirken, Görsel 2 bu sistemlerin montajı ve sıkıştırılması için kullanılan teknik bir CAD fikstür tasarımını temsil etmektedir.
@@ -18350,7 +18361,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 272. [Fuel_Cell_Assembly | 3D Engineering Design File STEP CAD Model Download ...](https://marathon-os.com/library/fuelcellassembly-3d-engineering-design-680e2ad24366ea6baf6e918e)
+### 273. [Fuel_Cell_Assembly | 3D Engineering Design File STEP CAD Model Download ...](https://marathon-os.com/library/fuelcellassembly-3d-engineering-design-680e2ad24366ea6baf6e918e)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin montaj sıkıştırma plakaları ve yapısal donanımını içeren bir CAD modelini temsil etmektedir, bu da belirtilen teknik gereksinimlerle uyumludur.
@@ -18361,7 +18372,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 273. [⛽ Billet Fuel Cell with filler and mounting bracket option・ STL File ...](https://cults3d.com/en/3d-model/various/billet-fuel-cell-with-filler-and-mounting-bracket-option)
+### 274. [⛽ Billet Fuel Cell with filler and mounting bracket option・ STL File ...](https://cults3d.com/en/3d-model/various/billet-fuel-cell-with-filler-and-mounting-bracket-option)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınlarının (stack) montajında kullanılan bir sıkıştırma plakası veya terminal plakası CAD tasarımını temsil etmekte olup kullanıcı gereksinimleriyle uyumludur.
@@ -18372,7 +18383,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 274. [Cylinder Assembly 5 | CAD Model for Energy Systems STEP CAD Model ...](https://marathon-os.com/library/cylinder-assembly-5-68383fb9a3d61dce32cf2d8b)
+### 275. [Cylinder Assembly 5 | CAD Model for Energy Systems STEP CAD Model ...](https://marathon-os.com/library/cylinder-assembly-5-68383fb9a3d61dce32cf2d8b)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınlarının (stack) tipik montaj sıkıştırma plakaları ve hücre yapısını gösteren bir teknik CAD modeli olup, talep edilen teknik gereksinimlerle doğrudan uyumludur.
@@ -18383,7 +18394,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 275. [The Role of Precision Metals in Clean Energy Innovation | Ulbrich](https://www.ulbrich.com/blog/the-role-of-precision-metals-in-clean-energy-innovation/)
+### 276. [The Role of Precision Metals in Clean Energy Innovation | Ulbrich](https://www.ulbrich.com/blog/the-role-of-precision-metals-in-clean-energy-innovation/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1, ticari bir yakıt hücresi sisteminin evrimsel tasarım şemasını gösterirken, Görsel 2 bu sistemlerin temelini oluşturan bipolar plakalı yakıt hücresi yığınının (stack) teknik donanımını göstermektedir.
@@ -18394,7 +18405,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 276. [Design Considerations for Jig and Fixture](https://www.enggarena.net/design-considerations-for-jig-and-fixture/)
+### 277. [Design Considerations for Jig and Fixture](https://www.enggarena.net/design-considerations-for-jig-and-fixture/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığını montajı için kullanılan sıkıştırma plakası ve test düzeneğinin tipik bir CAD modelini temsil ederek gereksinimleri teknik olarak karşılamaktadır.
@@ -18405,7 +18416,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 277. [Bipolarplatten und Stack-Komponenten - Komponenten für die ...](https://www.hoerbiger.com/de/produkte-and-services/komponenten-fuer-die-wasserstoffwirtschaft/bipolarplatten-und-stack-komponenten.html)
+### 278. [Bipolarplatten und Stack-Komponenten - Komponenten für die ...](https://www.hoerbiger.com/de/produkte-and-services/komponenten-fuer-die-wasserstoffwirtschaft/bipolarplatten-und-stack-komponenten.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temel bir bileşeni olan bipolar plaka akış kanal tasarımını teknik CAD detaylarıyla doğrulamaktadır.
@@ -18416,7 +18427,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 278. [Essential Design Principles of Jigs and Fixtures for Enhanced ...](https://www.ascend-tech.com/blog/essential-design-principles-of-jigs-and-fixtures-for-enhanced-manufacturing-efficiency-and-quality)
+### 279. [Essential Design Principles of Jigs and Fixtures for Enhanced ...](https://www.ascend-tech.com/blog/essential-design-principles-of-jigs-and-fixtures-for-enhanced-manufacturing-efficiency-and-quality)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığını montajı için kullanılan sıkıştırma düzeneğini gösteren teknik bir CAD modelidir ve belirtilen montaj sıkıştırma plakaları gereksinimleri ile uyumludur.
@@ -18427,7 +18438,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 279. [Ballard Power unveils new fuel cell module for city buses](https://news.busworld.org/article/297331/ballard-power-unveils-new-fuel-cell-module-for-city-buses)
+### 280. [Ballard Power unveils new fuel cell module for city buses](https://news.busworld.org/article/297331/ballard-power-unveils-new-fuel-cell-module-for-city-buses)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel standartlara sahip yakıt hücresi sistemlerini temsil etmektedir; referans görsel sistem seviyesinde bir tasarım evrimini, aday görsel ise Ballard Power Systems'a ait ticari bir PEM yakıt hücresi modülünü göstermektedir.
@@ -18438,7 +18449,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 280. [Technological deep dives – bipolar plate and membrane electrode unit of ...](https://www.now-gmbh.de/en/news/pressreleases/technological-deep-dives-bipolar-plate-and-membrane-electrode-unit-of-the-pem-fuel-cell-examined-in-detail/)
+### 281. [Technological deep dives – bipolar plate and membrane electrode unit of ...](https://www.now-gmbh.de/en/news/pressreleases/technological-deep-dives-bipolar-plate-and-membrane-electrode-unit-of-the-pem-fuel-cell-examined-in-detail/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan bipolar plaka ve membran elektrot takımı (MEA) bileşenlerinin teknik çizimini/patlatılmış görünümünü başarılı bir şekilde temsil etmektedir.
@@ -18449,7 +18460,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 281. [Solutions for fuel cells for E-Mobility | PRECITEC](https://www.precitec.com/e-mobility/fuelcell/)
+### 282. [Solutions for fuel cells for E-Mobility | PRECITEC](https://www.precitec.com/e-mobility/fuelcell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel yakıt hücresi sisteminin genel evrimini gösterirken, aday görsel bu sistemin temelini oluşturan kritik bir bileşen olan metal bipolar plakayı (akış alanı) detaylandırmaktadır.
@@ -18460,7 +18471,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 282. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/plate-234)
+### 283. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/plate-234)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sistemi genel tasarımını gösterirken, aday görsel bu tür sistemlerin montajında kullanılan temel bir sıkıştırma plakası (end plate) CAD modelini temsil etmektedir.
@@ -18471,7 +18482,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 283. [Fiaxell SOFC Technologies - Home](https://www.fiaxell.com/)
+### 284. [Fiaxell SOFC Technologies - Home](https://www.fiaxell.com/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM ve SOFC sistemlerinde kullanılan standart bir membran elektrot takımı ve bipolar plaka montajı ile ilgili teknik bir montaj şemasını temsil etmektedir.
@@ -18482,7 +18493,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 284. [Cell Build Guide - Electrolyzer Research Hardware | Nernst Solution LLC](https://www.nernstsolution.com/resources/cell-build-guide)
+### 285. [Cell Build Guide - Electrolyzer Research Hardware | Nernst Solution LLC](https://www.nernstsolution.com/resources/cell-build-guide)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemi bileşenlerini ve montaj yapısını teknik dokümantasyon ve bileşen katmanları seviyesinde doğru bir şekilde temsil etmektedir.
@@ -18493,7 +18504,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 285. [Fuel Cell Buses - Ballard](https://www.ballard.com/fuel-cell-buses/)
+### 286. [Fuel Cell Buses - Ballard](https://www.ballard.com/fuel-cell-buses/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel standartlara uygun PEM yakıt hücresi sistem teknolojisini ve Ballard Power Systems gibi öncü markaların ticari ürün mimarisini temsil etmektedir.
@@ -18504,7 +18515,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 286. [1kW Air Cooling Hydrogen Fuel Cell Stack fuel cell system](https://www.vet-china.com/1kw-air-cooling-hydrogen-fuel-cell-stack-fuel-cell-system.html/)
+### 287. [1kW Air Cooling Hydrogen Fuel Cell Stack fuel cell system](https://www.vet-china.com/1kw-air-cooling-hydrogen-fuel-cell-stack-fuel-cell-system.html/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi yığını, güç elektroniği ve kontrol rölelerini içeren fonksiyonel bir prototip montajını göstermektedir; bu, talep edilen yakıt hücresi sistemi ve donanım gereksinimleriyle teknik olarak örtüşmektedir.
@@ -18515,7 +18526,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 287. [Effective Process and Fixture Design for CNC Machining Thin-Walled Parts](https://sendottech.com/blogs/effective-process-and-fixture-design-for-cnc-machining-thin-walled-parts)
+### 288. [Effective Process and Fixture Design for CNC Machining Thin-Walled Parts](https://sendottech.com/blogs/effective-process-and-fixture-design-for-cnc-machining-thin-walled-parts)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görseldeki yakıt hücresi sistemi evriminin bir parçası olan montaj ve sıkıştırma bileşenleri, aday görseldeki CAD modeliyle teknik gereksinimler (bipolar plaka ve yığın sıkıştırma) açısından uyumludur.
@@ -18526,7 +18537,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 288. [Improving CNC Machining Efficiency with Multi-Part Clamping – SINCO](https://sinco.eu/2025/02/11/improving-cnc-machining-efficiency-with-multi-part-clamping/)
+### 289. [Improving CNC Machining Efficiency with Multi-Part Clamping – SINCO](https://sinco.eu/2025/02/11/improving-cnc-machining-efficiency-with-multi-part-clamping/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, bir yakıt hücresi sistemi için gerekli olan bipolar plaka veya montaj sıkıştırma parçalarının CNC işleme aşamasını ve teknik üretim hazırlığını temsil etmektedir.
@@ -18537,7 +18548,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 289. [Fuel Cell Graphite Bipolar Plate Moulding Press Production Line ...](https://dlcntn.com/products/fuel-cell-graphite-bipolar-plate-moulding-press-production-line)
+### 290. [Fuel Cell Graphite Bipolar Plate Moulding Press Production Line ...](https://dlcntn.com/products/fuel-cell-graphite-bipolar-plate-moulding-press-production-line)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sistemlerine ait endüstriyel bir montaj hattını veya çoklu istasyonlu bir tasarım CAD modelini göstermektedir; teknik gereksinimlerle ve endüstriyel sistem yapılandırmasıyla uyumludur.
@@ -18548,7 +18559,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 290. [Graphitische Bipolarplatten für Brennstoffzellen | Ensinger](https://www.ensingerplastics.com/de-de/wasserstoff/bipolarplatten)
+### 291. [Graphitische Bipolarplatten für Brennstoffzellen | Ensinger](https://www.ensingerplastics.com/de-de/wasserstoff/bipolarplatten)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sisteminin temelini oluşturan bipolar plakalar, membran elektrot takımı ve montaj sıkıştırma plakalarını içeren detaylı bir teknik CAD modelidir.
@@ -18559,7 +18570,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 291. [Comparative Numerical Study on Flow Characteristics of 4 × 1 kW SOFC ...](https://www.mdpi.com/2313-0105/12/1/28)
+### 292. [Comparative Numerical Study on Flow Characteristics of 4 × 1 kW SOFC ...](https://www.mdpi.com/2313-0105/12/1/28)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem bileşenlerini ve stack konfigürasyonlarını teknik dokümantasyon kapsamında ele almaktadır; birincisi sistem evrimini gösterirken, ikincisi yakıt hücresi yığınlarının akış şemalarını ve montajını teknik olarak detaylandırmaktadır.
@@ -18570,7 +18581,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 292. [Building an App to Optimize the Design of an SOFC Stack | COMSOL Blog](https://www.comsol.it/blogs/building-an-app-to-optimize-the-design-of-an-sofc-stack)
+### 293. [Building an App to Optimize the Design of an SOFC Stack | COMSOL Blog](https://www.comsol.it/blogs/building-an-app-to-optimize-the-design-of-an-sofc-stack)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, COMSOL Multiphysics yazılımı içerisinde bir yakıt hücresi yığını (fuel cell stack) için geliştirilmiş teknik bir simülasyon ve CAD arayüzünü temsil etmektedir, bu da kullanıcı gereksinimlerindeki teknik tasarım ve analiz beklentisiyle uyumludur.
@@ -18581,7 +18592,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 293. [Figure 1 from Optimization of SOFC stack gas distribution structure ...](https://www.semanticscholar.org/paper/Optimization-of-SOFC-stack-gas-distribution-based-Zhang-Xiong/5fb619eafe92376a3ac7c5a40cfe142648fea4e8/figure/0)
+### 294. [Figure 1 from Optimization of SOFC stack gas distribution structure ...](https://www.semanticscholar.org/paper/Optimization-of-SOFC-stack-gas-distribution-based-Zhang-Xiong/5fb619eafe92376a3ac7c5a40cfe142648fea4e8/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik tasarımını ve yapısal bileşenlerini (stack yapısı ve akış kanalları) temsil etmekte olup, referans ürünün teknik gereksinimleriyle uyumlu mühendislik çizimleridir.
@@ -18592,7 +18603,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 294. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hho-generator-by-bk-1)
+### 295. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hho-generator-by-bk-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sistemleri için gerekli olan montaj sıkıştırma plakaları ve hücre yığını bileşenlerini içeren detaylı bir CAD modelini temsil etmektedir.
@@ -18603,7 +18614,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 295. [Reference stack assembly – Exploring the impact of manufacturing ...](https://www.now-gmbh.de/en/projectfinder/refstackmeas/)
+### 296. [Reference stack assembly – Exploring the impact of manufacturing ...](https://www.now-gmbh.de/en/projectfinder/refstackmeas/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinin temel yapıtaşı olan bir bipolar plaka CAD tasarımıdır ve kullanıcı gereksinimlerinde belirtilen teknik detaylarla (akış kanalları/bipolar plaka) tam uyumluluk göstermektedir.
@@ -18614,7 +18625,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 296. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/pcb-assembly-jig-board-1)
+### 297. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/pcb-assembly-jig-board-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığını montajı için gerekli olan mekanik sıkıştırma ve hizalama düzeneğini temsil eden bir CAD modelidir ve belirtilen teknik gereksinimlerle uyumludur.
@@ -18625,7 +18636,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 297. [3D cell/3D model ng hydrogen fuel cell stack | Shopee Philippines](https://shopee.ph/3D-cell-3D-model-ng-hydrogen-fuel-cell-stack-i.1614509721.41067475365)
+### 298. [3D cell/3D model ng hydrogen fuel cell stack | Shopee Philippines](https://shopee.ph/3D-cell-3D-model-ng-hydrogen-fuel-cell-stack-i.1614509721.41067475365)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen yakıt hücresi yığınına (stack) ait detaylı bir CAD modelidir ve bipolar plaka ile hücre yapısı tasarım gereksinimlerini teknik olarak tam karşılamaktadır.
@@ -18636,7 +18647,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 298. [Hydrogen Fuel Cells | Clean Energy Transforms Shipping & Aircraft](https://www.emobility-engineering.com/hydrogen/)
+### 299. [Hydrogen Fuel Cells | Clean Energy Transforms Shipping & Aircraft](https://www.emobility-engineering.com/hydrogen/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun bir PEM yakıt hücresi sisteminin detaylı CAD modelini ve bileşenlerini göstermektedir.
@@ -18647,7 +18658,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 299. [Ballard Launches Industry-Leading High-Power Density Fuel Cell Stack for Vehicle Propulsion | Nasdaq](https://www.nasdaq.com/press-release/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle)
+### 300. [Ballard Launches Industry-Leading High-Power Density Fuel Cell Stack for Vehicle Propulsion | Nasdaq](https://www.nasdaq.com/press-release/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 92` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, Ballard markasına ait endüstriyel standartlarda bir PEM yakıt hücresi yığını ve sıkıştırma bantlarının 3D CAD modelini göstermektedir.
@@ -18658,7 +18669,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 300. [Table 1 from Design and development of proton exchange membrane fuel cell using open pore ...](https://www.semanticscholar.org/paper/Design-and-development-of-proton-exchange-membrane-Baroutaji-Carton/a3bd7cdad2683d501b98df761e14c0f4734c8c43/figure/1)
+### 301. [Table 1 from Design and development of proton exchange membrane fuel cell using open pore ...](https://www.semanticscholar.org/paper/Design-and-development-of-proton-exchange-membrane-Baroutaji-Carton/a3bd7cdad2683d501b98df761e14c0f4734c8c43/figure/1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin CAD ortamında patlatılmış montaj çizimini ve bileşenlerini (MEA, akış plakaları, sıkıştırma elemanları) açıkça göstermektedir.
@@ -18669,7 +18680,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 301. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/tag/electrolysis)
+### 302. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/tag/electrolysis)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem teknolojisini temsil etmekte olup; birinci görsel sistem düzeyinde bir evrimi, ikinci görsel ise teknik gereksinimlerde belirtilen montaj sıkıştırma plakaları ve hücre yığını yapısını içeren bir CAD modelini göstermektedir.
@@ -18680,7 +18691,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 302. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/aluminium-fixture-plate-1)
+### 303. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/aluminium-fixture-plate-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi yığını montajında kullanılan bir sıkıştırma veya bağlantı plakası bileşeninin CAD modelini temsil etmektedir.
@@ -18691,7 +18702,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 303. [Ballard Power Systems Hydrogen Fuel Cell at Jennifer Bos blog](https://storage.googleapis.com/dtulaxeqsmfwre/ballard-power-systems-hydrogen-fuel-cell.html)
+### 304. [Ballard Power Systems Hydrogen Fuel Cell at Jennifer Bos blog](https://storage.googleapis.com/dtulaxeqsmfwre/ballard-power-systems-hydrogen-fuel-cell.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlarda bir yakıt hücresi sistemi olan Ballard FCmove-XD yığın donanımını göstermektedir ve hedef gereksinimleriyle tam uyumludur.
@@ -18702,7 +18713,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 304. [PEMFC MEA Test Hardware - Graphite – ElectroHy: the Decarbonization ...](https://electrohy.com/products/pemfc-single-cell-mea-test-hardware-graphite)
+### 305. [PEMFC MEA Test Hardware - Graphite – ElectroHy: the Decarbonization ...](https://electrohy.com/products/pemfc-single-cell-mea-test-hardware-graphite)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, bir yakıt hücresi yığınının temel bileşenleri olan bipolar plaka, membran elektrot takımı ve montaj plakalarını içeren teknik bir CAD montaj şemasını temsil etmektedir.
@@ -18713,7 +18724,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 305. [Development of Integrally Molded Bipolar Plates for All-Vanadium Redox ...](https://www.mdpi.com/1996-1073/9/5/350)
+### 306. [Development of Integrally Molded Bipolar Plates for All-Vanadium Redox ...](https://www.mdpi.com/1996-1073/9/5/350)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan bipolar plaka akış kanallarını gösteren teknik bir CAD modelidir ve kullanıcı gereksinimlerinde belirtilen teknik tasarım standartları ile örtüşmektedir.
@@ -18724,7 +18735,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 306. [3D Hydrogen Fuel Cell Stack 4 KW - TurboSquid 2252728](https://www.turbosquid.com/zh_cn/3d-models/3d-hydrogen-fuel-cell-stack-4-kw-2252728)
+### 307. [3D Hydrogen Fuel Cell Stack 4 KW - TurboSquid 2252728](https://www.turbosquid.com/zh_cn/3d-models/3d-hydrogen-fuel-cell-stack-4-kw-2252728)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi yığını donanımı için kritik bir bileşen olan montaj sıkıştırma plakalarını ve hücre istifini temsil eden teknik bir CAD modelidir.
@@ -18735,7 +18746,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 307. [An Open-Source Toolbox for PEM Fuel Cell Simulation](https://www.mdpi.com/2079-3197/6/2/38)
+### 308. [An Open-Source Toolbox for PEM Fuel Cell Simulation](https://www.mdpi.com/2079-3197/6/2/38)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik bileşenlerini (bipolar plakalar, MEA ve akış kanalları) ve sistem mimarisi evrimini içeren endüstriyel tasarımları temsil etmektedir.
@@ -18746,7 +18757,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 308. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/-6393)
+### 309. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/-6393)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin montajı ve mekanik yapısı ile ilgili SolidWorks ortamında hazırlanmış teknik bir CAD modelidir ve talep edilen yakıt hücresi sistem bileşenleri ile uyumludur.
@@ -18757,7 +18768,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 309. [Retrofitted mine haul trucks tapping Ballard fuel cells - Coast Reporter](https://www.coastreporter.net/resources-agriculture/retrofitted-mine-haul-trucks-tapping-ballard-fuel-cells-7083887)
+### 310. [Retrofitted mine haul trucks tapping Ballard fuel cells - Coast Reporter](https://www.coastreporter.net/resources-agriculture/retrofitted-mine-haul-trucks-tapping-ballard-fuel-cells-7083887)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü 2, Ballard Power Systems tarafından üretilen endüstriyel bir PEM yakıt hücresi yığını (stack) modülünü temsil etmektedir; bu ürün, Görüntü 1'de belirtilen yakıt hücresi sistemi gereksinimleriyle doğrudan uyumlu, yüksek teknolojili bir endüstriyel çözümdür.
@@ -18768,7 +18779,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 310. [Figure 1 from Multiphysics Field Distribution Characteristics within ...](https://www.semanticscholar.org/paper/Multiphysics-Field-Distribution-Characteristics-the-Xu-Kukolin/269aee4a96d7906974bf6455763aebeab547e8cb/figure/0)
+### 311. [Figure 1 from Multiphysics Field Distribution Characteristics within ...](https://www.semanticscholar.org/paper/Multiphysics-Field-Distribution-Characteristics-the-Xu-Kukolin/269aee4a96d7906974bf6455763aebeab547e8cb/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 1 genel bir yakıt hücresi sistem tasarım evrimini gösterirken, Görüntü 2 bu sistemlerin temel bileşeni olan bipolar plaka akış kanallarının teknik CAD modelini temsil etmektedir.
@@ -18779,7 +18790,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 311. [Experimental Power System Expands Flight Capabilities | AFCEA International](https://www.afcea.org/signal-media/experimental-power-system-expands-flight-capabilities)
+### 312. [Experimental Power System Expands Flight Capabilities | AFCEA International](https://www.afcea.org/signal-media/experimental-power-system-expands-flight-capabilities)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi sisteminin temel bileşeni olan yığın (stack) donanımını, montaj plakaları ve sıkıştırma mekanizmalarıyla teknik bir ürün olarak başarıyla temsil etmektedir.
@@ -18790,7 +18801,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 312. [MSE PRO MA-L-2B PEM Water Electrolyzer Stack, Max. Flow Rate 2.0 Nm3/h ...](https://www.msesupplies.com/products/mse-pro-ma-l-2b-pem-water-electrolyzer-stack-max-flow-rate-2-0-nm3-h)
+### 313. [MSE PRO MA-L-2B PEM Water Electrolyzer Stack, Max. Flow Rate 2.0 Nm3/h ...](https://www.msesupplies.com/products/mse-pro-ma-l-2b-pem-water-electrolyzer-stack-max-flow-rate-2-0-nm3-h)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi sistemlerinin temelini oluşturan bipolar plakalı istif (stack) donanımını ve montaj sıkıştırma plakalarını teknik bir doğrulukla temsil etmektedir.
@@ -18801,7 +18812,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 313. [SOFC fuel cell at ₹ 1565000/one unit | T Nagar | Chennai | ID: 22628412030](https://www.indiamart.com/proddetail/sofc-fuel-cell-22628412030.html)
+### 314. [SOFC fuel cell at ₹ 1565000/one unit | T Nagar | Chennai | ID: 22628412030](https://www.indiamart.com/proddetail/sofc-fuel-cell-22628412030.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan PEM yakıt hücresi yığınını (stack) göstermektedir; bu bileşen, Görsel 1'deki sistemin teknik gereksinimleri ve endüstriyel uygulama standartları ile tam uyumludur.
@@ -18812,7 +18823,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 314. [Materials Used In Solid Oxide Fuel Cell at Skye Zepps blog](https://storage.googleapis.com/dhxuufncjxqnae/materials-used-in-solid-oxide-fuel-cell.html)
+### 315. [Materials Used In Solid Oxide Fuel Cell at Skye Zepps blog](https://storage.googleapis.com/dhxuufncjxqnae/materials-used-in-solid-oxide-fuel-cell.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri için bipolar akış plakaları ve membran katmanlarını gösteren teknik bir şema veya modeldir.
@@ -18823,7 +18834,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 315. [Retrofitted mine haul trucks tapping Ballard fuel cells - Delta Optimist](https://www.delta-optimist.com/resources-agriculture/retrofitted-mine-haul-trucks-tapping-ballard-fuel-cells-7083887)
+### 316. [Retrofitted mine haul trucks tapping Ballard fuel cells - Delta Optimist](https://www.delta-optimist.com/resources-agriculture/retrofitted-mine-haul-trucks-tapping-ballard-fuel-cells-7083887)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, Ballard Power Systems markasına ait bir yakıt hücresi yığını (stack) modülünü temsil etmektedir; bu, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi sistemleri ve donanım standartlarıyla doğrudan uyumludur.
@@ -18834,7 +18845,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 316. [Rehlko Hydrogen Fuel Cell System: Zero-Emission Hydrogen Power | Power Systems | Rehlko | NA](https://www.powersystems.rehlko.com/hydrogen-fuel-cell-systems)
+### 317. [Rehlko Hydrogen Fuel Cell System: Zero-Emission Hydrogen Power | Power Systems | Rehlko | NA](https://www.powersystems.rehlko.com/hydrogen-fuel-cell-systems)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip yakıt hücresi sistemlerinin teknik tasarımını, montaj şemalarını ve temel bileşen entegrasyonlarını temsil eden CAD çizimleridir.
@@ -18845,7 +18856,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 317. [Understanding Solid Oxide Fuel Cell (SOFC) | Advantages, Disadvantages, Applications](https://lilys.ai/ko/notes/909968)
+### 318. [Understanding Solid Oxide Fuel Cell (SOFC) | Advantages, Disadvantages, Applications](https://lilys.ai/ko/notes/909968)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, katı oksit yakıt hücresi (SOFC) bileşenlerini ve istifleme mekanizmasını detaylı bir şekilde gösteren eşdeğer bir sistemdir.
@@ -18856,7 +18867,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 318. [Laser Cutting](https://fab.cba.mit.edu/classes/863.24/people/KyleJHorn/week01/week01_laser.html)
+### 319. [Laser Cutting](https://fab.cba.mit.edu/classes/863.24/people/KyleJHorn/week01/week01_laser.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinde kullanılan bileşenlerin (bipolar plaka veya conta desteği) bir parçası olan mekanik bir CAD modelini temsil etmektedir.
@@ -18867,7 +18878,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 319. [Visual Membrane Electrode Reaction Cell, Model: MEA-visualized](https://www.soeasyeco.com/products/visual-membrane-electrode-reaction-cell-model-mea-visualized)
+### 320. [Visual Membrane Electrode Reaction Cell, Model: MEA-visualized](https://www.soeasyeco.com/products/visual-membrane-electrode-reaction-cell-model-mea-visualized)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi stack donanımına, akış kanallarına ve sıkıştırma plakalarına ait CAD modelini göstermektedir.
@@ -18878,7 +18889,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 320. [Fuel Cell & Electrolyzer Module Updates - COMSOL® 6.0 Release Highlights](https://www.comsol.com/release/6.0/fuel-cell-and-electrolyzer-module)
+### 321. [Fuel Cell & Electrolyzer Module Updates - COMSOL® 6.0 Release Highlights](https://www.comsol.com/release/6.0/fuel-cell-and-electrolyzer-module)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temelini oluşturan bipolar plaka akış kanalları ve membran elektrot takımı yapısının teknik akışkanlar dinamiği (CFD) modellemesini temsil etmektedir.
@@ -18889,7 +18900,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 321. [Modeling Fuel Cells - Digital Engineering 24/7](https://www.digitalengineering247.com/article/modeling-fuel-cells/)
+### 322. [Modeling Fuel Cells - Digital Engineering 24/7](https://www.digitalengineering247.com/article/modeling-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınları için kritik bir bileşen olan bipolar plaka üzerindeki akış kanallarının CFD (Hesaplamalı Akışkanlar Dinamiği) analizini ve teknik tasarımını temsil etmektedir.
@@ -18900,7 +18911,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 322. [This Breakthrough in Hydrogen Fuel Cells Could Transform Commercial ...](https://www.eurosolar.com.au/emerging-energy-technologies/this-breakthrough-in-hydrogen-fuel-cells-could-transform-commercial-power/)
+### 323. [This Breakthrough in Hydrogen Fuel Cells Could Transform Commercial ...](https://www.eurosolar.com.au/emerging-energy-technologies/this-breakthrough-in-hydrogen-fuel-cells-could-transform-commercial-power/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin iç bileşenlerini ve akış hatlarını gösteren 3 boyutlu bir CAD/render modelidir.
@@ -18911,7 +18922,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 323. [Good Perfoemance 3000W Hydrogen Fuel Stack Air-Cooled Hydrogen Fuel ...](https://hfsinopower.en.made-in-china.com/product/hxzYBotVqJUW/China-Good-Perfoemance-3000W-Hydrogen-Fuel-Stack-Air-Cooled-Hydrogen-Fuel-Cell-Stack.html)
+### 324. [Good Perfoemance 3000W Hydrogen Fuel Stack Air-Cooled Hydrogen Fuel ...](https://hfsinopower.en.made-in-china.com/product/hxzYBotVqJUW/China-Good-Perfoemance-3000W-Hydrogen-Fuel-Stack-Air-Cooled-Hydrogen-Fuel-Cell-Stack.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, PEM yakıt hücresi sistemleri için gereken sıkıştırma plakaları, montaj donanımı ve akış bileşenlerini içeren profesyonel bir endüstriyel CAD modelidir.
@@ -18922,7 +18933,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 324. [Hydrogen Membrane Stock Illustrations – 345 Hydrogen Membrane Stock ...](https://www.dreamstime.com/illustration/hydrogen-membrane.html)
+### 325. [Hydrogen Membrane Stock Illustrations – 345 Hydrogen Membrane Stock ...](https://www.dreamstime.com/illustration/hydrogen-membrane.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel montajını gösterirken, Görsel 2 bu sistemin temelini oluşturan PEM yakıt hücresi yığını ve bipolar plaka bileşenlerinin teknik bir 3D modelini sunmaktadır.
@@ -18933,7 +18944,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 325. [GAC Group rolls off first self-developed 140kW hydrogen fuel cell stack ...](https://autonews.gasgoo.com/articles/news/gac-group-rolls-off-first-self-developed-140kw-hydrogen-fuel-cell-stack-70036467)
+### 326. [GAC Group rolls off first self-developed 140kW hydrogen fuel cell stack ...](https://autonews.gasgoo.com/articles/news/gac-group-rolls-off-first-self-developed-140kw-hydrogen-fuel-cell-stack-70036467)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, PEM yakıt hücresi yığınına ait montaj ve sıkıştırma plakalarını gösteren teknik bir donanım bileşenidir; ilk görseldeki sistemin temelini oluşturan fiziksel stack yapısı ile doğrudan uyumludur.
@@ -18944,7 +18955,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 326. [Fuel Cell System Development For Heavy Duty Application – AHPTFH](https://threeminutepoetry.de/fuel-cell-system-development-for-heavy-duty-application/)
+### 327. [Fuel Cell System Development For Heavy Duty Application – AHPTFH](https://threeminutepoetry.de/fuel-cell-system-development-for-heavy-duty-application/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip yakıt hücresi sistemlerinin teknik bileşenlerini, stack yapısını ve alt sistem entegrasyonunu gösteren teknik dokümantasyon ve tasarım modelleridir.
@@ -18955,7 +18966,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 327. [Fuel Cell Stack 3D - TurboSquid 1725840](https://www.turbosquid.com/3d-models/fuel-cell-stack-3d-1725840)
+### 328. [Fuel Cell Stack 3D - TurboSquid 1725840](https://www.turbosquid.com/3d-models/fuel-cell-stack-3d-1725840)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan PEM veya katı oksit yakıt hücresi yığınının (stack) teknik CAD modelini temsil etmektedir.
@@ -18966,7 +18977,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 328. [Research | Department of Advanced Powertrains | IAF | Mechanical ...](https://www.tu-chemnitz.de/projekt/alf/content.php?view=page&page_id=7&lang=en)
+### 329. [Research | Department of Advanced Powertrains | IAF | Mechanical ...](https://www.tu-chemnitz.de/projekt/alf/content.php?view=page&page_id=7&lang=en)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan bipolar plakalar, membran elektrot takımları ve yığın donanımının detaylı teknik CAD modelini göstermektedir; bu, talep edilen yakıt hücresi sistemi bileşenleri ile doğrudan örtüşmektedir.
@@ -18977,7 +18988,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 329. [EOL - END OF LINE TEST BENCH FOR SOLID OXIDE FUEL CELLS STACK ASSEMBLY ...](https://www.marposs.com/fre/product/solid-oxide-fuel-cells-stack-assembly)
+### 330. [EOL - END OF LINE TEST BENCH FOR SOLID OXIDE FUEL CELLS STACK ASSEMBLY ...](https://www.marposs.com/fre/product/solid-oxide-fuel-cells-stack-assembly)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri ve stack donanımlarının testi için kullanılan endüstriyel bir test ünitesini (EOL) göstermektedir.
@@ -18988,7 +18999,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 330. [Fuel Cell Assembly - Dymax](https://dymax.com/markets/energy/fuel-cell-assembly)
+### 331. [Fuel Cell Assembly - Dymax](https://dymax.com/markets/energy/fuel-cell-assembly)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin donanımını ve sıkıştırma plakalarını gösteren endüstriyel bir prototip veya montaj CAD modelidir.
@@ -18999,7 +19010,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 331. [Fuel Cell Graphite Bipolar Plate Moulding Hydraulic Press Production Line - Press Machine and ...](https://bdf36fb09f912c76.en.made-in-china.com/product/yxiUCowdPOkc/China-Fuel-Cell-Graphite-Bipolar-Plate-Moulding-Hydraulic-Press-Production-Line.html)
+### 332. [Fuel Cell Graphite Bipolar Plate Moulding Hydraulic Press Production Line - Press Machine and ...](https://bdf36fb09f912c76.en.made-in-china.com/product/yxiUCowdPOkc/China-Fuel-Cell-Graphite-Bipolar-Plate-Moulding-Hydraulic-Press-Production-Line.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip yakıt hücresi sistem mimarilerini, bileşen entegrasyonlarını ve sistem montaj şemalarını yansıtan teknik dokümantasyon ve CAD tabanlı tasarım verileridir.
@@ -19010,7 +19021,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 332. [Graphite Bipolar-Plate MEA Cell | ScienceGears](https://www.sciencegears.com.au/bipolar-plate-membrane-electrode-electrolytic-cell)
+### 333. [Graphite Bipolar-Plate MEA Cell | ScienceGears](https://www.sciencegears.com.au/bipolar-plate-membrane-electrode-electrolytic-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel yapı taşı olan bir test hücresi veya yığın donanımının CAD modelini temsil etmektedir ve kullanıcı gereksinimlerinde belirtilen montaj sıkıştırma plakaları ile yapısal uyum içindedir.
@@ -19021,7 +19032,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 333. [Fuel Cell Manufacturing | Laserax](https://www.laserax.com/fuel-cell-manufacturing)
+### 334. [Fuel Cell Manufacturing | Laserax](https://www.laserax.com/fuel-cell-manufacturing)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bir bileşeni olan bipolar plaka akış kanalının detaylı bir CAD modelini temsil etmektedir ve kullanıcı gereksinimleriyle doğrudan örtüşmektedir.
@@ -19032,7 +19043,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 334. [Exploded view of power stack figure 9 shows an exploded view](https://www.academia.edu/figures/26511766/figure-9-exploded-view-of-power-stack-shows-an-exploded-view)
+### 335. [Exploded view of power stack figure 9 shows an exploded view](https://www.academia.edu/figures/26511766/figure-9-exploded-view-of-power-stack-shows-an-exploded-view)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik tasarım aşamalarını ve istif donanım detaylarını (sıkıştırma plakaları, soğutma modülleri) gösteren endüstriyel yakıt hücresi mimarileri ile uyumludur.
@@ -19043,7 +19054,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 335. [Ballard Power Aktie Prognose 2026: Kommt jetzt der Durchbruch?](https://finment.com/boerse-aktien/wasserstoff-aktien/ballard-power-aktie-prognose/)
+### 336. [Ballard Power Aktie Prognose 2026: Kommt jetzt der Durchbruch?](https://finment.com/boerse-aktien/wasserstoff-aktien/ballard-power-aktie-prognose/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2'deki Ballard Power Systems'e ait yakıt hücresi yığını, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi donanımı ve montaj sıkıştırma plakaları ile tam uyumluluk göstermektedir.
@@ -19054,7 +19065,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 336. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/single-part-compliant-flexure-plate-locking-mechanism-1)
+### 337. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/single-part-compliant-flexure-plate-locking-mechanism-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığınlarının (stack) montajı için kullanılan bir sıkıştırma mekanizmasının teknik CAD modelini göstermektedir, bu da sistemin alt montaj gereksinimleri ile doğrudan uyumludur.
@@ -19065,7 +19076,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 337. [3D Hydrogen Fuel Cell Car Chassis - TurboSquid 2052897](https://www.turbosquid.com/3d-models/3d-hydrogen-fuel-cell-car-chassis-2052897)
+### 338. [3D Hydrogen Fuel Cell Car Chassis - TurboSquid 2052897](https://www.turbosquid.com/3d-models/3d-hydrogen-fuel-cell-car-chassis-2052897)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, hidrojen yakıt hücreli bir otomotiv şasisini ve entegre hidrojen depolama sistemini göstermektedir; bu, talep edilen yakıt hücresi sistem teknolojisinin (PEMFC) mobil bir uygulama üzerindeki teknik karşılığıdır.
@@ -19076,7 +19087,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 338. [Hydrogen Fuel Cell SUV Chassis X-Ray 3D Model - TurboSquid 2052892](https://www.turbosquid.com/3d-models/hydrogen-fuel-cell-suv-chassis-xray-3d-model-2052892)
+### 339. [Hydrogen Fuel Cell SUV Chassis X-Ray 3D Model - TurboSquid 2052892](https://www.turbosquid.com/3d-models/hydrogen-fuel-cell-suv-chassis-xray-3d-model-2052892)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Referans görseldeki sabit yakıt hücresi sistemi ile aday görseldeki hidrojen yakıt hücreli araç şasi platformu, aynı teknolojik temel olan PEM yakıt hücresi teknolojisini ve genel mühendislik prensiplerini temsil etmektedir.
@@ -19087,7 +19098,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 339. [Figure 3 - from CFD modeling and simulation of PEM fuel cell](https://www.academia.edu/figures/10891302/figure-3-membrane-cathode-interface-showing-the-distribution)
+### 340. [Figure 3 - from CFD modeling and simulation of PEM fuel cell](https://www.academia.edu/figures/10891302/figure-3-membrane-cathode-interface-showing-the-distribution)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sisteminin temel bileşenlerini oluşturan bipolar plaka (BP), membran elektrot takımı (MEA) ve gaz akış kanallarının (GFC) teknik bir CAD modelini detaylı şekilde göstermektedir.
@@ -19098,7 +19109,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 340. [Titanium Bipolar Plates: The Ideal Choice for Eco-Friendly Fuel Cell ...](https://www.sintered-mesh.com/technology/titanium-bipolar-plate-hydrogen-pem-fuel-cell.html)
+### 341. [Titanium Bipolar Plates: The Ideal Choice for Eco-Friendly Fuel Cell ...](https://www.sintered-mesh.com/technology/titanium-bipolar-plate-hydrogen-pem-fuel-cell.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi bileşenlerini ve titanyum bipolar plakaların patlatılmış montaj CAD modelini açıkça göstermektedir.
@@ -19109,7 +19120,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 341. [Hydrogen fuel cell - Free 3D Print Model - MakerWorld](https://makerworld.com/en/models/1146422-hydrogen-fuel-cell)
+### 342. [Hydrogen fuel cell - Free 3D Print Model - MakerWorld](https://makerworld.com/en/models/1146422-hydrogen-fuel-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel bileşeni olan PEM yakıt hücresi yığınının (stack) tipik bir CAD modelini temsil etmektedir.
@@ -19120,7 +19131,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 342. [Fuel Cell Bipolarplate 3D Model $39 - .c4d .3ds .obj .fbx - Free3D](https://free3d.com/3d-model/fuel-cell-bipolarplate-7542.html)
+### 343. [Fuel Cell Bipolarplate 3D Model $39 - .c4d .3ds .obj .fbx - Free3D](https://free3d.com/3d-model/fuel-cell-bipolarplate-7542.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bir bileşeni olan bipolar plakanın teknik CAD modelini göstermektedir; bu, talep edilen teknik çizim gereksinimleri ile tam uyumludur.
@@ -19131,7 +19142,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 343. [Benefits of Fuel Cells in Energy Efficient Power Generation](https://www.fuelcellenergy.com/blog/benefits-of-fuel-cells)
+### 344. [Benefits of Fuel Cells in Energy Efficient Power Generation](https://www.fuelcellenergy.com/blog/benefits-of-fuel-cells)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, FuelCell Energy markasına ait endüstriyel ölçekli bir yakıt hücresi sistemini temsil etmekte olup, referans ile aynı endüstriyel teknoloji kategorisinde yer alan ticari bir üründür.
@@ -19142,7 +19153,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 344. [fuel cell 3D Models | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/fuel-cell/)
+### 345. [fuel cell 3D Models | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temel bileşeni olan membran elektrot takımı (MEA) ve bipolar plaka montajının teknik bir CAD modelini temsil etmektedir.
@@ -19153,7 +19164,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 345. [The Future of Fuel Cell Stacks: Why Metallic Bipolar Plates are ...](https://www.nbyichou.com/news/the-future-of-fuel-cell-stacks-why-metallic-bipolar-plates-are-replacing-graphite.html)
+### 346. [The Future of Fuel Cell Stacks: Why Metallic Bipolar Plates are ...](https://www.nbyichou.com/news/the-future-of-fuel-cell-stacks-why-metallic-bipolar-plates-are-replacing-graphite.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücreleri için bipolar plaka akış kanalları ve üretim hattını gösteren CAD tabanlı bir sistem sunmaktadır.
@@ -19164,7 +19175,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 346. [Download Low Impact Fixed-Force Manual Clamp & Soft-Touch Fixture ...](https://www.mechstream.com/low-impact-drawing/)
+### 347. [Download Low Impact Fixed-Force Manual Clamp & Soft-Touch Fixture ...](https://www.mechstream.com/low-impact-drawing/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için tanımlanan membran elektrot takımı veya plaka sıkıştırma mekanizmasına ait bir teknik CAD modeli temsil etmektedir.
@@ -19175,7 +19186,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 347. [Download Reliable Simple Clamping Fixture Drawing - MechStream](https://www.mechstream.com/pt/simple-clamping-fixture-drawing/)
+### 348. [Download Reliable Simple Clamping Fixture Drawing - MechStream](https://www.mechstream.com/pt/simple-clamping-fixture-drawing/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığını montajı için kullanılan bir sıkıştırma plakası veya tutucu düzeneğinin teknik CAD modelini temsil etmektedir ve kullanıcı gereksinimlerindeki montaj donanımı tanımıyla örtüşmektedir.
@@ -19186,7 +19197,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 348. [Efficient Manufacturing Techniques for Bipolar Plates: Advances in Fuel ...](https://www.iws.fraunhofer.de/en/newsandmedia/press_releases/2025/press-release_2025-02_Bipolar_Plates_Fuel_Cell_Production.html)
+### 349. [Efficient Manufacturing Techniques for Bipolar Plates: Advances in Fuel ...](https://www.iws.fraunhofer.de/en/newsandmedia/press_releases/2025/press-release_2025-02_Bipolar_Plates_Fuel_Cell_Production.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartlara uygun bir yakıt hücresi sisteminin test veya montaj aşamasındaki donanımını göstermektedir.
@@ -19197,7 +19208,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 349. [#mechanicalengineering #hydrogen #fuelcell #solidworks #caddesign # ...](https://www.linkedin.com/feed/update/urn:li:activity:7320193719796744195/)
+### 350. [#mechanicalengineering #hydrogen #fuelcell #solidworks #caddesign # ...](https://www.linkedin.com/feed/update/urn:li:activity:7320193719796744195/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, hidrojen yakıt hücresi sisteminin bileşenlerini (yığın, soğutma devresi ve hidrojen depolama) içeren mühendislik tasarım modellerini temsil etmektedir.
@@ -19208,7 +19219,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 350. [Channel Flow Field Plates | Switzer](https://www.switzermfg.com/products/flow-field-plates/)
+### 351. [Channel Flow Field Plates | Switzer](https://www.switzermfg.com/products/flow-field-plates/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel bileşeni olan bipolar plaka akış kanallarını net bir şekilde göstermektedir.
@@ -19219,7 +19230,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 351. [Figure 4 from Multiphysics Field Distribution Characteristics within the One-Cell Solid Oxide ...](https://www.semanticscholar.org/paper/Multiphysics-Field-Distribution-Characteristics-the-Xu-Kukolin/269aee4a96d7906974bf6455763aebeab547e8cb/figure/1)
+### 352. [Figure 4 from Multiphysics Field Distribution Characteristics within the One-Cell Solid Oxide ...](https://www.semanticscholar.org/paper/Multiphysics-Field-Distribution-Characteristics-the-Xu-Kukolin/269aee4a96d7906974bf6455763aebeab547e8cb/figure/1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi bipolar plaka akış kanalları ve akış simülasyonunu gösteren bir CAD ve CFD analiz modelidir.
@@ -19230,7 +19241,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 352. [Extruded graphite bipolar plates, carbon plate, customized carbon ...](https://www.yuhacreate.com/products/extruded-graphite-bipolar-plates.html)
+### 353. [Extruded graphite bipolar plates, carbon plate, customized carbon ...](https://www.yuhacreate.com/products/extruded-graphite-bipolar-plates.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi sistemleri için gerekli olan bipolar plaka akış kanalları ve membran elemanlarının 3D CAD modellerini göstermektedir.
@@ -19241,7 +19252,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 353. [Fuel Cell Technology: Powering the Future](https://www.ballard.com/)
+### 354. [Fuel Cell Technology: Powering the Future](https://www.ballard.com/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun bir yakıt hücresi stack donanımını (Ballard benzeri PEMFC) göstermektedir.
@@ -19252,7 +19263,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 354. [Membrane Electrode Assembly Gas Diffusion Flow Cell – Franklab](https://franklab.shop/products/membrane-electrode-assembly-gas-diffusion-electrolysis-cell)
+### 355. [Membrane Electrode Assembly Gas Diffusion Flow Cell – Franklab](https://franklab.shop/products/membrane-electrode-assembly-gas-diffusion-electrolysis-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin genel mimarisini gösterirken, aday görsel bu sistemin temel bileşeni olan PEM yakıt hücresi yığınının (stack) teknik CAD modelini temsil etmektedir.
@@ -19263,7 +19274,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 355. [Ballard Announces Launch Of FCmoveTM-HD+ That Is 40% More Compact And ...](https://fuelcellsworks.com/news/ballard-announces-launch-of-fcmovetm-hd-that-is-40-more-compact-and-over-30-lighter/)
+### 356. [Ballard Announces Launch Of FCmoveTM-HD+ That Is 40% More Compact And ...](https://fuelcellsworks.com/news/ballard-announces-launch-of-fcmovetm-hd-that-is-40-more-compact-and-over-30-lighter/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, Ballard Power Systems markasına ait bir PEM yakıt hücresi sistemi (FCmove-HD+) gösterdiği için hedef sistem gereksinimlerini başarıyla karşılamaktadır.
@@ -19274,7 +19285,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 356. [Eco Tech: New SOFC Seal can provide more energy at less cost - Ecofriend](https://ecofriend.com/eco-tech-eco-tech-new-sofc-seal-can-provide-more-energy-at-less-cost.html)
+### 357. [Eco Tech: New SOFC Seal can provide more energy at less cost - Ecofriend](https://ecofriend.com/eco-tech-eco-tech-new-sofc-seal-can-provide-more-energy-at-less-cost.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, katı oksit yakıt hücresi (SOFC) bileşenlerinin ve katmanlarının teknik CAD modelini göstermektedir ve kullanıcı gereksinimleriyle tam olarak eşleşmektedir.
@@ -19285,7 +19296,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 357. [Enhancing Battery Performance: HHGRAPHITE Graphite Bipolar Plates Power ...](https://www.hhgraphite.com/enhancing-battery-performance-hhgraphite-graphite-bipolar-plates-power-fuel-cells-and-flow-batteries.html)
+### 358. [Enhancing Battery Performance: HHGRAPHITE Graphite Bipolar Plates Power ...](https://www.hhgraphite.com/enhancing-battery-performance-hhgraphite-graphite-bipolar-plates-power-fuel-cells-and-flow-batteries.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2'de yer alan grafit bipolar plakalar, yakıt hücresi sistemlerinin (PEMFC) temel teknik bileşenleri olup, görsel 1'de belirtilen yakıt hücresi yığını (stack) donanım gereksinimleri ile doğrudan uyumludur.
@@ -19296,7 +19307,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 358. [Pressurized SOFC test stand arrives | Clean Energy Lab Site ...](https://labs.wsu.edu/cleanenergy/2016/07/08/pressurized-sofc-test-stand-arrives/)
+### 359. [Pressurized SOFC test stand arrives | Clean Energy Lab Site ...](https://labs.wsu.edu/cleanenergy/2016/07/08/pressurized-sofc-test-stand-arrives/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin bipolar plakalar, membran elektrot takımı ve montaj sıkıştırma plakalarını içeren detaylı bir CAD montaj patlatılmış görünümünü göstermektedir.
@@ -19307,7 +19318,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 359. [Solid Oxide Fuel Cell Battery - Defender/Performer Builds - download ...](https://www.cadcrowd.com/3d-models/adaptive-energy-llc-sofc-battery-prototype-build)
+### 360. [Solid Oxide Fuel Cell Battery - Defender/Performer Builds - download ...](https://www.cadcrowd.com/3d-models/adaptive-energy-llc-sofc-battery-prototype-build)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun bir yakıt hücresi stack donanımının CAD modelini göstermektedir ve talep edilen yakıt hücresi sistemi kriterlerini karşılamaktadır.
@@ -19318,7 +19329,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 360. [Next Generation Fuel Cell Stack Development in Project NEWBORN](https://powercellgroup.com/next-generation-fuel-cell-stack-development-in-project-newborn/)
+### 361. [Next Generation Fuel Cell Stack Development in Project NEWBORN](https://powercellgroup.com/next-generation-fuel-cell-stack-development-in-project-newborn/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel yakıt hücresi sistemlerinin teknik bileşenlerini, gaz yönetimi, termal kontrol ve montaj mimarisi açısından benzer şekilde temsil etmektedir.
@@ -19329,7 +19340,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 361. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/mechanical-housing-2)
+### 362. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/mechanical-housing-2)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinde kullanılan soğutma/ısı emici blok veya montaj çerçevesi gibi stack donanımı bileşenlerini temsil eden teknik bir CAD modelidir.
@@ -19340,7 +19351,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 362. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/box-172)
+### 363. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/box-172)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bir bileşeni olan montaj sıkıştırma plakaları ve istif yapısını (stack assembly) içeren bir CAD modelini temsil etmektedir.
@@ -19351,7 +19362,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 363. [Ballard Announces Orders For 31 Fuel Cell Engines To A Leading Global ...](https://fuelcellsworks.com/news/ballard-announces-orders-for-31-fuel-cell-engines-to-a-leading-global-construction-electric-power-off-road-equipment-manufacturer/)
+### 364. [Ballard Announces Orders For 31 Fuel Cell Engines To A Leading Global ...](https://fuelcellsworks.com/news/ballard-announces-orders-for-31-fuel-cell-engines-to-a-leading-global-construction-electric-power-off-road-equipment-manufacturer/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, Ballard Power Systems tarafından üretilen endüstriyel bir PEM yakıt hücresi sisteminin teknik montaj ve yapısal CAD modelini göstermektedir, bu da sistemin gereksinimlerini karşılamaktadır.
@@ -19362,7 +19373,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 364. [Buy Membrane Electrode Assembly MEA Electrolyzer 4c㎡ 2x2cm channel ...](https://www.dekresearch.com/membrane-electrode-assembly-mea-electrolyzer-4c㎡-2x2cm-channel-width-1mm-4022.html)
+### 365. [Buy Membrane Electrode Assembly MEA Electrolyzer 4c㎡ 2x2cm channel ...](https://www.dekresearch.com/membrane-electrode-assembly-mea-electrolyzer-4c㎡-2x2cm-channel-width-1mm-4022.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temel bileşeni olan PEM yakıt hücresi yığın donanımını (bipolar plakalar ve montaj düzeneği) doğrudan temsil etmektedir.
@@ -19373,7 +19384,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 365. [3D design Hydrogen Fuel Cell - Tinkercad](https://www.tinkercad.com/things/1GhWWUOPEaR)
+### 366. [3D design Hydrogen Fuel Cell - Tinkercad](https://www.tinkercad.com/things/1GhWWUOPEaR)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, bir yakıt hücresi yığınının (stack) katmanlı yapısını, bipolar plakaları ve membran elektrot takımı bileşenlerini teknik çizim/CAD model formatında detaylandırmaktadır, bu da sistemin temel çalışma mekanizmasını teknik gereksinimlere uygun olarak göstermektedir.
@@ -19384,7 +19395,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 366. [Graphite for Hydrogen Fuel Cells - Carbin Grafit Karbon San. Tic. Ltd. Şti](https://www.carbinltd.com/en/graphite-for-hydrogen-fuel-cells/)
+### 367. [Graphite for Hydrogen Fuel Cells - Carbin Grafit Karbon San. Tic. Ltd. Şti](https://www.carbinltd.com/en/graphite-for-hydrogen-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, bir yakıt hücresi yığınının (stack) bileşenlerini ve katmanlı yapısını detaylı bir şekilde temsil eden teknik bir model olup, belirtilen PEM/SOFC sistemlerinin tasarım gereksinimleriyle uyumludur.
@@ -19395,7 +19406,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 367. [Packaging structure of integrated fuel cell stack and assembling method ...](https://eureka.patsnap.com/patent-CN111785999A)
+### 368. [Packaging structure of integrated fuel cell stack and assembling method ...](https://eureka.patsnap.com/patent-CN111785999A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi yığını ve montaj donanımlarının teknik montaj çizimini detaylı bir şekilde göstermektedir.
@@ -19406,7 +19417,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 368. [ZSW: Generic fuel cell stack: open development platform for industry](https://www.zsw-bw.de/en/projects/brennstoffzellen/generic-fuel-cell-stack-open-development-platform-for-industry.html)
+### 369. [ZSW: Generic fuel cell stack: open development platform for industry](https://www.zsw-bw.de/en/projects/brennstoffzellen/generic-fuel-cell-stack-open-development-platform-for-industry.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel yakıt hücresi istiflerini (fuel cell stack) temsil etmektedir; biri sistem seviyesinde bir tasarım evrimini, diğeri ise bileşen seviyesinde bir yakıt hücresi yığını CAD modelini göstermektedir.
@@ -19417,7 +19428,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 369. [Ballard Fuel Systems , Ballard’s Commitment to Fuel Cell Technology – SSMSR](https://tour.qiqtek.com/ballard-fuel-systems-ballard-s-commitment-to-fuel-cell-technology/)
+### 370. [Ballard Fuel Systems , Ballard’s Commitment to Fuel Cell Technology – SSMSR](https://tour.qiqtek.com/ballard-fuel-systems-ballard-s-commitment-to-fuel-cell-technology/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartlarda bir PEM yakıt hücresi yığını olan Ballard FCmove-HD+ modelinin teknik CAD tasarımını içermektedir ve gereksinimlerde belirtilen yakıt hücresi sistemi tanımıyla tam uyumludur.
@@ -19428,7 +19439,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 370. [SOFC Cell Power Generation System Manufacturer | Gelan](https://gelanpetro.com/solutions/solid-oxide-fuel-cell-system/)
+### 371. [SOFC Cell Power Generation System Manufacturer | Gelan](https://gelanpetro.com/solutions/solid-oxide-fuel-cell-system/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, hidrojen yakıt hücresi sisteminin şematik ve CAD tabanlı tasarımını sunarak, kullanıcı gereksinimlerinde belirtilen yakıt hücresi sistem mimarisi ile teknik işlevsellik açısından uyumluluk göstermektedir.
@@ -19439,7 +19450,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 371. [Fuel Cell Stack 3D, Incl. battery & cell - Envato](https://elements.envato.com/fuel-cell-stack-QRA6VLJ)
+### 372. [Fuel Cell Stack 3D, Incl. battery & cell - Envato](https://elements.envato.com/fuel-cell-stack-QRA6VLJ)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınının temel donanım bileşenlerini (bipolar plakalar, sıkıştırma uç plakaları ve montaj donanımı) temsil eden teknik bir CAD modelidir.
@@ -19450,7 +19461,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 372. [Figure 1 from Open-source computational model of a solid oxide fuel ...](https://www.semanticscholar.org/paper/Open-source-computational-model-of-a-solid-oxide-Beale-Choi/cf816c5dbcaa552fc1f2bcb4e4ddceb6babc26a3/figure/0)
+### 373. [Figure 1 from Open-source computational model of a solid oxide fuel ...](https://www.semanticscholar.org/paper/Open-source-computational-model-of-a-solid-oxide-Beale-Choi/cf816c5dbcaa552fc1f2bcb4e4ddceb6babc26a3/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sisteminin temel yapı taşı olan bipolar plaka ve akış kanallarını detaylandıran teknik bir CAD modelidir, kullanıcı gereksinimlerindeki yakıt hücresi donanımı tanımıyla teknik olarak örtüşmektedir.
@@ -19461,7 +19472,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 373. [Membrane Electrode Assembly Cells Manufacturer | MEA Cells – SEMOKIM](https://www.semokim.com/membrane-electrode-assembly-cells/)
+### 374. [Membrane Electrode Assembly Cells Manufacturer | MEA Cells – SEMOKIM](https://www.semokim.com/membrane-electrode-assembly-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel konfigürasyonunu gösterirken, görsel 2 bu sistemlerin temelini oluşturan bir PEM yakıt hücresi yığınının (stack) teknik CAD modelini temsil etmektedir.
@@ -19472,7 +19483,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 374. [High stability graphite bipolar plates for fuel cells factory ...](https://www.china-vet.com/high-stability-graphite-bipolar-plates-for-fuel-cells.html)
+### 375. [High stability graphite bipolar plates for fuel cells factory ...](https://www.china-vet.com/high-stability-graphite-bipolar-plates-for-fuel-cells.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri için kritik bir bileşen olan serpantin akış kanallarına sahip bipolar plaka göstermektedir.
@@ -19483,7 +19494,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 375. [Flexible Graphite Bipolar Plate Molding Hydraulic Press Production Line ...](https://bdf36fb09f912c76.en.made-in-china.com/product/qxcrlCGAYOVf/China-Flexible-Graphite-Bipolar-Plate-Molding-Hydraulic-Press-Production-Line.html)
+### 376. [Flexible Graphite Bipolar Plate Molding Hydraulic Press Production Line ...](https://bdf36fb09f912c76.en.made-in-china.com/product/qxcrlCGAYOVf/China-Flexible-Graphite-Bipolar-Plate-Molding-Hydraulic-Press-Production-Line.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, yakıt hücresi sistem bileşenlerini ve stack modüllerini içeren bir CAD modelini temsil etmekte olup, endüstriyel yakıt hücresi montaj gereksinimleri ile uyumludur.
@@ -19494,7 +19505,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 376. [Resource Hub - Ballard](https://www.ballard.com/publication/fcgen-hps/)
+### 377. [Resource Hub - Ballard](https://www.ballard.com/publication/fcgen-hps/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlarda bir yakıt hücresi sistemi yığını (Ballard FCgen-HPS) göstermektedir ve yakıt hücresi sistemi gereksinimleriyle doğrudan uyumludur.
@@ -19505,7 +19516,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 377. [Ballard Unveils Next Generation Zero-Emission Fuel Cell Stack for Heavy ...](https://www.newswire.ca/news-releases/ballard-unveils-next-generation-zero-emission-fuel-cell-stack-for-heavy-duty-motive-market-693675661.html)
+### 378. [Ballard Unveils Next Generation Zero-Emission Fuel Cell Stack for Heavy ...](https://www.newswire.ca/news-releases/ballard-unveils-next-generation-zero-emission-fuel-cell-stack-for-heavy-duty-motive-market-693675661.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, Ballard Power Systems markasına ait bir PEM yakıt hücresi yığını (stack) donanımını göstermekte olup, sistem gereksinimleri ile tam uyumludur.
@@ -19516,7 +19527,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 378. [Ballard presents 120 kW fuel cell module for heavy-duty vehicles ...](https://www.evearly.news/en/ballard-presents-120-kw-fuel-cell-module-for-heavy-duty-vehicles/)
+### 379. [Ballard presents 120 kW fuel cell module for heavy-duty vehicles ...](https://www.evearly.news/en/ballard-presents-120-kw-fuel-cell-module-for-heavy-duty-vehicles/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun ticari bir yakıt hücresi sistemini (Ballard FCmove) göstermektedir ve hedef sistem gereksinimlerini tam olarak karşılamaktadır.
@@ -19527,7 +19538,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 379. [Ballard Power unveils new fuel cell module for city buses - electrive.com](https://www.electrive.com/2025/09/23/ballard-power-unveils-new-fuel-cell-module-for-city-buses/)
+### 380. [Ballard Power unveils new fuel cell module for city buses - electrive.com](https://www.electrive.com/2025/09/23/ballard-power-unveils-new-fuel-cell-module-for-city-buses/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun bir Ballard yakıt hücresi sistemini göstermektedir ve hedef sistemle işlevsel olarak eşdeğerdir.
@@ -19538,7 +19549,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 380. [FCmove® - Heavy Duty Motive Modules - Ballard](https://www.ballard.com/fcmove/)
+### 381. [FCmove® - Heavy Duty Motive Modules - Ballard](https://www.ballard.com/fcmove/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun ticari bir Ballard PEM yakıt hücresi sistemi stack donanımını göstermektedir.
@@ -19549,7 +19560,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 381. [PEMFC stack for heavy-duty applications based on a modular bipolar ...](https://www.dlr.de/en/tt/research-transfer/expertise/research-area-fuel-cells/low-temperature-pem-fuel-cells/pemfc-stack-for-heavy-duty-applications-based-on-a-modular-bipolar-plate-design)
+### 382. [PEMFC stack for heavy-duty applications based on a modular bipolar ...](https://www.dlr.de/en/tt/research-transfer/expertise/research-area-fuel-cells/low-temperature-pem-fuel-cells/pemfc-stack-for-heavy-duty-applications-based-on-a-modular-bipolar-plate-design)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temelini oluşturan bir PEM yığınına ait (stack) teknik bir CAD modelidir ve belirtilen teknik gereksinimlerle doğrudan uyumludur.
@@ -19560,7 +19571,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 382. [Ballard will launch heavy-duty fuel cell modules for public transport ...](https://www.sustainable-bus.com/components/ballard-uitp-summit-2023-fuel-cell/)
+### 383. [Ballard will launch heavy-duty fuel cell modules for public transport ...](https://www.sustainable-bus.com/components/ballard-uitp-summit-2023-fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, Ballard Power Systems markasına ait endüstriyel bir PEM yakıt hücresi sistemi stack donanımını göstermektedir ve sistem gereksinimleriyle uyumludur.
@@ -19571,7 +19582,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 383. [3D Model: fuel cell stack machine with metallic silver chassis blue ...](https://studio.tripo3d.ai/3d-model/fuel-cell-stack-machine-with-metallic-silver-chassis-blue-highlights-8d63795e-8b78-4910-84f0-d880f5c317cf)
+### 384. [3D Model: fuel cell stack machine with metallic silver chassis blue ...](https://studio.tripo3d.ai/3d-model/fuel-cell-stack-machine-with-metallic-silver-chassis-blue-highlights-8d63795e-8b78-4910-84f0-d880f5c317cf)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun bir yakıt hücresi yığını ve yardımcı sistem donanımını (PEMFC stack hardware) göstermektedir.
@@ -19582,7 +19593,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 384. [Optimization Design of a Parallel Flow Field for PEMFC with Bosses in ...](https://www.mdpi.com/1996-1073/16/14/5492)
+### 385. [Optimization Design of a Parallel Flow Field for PEMFC with Bosses in ...](https://www.mdpi.com/1996-1073/16/14/5492)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri için kritik bir bileşen olan bipolar plaka akış kanallarının CAD modelini göstermektedir ve kullanıcı gereksinimleriyle doğrudan uyumludur.
@@ -19593,7 +19604,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 385. [High-Purity Titanium Bipolar Plates MEA Electrolysis Cell | StonyLab](https://stonylab.com/products/5cm2-flow-electrochemical-cell)
+### 386. [High-Purity Titanium Bipolar Plates MEA Electrolysis Cell | StonyLab](https://stonylab.com/products/5cm2-flow-electrochemical-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi sisteminin temel bileşenleri olan membran elektrot takımı, bipolar plakalar ve montaj donanımının patlatılmış teknik montaj çizimini temsil etmektedir.
@@ -19604,7 +19615,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 386. [Electric Vehicles Drive the Need for Advancement in Laser Welding ...](https://www.photonics.com/Articles/Electric-Vehicles-Drive-the-Need-for-Advancement/a70274)
+### 387. [Electric Vehicles Drive the Need for Advancement in Laser Welding ...](https://www.photonics.com/Articles/Electric-Vehicles-Drive-the-Need-for-Advancement/a70274)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip yakıt hücresi sistemi bileşenlerini ve stack montaj teknolojilerini yansıtmakta olup, teknik gereksinimlerle tam uyumludur.
@@ -19615,7 +19626,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 387. [North American Clean Energy - Ballard Launches Industry-Leading High ...](https://www.nacleanenergy.com/articles/38995/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle-propulsion)
+### 388. [North American Clean Energy - Ballard Launches Industry-Leading High ...](https://www.nacleanenergy.com/articles/38995/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle-propulsion)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel standartlardaki yakıt hücresi sistemlerini (PEMFC) ve bu sistemlerin temel bileşenlerini teknik ve operasyonel bağlamda temsil etmektedir.
@@ -19626,7 +19637,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 388. [Video: Showcasing Ballard's class-leading stack technology](https://blog.ballard.com/showcasing-ballard-class-leading-stack-technology)
+### 389. [Video: Showcasing Ballard's class-leading stack technology](https://blog.ballard.com/showcasing-ballard-class-leading-stack-technology)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki yakıt hücresi sisteminin endüstriyel standartlarına uygun gerçek bir PEM yakıt hücresi yığını ve sıkıştırma plakası donanımını göstermektedir.
@@ -19637,7 +19648,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 389. [Membrane electrode reactor and electrochemical reaction cell Model：MEA](https://www.soeasyeco.com/products/membrane-electrolyzer-cell-model-mea-ti-x)
+### 390. [Membrane electrode reactor and electrochemical reaction cell Model：MEA](https://www.soeasyeco.com/products/membrane-electrolyzer-cell-model-mea-ti-x)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temelini oluşturan PEM yakıt hücresi yığınının (stack) tipik bir CAD modelini temsil etmektedir.
@@ -19648,7 +19659,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 390. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/stiffener-frame-1)
+### 391. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/stiffener-frame-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığını için gerekli olan montaj sıkıştırma plakası ve destek şasisine ait bir CAD tasarımıdır ve teknik gereksinimlerle tam uyumludur.
@@ -19659,7 +19670,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 391. [COMSOL 6.4 - High Temperature PEM Fuel Cell with Serpentine Flow Field](https://doc.comsol.com/6.4/doc/com.comsol.help.models.fce.ht_pem_flow_field/ht_pem_flow_field.html)
+### 392. [COMSOL 6.4 - High Temperature PEM Fuel Cell with Serpentine Flow Field](https://doc.comsol.com/6.4/doc/com.comsol.help.models.fce.ht_pem_flow_field/ht_pem_flow_field.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temel bileşenlerinden biri olan bipolar plaka üzerindeki akış kanallarının teknik bir CAD modelidir ve belirtilen teknik gereksinimlerle doğrudan uyumludur.
@@ -19670,7 +19681,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 392. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-assembly-56)
+### 393. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-assembly-56)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi yığını için gerekli olan montaj ve sıkıştırma plakası mekanizmasının temel bir CAD modelini göstermektedir ve kullanıcı gereksinimleriyle uyumludur.
@@ -19681,7 +19692,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 393. [Ballard Launches Industry-Leading High-Power Density Fuel Cell Stack ...](https://fuelcellsworks.com/news/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle-propulsion/)
+### 394. [Ballard Launches Industry-Leading High-Power Density Fuel Cell Stack ...](https://fuelcellsworks.com/news/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle-propulsion/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, Ballard Power Systems tarafından üretilen endüstriyel bir PEM yakıt hücresi yığını (stack) CAD modelini temsil etmekte olup, talep edilen teknik gereksinimlerle tam uyumludur.
@@ -19692,7 +19703,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 394. [PEMFC Stack Assembly | Marposs](https://www.marposs.com/eng/application/pemfc-stack-assembly)
+### 395. [PEMFC Stack Assembly | Marposs](https://www.marposs.com/eng/application/pemfc-stack-assembly)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temelini oluşturan bir PEM yakıt hücresi yığını (stack) CAD modelidir ve belirtilen teknik gereksinimlerle doğrudan uyumludur.
@@ -19703,7 +19714,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 395. [Figure 2 from A predictive model of solid oxide fuel cell stacks for ...](https://www.semanticscholar.org/paper/A-predictive-model-of-solid-oxide-fuel-cell-stacks-Zhang-Zhang/bb7d6f46dae9b032942506da55fcddd14093769a/figure/1)
+### 396. [Figure 2 from A predictive model of solid oxide fuel cell stacks for ...](https://www.semanticscholar.org/paper/A-predictive-model-of-solid-oxide-fuel-cell-stacks-Zhang-Zhang/bb7d6f46dae9b032942506da55fcddd14093769a/figure/1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistemlerinin teknik tasarımını ve katı oksit yakıt hücresi (SOFC) yığını bileşenlerini temsil eden standart endüstriyel şemalardır.
@@ -19714,7 +19725,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 396. [Optimization, Design, and Manufacturing of New Steel-FRP Automotive ...](https://www.mdpi.com/2624-8921/6/2/41)
+### 397. [Optimization, Design, and Manufacturing of New Steel-FRP Automotive ...](https://www.mdpi.com/2624-8921/6/2/41)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Birinci görsel yakıt hücresi sisteminin genel yapısını gösterirken, ikinci görsel bu sistemlerin üretimi veya montajı için kullanılan kalıp/fikstür (die/holder) bileşenlerinin teknik çizimini yansıtmaktadır; her ikisi de yakıt hücresi sistem donanımı kategorisindedir.
@@ -19725,7 +19736,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 397. [Titanium Bipolar Plate Machining: Flatness and Channel Accuracy Achieved](https://sendottech.com/case-studies/titanium-bipolar-plate-machining)
+### 398. [Titanium Bipolar Plate Machining: Flatness and Channel Accuracy Achieved](https://sendottech.com/case-studies/titanium-bipolar-plate-machining)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel yapı taşı olan bipolar plaka akış kanallarını ve montaj detaylarını gösteren teknik bir CAD modelidir.
@@ -19736,7 +19747,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 398. [Alkaline Electrolyser Stacks - Stargate Hydrogen](https://stargatehydrogen.com/alkaline-electrolyser-stacks/)
+### 399. [Alkaline Electrolyser Stacks - Stargate Hydrogen](https://stargatehydrogen.com/alkaline-electrolyser-stacks/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sistem tasarım evrimini, Görsel 2 ise bu sistemlerin temelini oluşturan PEM veya SOFC yakıt hücresi yığın donanımını (stack hardware) temsil ederek teknik gereksinimleri karşılamaktadır.
@@ -19747,7 +19758,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 399. ['The successful scale-up of hydrogen hinges on process safety'](https://ispt.eu/news/the-successful-scale-up-of-hydrogen-hinges-on-process-safety/)
+### 400. ['The successful scale-up of hydrogen hinges on process safety'](https://ispt.eu/news/the-successful-scale-up-of-hydrogen-hinges-on-process-safety/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel ölçekte bir yakıt hücresi yığınını (stack) ve buna bağlı yardımcı sistem donanımlarını tasvir eden bir 3D CAD modelidir, kullanıcı gereksinimlerinde belirtilen bipolar plaka ve yakıt hücresi sistemleri ile teknik olarak örtüşmektedir.
@@ -19758,7 +19769,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 400. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-5-1)
+### 401. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-5-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel mimarisini gösterirken, görsel 2 bu tür sistemlerin montajı veya test edilmesi için kullanılan mekanik bir sıkıştırma düzeneğinin CAD modelini temsil etmektedir.
@@ -19769,7 +19780,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 401. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-120)
+### 402. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-120)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınlarının üretimi veya test aşamasında kullanılan bir montaj fikstürü ve sıkıştırma mekanizmasının CAD modelini temsil etmektedir.
@@ -19780,7 +19791,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 402. [Fuel cell and bipolar plate and bipolar plate assembly for fuel cell ...](https://eureka.patsnap.com/patent-CN111293325A)
+### 403. [Fuel cell and bipolar plate and bipolar plate assembly for fuel cell ...](https://eureka.patsnap.com/patent-CN111293325A)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin bipolar plakaları ve montaj elemanlarını gösteren detaylı bir teknik CAD montaj çizimidir.
@@ -19791,7 +19802,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 403. [Figure 4 from Manufacturing Process of Laboratory Bipolar Plates ...](https://www.semanticscholar.org/paper/Manufacturing-Process-of-Laboratory-Bipolar-Plates-Varga-Kelemen/c921f238eb2da0a7acf56c95a820e2f877efa8d9/figure/6)
+### 404. [Figure 4 from Manufacturing Process of Laboratory Bipolar Plates ...](https://www.semanticscholar.org/paper/Manufacturing-Process-of-Laboratory-Bipolar-Plates-Varga-Kelemen/c921f238eb2da0a7acf56c95a820e2f877efa8d9/figure/6)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin evrimini gösterirken, aday görsel bu tür sistemlerin temel bileşeni olan bipolar plaka akış kanal yapısının sonlu elemanlar analizi (FEA) için oluşturulmuş teknik bir CAD modelidir.
@@ -19802,7 +19813,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 404. [fuel cell 3d model | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/fuel-cell-3d-model/)
+### 405. [fuel cell 3d model | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/fuel-cell-3d-model/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem bileşenlerini ve yığın (stack) donanım mimarisini temsil etmektedir; birinci görsel sistem düzeyinde bir evrimi, ikinci görsel ise teknik gereksinimlerde belirtilen montaj sıkıştırma plakaları ve hücre yapısını içeren bir CAD tasarımını göstermektedir.
@@ -19813,7 +19824,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 405. [Fichier STL Petit système de pile à combustible avec raccords 👽 ・Objet ...](https://cults3d.com/fr/modèle-3d/divers/small-fuel-cell-system-with-fittings)
+### 406. [Fichier STL Petit système de pile à combustible avec raccords 👽 ・Objet ...](https://cults3d.com/fr/modèle-3d/divers/small-fuel-cell-system-with-fittings)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için gerekli olan teknik montaj parçalarını, bağlantı donanımlarını ve yakıt tankı bileşenlerini içeren 3D CAD modelini temsil etmektedir.
@@ -19824,7 +19835,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 406. [Solutions & Services - Ballard](https://www.ballard.com/solutions-services/)
+### 407. [Solutions & Services - Ballard](https://www.ballard.com/solutions-services/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülerdeki her iki sistem de endüstriyel standartlarda hidrojen yakıt hücresi teknolojilerini temsil etmekte olup, Ballard Power Systems tarafından geliştirilen güncel bir PEM yakıt hücresi motorunu göstermektedir.
@@ -19835,7 +19846,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 407. [Ballard Unveils Next Generation Zero-Emission Fuel Cell Stack for Heavy ...](https://www.prnewswire.com/news-releases/ballard-unveils-next-generation-zero-emission-fuel-cell-stack-for-heavy-duty-motive-market-300715165.html)
+### 408. [Ballard Unveils Next Generation Zero-Emission Fuel Cell Stack for Heavy ...](https://www.prnewswire.com/news-releases/ballard-unveils-next-generation-zero-emission-fuel-cell-stack-for-heavy-duty-motive-market-300715165.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü, endüstriyel standartlarda bir Ballard Power Systems PEM yakıt hücresi yığınını göstermektedir; bu, talep edilen yakıt hücresi sisteminin temel enerji dönüştürücü donanımıyla teknik olarak uyumludur.
@@ -19846,7 +19857,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 408. [Retrofitted mine haul trucks tapping Ballard fuel cells - Victoria ...](https://www.timescolonist.com/resources-agriculture/retrofitted-mine-haul-trucks-tapping-ballard-fuel-cells-7083887)
+### 409. [Retrofitted mine haul trucks tapping Ballard fuel cells - Victoria ...](https://www.timescolonist.com/resources-agriculture/retrofitted-mine-haul-trucks-tapping-ballard-fuel-cells-7083887)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel standartlarda bir Ballard PEM yakıt hücresi yığınını temsil etmekte olup, talep edilen yakıt hücresi sistemi gereksinimleriyle doğrudan uyumludur.
@@ -19857,7 +19868,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 409. [Ballard Launches Industry-Leading High-Power Density Fuel Cell Stack ...](https://www.newswire.ca/news-releases/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle-propulsion-870915484.html)
+### 410. [Ballard Launches Industry-Leading High-Power Density Fuel Cell Stack ...](https://www.newswire.ca/news-releases/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle-propulsion-870915484.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, Ballard Power Systems markasına ait endüstriyel bir yakıt hücresi yığını (fuel cell stack) CAD modelidir ve belirtilen yakıt hücresi sistemi gereksinimleriyle tam teknik uyumluluk göstermektedir.
@@ -19868,7 +19879,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 410. [3D Fuel Cell Stack With Rated Power Of 10 KW - TurboSquid 2253092](https://www.turbosquid.com/3d-models/3d-fuel-cell-stack-with-rated-power-of-10-kw-2253092)
+### 411. [3D Fuel Cell Stack With Rated Power Of 10 KW - TurboSquid 2253092](https://www.turbosquid.com/3d-models/3d-fuel-cell-stack-with-rated-power-of-10-kw-2253092)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığınının (fuel cell stack) montaj sıkıştırma plakaları ve hücresel yapısını gösteren teknik bir CAD modelidir; Görsel 1'deki sistemin temel bileşenlerinden biri olan yığın donanımı ile teknik uyumluluk göstermektedir.
@@ -19879,7 +19890,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 411. [Graphite bipolar plates LAB / IAG pilotline | IAG](https://www.iag.at/en/graphite-bipolar-plates-lab)
+### 412. [Graphite bipolar plates LAB / IAG pilotline | IAG](https://www.iag.at/en/graphite-bipolar-plates-lab)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sistemleri için gerekli olan montaj sıkıştırma plakalarını ve istifleme mekanizmasını detaylandıran teknik bir CAD modelidir.
@@ -19890,7 +19901,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 412. [Ballard and Adani to develop hydrogen fuel cell truck](https://www.miningmagazine.com/fleets/news/1446672/ballard-adani-develop-hydrogen-fuel-cell-truck)
+### 413. [Ballard and Adani to develop hydrogen fuel cell truck](https://www.miningmagazine.com/fleets/news/1446672/ballard-adani-develop-hydrogen-fuel-cell-truck)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip yakıt hücresi sistemlerinin teknik tasarımını, montaj şemalarını ve yapısal bileşenlerini içeren PEM yakıt hücresi istif donanımları ile uyumludur.
@@ -19901,7 +19912,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 413. [Future Clean Energy Power Source Fuel Cell Stack Diagram Stock ...](https://www.dreamstime.com/d-technical-illustration-hydrogen-fuel-cell-stack-exploded-view-educational-diagram-proton-exchange-membrane-pem-image425398496)
+### 414. [Future Clean Energy Power Source Fuel Cell Stack Diagram Stock ...](https://www.dreamstime.com/d-technical-illustration-hydrogen-fuel-cell-stack-exploded-view-educational-diagram-proton-exchange-membrane-pem-image425398496)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel yakıt hücresi sisteminin genel paketleme ve tasarım evrimini gösterirken, aday görsel bu sistemlerin temelini oluşturan PEM yakıt hücresi yığınına (stack) ait teknik bir CAD modelidir.
@@ -19912,7 +19923,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 414. [COMSOL 6.3 - High Temperature PEM Fuel Cell with Serpentine Flow Field](https://doc.comsol.com/6.3/doc/com.comsol.help.models.fce.ht_pem_flow_field/ht_pem_flow_field.html)
+### 415. [COMSOL 6.3 - High Temperature PEM Fuel Cell with Serpentine Flow Field](https://doc.comsol.com/6.3/doc/com.comsol.help.models.fce.ht_pem_flow_field/ht_pem_flow_field.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemleri için temel bir bileşen olan bipolar plaka akış kanallarının teknik bir CAD modelini temsil ederek kullanıcı gereksinimleriyle doğrudan örtüşmektedir.
@@ -19923,7 +19934,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 415. [COMSOL 6.3 - Low-Temperature PEM Fuel Cell with Serpentine Flow Field](https://doc.comsol.com/6.3/doc/com.comsol.help.models.fce.pemfc_serpentine_flow_field/pemfc_serpentine_flow_field.html)
+### 416. [COMSOL 6.3 - Low-Temperature PEM Fuel Cell with Serpentine Flow Field](https://doc.comsol.com/6.3/doc/com.comsol.help.models.fce.pemfc_serpentine_flow_field/pemfc_serpentine_flow_field.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 ticari bir yakıt hücresi sisteminin evrimini gösterirken, Görsel 2 bu sistemlerin temel bileşenlerinden biri olan bipolar plaka akış kanallarının teknik bir CAD analiz modelini temsil etmektedir.
@@ -19934,7 +19945,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 416. [Ballard Launches Industry-Leading High-Power Density Fuel Cell Stack ...](https://fuelcellsworks.com/news/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle-propulsion)
+### 417. [Ballard Launches Industry-Leading High-Power Density Fuel Cell Stack ...](https://fuelcellsworks.com/news/ballard-launches-industry-leading-high-power-density-fuel-cell-stack-for-vehicle-propulsion)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, Ballard Power Systems markasına ait bir PEM yakıt hücresi yığını (stack) CAD modelini göstermektedir ve yakıt hücresi sistemleri gereksinimini doğrudan karşılamaktadır.
@@ -19945,7 +19956,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 417. [High-Quality Hydrogen Fuel Cell Stack Assembly and Disassembly ...](https://taijipower.en.made-in-china.com/product/AtnphNLKOxcB/China-High-Quality-Hydrogen-Fuel-Cell-Stack-Assembly-and-Disassembly-Workstation.html)
+### 418. [High-Quality Hydrogen Fuel Cell Stack Assembly and Disassembly ...](https://taijipower.en.made-in-china.com/product/AtnphNLKOxcB/China-High-Quality-Hydrogen-Fuel-Cell-Stack-Assembly-and-Disassembly-Workstation.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun bir yakıt hücresi sisteminin 3 boyutlu CAD modelini göstermektedir ve sistem bileşenleri (soğutma, borulama ve üniteler) hedef gereksinimlerle uyumludur.
@@ -19956,7 +19967,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 418. [hydrogen-fuel-cell-stack-diagram](https://senzahydrogen.com/products/hydrogen-fuel-cell/hydrogen-fuel-cell-stack-diagram/)
+### 419. [hydrogen-fuel-cell-stack-diagram](https://senzahydrogen.com/products/hydrogen-fuel-cell/hydrogen-fuel-cell-stack-diagram/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, hidrojen yakıt hücresi yığını, soğutma fanları ve kontrol ünitelerini içeren bir PEM yakıt hücresi sisteminin teknik bileşenlerini tanımlamaktadır ve kullanıcı gereksinimlerindeki sistem donanımı tanımıyla uyumludur.
@@ -19967,7 +19978,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 419. [Ballard trailer, new details about Bosch: Legacy spin-off](https://cartermatt.com/692144/ballard-trailer-new-details-about-bosch-legacy-spin-off/)
+### 420. [Ballard trailer, new details about Bosch: Legacy spin-off](https://cartermatt.com/692144/ballard-trailer-new-details-about-bosch-legacy-spin-off/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, Ballard Power Systems tarafından geliştirilen ve yakıt hücresi sistemi evrimini gösteren teknik bir tasarım ve endüstriyel referans sistemi ile tam uyumludur.
@@ -19978,7 +19989,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 420. [Large Hydrogen Fuel Cell Stack 21 KW Model - TurboSquid 2253093](https://www.turbosquid.com/3d-models/large-hydrogen-fuel-cell-stack-21-kw-model-2253093)
+### 421. [Large Hydrogen Fuel Cell Stack 21 KW Model - TurboSquid 2253093](https://www.turbosquid.com/3d-models/large-hydrogen-fuel-cell-stack-21-kw-model-2253093)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınlarının (stack) temel bileşeni olan montaj ve sıkıştırma plakalarına sahip bir yakıt hücresi modülünün CAD modelini göstermektedir; bu, talep edilen teknik gereksinimlerle tam uyumludur.
@@ -19989,7 +20000,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 421. [Ballard Wants To Build New Fuel Cell Plant In Texas – YWOJ](https://churfranken-lauf.de/ballard-wants-to-build-new-fuel-cell-plant-in-texas/)
+### 422. [Ballard Wants To Build New Fuel Cell Plant In Texas – YWOJ](https://churfranken-lauf.de/ballard-wants-to-build-new-fuel-cell-plant-in-texas/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, Ballard Power Systems tarafından üretilen endüstriyel bir PEM yakıt hücresi sisteminin detaylı teknik CAD modelini ve montaj konfigürasyonunu göstermektedir.
@@ -20000,7 +20011,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 422. [Ballard will build a new plant in Texas for manufacturing of 3 GWh of ...](https://www.sustainable-bus.com/components/ballard-plant-texas-fuel-cell-investment/)
+### 423. [Ballard will build a new plant in Texas for manufacturing of 3 GWh of ...](https://www.sustainable-bus.com/components/ballard-plant-texas-fuel-cell-investment/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel sınıf yakıt hücresi sistemlerinin teknik tasarımını ve entegre modüler mimarisini temsil eden profesyonel mühendislik çıktılarıdır.
@@ -20011,7 +20022,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 423. [Numerical Analysis of Flow in U-Type Solid Oxide Fuel Cell Stacks](https://www.mdpi.com/1996-1073/17/22/5764)
+### 424. [Numerical Analysis of Flow in U-Type Solid Oxide Fuel Cell Stacks](https://www.mdpi.com/1996-1073/17/22/5764)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığını montajı ve sıkıştırma plakaları için teknik bir CAD tasarımı sunmakta olup, kullanıcı gereksinimlerinde belirtilen PEM yakıt hücresi donanımı teknik çizim standartlarıyla doğrudan örtüşmektedir.
@@ -20022,7 +20033,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 424. [Three dimensional data model of hydrogen fuel cell stack model. CATIA ...](https://www.youtube.com/watch?v=8y1x7XE7NNU)
+### 425. [Three dimensional data model of hydrogen fuel cell stack model. CATIA ...](https://www.youtube.com/watch?v=8y1x7XE7NNU)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sistemleri için gereksinimlerde belirtilen bipolar plaka ve montaj sıkıştırma düzeneğini gösteren detaylı bir CAD tasarımıdır.
@@ -20033,7 +20044,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 425. [Figure 1 from A Digital Twin Approach for Assembly Design of Proton ...](https://www.semanticscholar.org/paper/A-Digital-Twin-Approach-for-Assembly-Design-of-Fuel-Liao-Qiu/c57074396a382d1596d5f46249d2d995669b2358/figure/0)
+### 426. [Figure 1 from A Digital Twin Approach for Assembly Design of Proton ...](https://www.semanticscholar.org/paper/A-Digital-Twin-Approach-for-Assembly-Design-of-Fuel-Liao-Qiu/c57074396a382d1596d5f46249d2d995669b2358/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseller, yakıt hücresi yığını (stack) bileşenlerini ve bunların montaj plakaları ile membran elektrot takımlarını (MEA) içeren teknik modelleme ve mühendislik tasarım aşamalarını doğru şekilde temsil etmektedir.
@@ -20044,7 +20055,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 426. [MODULAR FUEL CELL STACK - prohpluss Webseite!](https://www.prohplus.de/home-english-1/stacks-and-testsystems/fuel-cell-test-systems/)
+### 427. [MODULAR FUEL CELL STACK - prohpluss Webseite!](https://www.prohplus.de/home-english-1/stacks-and-testsystems/fuel-cell-test-systems/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de yakıt hücresi sistem mimarisini ve PEMFC/SOFC yığını bileşenlerini teknik düzeyde temsil eden endüstriyel tasarımları içermektedir.
@@ -20055,7 +20066,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 427. [Jig and Fixture Design Services in Coimbatore | ID: 2852597217773](https://www.indiamart.com/proddetail/jig-and-fixture-design-services-2852597217773.html)
+### 428. [Jig and Fixture Design Services in Coimbatore | ID: 2852597217773](https://www.indiamart.com/proddetail/jig-and-fixture-design-services-2852597217773.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sistemlerinde kullanılan montaj sıkıştırma plakası ve mekanik donanım bileşenlerini içeren teknik bir CAD modelidir.
@@ -20066,7 +20077,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 428. [Hydrogen Fuel Cell Stack - Download Free 3D model by Mukilan2200 ...](https://sketchfab.com/3d-models/hydrogen-fuel-cell-stack-23be3b9ddfd047aca79065b784acea04)
+### 429. [Hydrogen Fuel Cell Stack - Download Free 3D model by Mukilan2200 ...](https://sketchfab.com/3d-models/hydrogen-fuel-cell-stack-23be3b9ddfd047aca79065b784acea04)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi yığınlarının (stack) sıkıştırılması ve montajı için kullanılan bir uç plaka CAD modelini temsil etmektedir, bu da kullanıcı gereksinimlerindeki teknik tasarım kriterleri ile doğrudan örtüşmektedir.
@@ -20077,7 +20088,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 429. [Multiphysics Field Distribution Characteristics within the One-Cell ...](https://www.mdpi.com/2076-3417/9/6/1190)
+### 430. [Multiphysics Field Distribution Characteristics within the One-Cell ...](https://www.mdpi.com/2076-3417/9/6/1190)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bir bileşeni olan bipolar plaka akış kanallarının teknik CAD modelini içermekte olup, sistemin teknik gereksinimleri ile tam uyumludur.
@@ -20088,7 +20099,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 430. [Solid Oxide Fuel Cells Stack | Marposs](https://www.marposs.com/eng/application/solid-oxide-fuel-cells-stack)
+### 431. [Solid Oxide Fuel Cells Stack | Marposs](https://www.marposs.com/eng/application/solid-oxide-fuel-cells-stack)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki yakıt hücresi sisteminin temelini oluşturan PEM yakıt hücresi yığınının (stack) teknik bir 3B CAD modelidir.
@@ -20099,7 +20110,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 431. [3D Model: Generate a high fidelity industrial 3D model of a Solid Oxide ...](https://studio.tripo3d.ai/3d-model/generate-a-high-fidelity-industrial-3D-model-of-a-Solid-Oxide-Fuel-Cel-a0853140-ef1b-41a3-9f30-d054b580eefd)
+### 432. [3D Model: Generate a high fidelity industrial 3D model of a Solid Oxide ...](https://studio.tripo3d.ai/3d-model/generate-a-high-fidelity-industrial-3D-model-of-a-Solid-Oxide-Fuel-Cel-a0853140-ef1b-41a3-9f30-d054b580eefd)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sistem bileşenlerini ve modüler yapılandırmayı içeren endüstriyel bir yakıt hücresi tesisinin teknik CAD modelini temsil etmektedir.
@@ -20110,7 +20121,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 432. [Figure 4 from Design and Analysis of Bipolar Plate for 500w Pem Fuel ...](https://www.semanticscholar.org/paper/Design-and-Analysis-of-Bipolar-Plate-for-500w-Pem-Kalaiyarasan-Srinivasan/74d8c2aad77f72794c8524cca20b5ede48d6a958/figure/3)
+### 433. [Figure 4 from Design and Analysis of Bipolar Plate for 500w Pem Fuel ...](https://www.semanticscholar.org/paper/Design-and-Analysis-of-Bipolar-Plate-for-500w-Pem-Kalaiyarasan-Srinivasan/74d8c2aad77f72794c8524cca20b5ede48d6a958/figure/3)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temel bileşenlerinden olan bipolar plaka akış kanallarını gösteren bir CAD tasarımıdır ve teknik gereksinimlerle doğrudan uyumludur.
@@ -20121,7 +20132,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 433. [PEM Fuel cell materials and components | Ensinger](https://www.ensingerplastics.com/en/hydrogen/fuell-cell-components)
+### 434. [PEM Fuel cell materials and components | Ensinger](https://www.ensingerplastics.com/en/hydrogen/fuell-cell-components)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi yığınlarında kullanılan bir bipolar plaka veya akış alanı bileşeninin teknik CAD modelini temsil etmektedir ve kullanıcı gereksinimlerinde belirtilen teknik bileşenlerle uyumludur.
@@ -20132,7 +20143,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 434. [Solid oxide fuel cell at Colorado Fuel Cell Center now helping to power ...](https://www.minesnewsroom.com/news/solid-oxide-fuel-cell-colorado-fuel-cell-center-now-helping-power-mines-campus)
+### 435. [Solid oxide fuel cell at Colorado Fuel Cell Center now helping to power ...](https://www.minesnewsroom.com/news/solid-oxide-fuel-cell-colorado-fuel-cell-center-now-helping-power-mines-campus)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip yakıt hücresi sistem mimarilerini, stack dizilimlerini ve montaj bileşenlerini gösteren teknik dokümantasyon ve CAD modelleme içerikleriyle uyumludur.
@@ -20143,7 +20154,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 435. [Fuel Cell – CBBP](https://cbbpuoft.com/fuel-cell-auto/)
+### 436. [Fuel Cell – CBBP](https://cbbpuoft.com/fuel-cell-auto/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi bipolar plaka yüzeyindeki akış kanallarını temsil eden teknik bir CFD (akışkanlar dinamiği) analiz modelidir ve kullanıcı gereksinimlerindeki teknik tasarım bileşeni ile örtüşmektedir.
@@ -20154,7 +20165,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 436. [Visual Membrane Electrode Assembly Electrolytic Cell | Ossila](https://www.ossila.com/products/visual-membrane-electrode-assembly-electrolytic-cell)
+### 437. [Visual Membrane Electrode Assembly Electrolytic Cell | Ossila](https://www.ossila.com/products/visual-membrane-electrode-assembly-electrolytic-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan PEM yığınını (stack) detaylı bir CAD modeli olarak göstermekte olup, teknik gereksinimlerde belirtilen montaj sıkıştırma plakaları ve akış kanalları yapısı ile uyumludur.
@@ -20165,7 +20176,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 437. [Fiaxell SOFC Technologies - Short stack kit](https://fiaxell.com/products/test-set-up-short-stack-and-other-kits/short-stack-setup-cell-test-bench-rig-stand-fixture-station-equipment-manufacturer-interconnect-crofer-protective-coating-sealing-glass-mica-solid-oxide-fuel-button-single-large-cell-testing-sofc-soec-electrolysis-steamer-hydrogen-methane-ammonia-h2-ch4-nh3-h2o-co2-alcohol-steam-reforming-pox-gas-processing-iv-curve-eis-analysis-impedance-fuelcell-material-store-greenlight-fuelcon-probostat)
+### 438. [Fiaxell SOFC Technologies - Short stack kit](https://fiaxell.com/products/test-set-up-short-stack-and-other-kits/short-stack-setup-cell-test-bench-rig-stand-fixture-station-equipment-manufacturer-interconnect-crofer-protective-coating-sealing-glass-mica-solid-oxide-fuel-button-single-large-cell-testing-sofc-soec-electrolysis-steamer-hydrogen-methane-ammonia-h2-ch4-nh3-h2o-co2-alcohol-steam-reforming-pox-gas-processing-iv-curve-eis-analysis-impedance-fuelcell-material-store-greenlight-fuelcon-probostat)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan membran elektrot takımı (MEA) ve bipolar plaka montajının teknik CAD modelini göstermekte olup kullanıcı gereksinimleri ile tam uyumludur.
@@ -20176,7 +20187,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 438. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-assembly-48)
+### 439. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-assembly-48)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, bir yakıt hücresi yığını montajı için temel olan sıkıştırma plakalarını ve bağlantı elemanlarını temsil eden bir CAD modelidir; bu, kullanıcı gereksinimlerinde belirtilen montaj sıkıştırma plakaları teknik çizimleri tanımıyla örtüşmektedir.
@@ -20187,7 +20198,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 439. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-29)
+### 440. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-29)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için belirtilen montaj sıkıştırma plakası veya bileşen fikstürü gereksinimleri ile uyumlu teknik bir CAD modelini temsil etmektedir.
@@ -20198,7 +20209,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 440. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fuel-cell-bracket-20gal-1977-chevy-k10-short-bed-step-side-1)
+### 441. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fuel-cell-bracket-20gal-1977-chevy-k10-short-bed-step-side-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi yığınlarının mekanik tasarımında kullanılan montaj sıkıştırma plakası ve çerçeve yapısının teknik bir CAD modelini temsil etmektedir.
@@ -20209,7 +20220,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 441. [Tooling and fixture design | Siemens](https://www.siemens.com/en-us/products/nx-manufacturing/tooling-fixture-design/)
+### 442. [Tooling and fixture design | Siemens](https://www.siemens.com/en-us/products/nx-manufacturing/tooling-fixture-design/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için kritik olan montaj ve mekanik bileşenlerin teknik CAD modelini temsil etmektedir.
@@ -20220,7 +20231,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 442. [H2Gatech 100W Hydrogen Fuel Cell Stack|Hydrogen Fuel Cell Stacks ...](https://www.h2gatech.com/hydrogen-fuel-cell-stacks/h2gatech-100w-hydrogen-fuel-cell-stack.html)
+### 443. [H2Gatech 100W Hydrogen Fuel Cell Stack|Hydrogen Fuel Cell Stacks ...](https://www.h2gatech.com/hydrogen-fuel-cell-stacks/h2gatech-100w-hydrogen-fuel-cell-stack.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinde kullanılan soğutma fanı ve montaj bloğuna ait teknik bir CAD modelidir; bu da sistem bileşenlerinin teknik çizim gereksinimi ile uyumludur.
@@ -20231,7 +20242,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 443. [Reverse data model of 80kW fuel cell system assembly/solidworks - YouTube](https://www.youtube.com/watch?v=Yhhta0jWfyc)
+### 444. [Reverse data model of 80kW fuel cell system assembly/solidworks - YouTube](https://www.youtube.com/watch?v=Yhhta0jWfyc)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, bir yakıt hücresi sistemine ait detaylı bir teknik CAD modelini temsil etmekte olup, PEM yakıt hücresi yığını donanımı ve yardımcı bileşenleri (valfler, borulama, soğutma hattı) ile gereksinimlere tam uyumluluk göstermektedir.
@@ -20242,7 +20253,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 444. [Assembly – The Open Fuel Cell Project](https://openfuelcell.org/overview/)
+### 445. [Assembly – The Open Fuel Cell Project](https://openfuelcell.org/overview/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi stack bileşenlerinin (bipolar plakalar, sıkıştırma elemanları ve montaj donanımı) patlatılmış montaj görünümü (exploded view) şeklinde detaylı bir teknik çizimini yansıtmaktadır.
@@ -20253,7 +20264,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 445. [How to create model of FUEL CELL in SOLIDWORKS? | GrabCAD Questions](https://grabcad.com/questions/how-to-create-model-of-fuel-cell-in-solidworks)
+### 446. [How to create model of FUEL CELL in SOLIDWORKS? | GrabCAD Questions](https://grabcad.com/questions/how-to-create-model-of-fuel-cell-in-solidworks)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinin temel bileşenlerinden biri olan bipolar plaka akış kanallarının SolidWorks ortamında oluşturulmuş teknik CAD modelini temsil etmektedir.
@@ -20264,7 +20275,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 446. [3D design guide for laser cut with bending | LaserBoost](https://www.laserboost.com/metal-sheet-bending-design-guideline/)
+### 447. [3D design guide for laser cut with bending | LaserBoost](https://www.laserboost.com/metal-sheet-bending-design-guideline/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinde kullanılan bir montaj veya sıkıştırma plakası bileşeninin CAD modelini temsil etmektedir ve kullanıcı gereksinimlerinde belirtilen teknik parça spesifikasyonlarıyla uyumludur.
@@ -20275,7 +20286,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 447. [Hydrogen Fuel Cell Stack Isolated on Clean White Background with ...](https://www.freepik.com/premium-ai-image/hydrogen-fuel-cell-stack-isolated-clean-white-background-with-visible-detailed-parts_257917841.htm)
+### 448. [Hydrogen Fuel Cell Stack Isolated on Clean White Background with ...](https://www.freepik.com/premium-ai-image/hydrogen-fuel-cell-stack-isolated-clean-white-background-with-visible-detailed-parts_257917841.htm)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi yığını donanımını, montaj sıkıştırma plakaları ve soğutma/akış bileşenleri ile temsil eden yüksek kaliteli bir CAD modelidir ve endüstriyel standarttaki yakıt hücresi sistemleri ile teknik olarak örtüşmektedir.
@@ -20286,7 +20297,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 448. [PEM stacks with hydrogen fuel cells Products from Zhuzhou Zenpon ...](https://www.machineryoffers.com/offer/51140-PEM-stacks-with-hydrogen-fuel-cells.html)
+### 449. [PEM stacks with hydrogen fuel cells Products from Zhuzhou Zenpon ...](https://www.machineryoffers.com/offer/51140-PEM-stacks-with-hydrogen-fuel-cells.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel konfigürasyonunu (GenCore) gösterirken, Görsel 2 bu sistemlerin temelini oluşturan PEM yakıt hücresi yığınının (stack) teknik CAD modelini temsil etmektedir.
@@ -20297,7 +20308,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 449. [Novel Sealants to Significantly Improve the Lifetime and Performance of ...](https://mo-sci.com/novel-sealants-Improve-solid-oxide-fuel-cells/)
+### 450. [Novel Sealants to Significantly Improve the Lifetime and Performance of ...](https://mo-sci.com/novel-sealants-Improve-solid-oxide-fuel-cells/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, katı oksit yakıt hücresi (SOFC) bileşenlerinin patlatılmış montaj diyagramını göstererek hedef sistem gereksinimlerini doğrudan karşılamaktadır.
@@ -20308,7 +20319,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 450. [Membrane Electrode Assembly (MEA) Electrochemical Cell with Graphite ...](https://mtimalaysia.com/products/mea-mfc)
+### 451. [Membrane Electrode Assembly (MEA) Electrochemical Cell with Graphite ...](https://mtimalaysia.com/products/mea-mfc)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi yığınının (stack) bileşenlerini, bipolar plakaları ve membran elektrot takımı (MEA) montajını gösteren teknik bir CAD patlatılmış görünüm modelidir.
@@ -20319,7 +20330,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 451. [Design and construction of 0.5 – 3 kW high temperature PEM fuel cell ...](https://www.iceht.forth.gr/en/iceht_achievements/design-and-construction-of-0-5-3-kw-high-temperature-pem-fuel-cell-stacks/)
+### 452. [Design and construction of 0.5 – 3 kW high temperature PEM fuel cell ...](https://www.iceht.forth.gr/en/iceht_achievements/design-and-construction-of-0-5-3-kw-high-temperature-pem-fuel-cell-stacks/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görseldeki düzenek, yakıt hücresi yığınına ait montaj sıkıştırma plakalarını ve test düzeneğini içermekte olup, referans verilen yakıt hücresi sistem bileşenlerinin teknik gereksinimleri ile doğrudan uyumludur.
@@ -20330,7 +20341,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 452. [Unlocking the Value of End-of-Life JÜLICH Solid Oxide Cell Stack ...](https://www.mdpi.com/2075-4701/14/4/406)
+### 453. [Unlocking the Value of End-of-Life JÜLICH Solid Oxide Cell Stack ...](https://www.mdpi.com/2075-4701/14/4/406)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, katı oksit yakıt hücresi (SOFC) yığını için teknik bir patlatılmış montaj çizimidir ve kullanıcı gereksinimlerinde belirtilen membran elektrot takımı ve montaj plakaları bileşenlerini doğrudan temsil etmektedir.
@@ -20341,7 +20352,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 453. [PEM Stack Components for Large-Scale Projects | OEM Supply](https://heletitaniumhydrogen.com/pem-stack-components-large-scale-hydrogen/)
+### 454. [PEM Stack Components for Large-Scale Projects | OEM Supply](https://heletitaniumhydrogen.com/pem-stack-components-large-scale-hydrogen/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel konfigürasyonunu gösterirken, Görsel 2 bu sistemin temel bileşeni olan membran elektrot takımı ve bipolar plaka yapısının teknik bir patlatılmış montaj çizimini detaylandırmaktadır.
@@ -20352,7 +20363,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 454. [Bipolar plates | Ensinger](https://www.ensingerplastics.com/en/hydrogen/bipolar-plates)
+### 455. [Bipolar plates | Ensinger](https://www.ensingerplastics.com/en/hydrogen/bipolar-plates)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, PEM yakıt hücresi yığınının (stack) patlatılmış montaj diyagramını ve sıkıştırma plakası yapısını teknik olarak doğru bir şekilde temsil etmektedir.
@@ -20363,7 +20374,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 455. [PEMFC Stack Cell - 3D model by j1p2 [11f66da] - Sketchfab](https://sketchfab.com/3d-models/pemfc-stack-cell-11f66dab951d4cf9b8ae06dd3ccba798)
+### 456. [PEMFC Stack Cell - 3D model by j1p2 [11f66da] - Sketchfab](https://sketchfab.com/3d-models/pemfc-stack-cell-11f66dab951d4cf9b8ae06dd3ccba798)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sisteminin temelini oluşturan PEM stack donanımının teknik bir CAD modelini temsil etmektedir ve kullanıcı gereksinimlerindeki yakıt hücresi bileşenleri tanımıyla uyumludur.
@@ -20374,7 +20385,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 456. [Help Design Our Next-Generation Solid Oxide Fuel Cell - Freelance ...](https://www.cadcrowd.com/contest/2643-help-design-our-next-generation-solid-oxide-fuel)
+### 457. [Help Design Our Next-Generation Solid Oxide Fuel Cell - Freelance ...](https://www.cadcrowd.com/contest/2643-help-design-our-next-generation-solid-oxide-fuel)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de bir yakıt hücresi sisteminin endüstriyel tasarım ve montaj aşamalarını (SolidWorks CAD ortamı üzerinden) teknik olarak temsil etmektedir.
@@ -20385,7 +20396,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 457. [What Is A Fuel Cell Stack at Rene Neal blog](https://storage.googleapis.com/dwapxxmfgdlwue/what-is-a-fuel-cell-stack.html)
+### 458. [What Is A Fuel Cell Stack at Rene Neal blog](https://storage.googleapis.com/dwapxxmfgdlwue/what-is-a-fuel-cell-stack.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, yakıt hücresi yığını donanımını ve sıkıştırma plakalarını gösteren detaylı bir CAD modelidir ve hedef gereksinimleri karşılamaktadır.
@@ -20396,7 +20407,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 458. [Free 3D file Terminator Fuel Cell Base for Laser Diode ⛽・3D print object to download・Cults](https://cults3d.com/en/3d-model/tool/terminator-fuel-cell-base-for-laser-diode)
+### 459. [Free 3D file Terminator Fuel Cell Base for Laser Diode ⛽・3D print object to download・Cults](https://cults3d.com/en/3d-model/tool/terminator-fuel-cell-base-for-laser-diode)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Referans görsel bir yakıt hücresi sisteminin evrimini ve sistem düzeyindeki tasarımını gösterirken, aday görsel bu sistemlerin temelini oluşturan PEM yakıt hücresi yığınına ait 3D bir CAD modelini temsil etmektedir.
@@ -20407,7 +20418,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 459. [Membrane Electrode Assembly Price | Supplier & Manufacturer - Shanghai Metal Corporation](https://www.shanghaimetal.com/membrane_electrode_assembly-15725.htm)
+### 460. [Membrane Electrode Assembly Price | Supplier & Manufacturer - Shanghai Metal Corporation](https://www.shanghaimetal.com/membrane_electrode_assembly-15725.htm)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi yığını bileşenlerini (bipolar plakalar ve sıkıştırma plakaları) detaylı bir CAD montaj modeli olarak göstermektedir.
@@ -20418,7 +20429,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 460. [Ballard Unveils 8th Generation Zero-Emission Fuel Cell Module for Heavy Duty Motive Market](https://fuelcellsworks.com/news/ballard-unveils-8th-generation-zero-emission-fuel-cell-module-for-heavy-duty-motive-market)
+### 461. [Ballard Unveils 8th Generation Zero-Emission Fuel Cell Module for Heavy Duty Motive Market](https://fuelcellsworks.com/news/ballard-unveils-8th-generation-zero-emission-fuel-cell-module-for-heavy-duty-motive-market)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, endüstri standardı bir yakıt hücresi üreticisi olan Ballard Power Systems'a ait bir PEM yakıt hücresi yığını (stack) montajını ve teknik bileşenlerini göstermektedir.
@@ -20429,7 +20440,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 461. [SERA Orders More Ballard Fuel Cell Modules - Railway Age](https://www.railwayage.com/mechanical/locomotives/sera-orders-more-ballard-fuel-cell-modules/)
+### 462. [SERA Orders More Ballard Fuel Cell Modules - Railway Age](https://www.railwayage.com/mechanical/locomotives/sera-orders-more-ballard-fuel-cell-modules/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, Ballard Power Systems markasına ait endüstriyel bir yakıt hücresi yığını (fuel cell stack) donanımını göstermekte olup, referans dokümanda belirtilen PEM yakıt hücresi sistemleri gereksinimleri ile teknik olarak tam uyumludur.
@@ -20440,7 +20451,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 462. [FCgen® - Fuel Cell Stacks](https://www.ballard.com/fcgen/)
+### 463. [FCgen® - Fuel Cell Stacks](https://www.ballard.com/fcgen/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, Ballard Power Systems tarafından üretilen endüstriyel standartta bir PEM yakıt hücresi yığını (stack) CAD modelidir ve hedef gereksinimlerde belirtilen yakıt hücresi sistemi bileşenleri ile teknik olarak tam uyumludur.
@@ -20451,7 +20462,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 463. [Fuel cell makers for more than 40 years, Ballard is at the forefront of the truck revolution ...](https://www.sustainabletruckvan.com/ballard-fuel-cell-interview-nicolas-pocard/)
+### 464. [Fuel cell makers for more than 40 years, Ballard is at the forefront of the truck revolution ...](https://www.sustainabletruckvan.com/ballard-fuel-cell-interview-nicolas-pocard/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip bir yakıt hücresi sisteminin (PEMFC) teknik yapılandırmasını, gaz yönetim üniteleri, soğutma hatları ve yığın (stack) bileşenleri ile birlikte temsil etmektedir.
@@ -20462,7 +20473,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 464. [Membrane Electrode Assembly Electrolytic Cell | Ossila](https://www.ossila.com/products/membrane-electrode-assembly-electrolyzer)
+### 465. [Membrane Electrode Assembly Electrolytic Cell | Ossila](https://www.ossila.com/products/membrane-electrode-assembly-electrolyzer)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 1 genel bir yakıt hücresi sisteminin tasarım evrimini gösterirken, Görüntü 2 yakıt hücresi yığını için kritik olan bipolar plaka akış kanalı detayını göstermektedir; her ikisi de yakıt hücresi sistemleri teknik gereksinimleri ile uyumludur.
@@ -20473,7 +20484,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 465. [Membrane Electrode Assembly (MEA) Electrolyzer with Ti Bipolar Plates for Water Splitting and ...](https://mtimalaysia.com/products/membrane-electrode-assembly-mea-electrolyzer-with-ti-bipolar-plates-for-water-splitting-and-co2-reduction-eq-mea-e-tibp)
+### 466. [Membrane Electrode Assembly (MEA) Electrolyzer with Ti Bipolar Plates for Water Splitting and ...](https://mtimalaysia.com/products/membrane-electrode-assembly-mea-electrolyzer-with-ti-bipolar-plates-for-water-splitting-and-co2-reduction-eq-mea-e-tibp)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için gerekli olan bipolar plakalar, akış kanalları ve montaj donanımlarını içeren teknik bir CAD modelidir ve belirtilen yakıt hücresi sistemi gereksinimleriyle uyumludur.
@@ -20484,7 +20495,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 466. [Membrane Electrode Assembly (MEA) Electrolyzer with Ti Bipolar Plates – MTI Online Store](https://mtixtl.com/en-internon/products/membrane-electrode-assembly-mea-electrolyzer-with-ti-bipolar-plates-for-water-splitting-and-co2-reduction-eq-mea-e-tibp)
+### 467. [Membrane Electrode Assembly (MEA) Electrolyzer with Ti Bipolar Plates – MTI Online Store](https://mtixtl.com/en-internon/products/membrane-electrode-assembly-mea-electrolyzer-with-ti-bipolar-plates-for-water-splitting-and-co2-reduction-eq-mea-e-tibp)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi yığını montajı için bipolar plakaları, membran elektrot takımını ve sıkıştırma bileşenlerini gösteren teknik bir CAD modelidir; bu da kullanıcı gereksinimlerinde belirtilen teknik detaylarla doğrudan örtüşmektedir.
@@ -20495,7 +20506,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 467. [3D model Solid oxide fuel cell SOFC VR / AR / low-poly | CGTrader](https://www.cgtrader.com/3d-models/electronics/other/solid-oxide-fuel-cell-sofc)
+### 468. [3D model Solid oxide fuel cell SOFC VR / AR / low-poly | CGTrader](https://www.cgtrader.com/3d-models/electronics/other/solid-oxide-fuel-cell-sofc)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, katı oksit yakıt hücresi (SOFC) sistem mimarisini temsil eden 3D bir CAD modelidir ve belirtilen endüstriyel yakıt hücresi sistemi gereksinimleriyle uyumludur.
@@ -20506,7 +20517,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 468. [Fuel assembly - 3D Printing - Free Downloads - Energy Encyclopedia](https://www.energyencyclopedia.com/en/free-downloads/3d-printing/fuel-assembly-38)
+### 469. [Fuel assembly - 3D Printing - Free Downloads - Energy Encyclopedia](https://www.energyencyclopedia.com/en/free-downloads/3d-printing/fuel-assembly-38)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, yakıt hücresi sistemleri için gerekli olan teknik detayları, bipolar plaka ve istif montaj yapısını içeren standart bir CAD modelini temsil etmektedir.
@@ -20517,7 +20528,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 469. [Fuel Cell Stack 10 Model - TurboSquid 2243145](https://www.turbosquid.com/3d-models/fuel-cell-stack-10-model-2243145)
+### 470. [Fuel Cell Stack 10 Model - TurboSquid 2243145](https://www.turbosquid.com/3d-models/fuel-cell-stack-10-model-2243145)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temel bileşeni olan PEMFC yığın yapısını (stack) ve montaj sıkıştırma plakalarını teknik CAD modeli düzeyinde doğru bir şekilde temsil etmektedir.
@@ -20528,7 +20539,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 470. [Figure 1 from Manufacturing Process of Laboratory Bipolar Plates Designed with Gas Flow ...](https://www.semanticscholar.org/paper/Manufacturing-Process-of-Laboratory-Bipolar-Plates-Varga-Kelemen/c921f238eb2da0a7acf56c95a820e2f877efa8d9/figure/0)
+### 471. [Figure 1 from Manufacturing Process of Laboratory Bipolar Plates Designed with Gas Flow ...](https://www.semanticscholar.org/paper/Manufacturing-Process-of-Laboratory-Bipolar-Plates-Varga-Kelemen/c921f238eb2da0a7acf56c95a820e2f877efa8d9/figure/0)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi bipolar plakalarının akış kanallarını ve su molekülü fraksiyonunu gösteren teknik bir analiz modelidir; bu, kullanıcı gereksinimlerinde belirtilen teknik tasarım içeriğiyle doğrudan örtüşmektedir.
@@ -20539,7 +20550,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 471. [Energies | Free Full-Text | Thermal Stress in Full-Size Solid Oxide Fuel Cell Stacks by Multi ...](https://www.mdpi.com/1996-1073/17/9/2025/xml)
+### 472. [Energies | Free Full-Text | Thermal Stress in Full-Size Solid Oxide Fuel Cell Stacks by Multi ...](https://www.mdpi.com/1996-1073/17/9/2025/xml)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, katı oksit yakıt hücresi (SOFC) stack bileşenlerini ve akış kanallarını gösteren detaylı bir CAD/tasarım şemasıdır.
@@ -20550,7 +20561,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 472. [3D Hydrogen Fuel Cell Stack 4 KW - TurboSquid 2252728](https://www.turbosquid.com/3d-models/3d-hydrogen-fuel-cell-stack-4-kw-2252728)
+### 473. [3D Hydrogen Fuel Cell Stack 4 KW - TurboSquid 2252728](https://www.turbosquid.com/3d-models/3d-hydrogen-fuel-cell-stack-4-kw-2252728)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sistemlerinde kullanılan bipolar plaka ve soğutma kanalları yapısını temsil eden 3D CAD modelidir, kullanıcı gereksinimlerindeki teknik tasarım kriterleri ile uyumludur.
@@ -20561,7 +20572,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 473. [Assembly Process of a Hydrogen Fuel Cell Stack Design Stock Illustration - Illustration of ...](https://www.dreamstime.com/assembly-process-hydrogen-fuel-cell-stack-design-image-showcases-intricate-highlighting-its-clean-energy-technology-image368587030)
+### 474. [Assembly Process of a Hydrogen Fuel Cell Stack Design Stock Illustration - Illustration of ...](https://www.dreamstime.com/assembly-process-hydrogen-fuel-cell-stack-design-image-showcases-intricate-highlighting-its-clean-energy-technology-image368587030)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, PEM yakıt hücresi sistemleri için gereksinimleri karşılayan, gelişmiş bir yakıt hücresi yığını (stack) montajının teknik CAD modelini temsil etmektedir.
@@ -20572,7 +20583,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 474. [Research and Development Trend of Fuel Cell Injection Molding Integrated End Plate Technology ...](https://inf.news/en/news/ab4815a4196af2fe49c1d2a03ea410ff.html)
+### 475. [Research and Development Trend of Fuel Cell Injection Molding Integrated End Plate Technology ...](https://inf.news/en/news/ab4815a4196af2fe49c1d2a03ea410ff.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen PEM yakıt hücresi sisteminin temel bileşenleri olan bipolar plaka, membran elektrot takımı ve montaj sıkıştırma plakalarının teknik montaj yapısını ve katmanlı tasarımını detaylı olarak göstermektedir.
@@ -20583,7 +20594,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 475. [Membrane Electrode Assembly (MEA) Electrolyzer with Ti Bipolar Plates – MTI Online Store](https://mtixtl.com/products/membrane-electrode-assembly-mea-electrolyzer-with-ti-bipolar-plates-for-water-splitting-and-co2-reduction-eq-mea-e-tibp)
+### 476. [Membrane Electrode Assembly (MEA) Electrolyzer with Ti Bipolar Plates – MTI Online Store](https://mtixtl.com/products/membrane-electrode-assembly-mea-electrolyzer-with-ti-bipolar-plates-for-water-splitting-and-co2-reduction-eq-mea-e-tibp)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin temelini oluşturan PEM yakıt hücresi yığını (stack) montajının 3D CAD modelidir ve belirtilen teknik gereksinimlerle tam uyumludur.
@@ -20594,7 +20605,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 476. [Planar diagram of a pem fuel cell](https://www.academia.edu/figures/7711438/figure-2-planar-diagram-of-pem-fuel-cell)
+### 477. [Planar diagram of a pem fuel cell](https://www.academia.edu/figures/7711438/figure-2-planar-diagram-of-pem-fuel-cell)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, PEM yakıt hücresi yığınının teknik patlatılmış görünümünü ve montaj bileşenlerini (bipolar plakalar, MEA, sıkıştırma plakaları) detaylandıran teknik bir çizimdir; Görsel 1'deki yakıt hücresi sisteminin temel çalışma prensibiyle tam uyumludur.
@@ -20605,7 +20616,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 477. [Three Wheel Heavy Material Transport Cart – Wulfs Custom Welding](https://wulfscustomwelding.com/product/three-wheel-heavy-material-transport-cart/)
+### 478. [Three Wheel Heavy Material Transport Cart – Wulfs Custom Welding](https://wulfscustomwelding.com/product/three-wheel-heavy-material-transport-cart/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi tüp taşıma gereksinimlerini karşılayan, kaynaklı çelik konstrüksiyonlu ve tekerlekli bir CAD modelidir.
@@ -20616,7 +20627,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 478. [Gas bottle frames](https://theliftingcompany.com.au/collections/gas-bottle-cages-fab)
+### 479. [Gas bottle frames](https://theliftingcompany.com.au/collections/gas-bottle-cages-fab)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenli şekilde taşımak için tasarlanmış, zincirli veya sabitleme destekli, çelik konstrüksiyonlu endüstriyel taşıma ekipmanlarıdır.
@@ -20627,7 +20638,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 479. [Products Archive » D.O.T. Engineering](https://dotengineering.com.au/products/)
+### 480. [Products Archive » D.O.T. Engineering](https://dotengineering.com.au/products/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi tüplerin taşınması için tasarlanmış, emniyet sistemli ve çelik konstrüksiyona sahip, endüstriyel gereksinimleri karşılayan bir gaz tüpü taşıma arabası modelidir.
@@ -20638,7 +20649,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 480. [Single Gas Cylinder Dolly](https://www.bayteccontainers.com/single-and-dual-cylinder-dollies.html)
+### 481. [Single Gas Cylinder Dolly](https://www.bayteccontainers.com/single-and-dual-cylinder-dollies.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenli bir şekilde taşımak için tasarlanmış olup, tekerlekli şasi ve emniyet kilidi mekanizmaları ile kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -20649,7 +20660,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 481. [100 Lb Propane Tank Dolly Gas Cylinder Cart 3 Wheel Lightweight Oxygen ...](https://www.metalfab-products.com/sale-36726573-100-lb-propane-tank-dolly-gas-cylinder-cart-3-wheel-lightweight-oxygen-trolley.html)
+### 482. [100 Lb Propane Tank Dolly Gas Cylinder Cart 3 Wheel Lightweight Oxygen ...](https://www.metalfab-products.com/sale-36726573-100-lb-propane-tank-dolly-gas-cylinder-cart-3-wheel-lightweight-oxygen-trolley.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, gaz tüplerini taşımak için tasarlanmış farklı konfigürasyonlarda (iki ve üç tekerlekli) çalışan bir tüp arabası varyasyonunu göstermektedir.
@@ -20660,7 +20671,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 482. [trolley 40 liters oxygen cylinder trolley cylinder car welder liquefied ...](https://www.pinterest.com/pin/trolley-40-liters-oxygen-cylinder-trolley-cylinder-car-welder-liquefied-gas-tank-argon-tank-trolley--1039064945276963196/)
+### 483. [trolley 40 liters oxygen cylinder trolley cylinder car welder liquefied ...](https://www.pinterest.com/pin/trolley-40-liters-oxygen-cylinder-trolley-cylinder-car-welder-liquefied-gas-tank-argon-tank-trolley--1039064945276963196/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, belirtilen gereksinimlere uygun olarak kaynaklı çelik konstrüksiyon, zincirli emniyet kilidi ve gaz tüpü taşıma özelliklerini tam olarak karşılayan endüstriyel bir tüp taşıma arabasıdır.
@@ -20671,7 +20682,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 483. [Multiple Magliner Hand Truck Frames, Accessories & Hardware (parts ...](https://www.liveauctionworld.com/Multiple-Magliner-Hand-Truck-Frames-Accessories-Hardware-parts-may-be-incomplete_i60119525)
+### 484. [Multiple Magliner Hand Truck Frames, Accessories & Hardware (parts ...](https://www.liveauctionworld.com/Multiple-Magliner-Hand-Truck-Frames-Accessories-Hardware-parts-may-be-incomplete_i60119525)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, Magliner markasına ait endüstriyel tip gaz tüpü taşıma arabasının demonte bileşenlerini ve modüler parçalarını göstermektedir; kullanıcı gereksinimlerini tam olarak karşılayan profesyonel bir sistemdir.
@@ -20682,7 +20693,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 484. [Magliner Hand Truck (84285 KW) - 1 | GovDeals](https://www.govdeals.com/asset/19952/357)
+### 485. [Magliner Hand Truck (84285 KW) - 1 | GovDeals](https://www.govdeals.com/asset/19952/357)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, talep edilen teknik özelliklere (zincirli emniyet kilidi, metal yapı, tüp taşıma kapasitesi) sahip endüstriyel tip bir Magliner gaz tüpü taşıma arabasıdır.
@@ -20693,7 +20704,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 485. [12 Best Magliner Carts for Film Sets (June 2026)](https://www.requiemforadream.com/best-magliner-carts-for-film-sets/)
+### 486. [12 Best Magliner Carts for Film Sets (June 2026)](https://www.requiemforadream.com/best-magliner-carts-for-film-sets/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Magliner marka ürün, kullanıcı gereksinimlerinde belirtilen sanayi tipi gaz tüpü taşıma arabası standartlarını, ergonomik yapısı ve sağlam çelik/alüminyum konstrüksiyonu ile tam olarak karşılamaktadır.
@@ -20704,7 +20715,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 486. [Gas Cylinder on Handtruck 3D model | CGTrader](https://www.cgtrader.com/3d-models/industrial/other/gas-cylinder-on-handtruck)
+### 487. [Gas Cylinder on Handtruck 3D model | CGTrader](https://www.cgtrader.com/3d-models/industrial/other/gas-cylinder-on-handtruck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerini taşımak için tasarlanmış, zincirli emniyet mekanizmasına sahip endüstriyel standartlarda bir tüp taşıma arabasının 3D modelidir.
@@ -20715,7 +20726,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 487. [Hand truck | 3D Warehouse](https://embed-3dwarehouse-classic.sketchup.com/model/1af5502f6d7ef00e60a047befc829353/Hand-truck)
+### 488. [Hand truck | 3D Warehouse](https://embed-3dwarehouse-classic.sketchup.com/model/1af5502f6d7ef00e60a047befc829353/Hand-truck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi tüp taşıma arabasının 3D CAD modelini temsil etmekte olup, kullanıcı gereksinimlerindeki temel mekanik fonksiyonlarla uyumludur.
@@ -20726,7 +20737,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 488. [Industrial hand truck - Download Free 3D model by Mouad Hsaine ...](https://sketchfab.com/3d-models/industrial-hand-truck-a7b424b174ba456f9d84624c1835a2f5)
+### 489. [Industrial hand truck - Download Free 3D model by Mouad Hsaine ...](https://sketchfab.com/3d-models/industrial-hand-truck-a7b424b174ba456f9d84624c1835a2f5)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tüp taşıma arabasının temel konstrüksiyonuna ve işlevsel tasarımına sahip üç boyutlu bir modeldir.
@@ -20737,7 +20748,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 489. [Trolley. in AutoCAD | CAD download (62.18 KB) | Bibliocad](https://www.bibliocad.com/en/library/trolley_31807/)
+### 490. [Trolley. in AutoCAD | CAD download (62.18 KB) | Bibliocad](https://www.bibliocad.com/en/library/trolley_31807/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülenen aday, talep edilen gaz tüpü taşıma arabasının temel fonksiyonlarını karşılayan bir CAD modelidir, ancak emniyet zinciri gibi detaylar eksiktir.
@@ -20748,7 +20759,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 490. [Mild Steel Double Gas Cylinder Trolley at ₹ 9000/piece in Bengaluru ...](https://www.indiamart.com/proddetail/double-gas-cylinder-trolley-2850944614188.html)
+### 491. [Mild Steel Double Gas Cylinder Trolley at ₹ 9000/piece in Bengaluru ...](https://www.indiamart.com/proddetail/double-gas-cylinder-trolley-2850944614188.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürünle aynı amaca hizmet eden ancak çift tüp taşıma kapasitesine sahip 3 tekerlekli bir gaz tüpü arabasının CAD modelidir.
@@ -20759,7 +20770,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 491. [Saftcart 552-16FW Double Cylinder Capacity Truck Cart with Full-length ...](https://www.pinterest.com/pin/saftcart-55216fw-double-cylinder-capacity-truck-cart-with-fulllength-firewall--404057397820997145/)
+### 492. [Saftcart 552-16FW Double Cylinder Capacity Truck Cart with Full-length ...](https://www.pinterest.com/pin/saftcart-55216fw-double-cylinder-capacity-truck-cart-with-fulllength-firewall--404057397820997145/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, çelik konstrüksiyonlu, endüstriyel tip gaz tüpü taşıma arabasının işlevsel ve yapısal özelliklerine tam uyum sağlamaktadır.
@@ -20770,7 +20781,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 492. [Saftcart 552-16FW | 5WXF3 | Cylinder Hand Truck, 780 lb, Side by Side ...](https://www.raptorsupplies.com/pd/saftcart/552-16fw)
+### 493. [Saftcart 552-16FW | 5WXF3 | Cylinder Hand Truck, 780 lb, Side by Side ...](https://www.raptorsupplies.com/pd/saftcart/552-16fw)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, sanayi tipi tüpleri taşımak için gerekli olan zincirli emniyet kilidi, ergonomik tutamak ve çelik gövde yapısı ile kullanıcı gereksinimlerini tam olarak karşılayan endüstriyel bir gaz tüpü taşıma arabasıdır.
@@ -20781,7 +20792,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 493. [SAFTCART 552-16FW-FL-FF Welding Cylinder Truck – Heavy-Duty Cylinder ...](https://talentspco.com/product/saftcart-552-16fw-fl-ff-welding-cylinder-truck-heavy-duty-cylinder-transport-solution/)
+### 494. [SAFTCART 552-16FW-FL-FF Welding Cylinder Truck – Heavy-Duty Cylinder ...](https://talentspco.com/product/saftcart-552-16fw-fl-ff-welding-cylinder-truck-heavy-duty-cylinder-transport-solution/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüplerini güvenle taşımak için gerekli olan zincirli emniyet kilidi, sağlam çelik konstrüksiyon ve tekerlekli sistem gereksinimlerini karşılayan endüstriyel bir tüp taşıma arabasıdır.
@@ -20792,7 +20803,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 494. [Magliner carretillas de mano aluminio plegable - Handle-iT SL](https://handle-it.es/magliner-carretillas-de-mano-aluminio-plegable/)
+### 495. [Magliner carretillas de mano aluminio plegable - Handle-iT SL](https://handle-it.es/magliner-carretillas-de-mano-aluminio-plegable/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Magliner marka ürün, gaz tüpü taşıma gereksinimlerini karşılayan endüstriyel standartta bir taşıma sistemidir; görseldeki model, zincir tertibatı bulunmasa da tasarım amacı ve işlevsellik olarak tüp taşıma arabası kategorisiyle tam uyumludur.
@@ -20803,7 +20814,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 495. [Basic Magliner Hand Truck | Liftruck UK | Durable & Lightweight Material Handling](https://www.liftruck.co.uk/sack-trucks/basic-magliner-hand-truck.html)
+### 496. [Basic Magliner Hand Truck | Liftruck UK | Durable & Lightweight Material Handling](https://www.liftruck.co.uk/sack-trucks/basic-magliner-hand-truck.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel bir gaz tüpü taşıma arabası olup, talep edilen güvenlik zinciri, ergonomik tutamak ve çelik konstrüksiyon özelliklerini Magliner marka standartlarında karşılamaktadır.
@@ -20814,7 +20825,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 496. [DIY Mobile MIG Welding Cart Plans (plasma Cut Ready Files and Welding Instructions) - Etsy](https://www.etsy.com/listing/1234291053/diy-mobile-mig-welding-cart-plans-plasma)
+### 497. [DIY Mobile MIG Welding Cart Plans (plasma Cut Ready Files and Welding Instructions) - Etsy](https://www.etsy.com/listing/1234291053/diy-mobile-mig-welding-cart-plans-plasma)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, talep edilen gaz tüpü taşıma arabasının fonksiyonel özelliklerini (tüp sabitleme, tekerlekli şasi) karşılayan bir teknik proje/CAD çizimidir.
@@ -20825,7 +20836,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 497. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/trolley-156)
+### 498. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/trolley-156)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi tüp taşıma arabasının temel mekanik yapısını ve şasisini temsil eden bir CAD modelidir.
@@ -20836,7 +20847,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 498. [3D Single Oxygen Bottle Trolley Model - TurboSquid 2293471](https://www.turbosquid.com/3d-models/3d-single-oxygen-bottle-trolley-model-2293471)
+### 499. [3D Single Oxygen Bottle Trolley Model - TurboSquid 2293471](https://www.turbosquid.com/3d-models/3d-single-oxygen-bottle-trolley-model-2293471)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüpünü taşımak için tasarlanmış, tekerlekli ve tutamak yapısına sahip, teknik gereksinimleri karşılayan 3D bir taşıma sistemidir.
@@ -20847,7 +20858,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 499. [Hand Truck Blender Models for Download | TurboSquid](https://www.turbosquid.com/3d-model/hand-truck/blend)
+### 500. [Hand Truck Blender Models for Download | TurboSquid](https://www.turbosquid.com/3d-model/hand-truck/blend)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüplerini taşımak için gerekli olan çelik gövde, tekerlek düzeneği ve güvenlik kayışı gibi temel unsurları barındıran endüstriyel bir taşıma arabasıdır.
@@ -20858,7 +20869,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 500. [Welding Cylinder Cart](https://www.strongarmstore.com/products/welding-cylinder-cart)
+### 501. [Welding Cylinder Cart](https://www.strongarmstore.com/products/welding-cylinder-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüplerini güvenle taşımak için gerekli olan çelik gövde, güvenlik zinciri ve ergonomik tutamak özelliklerine sahip endüstriyel standartta bir tüp taşıma arabasıdır.
@@ -20869,7 +20880,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 501. [Klutch Welding Cylinder Torch Cart w/ Fork Pockets, 440-Lb. Capacity ...](https://www.northerntool.com/products/klutch-cylinder-torch-cart-with-fork-pockets-440-lb-capacity-foam-filled-wheels-powder-coat-finish-25479)
+### 502. [Klutch Welding Cylinder Torch Cart w/ Fork Pockets, 440-Lb. Capacity ...](https://www.northerntool.com/products/klutch-cylinder-torch-cart-with-fork-pockets-440-lb-capacity-foam-filled-wheels-powder-coat-finish-25479)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun, iki tekerlekli ve zincirli emniyet mekanizmasına sahip farklı bir tip çelik gaz tüpü taşıma arabasını göstermektedir.
@@ -20880,7 +20891,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 502. [Trolley Clinic - Trolley maintenance, and cleaning services](https://www.trolleyclinic.co.za/)
+### 503. [Trolley Clinic - Trolley maintenance, and cleaning services](https://www.trolleyclinic.co.za/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, istenen sanayi tipi gaz tüpü taşıma arabasının çoklu tüp kapasitesine sahip bir CAD modelidir ve gerekli ergonomik yapı ile tekerlekli şasi tasarımını içermektedir.
@@ -20891,7 +20902,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 503. [Fold-down Cylinder Hand Truck London, United Kingdom | Roll Forming…](https://machinematcher.com/machines/fold-down-cylinder-hand-truck-london-united-kingdom)
+### 504. [Fold-down Cylinder Hand Truck London, United Kingdom | Roll Forming…](https://machinematcher.com/machines/fold-down-cylinder-hand-truck-london-united-kingdom)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, talep edilen teknik özelliklere (zincirli emniyet kilidi, ergonomik tutamak ve çok tekerlekli yapı) tam uyum sağlayan ve katlanabilir mekanizmasıyla fonksiyonel bir varyasyon sunan sanayi tipi gaz tüp taşıma arabasıdır.
@@ -20902,7 +20913,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 504. [D16 Right Angle Bracket | Cyclotron welding table](https://weldingtable.in/right-angle-bracket/)
+### 505. [D16 Right Angle Bracket | Cyclotron welding table](https://weldingtable.in/right-angle-bracket/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli grid sistemi, yan yanaklar ve modüler yapısıyla 3D kaynak ve fikstür masası gereksinimlerini tam olarak karşılamaktadır.
@@ -20913,7 +20924,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 505. [Accessories | FlexiViva D16/D28 Modular Welding Table System](https://www.flexiviva.com/accessories.html)
+### 506. [Accessories | FlexiViva D16/D28 Modular Welding Table System](https://www.flexiviva.com/accessories.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, referans verilen delikli 3D kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan modüler kaynak masası sistemlerini ve robotik otomasyon hattını göstermektedir.
@@ -20924,7 +20935,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 506. [🧞♂️ DXF LASER CUT FILES - WELDING TABLE 2200X1200X150・ STL File for 3D ...](https://cults3d.com/en/3d-model/tool/dxf-files-welding-table-2200x1200x150)
+### 507. [🧞♂️ DXF LASER CUT FILES - WELDING TABLE 2200X1200X150・ STL File for 3D ...](https://cults3d.com/en/3d-model/tool/dxf-files-welding-table-2200x1200x150)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli 3D kaynak ve fikstür masasının iç iskeletini ve parça listesini gösteren detaylı bir CAD modelidir.
@@ -20935,7 +20946,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 507. [US288130.XD8PL, Siegmund Welding Fixture Table Bundle](https://www.trick-tools.com/US288130.XD8PL-Siegmund-Welding-Fixture-Table-Bundle-18374)
+### 508. [US288130.XD8PL, Siegmund Welding Fixture Table Bundle](https://www.trick-tools.com/US288130.XD8PL-Siegmund-Welding-Fixture-Table-Bundle-18374)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntü 2, delikli 3D kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan endüstriyel standartta bir modüler kaynak masası ve aksesuarlarını göstermektedir.
@@ -20946,7 +20957,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 508. [Siegmund System 28 Professional Extreme 8.8 PLUS Welding Table](https://expressweldcare.co.uk/product/siegmund-system-28-professional-extreme-8-8-plus-welding-table-all-sizes/)
+### 509. [Siegmund System 28 Professional Extreme 8.8 PLUS Welding Table](https://expressweldcare.co.uk/product/siegmund-system-28-professional-extreme-8-8-plus-welding-table-all-sizes/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, delikli 3D kaynak ve fikstür masası sisteminin gereksinimlerini tam olarak karşılayan modüler bir tasarımı göstermektedir.
@@ -20957,7 +20968,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 509. [Siegmund System 28 Professional Extreme 8.7 Welding Tables](https://expressweldcare.co.uk/product/siegmund-system-28-professional-extreme-8-7-welding-table-all-sizes/)
+### 510. [Siegmund System 28 Professional Extreme 8.7 Welding Tables](https://expressweldcare.co.uk/product/siegmund-system-28-professional-extreme-8-7-welding-table-all-sizes/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, delikli 3D kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan modüler bir sistemin CAD modelini göstermektedir.
@@ -20968,7 +20979,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 510. [System 28 - Siegmund Welding Tables and Fixturing Accessories In-Stock ...](https://weldingtablesandfixtures.com/collections/system-28-welding-tables/welding-tables?page=14)
+### 511. [System 28 - Siegmund Welding Tables and Fixturing Accessories In-Stock ...](https://weldingtablesandfixtures.com/collections/system-28-welding-tables/welding-tables?page=14)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, delikli ızgara sistemine, yan yanaklara ve modüler fikstür aparatlarına sahip endüstriyel tip 3D kaynak ve fikstür masasını tam olarak karşılamaktadır.
@@ -20979,7 +20990,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 511. [System 28 Imperial Series (INCH) Welding Tables and Fixturing Accessor ...](https://weldingtablesandfixtures.com/collections/system-28-imperial-series-inch-welding-tables-and-fixturing-accessories/Rail-Systems)
+### 512. [System 28 Imperial Series (INCH) Welding Tables and Fixturing Accessor ...](https://weldingtablesandfixtures.com/collections/system-28-imperial-series-inch-welding-tables-and-fixturing-accessories/Rail-Systems)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, hedef gereksinimleri tam olarak karşılayan Siegmund System 28 modular kaynak ve fikstür masası setini göstermektedir.
@@ -20990,7 +21001,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 512. [Weld Table - download free 3D model by Scott_F - Cad Crowd](https://www.cadcrowd.com/3d-models/weld-table)
+### 513. [Weld Table - download free 3D model by Scott_F - Cad Crowd](https://www.cadcrowd.com/3d-models/weld-table)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, ağır hizmet rijit şasisi ve delikli tablalarıyla istenen D28/D16 3D kaynak ve fikstür masası sisteminin CAD modelini tam olarak temsil etmektedir.
@@ -21001,7 +21012,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 513. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-45)
+### 514. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-45)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans verilen D28/D16 delik düzenine ve yan yanaklara sahip, modüler 3D kaynak ve fikstür masasının tam bir CAD modelidir.
@@ -21012,7 +21023,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 514. [System 28 - Siegmund Welding Tables and Fixturing Accessories In-Stock ...](https://weldingtablesandfixtures.com/collections/system-28-welding-tables/Table-Legs)
+### 515. [System 28 - Siegmund Welding Tables and Fixturing Accessories In-Stock ...](https://weldingtablesandfixtures.com/collections/system-28-welding-tables/Table-Legs)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, hedef ürünün gereksinimlerini tam olarak karşılayan endüstriyel tip 3D modüler kaynak ve fikstür masası sistemini göstermektedir.
@@ -21023,7 +21034,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 515. [3D welding table, Fixture table, Modular welding table, jig table ...](https://www.pinterest.com/pin/525302744050841469/)
+### 516. [3D welding table, Fixture table, Modular welding table, jig table ...](https://www.pinterest.com/pin/525302744050841469/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntü 2, Siegmund marka standartlarına tam olarak uyan, delikli ızgara sistemine ve yan yanaklara sahip modüler bir 3D kaynak ve fikstür masasını göstermektedir.
@@ -21034,7 +21045,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 516. [Siegmund Jig Tables and Fixturing Kits for chassis welding and ...](https://www.pinterest.com/pin/siegmund-jig-tables-and-fixturing-kits-for-chassis-welding-and-industrial-work-holding--812829432722706673/)
+### 517. [Siegmund Jig Tables and Fixturing Kits for chassis welding and ...](https://www.pinterest.com/pin/siegmund-jig-tables-and-fixturing-kits-for-chassis-welding-and-industrial-work-holding--812829432722706673/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli 3D kaynak ve fikstür masası sisteminin eksiksiz bir CAD modelini göstererek tüm gereksinimleri tam olarak karşılamaktadır.
@@ -21045,7 +21056,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 517. [Precision Sheet Metal Fabrication: Creating Custom Boxes Uniquely ...](https://atlasmfg.com/blog/custom-sheet-metal-boxes-6/)
+### 518. [Precision Sheet Metal Fabrication: Creating Custom Boxes Uniquely ...](https://atlasmfg.com/blog/custom-sheet-metal-boxes-6/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü 2, delikli 3D kaynak ve fikstür masasının iç ribana yapısını ve modüler tasarımını doğrulayan endüstriyel bir imalat/üretim aşamasını göstermektedir.
@@ -21056,7 +21067,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 518. [D16 Welding Table Location Tools DXF Files - Etsy](https://www.etsy.com/listing/1424232398/d16-welding-table-location-tools-dxf)
+### 519. [D16 Welding Table Location Tools DXF Files - Etsy](https://www.etsy.com/listing/1424232398/d16-welding-table-location-tools-dxf)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, modüler delikli 3D kaynak ve fikstür masası sistemini aksesuarlarıyla birlikte tam olarak temsil eden detaylı bir CAD modelidir.
@@ -21067,7 +21078,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 519. [3D welding table, Fixture table, Modular welding table, jig table ...](https://kr.pinterest.com/pin/694328467583405626/)
+### 520. [3D welding table, Fixture table, Modular welding table, jig table ...](https://kr.pinterest.com/pin/694328467583405626/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli modüler 3D kaynak masası ve fikstür aksesuarlarını endüstriyel standartlara tam uygun bir CAD modeli olarak göstermektedir.
@@ -21078,7 +21089,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 520. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-75)
+### 521. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-75)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, delikli üst yüzeyi, yan yanakları ve aparat setleriyle tam donanımlı modüler 3D kaynak ve fikstür masası gereksinimlerini eksiksiz karşılamaktadır.
@@ -21089,7 +21100,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 521. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-fixture-4)
+### 522. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-fixture-4)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli fikstür masası üzerinde monte edilmiş toggle clamp ve boru elemanları içeren bir CAD modelidir.
@@ -21100,7 +21111,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 522. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/5-8-fixturing-welding-table-1)
+### 523. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/5-8-fixturing-welding-table-1)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli üst tabla, yan yanaklar ve ağır hizmet şasi özellikleriyle istenen 3D modüler kaynak ve fikstür masası sisteminin CAD modelini tam olarak temsil etmektedir.
@@ -21111,7 +21122,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 523. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-table-2)
+### 524. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-table-2)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, delikli 3D kaynak ve fikstür masası sisteminin eksiksiz bir CAD modelini ve modüler aparatlarını göstermektedir.
@@ -21122,7 +21133,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 524. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-table-disassembled-1)
+### 525. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/fixture-table-disassembled-1)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, referans üründe belirtilen delikli 3D kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan bir CAD modelidir.
@@ -21133,7 +21144,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 525. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/modular-fixture-example-1)
+### 526. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/modular-fixture-example-1)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstri standardı modüler kaynak masası sisteminin üzerindeki fikstür ekipmanlarıyla birlikte gösterildiği teknik bir CAD modelidir ve talep edilen D28/D16 ızgara yapısı ile tam uyumludur.
@@ -21144,7 +21155,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 526. [Startseite - Demmeler Maschinenbau - welding table / turntable ...](https://www.demmeler.com/startseite)
+### 527. [Startseite - Demmeler Maschinenbau - welding table / turntable ...](https://www.demmeler.com/startseite)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara tam uygun Demmeler marka modüler kaynak ve fikstür masası sistemlerini göstermektedir.
@@ -21155,7 +21166,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 527. [3D welding tables - Demmeler Maschinenbau - welding table / turntable ...](https://www.demmeler.com/products-shop/original-3d-clamping-systems/3d-welding-tables/)
+### 528. [3D welding tables - Demmeler Maschinenbau - welding table / turntable ...](https://www.demmeler.com/products-shop/original-3d-clamping-systems/3d-welding-tables/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara tam uygun, delikli 3D kaynak ve fikstür masaları sistemini ve ekipmanlarını eksiksiz olarak göstermektedir.
@@ -21166,7 +21177,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 528. [INNOVATIVE ACCESSORIES FOR WELDING TABLES | Industry Update ...](https://www.industryupdate.com.au/article/innovative-accessories-welding-tables)
+### 529. [INNOVATIVE ACCESSORIES FOR WELDING TABLES | Industry Update ...](https://www.industryupdate.com.au/article/innovative-accessories-welding-tables)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntü 2, delikli ızgara sistemine, yan yanaklara, ağır hizmet ayaklarına ve modüler fikstür aksesuarlarına sahip endüstriyel standartta bir 3D kaynak ve fikstür masasını tam olarak göstermektedir.
@@ -21177,7 +21188,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 529. [2D/3D Cast Iron Welding Fixtures, D16/D28 Steel Modular Welding Table ...](https://btxthb04.en.made-in-china.com/product/KZqAlSidLITu/China-2D-3D-Cast-Iron-Welding-Fixtures-D16-D28-Steel-Modular-Welding-Table.html)
+### 530. [2D/3D Cast Iron Welding Fixtures, D16/D28 Steel Modular Welding Table ...](https://btxthb04.en.made-in-china.com/product/KZqAlSidLITu/China-2D-3D-Cast-Iron-Welding-Fixtures-D16-D28-Steel-Modular-Welding-Table.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, standart delikli 3D kaynak ve fikstür masası gereksinimlerini ve D28/D16 modüler sistem özelliklerini tam olarak karşılamaktadır.
@@ -21188,7 +21199,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 530. [DIY Welding Table DXF Plans: Laser Cut Templates (Digital Download)](https://www.dxffilesdiymetalshop.com/listing/1598045789/diy-welding-table-dxf-plans-dxf-files)
+### 531. [DIY Welding Table DXF Plans: Laser Cut Templates (Digital Download)](https://www.dxffilesdiymetalshop.com/listing/1598045789/diy-welding-table-dxf-plans-dxf-files)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli grid sistemine ve yan yanaklara sahip, kullanıcı gereksinimlerini karşılayan modüler bir DIY kaynak masası CAD modelidir.
@@ -21199,7 +21210,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 531. [DIY Welding Table DXF Plans: Laser Cut Templates (Digital Download)](https://www.dxffilesdiymetalshop.com/listing/1598045789/diy-welding-table-dxf-plans-laser-cut)
+### 532. [DIY Welding Table DXF Plans: Laser Cut Templates (Digital Download)](https://www.dxffilesdiymetalshop.com/listing/1598045789/diy-welding-table-dxf-plans-laser-cut)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli 3D kaynak ve fikstür masası gereksinimlerini karşılayan, uzantı aparatlarına ve DXF kesim dosyalarına sahip bir DIY kaynak masası CAD/üretim projesidir.
@@ -21210,7 +21221,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 532. [Welding Table Plans Dxf](https://storage.googleapis.com/kjpmkbhbytgayptbvblog/welding-table-plans-dxf.html)
+### 533. [Welding Table Plans Dxf](https://storage.googleapis.com/kjpmkbhbytgayptbvblog/welding-table-plans-dxf.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli üst tabla, yan yanaklar, iç destek kaburgaları ve yükseklik ayarlı ayaklara sahip 3D modüler kaynak masasının patlatılmış CAD montaj çizimidir.
@@ -21221,7 +21232,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 533. [DIY Welding Table Plans | Laser Cut DXF Files, Assembly Guide (PDF) - Etsy](https://www.etsy.com/listing/4487438397/diy-welding-table-plans-laser-cut-dxf)
+### 534. [DIY Welding Table Plans | Laser Cut DXF Files, Assembly Guide (PDF) - Etsy](https://www.etsy.com/listing/4487438397/diy-welding-table-plans-laser-cut-dxf)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürünün gereksinimlerini karşılayan, delikli ızgara sistemine ve yan yanaklara sahip modüler bir kaynak masası CAD tasarımı ve DIY planını göstermektedir.
@@ -21232,7 +21243,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 534. [Welding Tables | Clamps | Modular Welding tables | Fixto Manufacturer ...](https://weldingtableandfixtures.com/modular-welding-tables/giant-welding-table/d16-2d-slotted-modular-welding-table-2000mm-x-1950mm-663.html)
+### 535. [Welding Tables | Clamps | Modular Welding tables | Fixto Manufacturer ...](https://weldingtableandfixtures.com/modular-welding-tables/giant-welding-table/d16-2d-slotted-modular-welding-table-2000mm-x-1950mm-663.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli modüler yapısı ve ızgara sistemiyle hedefteki D28/D16 kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan bir CAD modelidir.
@@ -21243,7 +21254,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 535. [Welding Table DXF Files for Plasma Cutting • Fixture Table Plans - Etsy](https://www.etsy.com/listing/4452468836/welding-table-dxf-files-for-plasma)
+### 536. [Welding Table DXF Files for Plasma Cutting • Fixture Table Plans - Etsy](https://www.etsy.com/listing/4452468836/welding-table-dxf-files-for-plasma)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, belirtilen delikli 3D kaynak ve fikstür masası gereksinimlerini karşılayan, CNC kesim için hazırlanmış teknik tasarım dosyalarını içeren bir CAD modelidir.
@@ -21254,7 +21265,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 536. [Китай Індивідуальний 3000*2000 D28/D16 Виробники?](https://ua.dtyqwelding.com/modular-welding-table/3d-2d-welding-table/3000-2000-d28-d16-nitriding-3d-welding.html)
+### 537. [Китай Індивідуальний 3000*2000 D28/D16 Виробники?](https://ua.dtyqwelding.com/modular-welding-table/3d-2d-welding-table/3000-2000-d28-d16-nitriding-3d-welding.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartlara uygun D28/D16 delik desenli modüler 3D kaynak ve fikstür masası sistemini tam olarak karşılamaktadır.
@@ -21265,7 +21276,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 537. [Various Size D28 D30 Q345 2D 3D Welding Table TC-D28PT1010Z-01 for ...](https://www.alibaba.com/product-detail/D28-D30-Q345-2D-3D-Welding_1600969204203.html)
+### 538. [Various Size D28 D30 Q345 2D 3D Welding Table TC-D28PT1010Z-01 for ...](https://www.alibaba.com/product-detail/D28-D30-Q345-2D-3D-Welding_1600969204203.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 delik sistemine sahip, modüler fikstür aparatları ve yan yüzeyleri ile kullanıcı gereksinimlerini tam olarak karşılayan 3D kaynak masası konfigürasyonudur.
@@ -21276,7 +21287,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 538. [D16/D28 3D Modular Fixture Welding Table and Clamping Systems - Welding ...](https://lemarwelding.en.made-in-china.com/product/kRPrWpQvvxcM/China-D16-D28-3D-Modular-Fixture-Welding-Table-and-Clamping-Systems.html)
+### 539. [D16/D28 3D Modular Fixture Welding Table and Clamping Systems - Welding ...](https://lemarwelding.en.made-in-china.com/product/kRPrWpQvvxcM/China-D16-D28-3D-Modular-Fixture-Welding-Table-and-Clamping-Systems.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerindeki D28/D16 delik aralığına ve yan yanak tasarımına sahip endüstriyel tip modüler 3D kaynak ve fikstür masasını tam olarak karşılamaktadır.
@@ -21287,7 +21298,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 539. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-53)
+### 540. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-53)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, delikli üst tablalar, yan yanaklar ve ağır hizmet şasi özellikleriyle modüler 3D kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan bir CAD modelidir.
@@ -21298,7 +21309,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 540. [Small DIY Welding Table DXF Plans: Metal Laser/plasma Cut Templates - Etsy](https://www.etsy.com/listing/1850723175/small-diy-welding-table-dxf-plans-metal)
+### 541. [Small DIY Welding Table DXF Plans: Metal Laser/plasma Cut Templates - Etsy](https://www.etsy.com/listing/1850723175/small-diy-welding-table-dxf-plans-metal)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, istenen delikli 3D kaynak ve fikstür masası sistemini ve modüler aksesuarlarını tam olarak temsil eden bir CAD modelidir.
@@ -21309,7 +21320,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 541. [Top 100 CNC Machine Companies in Italy (2026) | ensun](https://ensun.io/search/cnc-machine/italy)
+### 542. [Top 100 CNC Machine Companies in Italy (2026) | ensun](https://ensun.io/search/cnc-machine/italy)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, delikli kaynak masalarının üretim aşamasını veya işleme sürecini temsil eden yüksek kaliteli bir CNC işleme modelidir; dolayısıyla modüler sistemlerin imalat teknikleri ile uyumludur.
@@ -21320,7 +21331,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 542. [DCT welding and jig tables are made for extreme duty metal fabrication ...](https://mx.pinterest.com/pin/26106872835336100/)
+### 543. [DCT welding and jig tables are made for extreme duty metal fabrication ...](https://mx.pinterest.com/pin/26106872835336100/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel standartlara uygun D28/D16 delik sistemli modüler kaynak fikstür masasının ve üzerindeki sabitleme aparatlarının uygulamalı kullanımını göstermektedir.
@@ -21331,7 +21342,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 543. [Welding Bench Table / Jig / Fixture 1750mm X 900mm – Plans / DXF ...](https://www.etsy.com/listing/1326476437/welding-bench-table-jig-fixture-1750mm-x)
+### 544. [Welding Bench Table / Jig / Fixture 1750mm X 900mm – Plans / DXF ...](https://www.etsy.com/listing/1326476437/welding-bench-table-jig-fixture-1750mm-x)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntüdeki ürün, belirtilen D28/D16 delik sistemine sahip, modüler 3D kaynak ve fikstür masasının endüstriyel standartlarına tam uyum sağlayan bir CAD modelidir.
@@ -21342,7 +21353,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 544. [3D Welding Jig Table Metal Fabrication Platform D16 Holes - Welding ...](https://lemarwelding.en.made-in-china.com/product/ktBYoAbjnwVQ/China-3D-Welding-Jig-Table-Metal-Fabrication-Platform-D16-Holes.html)
+### 545. [3D Welding Jig Table Metal Fabrication Platform D16 Holes - Welding ...](https://lemarwelding.en.made-in-china.com/product/ktBYoAbjnwVQ/China-3D-Welding-Jig-Table-Metal-Fabrication-Platform-D16-Holes.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, D28/D16 delik sistemine ve modüler fikstür aksesuarlarına sahip endüstriyel bir 3D kaynak masası olup, belirtilen teknik gereksinimlerle tam uyumluluk göstermektedir.
@@ -21353,7 +21364,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 545. [Dct 3d welding table | Modular welding table, Welding table design ...](https://www.pinterest.com/pin/311241024251809653/)
+### 546. [Dct 3d welding table | Modular welding table, Welding table design ...](https://www.pinterest.com/pin/311241024251809653/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, istenen D28/D16 standartlarına uygun, delikli ızgara sistemine, yan yanaklara ve ağır hizmet tipi yükseklik ayarlı ayaklara sahip profesyonel bir 3D modüler kaynak fikstür masasını doğrulamaktadır.
@@ -21364,7 +21375,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 546. [3D welding table, Fixture table, Modular welding table, jig table ...](https://www.pinterest.com/pin/311241024247768623/)
+### 547. [3D welding table, Fixture table, Modular welding table, jig table ...](https://www.pinterest.com/pin/311241024247768623/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, belirtilen endüstriyel standartlara uygun, modüler delik yapısına ve yan yanaklara sahip profesyonel bir 3D kaynak ve fikstür masasını temsil etmektedir.
@@ -21375,7 +21386,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 547. [3D welding table, Fixture table, Modular welding table, jig table ...](https://kr.pinterest.com/pin/311241024261883331/)
+### 548. [3D welding table, Fixture table, Modular welding table, jig table ...](https://kr.pinterest.com/pin/311241024261883331/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, delikli üst tabla, yan yanaklar ve modüler bağlama aparatlarıyla hedef gereksinimleri tam olarak karşılayan endüstriyel tip 3D kaynak ve fikstür masasını göstermektedir.
@@ -21386,7 +21397,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 548. [Pin on Welding and fabrication](https://www.pinterest.com/pin/915567799216019532/)
+### 549. [Pin on Welding and fabrication](https://www.pinterest.com/pin/915567799216019532/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, delikli üst tabla ve ağır hizmet şasi özellikleriyle referans 3D kaynak ve fikstür masası gereksinimlerini karşılayan bir CAD modelidir.
@@ -21397,7 +21408,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 549. [CNC Drilling for Steel Fabrication: CAD to Weld Workflow](https://desktopcncforge.com/cnc-steel-fabrication-hybrid-workflow/)
+### 550. [CNC Drilling for Steel Fabrication: CAD to Weld Workflow](https://desktopcncforge.com/cnc-steel-fabrication-hybrid-workflow/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, istenen D16/D28 standartlarına uygun delik aralıklı modüler kaynak tablası sistemini temsil eden metal bir fikstür plakasını göstermektedir.
@@ -21408,7 +21419,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 550. [New Siegmund Work Bench Clamp Welding Tables (978613)](https://www.machines4u.com.au/view/advert/Welding-Table-package-Siegmund-Workbench-1200x800mm-German-Precision/978613/)
+### 551. [New Siegmund Work Bench Clamp Welding Tables (978613)](https://www.machines4u.com.au/view/advert/Welding-Table-package-Siegmund-Workbench-1200x800mm-German-Precision/978613/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görüntüdeki ürün, belirtilen D28/D16 standartlarına uygun, endüstriyel standartları belirleyen Siegmund marka modüler 3D kaynak ve fikstür masasının kendisidir.
@@ -21419,7 +21430,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 551. [New Siegmund 2000x1000x200mm Special Package Welding Tables & Work ...](https://www.machines4u.com.au/view/advert/Siegmund-Welding-Table-Special-Package-2000x1000x200-750-Professional/827053/)
+### 552. [New Siegmund 2000x1000x200mm Special Package Welding Tables & Work ...](https://www.machines4u.com.au/view/advert/Siegmund-Welding-Table-Special-Package-2000x1000x200-750-Professional/827053/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, endüstri standardı olan Siegmund marka 3D kaynak ve fikstür tablasını ve üzerindeki modüler ekipmanları göstermektedir, bu da referans görseldeki teknik gereksinimlerle tam uyumludur.
@@ -21430,7 +21441,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 552. [Yellow MS Siegmund Welding Table, For Jig And Fixtuer, Packaging: Box ...](https://www.indiamart.com/proddetail/siegmund-welding-table-18040282812.html)
+### 553. [Yellow MS Siegmund Welding Table, For Jig And Fixtuer, Packaging: Box ...](https://www.indiamart.com/proddetail/siegmund-welding-table-18040282812.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen D28/D16 standartlarına uygun, delikli ızgara sistemine, dikey yanaklara ve modüler fikstürleme ekipmanlarına sahip endüstriyel bir kaynak masası 3D modelini temsil etmektedir.
@@ -21441,7 +21452,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 553. [Siegmund welding Table - YouTube](https://www.youtube.com/watch?v=MGmirGvOA4Q)
+### 554. [Siegmund welding Table - YouTube](https://www.youtube.com/watch?v=MGmirGvOA4Q)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, delikli üst tabla, yan yanaklar, modüler fikstür elemanları ve ayarlanabilir ayaklarıyla referans verilen 3D kaynak ve fikstür masası gereksinimlerini tam olarak karşılamaktadır.
@@ -21452,7 +21463,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 554. [Buy High-Quality 3D Welding Tables - For Precision Metal Fabrication](https://www.canadaweldingtable.com/post/the-role-of-cwt-3d-welding-tables-in-welding-window-frames)
+### 555. [Buy High-Quality 3D Welding Tables - For Precision Metal Fabrication](https://www.canadaweldingtable.com/post/the-role-of-cwt-3d-welding-tables-in-welding-window-frames)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen D28/D16 standartlarına uygun modüler kaynak masası sistemini, delik ızgarası ve uyumlu fikstür/kıskaç donanımlarıyla tam olarak yansıtmaktadır.
@@ -21463,7 +21474,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 555. [Best 3D Welding table by Cyclotron](https://cyclotronautomation.com/3d-welding-table/)
+### 556. [Best 3D Welding table by Cyclotron](https://cyclotronautomation.com/3d-welding-table/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, D28/D16 delik sistemine, modüler fikstür aparatlarına ve ağır hizmet şasi yapısına sahip, kullanıcı gereksinimlerini tam olarak karşılayan profesyonel bir 3D kaynak masası modelidir.
@@ -21474,7 +21485,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 556. [Cart For Gas Cylinder 3D, Incl. tank & canister - Envato](https://elements.envato.com/cart-for-gas-cylinder-J3WJVBC)
+### 557. [Cart For Gas Cylinder 3D, Incl. tank & canister - Envato](https://elements.envato.com/cart-for-gas-cylinder-J3WJVBC)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, iki gaz tüpünü taşıyabilen ve üç tekerlekli şasi tasarımına sahip benzer bir endüstriyel tüp arabasını göstermektedir.
@@ -21485,7 +21496,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 557. [Versatile Acetylene Oxygen Cylinder Trolley for Gas Cylinder Management ...](https://lylishan.en.made-in-china.com/product/PxKULEYdHjVW/China-Versatile-Acetylene-Oxygen-Cylinder-Trolley-for-Gas-Cylinder-Management.html)
+### 558. [Versatile Acetylene Oxygen Cylinder Trolley for Gas Cylinder Management ...](https://lylishan.en.made-in-china.com/product/PxKULEYdHjVW/China-Versatile-Acetylene-Oxygen-Cylinder-Trolley-for-Gas-Cylinder-Management.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış fonksiyonel ve eşdeğer konfigürasyona sahip bir oksijen-asetilen tüp arabasını göstermektedir.
@@ -21496,7 +21507,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 558. [Portable Oxygen/Acetylene trolley](https://www.migtigarc.co.uk/portable-oxygenacetylene-trolley)
+### 559. [Portable Oxygen/Acetylene trolley](https://www.migtigarc.co.uk/portable-oxygenacetylene-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referans ürünle aynı işlevi gören iki tekerlekli, oksijen ve asetilen tüplerine uygun çelik tüp taşıma arabasını göstermektedir.
@@ -21507,7 +21518,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 559. [Storage Dangerous Goods | Gas Cylinder Welding Trolley 4 Wheel](https://www.storagedangerousgoods.com.au/gas-cylinder-welding-trolley-4-wheel)
+### 560. [Storage Dangerous Goods | Gas Cylinder Welding Trolley 4 Wheel](https://www.storagedangerousgoods.com.au/gas-cylinder-welding-trolley-4-wheel)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel tüpleri güvenle taşımak için tasarlanmış dört tekerlekli, kayış emniyetli ve platformlu alternatif bir gaz tüpü taşıma arabasıdır.
@@ -21518,7 +21529,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 560. [🚚 STL CARGO TROLLEY ( ANY SCALE )・ STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/various/stl-cargo-trolley)
+### 561. [🚚 STL CARGO TROLLEY ( ANY SCALE )・ STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/various/stl-cargo-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip tüp taşıma gereksinimlerini karşılayan, kaynaklı çelik konstrüksiyonlu ve tekerlekli bir tüp arabasının 3D tasarım modelidir.
@@ -21529,7 +21540,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 561. [Download STL file Hand Truck Trolley for 20 Liter Bottles • 3D printing ...](https://cults3d.com/en/3d-model/tool/hand-truck-trolley-for-20-liter-bottles)
+### 562. [Download STL file Hand Truck Trolley for 20 Liter Bottles • 3D printing ...](https://cults3d.com/en/3d-model/tool/hand-truck-trolley-for-20-liter-bottles)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüplerini taşımak için tasarlanmış, tekerlekli ve şasi yapısı gereksinimleri karşılayan teknik bir CAD tasarımıdır.
@@ -21540,7 +21551,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 562. [Single Gas Cylinder Trolley | 200kg Capacity Gas Bottle Carrier](https://avertec.com.my/products/material-handling-equipment/hand-trolley/single-gas-cylinder-trolley-ct01-series/)
+### 563. [Single Gas Cylinder Trolley | 200kg Capacity Gas Bottle Carrier](https://avertec.com.my/products/material-handling-equipment/hand-trolley/single-gas-cylinder-trolley-ct01-series/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, istenen sanayi tipi gaz tüpü taşıma arabasının tüm temel gereksinimlerini (zincirli emniyet kilidi, çelik kaynaklı gövde ve ergonomik tutamak) tam olarak karşılayan endüstriyel bir üründür.
@@ -21551,7 +21562,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 563. [Hand Truck 3D Model](https://3dfree.org/hand-truck)
+### 564. [Hand Truck 3D Model](https://3dfree.org/hand-truck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, istenilen sanayi tipi gaz tüpü taşıma arabasının temel mekanik yapısına ve tasarım özelliklerine sahip bir 3D CAD modelidir.
@@ -21562,7 +21573,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 564. [User-Friendly CAD Software Solutions](https://www.cadhobby.com/post/intuitive-cad-software-for-effortless-designing)
+### 565. [User-Friendly CAD Software Solutions](https://www.cadhobby.com/post/intuitive-cad-software-for-effortless-designing)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, bir CAD yazılımı içerisinde tüp taşıma arabasına ait teknik tasarım modellemesini yansıtmaktadır ve kullanıcı gereksinimlerine uygun bir mekanizmanın geliştirilme sürecini temsil eder.
@@ -21573,7 +21584,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 565. [2743 Oxy-Acetylene Trolley – Modelu](https://www.modelu3d.co.uk/products/2743-oxy-acetylene-trolley)
+### 566. [2743 Oxy-Acetylene Trolley – Modelu](https://www.modelu3d.co.uk/products/2743-oxy-acetylene-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel gaz tüpleri için tasarlanmış farklı bir tekerlek ve bağlantı konfigürasyonuna sahip benzer bir tüp arabası CAD modelidir.
@@ -21584,7 +21595,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 566. [Twin Cylinder Oxy/Acetylene Trolley 3 Wheel – Advanced Welding Supplies](https://advancedweldingsupplies.com/products/twin-cylinder-oxy-acetylene-trolley-3-wheel)
+### 567. [Twin Cylinder Oxy/Acetylene Trolley 3 Wheel – Advanced Welding Supplies](https://advancedweldingsupplies.com/products/twin-cylinder-oxy-acetylene-trolley-3-wheel)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, iki silindir taşıma kapasiteli, emniyet zincirli ve üç tekerlekli şasesiyle referans gaz tüpü arabasıyla tam uyumludur.
@@ -21595,7 +21606,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 567. [3D Medical Cart with Oxygen Cylinder E Tank - TurboSquid 2148458](https://www.turbosquid.com/3d-models/3d-medical-cart-with-oxygen-cylinder-e-tank-2148458)
+### 568. [3D Medical Cart with Oxygen Cylinder E Tank - TurboSquid 2148458](https://www.turbosquid.com/3d-models/3d-medical-cart-with-oxygen-cylinder-e-tank-2148458)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüplerini güvenle taşımak için tasarlanmış, zincirli emniyet kilidi ve tekerlekli yapısıyla talep edilen teknik gereksinimleri karşılayan bir 3D CAD modelidir.
@@ -21606,7 +21617,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 568. [3D Oxygen Tank Cart Model - TurboSquid 2340616](https://www.turbosquid.com/3d-models/3d-oxygen-tank-cart-model-2340616)
+### 569. [3D Oxygen Tank Cart Model - TurboSquid 2340616](https://www.turbosquid.com/3d-models/3d-oxygen-tank-cart-model-2340616)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüpü taşıma arabasının üç boyutlu CAD modelidir ve talep edilen güvenlik çemberi ve taşıma mekanizması özelliklerini teknik olarak karşılamaktadır.
@@ -21617,7 +21628,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 569. [3D Medical Cart With Oxygen Cylinder Tank - TurboSquid 2340605](https://www.turbosquid.com/3d-models/3d-medical-cart-with-oxygen-cylinder-tank-2340605)
+### 570. [3D Medical Cart With Oxygen Cylinder Tank - TurboSquid 2340605](https://www.turbosquid.com/3d-models/3d-medical-cart-with-oxygen-cylinder-tank-2340605)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan endüstriyel tip gaz tüpü taşıma arabasının üç boyutlu teknik CAD modelidir.
@@ -21628,7 +21639,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 570. [DE-9 Oxygen Cylinder Cart - FREE Shipping](https://www.rehabmart.com/product/de9-oxygen-cylinder-cart-33724.html)
+### 571. [DE-9 Oxygen Cylinder Cart - FREE Shipping](https://www.rehabmart.com/product/de9-oxygen-cylinder-cart-33724.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi tüplerin güvenli taşınması için gereken temel mekanik gereksinimleri (tekerlekli yapı, tüp sabitleme ve taşıma sistemi) sağlayan teknik bir modeldir.
@@ -21639,7 +21650,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 571. [Magliner Appliance Truck - YouTube](https://www.youtube.com/watch?v=_h62qwco3zk)
+### 572. [Magliner Appliance Truck - YouTube](https://www.youtube.com/watch?v=_h62qwco3zk)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, Magliner markasına ait 4 tekerlekli dönüştürülebilir gaz tüpü taşıma arabasını göstermekte olup referans ürün ile yüksek işlevsel benzerlik taşımaktadır.
@@ -21650,7 +21661,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 572. [Mild Steel Cylinder Trolley, For Industrial at best price in Navi ...](https://www.indiamart.com/proddetail/cylinder-trolley-2849829431073.html)
+### 573. [Mild Steel Cylinder Trolley, For Industrial at best price in Navi ...](https://www.indiamart.com/proddetail/cylinder-trolley-2849829431073.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, talep edilen teknik gereksinimleri (zincirli emniyet kilidi, çoklu tekerlek yapısı ve ergonomik tutamak) tam olarak karşılayan endüstriyel tip bir gaz tüp taşıma arabasıdır.
@@ -21661,7 +21672,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 573. [Safe Handling of Gas Cylinders Trolleys | PDF](https://www.scribd.com/document/587485366/UNITOR-Trolleys)
+### 574. [Safe Handling of Gas Cylinders Trolleys | PDF](https://www.scribd.com/document/587485366/UNITOR-Trolleys)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görseldeki Unitor gaz tüpü arabaları, endüstriyel tüp taşıma gereksinimlerini ve kullanıcı ihtiyaçlarını tam olarak karşılayan eşdeğer bir sistemdir.
@@ -21672,7 +21683,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 574. [Tilt-back Gas Cylinder Hand Truck - Little Giant](https://www.littlegiant-usa.com/product/tilt-back-gas-cylinder-hand-truck/)
+### 575. [Tilt-back Gas Cylinder Hand Truck - Little Giant](https://www.littlegiant-usa.com/product/tilt-back-gas-cylinder-hand-truck/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, sağlam çelik gövde yapısı ve yardımcı tekerlek sistemi ile kullanıcı gereksinimlerini tam olarak karşılayan profesyonel bir endüstriyel tüp taşıma arabasıdır.
@@ -21683,7 +21694,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 575. [🛒 WWII Welding Equipment Set – Gas Cylinders, Cart, Torch and Hoses ...](https://cults3d.com/en/3d-model/game/wwii-welding-equipment-set-gas-cylinders-cart-torch-and-hoses)
+### 576. [🛒 WWII Welding Equipment Set – Gas Cylinders, Cart, Torch and Hoses ...](https://cults3d.com/en/3d-model/game/wwii-welding-equipment-set-gas-cylinders-cart-torch-and-hoses)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerinin taşınması için tasarlanmış, emniyet kilitli ve tekerlekli yapısıyla talep edilen teknik gereksinimleri karşılayan 3D bir CAD modelidir.
@@ -21694,7 +21705,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 576. [METAL MAN Steel Single/Dual Bottle Heavy Duty Universal Welding Cart with Fold Down Handle UWC4 ...](https://www.homedepot.com/p/METAL-MAN-Steel-Single-Dual-Bottle-Heavy-Duty-Universal-Welding-Cart-with-Fold-Down-Handle-UWC4/302905713)
+### 577. [METAL MAN Steel Single/Dual Bottle Heavy Duty Universal Welding Cart with Fold Down Handle UWC4 ...](https://www.homedepot.com/p/METAL-MAN-Steel-Single-Dual-Bottle-Heavy-Duty-Universal-Welding-Cart-with-Fold-Down-Handle-UWC4/302905713)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini zincirli emniyet kilit sistemiyle güvenli taşıma işlevini yerine getiren çelik konstrüksiyonlu taşıma arabalarıdır.
@@ -21705,7 +21716,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 577. [Magliner 301046 Hardware Pack for Magliner Hand Trucks (Single Pack) - Amazon.com](https://www.amazon.com/Magliner-301046-Hardware-Trucks-Single/dp/B079BBZNXJ)
+### 578. [Magliner 301046 Hardware Pack for Magliner Hand Trucks (Single Pack) - Amazon.com](https://www.amazon.com/Magliner-301046-Hardware-Trucks-Single/dp/B079BBZNXJ)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntüdeki parça, Magliner markasına ait bir tüp taşıma arabasının yükleme platformu (nose plate) bileşenidir ve sistemin tamamlayıcı bir parçasıdır.
@@ -21716,7 +21727,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 578. [Multiple Magliner Hand Truck Frames, Accessories & Hardware (parts - may be incomplete) - Oahu ...](https://bid.oahuauctions.com/Multiple-Magliner-Hand-Truck-Frames-Accessories-Hardware-parts-may-be-incomplete_i60119525)
+### 579. [Multiple Magliner Hand Truck Frames, Accessories & Hardware (parts - may be incomplete) - Oahu ...](https://bid.oahuauctions.com/Multiple-Magliner-Hand-Truck-Frames-Accessories-Hardware-parts-may-be-incomplete_i60119525)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Magliner marka profesyonel endüstriyel tüp taşıma sistemleri parçaları, talep edilen zincirli emniyet kilitli ve yüksek mukavemetli çelik/alüminyum taşıma arabası gereksinimlerini tam olarak karşılamaktadır.
@@ -21727,7 +21738,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 579. [3D Cylinder Carts - TurboSquid 1309402](https://www.turbosquid.com/3d-models/3d-cylinder-carts-1309402)
+### 580. [3D Cylinder Carts - TurboSquid 1309402](https://www.turbosquid.com/3d-models/3d-cylinder-carts-1309402)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü, sanayi tipi gaz tüplerini taşımak için tasarlanmış çoklu tüp taşıma arabasının bir CAD modelidir; referans ürüne kıyasla daha büyük kapasiteli ve farklı bir konfigürasyona sahip olsa da endüstriyel taşıma amacı aynıdır.
@@ -21738,7 +21749,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 580. [Fairbanks Morse Engine Internship June-August 2018 - Joe Dziekan](https://joedziekan.github.io/FairbanksMorseEngine3/)
+### 581. [Fairbanks Morse Engine Internship June-August 2018 - Joe Dziekan](https://joedziekan.github.io/FairbanksMorseEngine3/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi tüp taşıma sisteminin işlevsel gereksinimlerini karşılayan üç boyutlu bir CAD modelidir.
@@ -21749,7 +21760,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 581. [DE-12 Heavy Duty Oxygen Cylinder Cart - FREE Shipping](https://www.rehabmart.com/product/de12-heavy-duty-oxygen-cylinder-cart-33726.html)
+### 582. [DE-12 Heavy Duty Oxygen Cylinder Cart - FREE Shipping](https://www.rehabmart.com/product/de12-heavy-duty-oxygen-cylinder-cart-33726.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüplerini güvenle taşımak için tasarlanmış, tekerlekli ve yapısal olarak uygun bir taşıma arabasının CAD modelidir.
@@ -21760,7 +21771,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 582. [Hand Truck 03 3D Model - TurboSquid 2186862](https://www.turbosquid.com/3d-models/hand-truck-03-3d-model-2186862)
+### 583. [Hand Truck 03 3D Model - TurboSquid 2186862](https://www.turbosquid.com/3d-models/hand-truck-03-3d-model-2186862)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel tip gaz tüpü taşıma arabasının yapısal iskeletini ve tekerlek mekanizmasını detaylandıran profesyonel bir CAD modelidir.
@@ -21771,7 +21782,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 583. [3D Hand Truck 09 Model - TurboSquid 2242938](https://www.turbosquid.com/3d-models/3d-hand-truck-09-model-2242938)
+### 584. [3D Hand Truck 09 Model - TurboSquid 2242938](https://www.turbosquid.com/3d-models/3d-hand-truck-09-model-2242938)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma arabasının tekerlek ve taban detaylarını gösteren yüksek kaliteli bir CAD tel kafes (wireframe) modelidir.
@@ -21782,7 +21793,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 584. [Gas Cylinder Trolley with Chain Link Heavy Duty](https://www.taikin.com.my/products/gas-cylinder-trolley-with-chain-link-heavy-duty-重-型-链-条-式-气-瓶-车-troli-silinder-gas-dengan-rantai-pautan)
+### 585. [Gas Cylinder Trolley with Chain Link Heavy Duty](https://www.taikin.com.my/products/gas-cylinder-trolley-with-chain-link-heavy-duty-重-型-链-条-式-气-瓶-车-troli-silinder-gas-dengan-rantai-pautan)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, zincirli emniyet kilidi ve iki tekerlekli yapısı ile endüstriyel tip gaz tüpü taşıma arabası standartlarına tam uyum sağlamaktadır.
@@ -21793,7 +21804,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 585. [MAGLINER, Hand Truck - 407ZG6|HMK116G14--------V - Grainger](https://www.grainger.com/product/MAGLINER-Hand-Truck-407ZG6)
+### 586. [MAGLINER, Hand Truck - 407ZG6|HMK116G14--------V - Grainger](https://www.grainger.com/product/MAGLINER-Hand-Truck-407ZG6)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Magliner marka ürün, sanayi tipi gaz tüplerini taşımak için tasarlanmış, gerekli güvenlik standartlarını ve endüstriyel taşıma kriterlerini karşılayan bir el arabasıdır.
@@ -21804,7 +21815,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 586. [Magliner Aluminium Hand Truck with Double Loop Handle 125BG1830](https://www.doverco.ca/product/D01_MatHand/D01_MatHand_Mglnr/D401667)
+### 587. [Magliner Aluminium Hand Truck with Double Loop Handle 125BG1830](https://www.doverco.ca/product/D01_MatHand/D01_MatHand_Mglnr/D401667)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Magliner marka ürün, endüstriyel gaz tüplerini taşımak için tasarlanmış, emniyet gereksinimlerini karşılayan profesyonel ve eşdeğer bir taşıma sistemidir.
@@ -21815,7 +21826,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 587. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/pipe-rack-15)
+### 588. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/pipe-rack-15)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerinin güvenli taşınması için tasarlanmış, zincirli veya benzeri emniyet mekanizmalarına sahip, işlevsel bir atölye taşıma arabasının teknik CAD modelini temsil etmektedir.
@@ -21826,7 +21837,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 588. [DYRABREST 2-Tier Welding Cart Portable Rolling Welding Cart India | Ubuy](https://www.ubuy.co.in/product/7SZVC8T42-2-tier-welding-cart-portable-rolling-welding-cart-trolley-workshop-organizer-heavy-duty-mig-tig-arc-welder-plasma-cutter-cart-with-gas-cylinders)
+### 589. [DYRABREST 2-Tier Welding Cart Portable Rolling Welding Cart India | Ubuy](https://www.ubuy.co.in/product/7SZVC8T42-2-tier-welding-cart-portable-rolling-welding-cart-trolley-workshop-organizer-heavy-duty-mig-tig-arc-welder-plasma-cutter-cart-with-gas-cylinders)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, endüstriyel gaz tüplerini güvenli bir şekilde taşımak ve depolamak için zincirli emniyet kilidi, tekerlekli mekanizma ve çelik konstrüksiyon gibi temel gereksinimleri karşılayan profesyonel bir tüp taşıma arabasıdır.
@@ -21837,7 +21848,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 589. [YESWELDER 3-Layer Welding Cart for TIG MIG Welder and Plasma Cutter, Tilt-Table Large Storage ...](https://www.amazon.ca/YESWELDER-3-Layer-Welding-Tilt-Table-Storage/dp/B0C6PPTP7W)
+### 590. [YESWELDER 3-Layer Welding Cart for TIG MIG Welder and Plasma Cutter, Tilt-Table Large Storage ...](https://www.amazon.ca/YESWELDER-3-Layer-Welding-Tilt-Table-Storage/dp/B0C6PPTP7W)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini zincirli emniyet kilidiyle sabitleyen, tekerlekli ve kaynaklı çelik yapıda olması nedeniyle istenen teknik gereksinimleri karşılayan endüstriyel bir tasarım modelidir.
@@ -21848,7 +21859,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 590. [Magliner Handle Latch and Lock Assembly for Gemini Sr./Jr. Convertible ...](https://www.digitalbuyer.com/magliner-handle-latch-and-lock-assembly-for-gemini-sr-jr-convertible-hand-trucks.html)
+### 591. [Magliner Handle Latch and Lock Assembly for Gemini Sr./Jr. Convertible ...](https://www.digitalbuyer.com/magliner-handle-latch-and-lock-assembly-for-gemini-sr-jr-convertible-hand-trucks.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma arabalarında kullanılan profesyonel bir sabitleme ve kilitleme mekanizması detayını göstermektedir; teknik gereksinimlerle tam uyumludur.
@@ -21859,7 +21870,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 591. [Hand Truck Cart 1/64・ STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/art/hand-truck-cart-1-64)
+### 592. [Hand Truck Cart 1/64・ STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/art/hand-truck-cart-1-64)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi tüp taşıma gereksinimlerini karşılayan standart bir el arabasının CAD modelidir ve referans ürünle aynı işlevsel amacı taşımaktadır.
@@ -21870,7 +21881,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 592. [Welding Cart Plans DXF PDF | DIY Laser Cut Gas Cylinder Trolley ...](https://www.etsy.com/au/listing/4487353566/welding-cart-plans-dxf-pdf-diy-laser-cut)
+### 593. [Welding Cart Plans DXF PDF | DIY Laser Cut Gas Cylinder Trolley ...](https://www.etsy.com/au/listing/4487353566/welding-cart-plans-dxf-pdf-diy-laser-cut)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüpü taşımaya yönelik, tekerlekli ve tüp sabitleme mekanizması içeren endüstriyel bir taşıma arabasının CAD modelidir ve belirtilen gereksinimleri tam olarak karşılamaktadır.
@@ -21881,7 +21892,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 593. [Tilt-Back Cylinder Hand Truck, Holds 1 Cylinder, 20 in dia, 12 in ...](https://www.serieswrench.com/product/tilt-back-cylinder-hand-truck-holds-1-cylinder-20-in-dia-12-in-pneumatic-wheels/)
+### 594. [Tilt-Back Cylinder Hand Truck, Holds 1 Cylinder, 20 in dia, 12 in ...](https://www.serieswrench.com/product/tilt-back-cylinder-hand-truck-holds-1-cylinder-20-in-dia-12-in-pneumatic-wheels/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, üzerinde büyük bir kriyojenik/gaz tankı bulunan ve benzer üç tekerlekli şasi tasarımına sahip işlevsel bir tüp taşıma arabasını göstermektedir.
@@ -21892,7 +21903,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 594. [Justrite Double Cylinder Hand Truck with Hoist Ring 10.5 in. Pneumatic ...](https://www.fishersci.com/shop/products/double-cylinder-hand-truck-hoist-ring-5/19085756)
+### 595. [Justrite Double Cylinder Hand Truck with Hoist Ring 10.5 in. Pneumatic ...](https://www.fishersci.com/shop/products/double-cylinder-hand-truck-hoist-ring-5/19085756)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, kullanıcının talep ettiği sanayi tipi gaz tüplerini güvenle taşımak için tasarlanmış, emniyet kemerli, çok tekerlekli ve kaynaklı çelik konstrüksiyona sahip profesyonel bir taşıma arabasıdır.
@@ -21903,7 +21914,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 595. [Contenedores SketchUp Modelos para Descargar | TurboSquid](https://www.turbosquid.com/es/3d-model/industrial-container/skp)
+### 596. [Contenedores SketchUp Modelos para Descargar | TurboSquid](https://www.turbosquid.com/es/3d-model/industrial-container/skp)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki aday ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, çelik iskelet ve tekerlekli yapısı ile talep edilen teknik gereksinimleri tam olarak karşılayan bir endüstriyel tüp taşıma arabasıdır.
@@ -21914,7 +21925,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 596. [STL file 1:64 Welding Machine - Ver#1・3D printing design to download・Cults](https://cults3d.com/en/3d-model/various/1-64-welding-machine-ver-1)
+### 597. [STL file 1:64 Welding Machine - Ver#1・3D printing design to download・Cults](https://cults3d.com/en/3d-model/various/1-64-welding-machine-ver-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kaynak makinesi ve gaz tüpünü entegre taşıyan bir düzenek olup, temel işlev ve gereksinimleri karşılayan 3D bir tasarım modelidir.
@@ -21925,7 +21936,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 597. [Steel Heavy Duty Single Cylinder Hand Truck - China Hand Truck and Tool Trolley](https://chinahandtrolley.en.made-in-china.com/product/gXPQkNbMEZru/China-Steel-Heavy-Duty-Single-Cylinder-Hand-Truck.html)
+### 598. [Steel Heavy Duty Single Cylinder Hand Truck - China Hand Truck and Tool Trolley](https://chinahandtrolley.en.made-in-china.com/product/gXPQkNbMEZru/China-Steel-Heavy-Duty-Single-Cylinder-Hand-Truck.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görüntülenen ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan çelik gövde, tekerlekli yapı ve emniyet kilitleme mekanizmasına sahip endüstriyel standartta bir tüp taşıma arabasıdır.
@@ -21936,7 +21947,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 598. [Welding Gas Cylinder Trolley Manufacturers, Suppliers & Exporters in India](https://www.laboratoryinstrumentindia.com/welding-gas-cylinder-trolley)
+### 599. [Welding Gas Cylinder Trolley Manufacturers, Suppliers & Exporters in India](https://www.laboratoryinstrumentindia.com/welding-gas-cylinder-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, istenen özelliklere uygun şekilde tasarlanmış, çoklu tüp taşıma kapasitesine sahip endüstriyel tip bir gaz tüpü taşıma arabasıdır.
@@ -21947,7 +21958,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 599. [SolidWorks tutorial | Design And Assembly of Hand Trolley in SolidWorks | SolidWorks - YouTube](https://www.youtube.com/watch?v=z0wEeEimktc)
+### 600. [SolidWorks tutorial | Design And Assembly of Hand Trolley in SolidWorks | SolidWorks - YouTube](https://www.youtube.com/watch?v=z0wEeEimktc)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, SolidWorks ortamında tasarlanmış, temel gaz tüpü taşıma arabası mekanizmasını ve konstrüksiyonunu içeren bir CAD modelidir.
@@ -21958,7 +21969,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 600. [Cylinder Hand Trucks - Milwaukee Hand Trucks](https://www.milwaukeehandtrucks.com/cylinder-hand-trucks/)
+### 601. [Cylinder Hand Trucks - Milwaukee Hand Trucks](https://www.milwaukeehandtrucks.com/cylinder-hand-trucks/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilidi, kaynaklı çelik gövde ve ergonomik tutamak özelliklerine sahip endüstriyel tip bir tüp taşıma arabasıdır.
@@ -21969,7 +21980,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 601. [Magliner 1,000 lb. Motorized Hand Truck with 13" Aggressive Tread ...](https://www.webstaurantstore.com/magline-mht75cb-1000-lb-motorized-hand-truck-with-aggressive-tread-pneumatic-wheels-and-cylinder-inflatables-plate-36v-800w/546MGMHT75CB.html)
+### 602. [Magliner 1,000 lb. Motorized Hand Truck with 13" Aggressive Tread ...](https://www.webstaurantstore.com/magline-mht75cb-1000-lb-motorized-hand-truck-with-aggressive-tread-pneumatic-wheels-and-cylinder-inflatables-plate-36v-800w/546MGMHT75CB.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki taşıma arabası, sanayi tipi tüplerin güvenle taşınması için gerekli zincirli emniyet kilidi, sağlam çelik yapı ve ergonomik tutamak özelliklerini tam olarak karşılamaktadır.
@@ -21980,7 +21991,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 602. [Twin Gas Cylinder Trolley (WGA019) – My Store](https://mehireuk.com/products/twin-gas-cylinder-trolley-wga019)
+### 603. [Twin Gas Cylinder Trolley (WGA019) – My Store](https://mehireuk.com/products/twin-gas-cylinder-trolley-wga019)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerinin güvenli taşınması için gerekli olan emniyet zinciri, sağlam metal gövde ve tekerlek düzeneği ile teknik gereksinimleri tam olarak karşılayan bir taşıma arabasıdır.
@@ -21991,7 +22002,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 603. [Oxy Acetylene Twin Cylinder Gas Bottle Trolley - WG1267](https://www.alibaba.com/product-detail/Oxy-Acetylene-Twin-Cylinder-Gas-Bottle_60717505114.html)
+### 604. [Oxy Acetylene Twin Cylinder Gas Bottle Trolley - WG1267](https://www.alibaba.com/product-detail/Oxy-Acetylene-Twin-Cylinder-Gas-Bottle_60717505114.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan çelik konstrüksiyon, zincirli emniyet kilidi ve tekerlekli şasi yapısı ile kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -22002,7 +22013,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 604. [3 Double Gas Cylinder Trolley | RB Industrial Equipments - Field Of Material Handling Equipment](https://www.rbmhe.com/rb-204-3-double-gas-cylinder-trolley)
+### 605. [3 Double Gas Cylinder Trolley | RB Industrial Equipments - Field Of Material Handling Equipment](https://www.rbmhe.com/rb-204-3-double-gas-cylinder-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için tasarlanmış, tekerlekli ve güvenlik zinciri mekanizmasına sahip endüstriyel bir tüp taşıma arabasıdır.
@@ -22013,7 +22024,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 605. [Transporting a gas cylinder safely by car – how it works!](https://www.gok-blog.de/en/how-am-i-able-to-transport-a-gas-cylinder-safely-by-car/)
+### 606. [Transporting a gas cylinder safely by car – how it works!](https://www.gok-blog.de/en/how-am-i-able-to-transport-a-gas-cylinder-safely-by-car/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi tüplerin taşınması için tasarlanmış, emniyet kemerli ve tekerlekli yapısı ile kullanıcı gereksinimlerini karşılayan bir CAD modelidir.
@@ -22024,7 +22035,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 606. [VEVOR Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart with 440LBS Static Weight Capacity ...](https://pixiegroup.co.uk/product/vevor-dual-welding-cylinder-cart-oxygen-acetylene-tank-cart-with-440lbs-static-weight-capacity-10-inch-solid-wheels-and-tank-storage-safety-chains-suitable-for-double-12-5-inch-dia-gas-cylinders)
+### 607. [VEVOR Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart with 440LBS Static Weight Capacity ...](https://pixiegroup.co.uk/product/vevor-dual-welding-cylinder-cart-oxygen-acetylene-tank-cart-with-440lbs-static-weight-capacity-10-inch-solid-wheels-and-tank-storage-safety-chains-suitable-for-double-12-5-inch-dia-gas-cylinders)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, talep edilen teknik özelliklere (zincirli emniyet kilidi, çelik kaynaklı gövde ve ergonomik tasarım) tam uyum sağlayan endüstriyel tip bir tüp taşıma arabasıdır.
@@ -22035,7 +22046,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 607. [Oxygen Carts | Oxygen Tank Holders | Cylinder Carts ON SALE](https://www.rehabmart.com/category/Oxygen_Carts.htm)
+### 608. [Oxygen Carts | Oxygen Tank Holders | Cylinder Carts ON SALE](https://www.rehabmart.com/category/Oxygen_Carts.htm)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi tüplerin taşınması için tasarlanmış, tekerlekli, çerçeveli ve emniyet kilitli mekanizmaya sahip profesyonel bir gaz tüpü taşıma arabası CAD modelidir.
@@ -22046,7 +22057,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 608. [Transport Trolleys Collection 3D Model $49 - .3ds .fbx .obj .ma .max ...](https://free3d.com/3d-model/transport-trolleys-collection-6600.html)
+### 609. [Transport Trolleys Collection 3D Model $49 - .3ds .fbx .obj .ma .max ...](https://free3d.com/3d-model/transport-trolleys-collection-6600.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerini taşımak için tasarlanmış, emniyet kayışlı ve tekerlekli, işlevsel bir tüp taşıma arabası modelidir.
@@ -22057,7 +22068,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 609. [Two-wheeled cargo trolley for transporting - Download Free 3D model by ...](https://sketchfab.com/3d-models/two-wheeled-cargo-trolley-for-transporting-c149e818871749f5afcd21ef77224d10)
+### 610. [Two-wheeled cargo trolley for transporting - Download Free 3D model by ...](https://sketchfab.com/3d-models/two-wheeled-cargo-trolley-for-transporting-c149e818871749f5afcd21ef77224d10)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüpü taşıma arabasının temel mekanik yapısına ve fonksiyonel gereksinimlerine sahip bir 3D modelidir.
@@ -22068,7 +22079,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 610. [Amazon.com: Welding Cart,Heavy-Duty 3-Wheel Hand Truck with Triangular ...](https://www.amazon.com/Heavy-Duty-Triangular-Structure-360°Lockable-Reinforced/dp/B0GFCBFDSB)
+### 611. [Amazon.com: Welding Cart,Heavy-Duty 3-Wheel Hand Truck with Triangular ...](https://www.amazon.com/Heavy-Duty-Triangular-Structure-360°Lockable-Reinforced/dp/B0GFCBFDSB)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, iki tüp taşıma kapasiteli ve emniyet zincirli benzer bir gaz tüpü taşıma arabasını göstermektedir.
@@ -22079,7 +22090,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 611. [Cylinder Trolley](https://sunlightgas.in/index.html)
+### 612. [Cylinder Trolley](https://sunlightgas.in/index.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürünle neredeyse aynı mekanik yapıya ve işlevselliğe sahip, endüstriyel tüp taşıma arabasını gerçek kullanım senaryosunda göstermektedir.
@@ -22090,7 +22101,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 612. [Produkte zum Gasflaschenhandling online kaufen | DENIOS](https://www.denios.de/shop/gefahrstoffhandling/gasflaschenhandling/)
+### 613. [Produkte zum Gasflaschenhandling online kaufen | DENIOS](https://www.denios.de/shop/gefahrstoffhandling/gasflaschenhandling/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görseldeki ürün, referans gaz silindiri taşıma arabasıyla aynı mekanik tasarıma sahip olup, endüstriyel tüp taşıma amaçlı tam uyumlu bir varyasyondur.
@@ -22101,7 +22112,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 613. [Jh-mech Gas Cylinder Cart - Durable, High-Capacity Trolley](https://www.alibaba.com/product-detail/JH-Mech-Gas-Cylinder-Cart-With_1601061568037.html)
+### 614. [Jh-mech Gas Cylinder Cart - Durable, High-Capacity Trolley](https://www.alibaba.com/product-detail/JH-Mech-Gas-Cylinder-Cart-With_1601061568037.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görseldeki aday ürün, referans gaz tüpü arabasıyla aynı fonksiyona, tekerlek konfigürasyonuna ve emniyet kilidi tasarımına sahip endüstriyel tip bir taşıma arabasıdır.
@@ -22112,7 +22123,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 614. [3d argon oxygen model](https://www.turbosquid.com/3d-models/3d-argon-oxygen-model/888819)
+### 615. [3d argon oxygen model](https://www.turbosquid.com/3d-models/3d-argon-oxygen-model/888819)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, üzerinde gaz tüpleri ve kaynak hortumları bulunan farklı bir tüp arabası konfigürasyonunu göstermektedir.
@@ -22123,7 +22134,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 615. [Amazon.com: PPOIUYK Cylinder Tank Holder Welding Steel Gas Cylinder ...](https://www.amazon.com/Cylinder-Lightweight-Transportation-Capacity-Organizer/dp/B0DP7CBWJX)
+### 616. [Amazon.com: PPOIUYK Cylinder Tank Holder Welding Steel Gas Cylinder ...](https://www.amazon.com/Cylinder-Lightweight-Transportation-Capacity-Organizer/dp/B0DP7CBWJX)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referans ürünle aynı işlevi gören, zincirli emniyet kilitli ve tekerlekli standart bir endüstriyel tüp taşıma arabasını göstermektedir.
@@ -22134,7 +22145,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 616. [Amazon.com: YOHKOH Oxygen Tank Cart, Heavy-Duty Dual Welding Cylinder ...](https://www.amazon.com/YOHKOH-Heavy-Duty-Triangular-Stability-Ergonomic/dp/B0GJ3TY3VQ)
+### 617. [Amazon.com: YOHKOH Oxygen Tank Cart, Heavy-Duty Dual Welding Cylinder ...](https://www.amazon.com/YOHKOH-Heavy-Duty-Triangular-Stability-Ergonomic/dp/B0GJ3TY3VQ)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, gaz tüplerini güvenle taşımak için tasarlanmış farklı bir konfigürasyona sahip eşdeğer bir tüp arabasıdır.
@@ -22145,7 +22156,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 617. [5 Key Benefits of Cylinder Trolleys for Efficient Gas Cylinder Handling](https://shubhamengineerings.com/blog/cylinder-trolley/)
+### 618. [5 Key Benefits of Cylinder Trolleys for Efficient Gas Cylinder Handling](https://shubhamengineerings.com/blog/cylinder-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referans ürünle aynı fonksiyona sahip, zincirli emniyet kilitli ve çok tekerlekli bir gaz tüpü taşıma arabasını göstermektedir.
@@ -22156,7 +22167,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 618. [Metal Tüp taşıma arabası | Endüstri çelik yapı ve inşaat ürünleri](https://www.endustricelik.com/tekerlekli-sanayi-oksijen-tupu-metal-tasima-el-arabasi-arabalari-fiyatlari/)
+### 619. [Metal Tüp taşıma arabası | Endüstri çelik yapı ve inşaat ürünleri](https://www.endustricelik.com/tekerlekli-sanayi-oksijen-tupu-metal-tasima-el-arabasi-arabalari-fiyatlari/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan çelik konstrüksiyonu, tekerlek sistemini ve ergonomik tutamağı sağlayan standart bir tüp taşıma arabası modelidir.
@@ -22167,7 +22178,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 619. [VEVOR Welding Cart, 3-Tier Welder Cart Heavy Duty with 400Lbs Static ...](https://www.amazon.ca/VEVOR-Welding-Cart-3-Tier-Capacity/dp/B0C84DHTNB)
+### 620. [VEVOR Welding Cart, 3-Tier Welder Cart Heavy Duty with 400Lbs Static ...](https://www.amazon.ca/VEVOR-Welding-Cart-3-Tier-Capacity/dp/B0C84DHTNB)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma işlevini yerine getiren, güvenlik zincirleri ve tekerlekli yapısıyla gereksinimleri karşılayan endüstriyel bir kaynakçı taşıma arabası varyasyonudur.
@@ -22178,7 +22189,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 620. [Cylinder Loading Cart – Strong Hand Europe](https://stronghand.eu/products/cylinder-loading-cart)
+### 621. [Cylinder Loading Cart – Strong Hand Europe](https://stronghand.eu/products/cylinder-loading-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenle taşımak üzere tasarlanmış, zincirli veya kemerli emniyet kilitli, tekerlekli profesyonel tüp taşıma arabalarıdır.
@@ -22189,7 +22200,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 621. [Magliner Appliance Hand Truck - Warequip : Warequip](https://warequip.com.au/product/magliner-appliance-hand-truck/)
+### 622. [Magliner Appliance Hand Truck - Warequip : Warequip](https://warequip.com.au/product/magliner-appliance-hand-truck/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, Magliner markasına ait endüstriyel standartlarda farklı bir gaz tüpü taşıma arabası modelini göstermektedir ve temel işlevleri karşılamaktadır.
@@ -22200,7 +22211,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 622. [GasCaddy Twin E-Size Cylinder Trolley - Arc-i Welding Industries](https://www.weld.com.au/product/gascaddy-twin-e-size-cylinder-trolley/)
+### 623. [GasCaddy Twin E-Size Cylinder Trolley - Arc-i Welding Industries](https://www.weld.com.au/product/gascaddy-twin-e-size-cylinder-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış farklı bir markaya ait aynı işlev ve formda çalışan bir tüp arabası varyasyonudur.
@@ -22211,7 +22222,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 623. [Industrial-Strength Acetylene Oxygen Cylinder Trolley for Construction ...](https://lylishan.en.made-in-china.com/product/WmUrEdsCfycM/China-Industrial-Strength-Acetylene-Oxygen-Cylinder-Trolley-for-Construction-Crews.html)
+### 624. [Industrial-Strength Acetylene Oxygen Cylinder Trolley for Construction ...](https://lylishan.en.made-in-china.com/product/WmUrEdsCfycM/China-Industrial-Strength-Acetylene-Oxygen-Cylinder-Trolley-for-Construction-Crews.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, üzerinde gaz tüpü bulunan farklı bir renkteki gaz tüpü taşıma arabasıdır.
@@ -22222,7 +22233,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 624. [Sealey Welding Bottle Trolley with Pneumatic Tyres - 2 Bottle ST28P](https://www.diy.com/departments/sealey-welding-bottle-trolley-with-pneumatic-tyres-2-bottle-st28p/5054630202520_BQ.prd)
+### 625. [Sealey Welding Bottle Trolley with Pneumatic Tyres - 2 Bottle ST28P](https://www.diy.com/departments/sealey-welding-bottle-trolley-with-pneumatic-tyres-2-bottle-st28p/5054630202520_BQ.prd)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, endüstriyel standartlara uygun, çift tüp taşıma kapasiteli ve emniyet zincirli benzer bir gaz tüpü arabasını başarıyla temsil etmektedir.
@@ -22233,7 +22244,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 625. [YC Oxygen-Acetylene Cart TY30 – Durable Cylinder Transport Cart for 40L ...](https://www.proairductus.com/Gas-cylinder-trolley/1030964-yc-oxygen-acetylene-cart-ty30-dimensions-1400450350mm-suitable-for-40l-single-cylinder-1-unit.html)
+### 626. [YC Oxygen-Acetylene Cart TY30 – Durable Cylinder Transport Cart for 40L ...](https://www.proairductus.com/Gas-cylinder-trolley/1030964-yc-oxygen-acetylene-cart-ty30-dimensions-1400450350mm-suitable-for-40l-single-cylinder-1-unit.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, iki tüp taşıma kapasiteli ve destek tekerlekli yapısıyla ilk görseldeki gaz tüpü arabası tasarımının işlevsel ve benzer bir varyasyonudur.
@@ -22244,7 +22255,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 626. [Dual Welding Cylinder Cart - Oxygen Acetylene Tank Cart with 10" Wheels ...](https://www.walmart.com/ip/eavy-Duty-Dual-Welding-Cylinder-Cart-Oxygen-Acetylene-Tank-Carrier-10-Solid-Rubber-Wheels-Stable-Transport-Gas-Tanks-Industrial-Workshop-Use-400-lb-C/17271602366)
+### 627. [Dual Welding Cylinder Cart - Oxygen Acetylene Tank Cart with 10" Wheels ...](https://www.walmart.com/ip/eavy-Duty-Dual-Welding-Cylinder-Cart-Oxygen-Acetylene-Tank-Carrier-10-Solid-Rubber-Wheels-Stable-Transport-Gas-Tanks-Industrial-Workshop-Use-400-lb-C/17271602366)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel tüp taşımacılığına uygun, emniyet zincirli ve iki tekerlekli şasi yapısıyla referans ürünün işlevsel bir varyasyonudur.
@@ -22255,7 +22266,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 627. [Buy Welding Cylinder Hand Truck - 46-Inch High by 28-Inch Wide - Dual ...](https://www.desertcart.in/products/630401373-welding-cylinder-hand-truck-46-inch-high-by-28-inch-wide-dual-handle-bars-tool-box-solid-rubber-wheels-300-lbs-capacity-for-welding-cylinder-transport)
+### 628. [Buy Welding Cylinder Hand Truck - 46-Inch High by 28-Inch Wide - Dual ...](https://www.desertcart.in/products/630401373-welding-cylinder-hand-truck-46-inch-high-by-28-inch-wide-dual-handle-bars-tool-box-solid-rubber-wheels-300-lbs-capacity-for-welding-cylinder-transport)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, iki büyük tekerlekli, zincirli emniyet kilitli ve sanayi tipi tüplerin taşınması için tasarlanmış standart bir gaz silindiri taşıma arabasıdır.
@@ -22266,7 +22277,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 628. [Primeweld TIG325X Welding Cart Kit | All-A-Cart.com](https://www.all-a-cart.com/product-page/primeweld-tig325x-welding-cart-kit)
+### 629. [Primeweld TIG325X Welding Cart Kit | All-A-Cart.com](https://www.all-a-cart.com/product-page/primeweld-tig325x-welding-cart-kit)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış farklı bir şasi yapısına sahip ancak aynı işlevi gören alternatif bir CAD modelidir.
@@ -22277,7 +22288,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 629. [Platform Truck Puncture Proof Stainless Steel Gas Cylinder Cart Trolley ...](https://www.desertcart.in/products/205562639-platform-truck-puncture-proof-stainless-steel-gas-cylinder-cart-trolley)
+### 630. [Platform Truck Puncture Proof Stainless Steel Gas Cylinder Cart Trolley ...](https://www.desertcart.in/products/205562639-platform-truck-puncture-proof-stainless-steel-gas-cylinder-cart-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 92` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini güvenle taşımak için tasarlanmış, tekerlek ve emniyet zinciri gibi temel gereksinimleri karşılayan eşdeğer bir tüp arabası modelidir.
@@ -22288,7 +22299,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 630. [SAFTCART WELDING CYLINDER HAND TRUCK, 2 CYLINDER CAPACITY, 250 LB LOAD ...](https://www.grainger.ca/en/product/CYLINDER-HAND-TRUCK-6-1-2-IN-OD-250-LB/p/WWG5WXD3)
+### 631. [SAFTCART WELDING CYLINDER HAND TRUCK, 2 CYLINDER CAPACITY, 250 LB LOAD ...](https://www.grainger.ca/en/product/CYLINDER-HAND-TRUCK-6-1-2-IN-OD-250-LB/p/WWG5WXD3)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun, iki tüp taşıma kapasiteli ve emniyet zincirli benzer bir gaz tüpü arabasını göstermektedir.
@@ -22299,7 +22310,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 631. [Dual Gas Cylinder Hand Truck H-3193 - ULINE](https://www.uline.com/Product/Detail/H-3193/Hand-Trucks/Dual-Gas-Cylinder-Hand-Truck)
+### 632. [Dual Gas Cylinder Hand Truck H-3193 - ULINE](https://www.uline.com/Product/Detail/H-3193/Hand-Trucks/Dual-Gas-Cylinder-Hand-Truck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referans ürüne kıyasla çift tüp taşıma kapasitesine sahip ancak temel gaz tüpü taşıma arabası işlevini ve zincirli emniyet kilidi tasarımını tam olarak karşılamaktadır.
@@ -22310,7 +22321,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 632. [Welding 3D models - Sketchfab](https://sketchfab.com/tags/welding)
+### 633. [Welding 3D models - Sketchfab](https://sketchfab.com/tags/welding)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış farklı bir konfigürasyona sahip bir tüp arabası 3D modeli/varyasyonudur.
@@ -22321,7 +22332,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 633. [Dual Gas Cylinder Cart - Pneumatic Wheels - Integrated Welding Systems and Professional Metal ...](https://www.weldcraftium.com/product/dual-gas-cylinder-cart-pneumatic-wheels/)
+### 634. [Dual Gas Cylinder Cart - Pneumatic Wheels - Integrated Welding Systems and Professional Metal ...](https://www.weldcraftium.com/product/dual-gas-cylinder-cart-pneumatic-wheels/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartlara uygun, iki tekerlekli ve emniyet zincirli bir gaz tüpü taşıma arabası olup kullanıcı gereksinimlerini başarıyla karşılamaktadır.
@@ -22332,7 +22343,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 634. [Vestil Welding Cylinder Cart Pneumatic Wheels 34-1/4 x 23 x 66-3/8](https://www.globalindustrial.com/p/welding-cylinder-cart-pneumatic-wheels-33-1-4-x-23-1-16-x-66-1-2)
+### 635. [Vestil Welding Cylinder Cart Pneumatic Wheels 34-1/4 x 23 x 66-3/8](https://www.globalindustrial.com/p/welding-cylinder-cart-pneumatic-wheels-33-1-4-x-23-1-16-x-66-1-2)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tüp taşıma işlevini yerine getiren farklı bir tasarıma sahip tüp arabasıdır.
@@ -22343,7 +22354,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 635. [TY140B Easy Fold - Down Oxy Acetylene Trolley With Protection Chain Cylinder Hand Truck Load ...](https://www.drumhandlingequipments.com/sale-12954209-ty140b-easy-fold-down-oxy-acetylene-trolley-with-protection-chain-cylinder-hand-truck-load-capacity-.html)
+### 636. [TY140B Easy Fold - Down Oxy Acetylene Trolley With Protection Chain Cylinder Hand Truck Load ...](https://www.drumhandlingequipments.com/sale-12954209-ty140b-easy-fold-down-oxy-acetylene-trolley-with-protection-chain-cylinder-hand-truck-load-capacity-.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, referans ürünle aynı tasarıma sahip endüstriyel tip gaz tüpü taşıma arabasını üzerinde tüp takılı halde tam olarak göstermektedir.
@@ -22354,7 +22365,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 636. [Hand Truck Plans](https://www.wcwelding.com/hand-truck-plans.html)
+### 637. [Hand Truck Plans](https://www.wcwelding.com/hand-truck-plans.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, istenen sanayi tipi gaz tüpü taşıma arabasının teknik çizimini ve montaj detaylarını içeren bir CAD modelidir.
@@ -22365,7 +22376,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 637. [Magliner Combo and C-Stand Cart - MAG-10CS-COMBO](https://www.filmcarts.co.uk/magliner-combo-and-c-stand-cart---mag-10cs-combo-583-p.asp)
+### 638. [Magliner Combo and C-Stand Cart - MAG-10CS-COMBO](https://www.filmcarts.co.uk/magliner-combo-and-c-stand-cart---mag-10cs-combo-583-p.asp)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel tip gaz tüplerini taşımak için tasarlanmış, zincirli emniyet kilitlerine sahip ve ergonomik yapıdaki standart taşıma arabalarını temsil etmektedir.
@@ -22376,7 +22387,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 638. [Offshore Gas Cylinder Rack CAD Model - 3D CAD Browser](https://www.3dcadbrowser.com/3d-model/offshore-gas-cylinder-rack)
+### 639. [Offshore Gas Cylinder Rack CAD Model - 3D CAD Browser](https://www.3dcadbrowser.com/3d-model/offshore-gas-cylinder-rack)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerini taşımak için tasarlanmış bir taşıma arabasının CAD modelidir ve belirtilen güvenlik ve fonksiyonel gereksinimleri karşılayan endüstriyel bir yapıdadır.
@@ -22387,7 +22398,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 639. [Magliner Junior Detachable Clip-On Deck](https://www.handtrucksdirect.co.uk/magliner-junior-detachable-clip-on-deck-263-p.asp)
+### 640. [Magliner Junior Detachable Clip-On Deck](https://www.handtrucksdirect.co.uk/magliner-junior-detachable-clip-on-deck-263-p.asp)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüpü taşıma arabasının CAD modelini temsil etmekte olup, zincirli emniyet kilidi ve tekerlekli yapısı ile kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -22398,7 +22409,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 640. [Cylinder Transporter](https://na.bhs1.com/cylinder-transporters.html)
+### 641. [Cylinder Transporter](https://na.bhs1.com/cylinder-transporters.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenli taşımak için tasarlanmış, zincirli emniyet kilitlerine sahip ve atölye kullanımına uygun endüstriyel taşıma sistemleridir.
@@ -22409,7 +22420,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 641. [Magliner Hand Truck Assembly - YouTube](https://www.youtube.com/watch?v=8f3aeQ37JpM)
+### 642. [Magliner Hand Truck Assembly - YouTube](https://www.youtube.com/watch?v=8f3aeQ37JpM)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Magliner marka ürün, talep edilen gaz tüpü taşıma arabası kriterlerini ve endüstriyel standartları tam olarak karşılayan bir eşdeğerdir.
@@ -22420,7 +22431,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 642. [Industrial Welding Cylinder Cart CAD Model STEP DXF SLDPRT 3D model ...](https://www.cgtrader.com/3d-models/industrial/tool/industrial-welding-cylinder-cart-cad-design-files)
+### 643. [Industrial Welding Cylinder Cart CAD Model STEP DXF SLDPRT 3D model ...](https://www.cgtrader.com/3d-models/industrial/tool/industrial-welding-cylinder-cart-cad-design-files)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, sanayi tipi gaz tüplerini taşımak için zincirli emniyet kilidi ve tekerlekli sisteme sahip profesyonel bir endüstriyel CAD tasarım paketidir.
@@ -22431,7 +22442,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 643. [Welding Trolley - T100 Weldclass WC-06235](https://www.nationalwelding.com.au/welding-trolley-t100-weldclass-wc-06235)
+### 644. [Welding Trolley - T100 Weldclass WC-06235](https://www.nationalwelding.com.au/welding-trolley-t100-weldclass-wc-06235)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de gaz tüplerini taşımak için tasarlanmış endüstriyel taşıma arabalarıdır, ancak aday ürün kaynak makinesi sehpası olarak da kullanılabilen çok raflı bir varyasyondur.
@@ -22442,7 +22453,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 644. [Hand Truck - 3D Model by hdpoly](https://www.renderhub.com/hdpoly/hand-truck)
+### 645. [Hand Truck - 3D Model by hdpoly](https://www.renderhub.com/hdpoly/hand-truck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, kullanıcı gereksinimlerini karşılayan endüstriyel tip gaz tüpü taşıma arabasının üç boyutlu tel kafes (wireframe) CAD modelidir.
@@ -22453,7 +22464,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 645. [Hand Truck 3D Model $28 - .max .3ds .c4d .lwo .ma .obj .xsi - Free3D](https://free3d.com/3d-model/hand-truck-3704.html)
+### 646. [Hand Truck 3D Model $28 - .max .3ds .c4d .lwo .ma .obj .xsi - Free3D](https://free3d.com/3d-model/hand-truck-3704.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüplerinin taşınması için tasarlanmış standart bir el arabasının yüksek kaliteli 3D CAD modelini temsil etmektedir.
@@ -22464,7 +22475,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 646. [3D Hand Truck 07 Model - TurboSquid 2241082](https://www.turbosquid.com/3d-models/3d-hand-truck-07-model-2241082)
+### 647. [3D Hand Truck 07 Model - TurboSquid 2241082](https://www.turbosquid.com/3d-models/3d-hand-truck-07-model-2241082)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel tüp taşıma arabasının üç tekerlekli yapısını ve temel mekanik konfigürasyonunu detaylı olarak gösteren bir CAD modelidir.
@@ -22475,7 +22486,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 647. [Welding Equipment - 3D model by GP Strategies (@ckaplan) [0cb0ff5] - Sketchfab](https://sketchfab.com/3d-models/welding-equipment-0cb0ff5f048948319e73255ad0464fab)
+### 648. [Welding Equipment - 3D model by GP Strategies (@ckaplan) [0cb0ff5] - Sketchfab](https://sketchfab.com/3d-models/welding-equipment-0cb0ff5f048948319e73255ad0464fab)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüpleri ve kaynak makinesi taşıma kapasitesine sahip 3 boyutlu bir tüp arabası modeli sunmaktadır.
@@ -22486,7 +22497,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 648. [Steel Dolly Frame - Arran Access International](https://www.arranaccess.com/product/steel-dolly-frame-trolley/)
+### 649. [Steel Dolly Frame - Arran Access International](https://www.arranaccess.com/product/steel-dolly-frame-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara tam uygun, çift tüp kapasiteli ve emniyet zincirli benzer bir çelik gaz silindiri taşıma arabasıdır.
@@ -22497,7 +22508,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 649. [Oxygen Cylinder Transport Cart for 60 D/E (4.38" DIA) Style Cylinders ...](https://www.fwfmedicalproducts.com/oxygen-cylinder-transport-cart-for-60-d-or-e-4-38-dia-style-oxygen-cylinders/)
+### 650. [Oxygen Cylinder Transport Cart for 60 D/E (4.38" DIA) Style Cylinders ...](https://www.fwfmedicalproducts.com/oxygen-cylinder-transport-cart-for-60-d-or-e-4-38-dia-style-oxygen-cylinders/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Her iki sistem de sanayi tipi gaz tüplerinin güvenle taşınması için tasarlanmış çelik konstrüksiyonlu endüstriyel taşıma ekipmanlarıdır.
@@ -22508,7 +22519,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 650. [🍾 Propane Gas Bottle 3D Model – High-Poly Game Ready・ STL File for 3D ...](https://cults3d.com/en/3d-model/various/propane-gas-bottle-3d-model-high-poly-game-ready)
+### 651. [🍾 Propane Gas Bottle 3D Model – High-Poly Game Ready・ STL File for 3D ...](https://cults3d.com/en/3d-model/various/propane-gas-bottle-3d-model-high-poly-game-ready)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun bir gaz tüpü taşıma arabasının 3D modellemesini temsil etmektedir ve talep edilen güvenlik donanımlarıyla tam uyumludur.
@@ -22519,7 +22530,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 651. [Welding Cart with Drawers- Heavy Duty Storage Cart for Mig Tig Welder ...](https://www.walmart.com/ip/Welding-Cart-with-Drawers-Heavy-Duty-Storage-Cart-for-Mig-Tig-Welder-Plasma-Cutting-Machine-4-Drawers-2-Tier-Shelf-with-Tank-Storage-Black/2234860541)
+### 652. [Welding Cart with Drawers- Heavy Duty Storage Cart for Mig Tig Welder ...](https://www.walmart.com/ip/Welding-Cart-with-Drawers-Heavy-Duty-Storage-Cart-for-Mig-Tig-Welder-Plasma-Cutting-Machine-4-Drawers-2-Tier-Shelf-with-Tank-Storage-Black/2234860541)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referans üründeki temel gaz tüpü taşıma fonksiyonunu, güvenlik zincirini ve tekerlekli yapıyı kaynak makinesi taşıma platformu ile birleştiren endüstriyel bir atölye arabasıdır.
@@ -22530,7 +22541,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 652. [STAIR CLIMBER GAS CYLINDER HAND TRUCK CART TROLLEY SINGLE HANDLE 3D ...](https://www.cgtrader.com/3d-models/vehicle/truck/stair-climber-gas-cylinder-hand-truck-cart-trolley-single-handle)
+### 653. [STAIR CLIMBER GAS CYLINDER HAND TRUCK CART TROLLEY SINGLE HANDLE 3D ...](https://www.cgtrader.com/3d-models/vehicle/truck/stair-climber-gas-cylinder-hand-truck-cart-trolley-single-handle)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüplerini taşımak için tasarlanmış, emniyet kelepçeli ve üç tekerlekli sistem ile kullanıcı gereksinimlerini karşılayan endüstriyel bir taşıma arabası CAD modelidir.
@@ -22541,7 +22552,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 653. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/trolley-to-transport-oil-1)
+### 654. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/trolley-to-transport-oil-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, çoklu sanayi tipi gaz tüplerini taşımak üzere tasarlanmış, tekerlekli ve emniyet tertibatlı endüstriyel bir taşıma arabasının CAD modelidir.
@@ -22552,7 +22563,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 654. [Gas Cylinder Hand Trucks & Welding Hand Trucks - Hand Trucks R Us](https://www.handtrucksrus.com/Cylinder-Hand-Trucks.aspx)
+### 655. [Gas Cylinder Hand Trucks & Welding Hand Trucks - Hand Trucks R Us](https://www.handtrucksrus.com/Cylinder-Hand-Trucks.aspx)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referans ürünle aynı amaca hizmet eden endüstriyel tip çift tüp taşıma arabasını göstermektedir ancak çift silindirli ve farklı bir şasi konfigürasyonuna sahiptir.
@@ -22563,7 +22574,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 655. [Welding gas cylinder cart | Dual cylinder welding cart, Gas cylinder ...](https://tr.pinterest.com/pin/419327415305652211/)
+### 656. [Welding gas cylinder cart | Dual cylinder welding cart, Gas cylinder ...](https://tr.pinterest.com/pin/419327415305652211/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki aday ürün, endüstriyel gaz tüplerini güvenli taşımak için tasarlanmış, tekerlekli yapısı ve gövde sabitleme mekanizması ile talep edilen teknik gereksinimleri karşılayan profesyonel bir taşıma arabasıdır.
@@ -22574,7 +22585,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 656. [Lifting Equipment Australia | East West Engineering. Products tagged ...](https://www.lifting-equipment.com.au/gas-cylinder-trolley-3)
+### 657. [Lifting Equipment Australia | East West Engineering. Products tagged ...](https://www.lifting-equipment.com.au/gas-cylinder-trolley-3)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenli bir şekilde taşımak için tasarlanmış, zincirli veya kayışlı emniyet kilitlerine sahip profesyonel taşıma sistemleridir.
@@ -22585,7 +22596,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 657. [Hand Truck Parts Diagram | Diy welding cart plans, Welding cart ideas ...](https://jp.pinterest.com/pin/163607398959183875/)
+### 658. [Hand Truck Parts Diagram | Diy welding cart plans, Welding cart ideas ...](https://jp.pinterest.com/pin/163607398959183875/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma işlevine ek olarak kaynak ekipmanlarını ve aksesuarlarını da barındıran endüstriyel tipte bir atölye taşıma arabası teknik çizimidir ve kullanıcı gereksinimlerini karşılamaktadır.
@@ -22596,7 +22607,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 658. [DAYTON 4ZJ05 Welding Cylinder Hand Truck | 500 lb](https://redasafe.com/sa_ar/dayton-4zj05-welding-cylinder-hand-truck)
+### 659. [DAYTON 4ZJ05 Welding Cylinder Hand Truck | 500 lb](https://redasafe.com/sa_ar/dayton-4zj05-welding-cylinder-hand-truck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, istenen teknik gereksinimleri karşılayan, sanayi tipi tüp taşımaya uygun, zincir emniyetli ve kaynaklı çelik konstrüksiyonlu endüstriyel bir gaz tüpü taşıma arabasıdır.
@@ -22607,7 +22618,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 659. [Harper Trucks 701-86 Series 700 Welding Cylinder Hand Truck - Walmart.com](https://www.walmart.com/ip/Harper-Trucks-701-86-Series-700-Welding-Cylinder-Hand-Truck/15692262)
+### 660. [Harper Trucks 701-86 Series 700 Welding Cylinder Hand Truck - Walmart.com](https://www.walmart.com/ip/Harper-Trucks-701-86-Series-700-Welding-Cylinder-Hand-Truck/15692262)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel tip gaz tüplerini taşımak için gerekli olan çelik gövde, güvenlik zinciri ve ergonomik tutamak gibi temel gereksinimleri tam olarak karşılayan standart bir tüp taşıma arabasıdır.
@@ -22618,7 +22629,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 660. [CAD Engineering](https://usedareus.com/cad-engineering/)
+### 661. [CAD Engineering](https://usedareus.com/cad-engineering/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi tüplerin taşınması için tasarlanmış bir taşıma arabasının CAD modelidir ve temel fonksiyonel gereksinimleri (tüp yuvaları, denge yapısı) karşılamaktadır.
@@ -22629,7 +22640,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 661. [Dual Welding Cylinder Cart with 10" Rubber Wheels, Large Oxygen ...](https://www.walmart.com/ip/Dual-Welding-Cylinder-Cart-10-Rubber-Wheels-Large-Oxygen-Acetylene-Cart-w-Holding-Tray-Safety-Chains-Full-Range-Optimize-Welding-Transport/14193657105)
+### 662. [Dual Welding Cylinder Cart with 10" Rubber Wheels, Large Oxygen ...](https://www.walmart.com/ip/Dual-Welding-Cylinder-Cart-10-Rubber-Wheels-Large-Oxygen-Acetylene-Cart-w-Holding-Tray-Safety-Chains-Full-Range-Optimize-Welding-Transport/14193657105)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, belirtilen sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, çelik iskelet ve tekerlekli sistem özelliklerini tam olarak karşılamaktadır.
@@ -22640,7 +22651,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 662. [Heavy Duty Cylinder Truck - Elkay Products Co., Inc.](https://elkayprod.com/product/heavy-duty-cylinder-truck/)
+### 663. [Heavy Duty Cylinder Truck - Elkay Products Co., Inc.](https://elkayprod.com/product/heavy-duty-cylinder-truck/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini tam olarak karşılayan, sanayi tipi gaz tüpleri için tasarlanmış standart bir çelik taşıma arabası modelidir.
@@ -22651,7 +22662,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 663. [Oxy-Acetylene Welding Cart with tanks, regulator valves and gun](https://www.bidspotter.com/en-us/auction-catalogues/machinery-network-auctions/catalogue-id-bscmac110091/lot-724b3580-4e01-45d8-876f-a7b3013d3e97)
+### 664. [Oxy-Acetylene Welding Cart with tanks, regulator valves and gun](https://www.bidspotter.com/en-us/auction-catalogues/machinery-network-auctions/catalogue-id-bscmac110091/lot-724b3580-4e01-45d8-876f-a7b3013d3e97)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, çift tüp kapasiteli, emniyet zincirli ve sanayi tipi kullanıma uygun endüstriyel bir gaz tüp taşıma arabasını temsil etmektedir.
@@ -22662,7 +22673,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 664. [2 CYLINDER GAS BOTTLE TROLLEY - LiftQuip Australia](https://www.liftquip.com.au/product/2-cylinder-gas-bottle-trolley/)
+### 665. [2 CYLINDER GAS BOTTLE TROLLEY - LiftQuip Australia](https://www.liftquip.com.au/product/2-cylinder-gas-bottle-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 82` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış farklı bir konstrüksiyona sahip bir CAD modelidir ancak işlevsel olarak aynı amacı karşılar.
@@ -22673,7 +22684,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 665. [Gas Bottle Trolleys | Products tagged with 'welding trolley'](https://www.gasbottletrolleys.com.au/welding-trolley)
+### 666. [Gas Bottle Trolleys | Products tagged with 'welding trolley'](https://www.gasbottletrolleys.com.au/welding-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel tüpleri taşımak için tasarlanmış farklı bir yapıda olsa da temel işlev ve kullanım amacı açısından aynı kategoriye (tüp arabası) aittir.
@@ -22684,7 +22695,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 666. [oxygen cylinder 3d models | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/oxygen-cylinder-3d-models/)
+### 667. [oxygen cylinder 3d models | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/oxygen-cylinder-3d-models/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüplerinin taşınması için gerekli olan emniyet kemeri/çemberi, taşıma platformu ve ergonomik tutamak özelliklerine sahip bir tüp arabasının 3D CAD modelidir.
@@ -22695,7 +22706,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 667. [Welding Jig Fixtures Exporter, Importer, Manufacturer, Service Provider ...](https://www.riyaindustries.co.in/welding-jig-fixtures.html)
+### 668. [Welding Jig Fixtures Exporter, Importer, Manufacturer, Service Provider ...](https://www.riyaindustries.co.in/welding-jig-fixtures.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp taşıma arabasının üretim aşamasında kullanılan bir fikstür veya montaj hattı CAD tasarımıdır.
@@ -22706,7 +22717,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 668. [Gas Bottle Holder For Truck Or Utility Vehicle – Wulfs Custom Welding](https://wulfscustomwelding.com/product/gas-bottle-holder-for-truck-or-utility-vehicle-2/)
+### 669. [Gas Bottle Holder For Truck Or Utility Vehicle – Wulfs Custom Welding](https://wulfscustomwelding.com/product/gas-bottle-holder-for-truck-or-utility-vehicle-2/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, referans ürünle aynı amaca hizmet eden (sanayi tipi gaz tüplerini güvenli taşıma) endüstriyel bir taşıma sisteminin CAD tasarımını temsil etmektedir.
@@ -22717,7 +22728,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 669. [3D Warehouse](https://3dwarehouse.sketchup.com/model/fe117366-8260-41f7-826a-d03de498300d/Hand-truck?hl=en)
+### 670. [3D Warehouse](https://3dwarehouse.sketchup.com/model/fe117366-8260-41f7-826a-d03de498300d/Hand-truck?hl=en)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan endüstriyel tip gaz tüpü taşıma arabasının 3 boyutlu bir CAD modelidir.
@@ -22728,7 +22739,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 670. [3D Warehouse](https://3dwarehouse.sketchup.com/model/8bd925834ea991764d31d28ad903c20f/Handtruck)
+### 671. [3D Warehouse](https://3dwarehouse.sketchup.com/model/8bd925834ea991764d31d28ad903c20f/Handtruck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülenen aday ürün, endüstriyel standartlara uygun bir tüp taşıma arabasının CAD modelidir ve belirtilen tüm temel gereksinimleri (ergonomik tutamak, tekerlekli yapı, yükleme platformu) karşılamaktadır.
@@ -22739,7 +22750,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 671. [Warehouse DEPOT](https://www.warehousedepot.ca/)
+### 672. [Warehouse DEPOT](https://www.warehousedepot.ca/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Magliner sistemleri sanayi tipi gaz tüpü taşıma gereksinimlerini karşılayan, modüler ve endüstriyel standartlarda bir taşıma arabası çözümü sunmaktadır.
@@ -22750,7 +22761,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 672. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/trolley-95)
+### 673. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/trolley-95)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüplerini güvenli bir şekilde taşımak üzere tasarlanmış, tekerlekli ve şasili endüstriyel taşıma arabası gereksinimlerini karşılayan bir 3D CAD modelidir.
@@ -22761,7 +22772,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 673. [NKC Magliner Wheel Kit to Convert Standard Hand Truck to SS Hand Truck](https://www.nathankimmel.com/magliner-wheel-kit-convert-standard-triple-row-self-stabilizing.asp)
+### 674. [NKC Magliner Wheel Kit to Convert Standard Hand Truck to SS Hand Truck](https://www.nathankimmel.com/magliner-wheel-kit-convert-standard-triple-row-self-stabilizing.asp)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerinin taşınması için tasarlanmış, ergonomik yapıya ve tüp sabitleme mekanizmasına sahip endüstriyel bir tüp taşıma arabasının yüksek kaliteli CAD modelini temsil etmektedir.
@@ -22772,7 +22783,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 674. [Gas cylinder trolley GFR-L steel with stabiliser for 2 gas cylinders solid rubber wheels | Gas ...](https://www.lemu.dk/en/product/gas-cylinder-trolley-gfr-l-steel-with-stabiliser-for-2-gas-cylinders-solid-rubber-wheels-id-4470403000)
+### 675. [Gas cylinder trolley GFR-L steel with stabiliser for 2 gas cylinders solid rubber wheels | Gas ...](https://www.lemu.dk/en/product/gas-cylinder-trolley-gfr-l-steel-with-stabiliser-for-2-gas-cylinders-solid-rubber-wheels-id-4470403000)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntüdeki ürün, belirtilen teknik gereksinimleri karşılayan, zincirli emniyet kilidine ve gaz tüplerini taşımak için gerekli yapısal özelliklere sahip endüstriyel tip bir tüp taşıma arabasıdır.
@@ -22783,7 +22794,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 675. [Welder Cart and Gas Canisters Low-poly 3D model](https://cyberscape3d.us/products/industrial/16231-welder-cart-and-gas-canisters-low-poly-3d-model.html)
+### 676. [Welder Cart and Gas Canisters Low-poly 3D model](https://cyberscape3d.us/products/industrial/16231-welder-cart-and-gas-canisters-low-poly-3d-model.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, endüstriyel gaz tüplerini taşımak için gerekli güvenlik zinciri, tekerlekli şasi yapısı ve taşıma kapasitesi ile talep edilen teknik gereksinimleri tam olarak karşılayan bir 3D modeldir.
@@ -22794,7 +22805,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 676. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library?page=3&time=all_time&query=trolley)
+### 677. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library?page=3&time=all_time&query=trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel gaz tüpü taşıma arabasının üç tekerlekli bir konfigürasyonunu temsil eden üç boyutlu bir CAD modelidir ve belirtilen teknik gereksinimleri karşılamaktadır.
@@ -22805,7 +22816,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 677. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/tag/cart)
+### 678. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/tag/cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma arabasının üç boyutlu CAD modelidir ve temel fonksiyonel gereksinim olan tüp sabitleme ve taşıma mekanizmasını tasarım aşamasında başarıyla karşılamaktadır.
@@ -22816,7 +22827,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 678. [Mobile installation for oxyacetylene welding | 3D Warehouse](https://3dwarehouse.sketchup.com/model/3c7e0829-5b88-4093-884e-29e937137e76/Mobile-installation-for-oxyacetylene-welding?hl=it)
+### 679. [Mobile installation for oxyacetylene welding | 3D Warehouse](https://3dwarehouse.sketchup.com/model/3c7e0829-5b88-4093-884e-29e937137e76/Mobile-installation-for-oxyacetylene-welding?hl=it)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi tüplerin taşınması için tasarlanmış, zincir emniyetli ve tekerlekli bir gaz tüpü taşıma arabasının CAD modelidir; temel işlevsellik gereksinimlerini karşılamaktadır.
@@ -22827,7 +22838,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 679. [Trolley 3D Models - Download](https://artgraphic3d.com/3d-models/1210-trolley)
+### 680. [Trolley 3D Models - Download](https://artgraphic3d.com/3d-models/1210-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüpü taşıma arabasının üç boyutlu CAD modelidir ve belirtilen teknik gereksinimleri (tekerlek, şase ve form yapısı) tam olarak karşılamaktadır.
@@ -22838,7 +22849,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 680. [Custom Fabrication - Bremco Metal Products](https://www.bremco.com.au/custom-fabrication/)
+### 681. [Custom Fabrication - Bremco Metal Products](https://www.bremco.com.au/custom-fabrication/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi tüplerin taşınması için tasarlanmış zincirli emniyet kilitli, tekerlekli ve kaynaklı çelik konstrüksiyona sahip eşdeğer bir tüp arabası modelidir.
@@ -22849,7 +22860,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 681. [Gas Bottle Trolley and Gas Cylinder Handling Equipment | DENIOS](https://www.denios.ie/shop/handling-hazardous-materials/gas-cylinder-handling/)
+### 682. [Gas Bottle Trolley and Gas Cylinder Handling Equipment | DENIOS](https://www.denios.ie/shop/handling-hazardous-materials/gas-cylinder-handling/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görseldeki ana ürün, referans görseldeki tüp arabasıyla birebir aynı mekanik tasarıma ve zincirli emniyet kilidine sahip endüstriyel taşıma arabasıdır.
@@ -22860,7 +22871,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 682. [YINGLAN Cylinder Trolley YL-QPTC-03 – Double Blue Wheels with Stand, 60 ...](https://www.proairductus.com/Gas-cylinder-trolley/1030922-yinglan-cylinder-trolley-blue-double-with-stand-yl-qptc-03-6027140cm-1-unit.html)
+### 683. [YINGLAN Cylinder Trolley YL-QPTC-03 – Double Blue Wheels with Stand, 60 ...](https://www.proairductus.com/Gas-cylinder-trolley/1030922-yinglan-cylinder-trolley-blue-double-with-stand-yl-qptc-03-6027140cm-1-unit.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini tam olarak karşılayan, çift tüp kapasiteli, emniyet zincirli ve tekerlekli profesyonel bir gaz tüpü taşıma arabasının endüstriyel tasarım modelidir.
@@ -22871,7 +22882,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 683. [Gas_cylinder 3D Model $7 - .obj - Free3D](https://free3d.com/3d-model/gas_cylinder-9526.html)
+### 684. [Gas_cylinder 3D Model $7 - .obj - Free3D](https://free3d.com/3d-model/gas_cylinder-9526.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tüp taşıma gereksinimlerini karşılayan, güvenlik zinciri ve tekerlekli yapısı ile referans ürünle aynı işlevsel kategoride yer alan bir 3D modeldir.
@@ -22882,7 +22893,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 684. [Welding Plans For Cool Welding Projects](https://www.wcwelding.com/welding-plans.html)
+### 685. [Welding Plans For Cool Welding Projects](https://www.wcwelding.com/welding-plans.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan endüstriyel tip gaz tüpü taşıma arabasının teknik bir CAD modelidir.
@@ -22893,7 +22904,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 685. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-cart-7)
+### 686. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-cart-7)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüplerini güvenli bir şekilde taşımak için tasarlanmış, tekerlekli ve şasi destekli bir taşıma arabasının CAD tasarımını başarıyla temsil etmektedir.
@@ -22904,7 +22915,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 686. [gas cylinder with trolley - Buy Royalty Free 3D model by Łukasz Brożek ...](https://sketchfab.com/3d-models/gas-cylinder-with-trolley-a948c6f9ec9f4afab88bde4b83c973f9)
+### 687. [gas cylinder with trolley - Buy Royalty Free 3D model by Łukasz Brożek ...](https://sketchfab.com/3d-models/gas-cylinder-with-trolley-a948c6f9ec9f4afab88bde4b83c973f9)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, istenen teknik gereksinimleri karşılayan, zincir emniyetli ve tekerlekli bir gaz tüpü taşıma arabasının 3D modellemesini veya dijital bir varyasyonunu temsil etmektedir.
@@ -22915,7 +22926,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 687. [Welding Cart 3D Model - TurboSquid 2044542](https://www.turbosquid.com/3d-models/welding-cart-3d-model-2044542)
+### 688. [Welding Cart 3D Model - TurboSquid 2044542](https://www.turbosquid.com/3d-models/welding-cart-3d-model-2044542)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerini taşımak için tasarlanmış, kaynak ekipmanlarını destekleyen ve emniyetli taşıma gereksinimlerini karşılayan bir 3D CAD modelidir.
@@ -22926,7 +22937,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 688. [Alumnium Cylinder Cart - Pneumatic Wheels - Lightweight - 2 Cylinder Capacity](https://www.denios-us.com/alumnium-cylinder-cart-pneumatic-wheels-lightweight-2-cylinder-capacity-K521162/K521162)
+### 689. [Alumnium Cylinder Cart - Pneumatic Wheels - Lightweight - 2 Cylinder Capacity](https://www.denios-us.com/alumnium-cylinder-cart-pneumatic-wheels-lightweight-2-cylinder-capacity-K521162/K521162)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen sanayi tipi gaz tüplerini güvenle taşımak için gerekli olan çelik gövde, güvenlik kayışı ve tekerlekli taşıma sistemini endüstriyel standartlara tam uygun olarak yansıtmaktadır.
@@ -22937,7 +22948,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 689. [Mig Cart Plans DURHAND 3 Tier Welding Cart Welder Trolley For Tanks](https://fity.club/lists/2025/Mig-Cart-Plans/)
+### 690. [Mig Cart Plans DURHAND 3 Tier Welding Cart Welder Trolley For Tanks](https://fity.club/lists/2025/Mig-Cart-Plans/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülenen aday ürünler, gaz tüpü taşıma işlevini içeren kaynak atölyesi arabaları olup, kullanıcı gereksinimlerindeki temel taşıma ve sabitleme ihtiyaçlarını teknik tasarım düzeyinde karşılamaktadır.
@@ -22948,7 +22959,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 690. [Hand Trucks R Us - Vestil Welding Cylinder Torch Cart w/ Flat Free ...](https://www.handtrucksrus.com/product-details.aspx?id=1307)
+### 691. [Hand Trucks R Us - Vestil Welding Cylinder Torch Cart w/ Flat Free ...](https://www.handtrucksrus.com/product-details.aspx?id=1307)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, iki tüp taşıma kapasiteli ve emniyet kayışlı farklı bir gaz tüpü taşıma arabası modelidir.
@@ -22959,7 +22970,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 691. [Oxygen Acetylene Cylinder Trolley Anti-Tip Device Cylinder Trolley ...](https://shopee.ph/Oxygen-Acetylene-Cylinder-Trolley-Anti-Tip-Device-Cylinder-Trolley-Steel-Cylinder-Cart-Carbon-Dioxide-Cylinder-Tiger-Cart-i.1674593364.53451184532)
+### 692. [Oxygen Acetylene Cylinder Trolley Anti-Tip Device Cylinder Trolley ...](https://shopee.ph/Oxygen-Acetylene-Cylinder-Trolley-Anti-Tip-Device-Cylinder-Trolley-Steel-Cylinder-Cart-Carbon-Dioxide-Cylinder-Tiger-Cart-i.1674593364.53451184532)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, iki tekerlekli ve emniyet zincirli yapısıyla gaz silindiri taşıma arabası gereksinimlerini tam olarak karşılamaktadır.
@@ -22970,7 +22981,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 692. [Dual High Pressure Cylinder Transportation Cart, Semi Pneumatic Wheels ...](https://www.firstindustrialsupplies.com/dual-high-pressure-cylinder-transportation-cart-semi-pneumatic-wheels-rotacasters-751-20-3rc/)
+### 693. [Dual High Pressure Cylinder Transportation Cart, Semi Pneumatic Wheels ...](https://www.firstindustrialsupplies.com/dual-high-pressure-cylinder-transportation-cart-semi-pneumatic-wheels-rotacasters-751-20-3rc/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüplerini taşımak için tasarlanmış, zincirli emniyet kilidi ve tekerlekli yapısı ile kullanıcı gereksinimlerini tam olarak karşılayan standart bir tüp taşıma arabasıdır.
@@ -22981,7 +22992,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 693. [Build Your Own Custom Magliner Hand Truck](https://www.cplauman.com/build-your-own-custom-magliner-hand-truck/)
+### 694. [Build Your Own Custom Magliner Hand Truck](https://www.cplauman.com/build-your-own-custom-magliner-hand-truck/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 82` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, Magliner veya Wescon standartlarında modüler bir endüstriyel taşıma arabası tabanı olup, tüp taşıma konfigürasyonlarına uygun profesyonel bir varyanttır.
@@ -22992,7 +23003,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 694. [LPG Gas Cylinder Trolley Steel Heavy Duty LPG Gas Cylinder Trolley with ...](https://nagdevi.com/product/lpg-gas-cylinder-trolley-steel-heavy-duty-lpg-gas-cylinder-trolley-with-wheels-hooks-easy-grip-for-effortless-pickup-carry-and-transfer-robust-and-durable-construction-black-price-1030/)
+### 695. [LPG Gas Cylinder Trolley Steel Heavy Duty LPG Gas Cylinder Trolley with ...](https://nagdevi.com/product/lpg-gas-cylinder-trolley-steel-heavy-duty-lpg-gas-cylinder-trolley-with-wheels-hooks-easy-grip-for-effortless-pickup-carry-and-transfer-robust-and-durable-construction-black-price-1030/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış farklı bir tekerlek ve tutamak konfigürasyonuna sahip eşdeğer bir tüp arabası modelidir.
@@ -23003,7 +23014,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 695. [Small Oxy-Acetylene Cylinder Cart with Tool Tray and Solid Tires ...](https://josefgases.com/shop/cylinder-carts/cylinder-carts-and-tank-totes/cylinder-cart-small-holds-50-80cu-oxygen-and-40cuft-acetylene/)
+### 696. [Small Oxy-Acetylene Cylinder Cart with Tool Tray and Solid Tires ...](https://josefgases.com/shop/cylinder-carts/cylinder-carts-and-tank-totes/cylinder-cart-small-holds-50-80cu-oxygen-and-40cuft-acetylene/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, sanayi tipi gaz tüplerini taşımak için tasarlanmış zincirli emniyet kilitli ve tekerlekli farklı bir tüp arabası varyasyonudur.
@@ -23014,7 +23025,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 696. [Amazon.com: Magliner](https://www.amazon.com/s?rh=p_89:Magliner)
+### 697. [Amazon.com: Magliner](https://www.amazon.com/s?rh=p_89:Magliner)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referans ürünle aynı işlevi gören endüstriyel standartta bir tüp taşıma arabasını temsil etmektedir.
@@ -23025,7 +23036,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 697. [Amazon.com: Freestanding Oxygen Cylinder Trolley & Tank Cart, Heavy ...](https://www.amazon.com/Freestanding-Oxygen-Cylinder-Trolley-Heavy-Duty/dp/B0FPCLPPK3)
+### 698. [Amazon.com: Freestanding Oxygen Cylinder Trolley & Tank Cart, Heavy ...](https://www.amazon.com/Freestanding-Oxygen-Cylinder-Trolley-Heavy-Duty/dp/B0FPCLPPK3)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülenen ürün, sanayi tipi gaz tüplerinin taşınması için tasarlanmış, zincir emniyet sistemi ve taşıma platformuna sahip profesyonel bir tüp arabası muadili olup kullanıcı gereksinimlerini karşılamaktadır.
@@ -23036,7 +23047,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 698. [Welding Cylinder Hand Truck, 220 Lb Single Gas Cylinder Cart on 8 ...](https://www.amazon.com/Welding-Cylinder-Single-Wheels-Workshop/dp/B0HN6P1B4T)
+### 699. [Welding Cylinder Hand Truck, 220 Lb Single Gas Cylinder Cart on 8 ...](https://www.amazon.com/Welding-Cylinder-Single-Wheels-Workshop/dp/B0HN6P1B4T)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, istenen teknik özelliklere sahip, zincirli emniyet kilitli ve endüstriyel standartlarda bir gaz tüpü taşıma arabası ile tam uyumludur.
@@ -23047,7 +23058,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 699. [ADVANCE MATERIAL HANDLING TROLLEY USING TRI-WHEEL MECHANISM | PDF](https://www.slideshare.net/slideshow/advance-material-handling-trolley-using-triwheel-mechanism/74614137)
+### 700. [ADVANCE MATERIAL HANDLING TROLLEY USING TRI-WHEEL MECHANISM | PDF](https://www.slideshare.net/slideshow/advance-material-handling-trolley-using-triwheel-mechanism/74614137)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüpü taşıma arabasının mekanik tasarımını ve yapısal bileşenlerini gösteren teknik bir CAD modeli ve mühendislik çizimi içermektedir.
@@ -23058,7 +23069,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 700. [Pragati Corporation SS,MS Double Gas Cylinder Trolley, Load Capacity ...](https://www.indiamart.com/proddetail/double-gas-cylinder-trolley-21768115633.html)
+### 701. [Pragati Corporation SS,MS Double Gas Cylinder Trolley, Load Capacity ...](https://www.indiamart.com/proddetail/double-gas-cylinder-trolley-21768115633.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, kullanıcı gereksinimlerini tam olarak karşılayan, emniyet zinciri ve destek tekerlekleri ile donatılmış endüstriyel tip bir tüp taşıma arabasının birebir karşılığıdır.
@@ -23069,7 +23080,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 701. [CT26 | Double 'G Size' Ergonomic Gas Bottle Cylinder Trolley – Custom ...](https://www.customtrolleys.com.au/product/ct26-ergonomic-double-g-size-gas-bottle-trolley/)
+### 702. [CT26 | Double 'G Size' Ergonomic Gas Bottle Cylinder Trolley – Custom ...](https://www.customtrolleys.com.au/product/ct26-ergonomic-double-g-size-gas-bottle-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, istenen sanayi tipi gaz tüpü taşıma arabasının tüm temel özelliklerini (zincirli emniyet kilidi, sağlam çelik konstrüksiyon, ergonomik tutamak ve tekerlekli yapı) karşılayan endüstriyel bir üründür.
@@ -23080,7 +23091,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 702. [2 Cylinder Gas Bottle Trolley | Ranger Lifting](https://ranger.com.au/product/2-cylinder-gas-bottle-trolley/)
+### 703. [2 Cylinder Gas Bottle Trolley | Ranger Lifting](https://ranger.com.au/product/2-cylinder-gas-bottle-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüplerini sabitleme mekanizması ve taşıma fonksiyonu ile kullanıcı gereksinimlerini karşılayan bir CAD modelidir.
@@ -23091,7 +23102,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 703. [Heavy-Duty Acetylene Oxygen Cylinder Cart for Construction Work - Gas Cylinder and Seamless ...](https://lylishan.en.made-in-china.com/product/jnRpFgXkEycL/China-Heavy-Duty-Acetylene-Oxygen-Cylinder-Cart-for-Construction-Work.html)
+### 704. [Heavy-Duty Acetylene Oxygen Cylinder Cart for Construction Work - Gas Cylinder and Seamless ...](https://lylishan.en.made-in-china.com/product/jnRpFgXkEycL/China-Heavy-Duty-Acetylene-Oxygen-Cylinder-Cart-for-Construction-Work.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, iki tüp taşıma kapasitesine sahip farklı bir yapıda olsa da endüstriyel standartlara uygun bir tüp arabasıdır.
@@ -23102,7 +23113,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 704. [31 Oxygen Tank In Wheeled Cart Images, Stock Photos & Vectors | Shutterstock](https://www.shutterstock.com/search/oxygen-tank-in-wheeled-cart)
+### 705. [31 Oxygen Tank In Wheeled Cart Images, Stock Photos & Vectors | Shutterstock](https://www.shutterstock.com/search/oxygen-tank-in-wheeled-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerini taşımak için tasarlanmış, tekerlekli ve platformlu standart bir gaz tüpü taşıma arabasının üç boyutlu modelini içermektedir.
@@ -23113,7 +23124,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 705. [GLB 3D Models | Medical | Gas Cylinders | RenderHub](https://www.renderhub.com/glb-3d-models/medical/gas-cylinders)
+### 706. [GLB 3D Models | Medical | Gas Cylinders | RenderHub](https://www.renderhub.com/glb-3d-models/medical/gas-cylinders)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini güvenle taşımak için zincirli emniyet kilidine, tekerleklere ve ergonomik tasarıma sahip endüstriyel tip bir tüp arabasının 3 boyutlu CAD modelini göstermektedir.
@@ -23124,7 +23135,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 706. [Relaxdays 10029460 Gas Bottle Transport Trolley Instruction Manual](https://manuals.plus/asin/B0844HMXBW)
+### 707. [Relaxdays 10029460 Gas Bottle Transport Trolley Instruction Manual](https://manuals.plus/asin/B0844HMXBW)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki gaz silindiri taşıma arabasının detaylı bileşenlerini (tutamak, emniyet zinciri ve bağlantı elemanları) tam olarak doğrulamaktadır.
@@ -23135,7 +23146,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 707. [Snapklik.com : YESWELDER Welding Cart For TIG MIG Welder And Plasma Cutter](https://snapklik.com/en-ca/product/yeswelder-welding-cart-for-tig-mig-welder-and-plasma-cutter-three-layer-large-storage-360-rolling-welding-trolley/0PYW4PH7DIOJ5)
+### 708. [Snapklik.com : YESWELDER Welding Cart For TIG MIG Welder And Plasma Cutter](https://snapklik.com/en-ca/product/yeswelder-welding-cart-for-tig-mig-welder-and-plasma-cutter-three-layer-large-storage-360-rolling-welding-trolley/0PYW4PH7DIOJ5)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntüdeki ürün, kaynak makinesi arabası ile entegre edilmiş, tüp taşıma özelliğine sahip ve zincirli emniyet kilitli, sanayi tipi tüp taşıma gereksinimlerini karşılayan fonksiyonel bir varyasyondur.
@@ -23146,7 +23157,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 708. [10 Welding Carts That Will Transform Your MIG Welding Experience](https://gomyreview.com/10-welding-carts-that-will-transform-your-mig-welding-experience/)
+### 709. [10 Welding Carts That Will Transform Your MIG Welding Experience](https://gomyreview.com/10-welding-carts-that-will-transform-your-mig-welding-experience/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma işlevinin yanı sıra kaynak makineleri için ek depolama alanları sunan gelişmiş bir atölye taşıma arabası modelidir ve kullanıcı gereksinimlerini karşılamaktadır.
@@ -23157,7 +23168,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 709. [914436-2 Welding Cylinder Truck,Continuous Frame, 780 lb., Cylinder ...](https://www.imperialsupplies.com/item/9144362)
+### 710. [914436-2 Welding Cylinder Truck,Continuous Frame, 780 lb., Cylinder ...](https://www.imperialsupplies.com/item/9144362)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday ürün, sanayi tipi gaz tüplerini güvenli şekilde taşımak için gerekli olan sağlam gövde, zincirli emniyet kilidi ve taşıma tekerlekleri ile istenen teknik gereksinimleri tam olarak karşılamaktadır.
@@ -23168,7 +23179,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 710. [Cylinder handling truck 3D - TurboSquid 1574896](https://www.turbosquid.com/3d-models/cylinder-handling-truck-3d-1574896)
+### 711. [Cylinder handling truck 3D - TurboSquid 1574896](https://www.turbosquid.com/3d-models/cylinder-handling-truck-3d-1574896)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüpü taşıma arabasının tekerlek ve şasi yapısını gösteren bir CAD modelidir ve belirtilen teknik gereksinimlerle tam uyumludur.
@@ -23179,7 +23190,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 711. [oxygen acetylene bottle racks 3D Models | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/oxygen-acetylene-bottle-racks/)
+### 712. [oxygen acetylene bottle racks 3D Models | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/oxygen-acetylene-bottle-racks/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki model, sanayi tipi gaz tüplerini taşımak üzere tasarlanmış, kullanıcı gereksinimlerini karşılayan üç boyutlu bir CAD tasarımıdır.
@@ -23190,7 +23201,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 712. [Large Side by Side Oxy Acetylene Cylinder Cart — Weldready](https://weld-ready.ca/products/large-oxy-acetylene-cylinder-cart)
+### 713. [Large Side by Side Oxy Acetylene Cylinder Cart — Weldready](https://weld-ready.ca/products/large-oxy-acetylene-cylinder-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, kullanıcı gereksinimlerini karşılayan, zincirli emniyet kilidine ve endüstriyel taşıma yapısına sahip standart bir sanayi tipi gaz tüpü taşıma arabasıdır.
@@ -23201,7 +23212,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 713. [Dual Gas Cylinder Cart | 3DMecWorks](https://www.3dmecworks.net/items/dual-gas-cylinder-cart/1309)
+### 714. [Dual Gas Cylinder Cart | 3DMecWorks](https://www.3dmecworks.net/items/dual-gas-cylinder-cart/1309)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış, zincir emniyet sistemi ve çelik konstrüksiyon gereksinimlerini karşılayan bir 3D CAD modelidir.
@@ -23212,7 +23223,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 714. [hand truck 3d model](https://www.turbosquid.com/3d-models/hand-truck-3d-model/731833)
+### 715. [hand truck 3d model](https://www.turbosquid.com/3d-models/hand-truck-3d-model/731833)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip çiftli gaz tüpü taşıma arabasının 3D modelidir ve belirtilen güvenlik zinciri/kilidi ile taşıma fonksiyonlarını tam olarak karşılamaktadır.
@@ -23223,7 +23234,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 715. [Chemical Bottle Transport Carts - pro-fab.com](https://pro-fab.com/manufactured-product/chemical-bottle-transport-carts/)
+### 716. [Chemical Bottle Transport Carts - pro-fab.com](https://pro-fab.com/manufactured-product/chemical-bottle-transport-carts/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerinin taşınması için tasarlanmış çelik konstrüksiyonlu taşıma sistemleridir; aday görsel çoklu tüp taşıma kapasitesine sahip bir endüstriyel varyasyondur.
@@ -23234,7 +23245,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 716. [Heavy Duty Oxygen Cylinder Cart For 24 D or E (4.38" DIA) Style Oxygen Cylinders (1080SHD) - FWF ...](https://www.fwfmedicalproducts.com/heavy-duty-oxygen-cylinder-cart-for-24-d-or-e-4-38-dia-style-oxygen-cylinders-1080shd/)
+### 717. [Heavy Duty Oxygen Cylinder Cart For 24 D or E (4.38" DIA) Style Oxygen Cylinders (1080SHD) - FWF ...](https://www.fwfmedicalproducts.com/heavy-duty-oxygen-cylinder-cart-for-24-d-or-e-4-38-dia-style-oxygen-cylinders-1080shd/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Her iki görsel de sanayi tipi gaz tüplerinin güvenle taşınması için tasarlanmış, emniyet kilitli ve tekerlekli taşıma sistemlerini temsil eden teknik uygunluğa sahip ürünlerdir.
@@ -23245,7 +23256,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 717. [Heavy Duty Oxygen Cylinder Cart with Locking Top](https://www.rehabmart.com/product/heavy-duty-oxygen-cylinder-cart-with-locking-top-33729.html)
+### 718. [Heavy Duty Oxygen Cylinder Cart with Locking Top](https://www.rehabmart.com/product/heavy-duty-oxygen-cylinder-cart-with-locking-top-33729.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de endüstriyel gaz tüplerini güvenle taşımak için tasarlanmış çelik konstrüksiyonlu taşıma ekipmanlarıdır, ancak görseldeki aday çoklu tüp taşıma kapasitesine sahip bir palet/platform varyasyonudur.
@@ -23256,7 +23267,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 718. [Two Wheel Hand Truck 1 | Industrial CAD Design CAD Model - Download step | Marathon OS](https://marathon-os.com/library/two-wheel-hand-truck-1-68385af57336b1636cb248f7)
+### 719. [Two Wheel Hand Truck 1 | Industrial CAD Design CAD Model - Download step | Marathon OS](https://marathon-os.com/library/two-wheel-hand-truck-1-68385af57336b1636cb248f7)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntüdeki teknik çizim, endüstriyel tüp taşıma arabasının tüm temel gereksinimlerini (taşıma gövdesi, tekerlek düzeni ve güvenlik yapısı) karşılayan bir CAD modelidir.
@@ -23267,7 +23278,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 719. [Machine wheeled cart with umbrella free 3D model | CGTrader](https://www.cgtrader.com/free-3d-models/industrial/industrial-machine/machine)
+### 720. [Machine wheeled cart with umbrella free 3D model | CGTrader](https://www.cgtrader.com/free-3d-models/industrial/industrial-machine/machine)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerini taşımak üzere tasarlanmış, tekerlekli ve şasili bir taşıma arabasının CAD modelidir ve belirtilen gereksinimleri karşılayan işlevsel bir varyasyondur.
@@ -23278,7 +23289,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 720. [Cylinder Cart | Industrial Equipment models | Blendkit](https://www.blendkit.com/asset-gallery-detail/5dcfa6ca-029c-4ff1-979a-a12032a4d64b/)
+### 721. [Cylinder Cart | Industrial Equipment models | Blendkit](https://www.blendkit.com/asset-gallery-detail/5dcfa6ca-029c-4ff1-979a-a12032a4d64b/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşımak için tasarlanmış benzer bir endüstriyel tüp arabasını (gaz silindir el arabası) 3D model/render formatında göstermektedir.
@@ -23289,7 +23300,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 721. [LINCOLN DUAL CYLINDER MOUNTING CART - Google Search | Feeder, Welding ...](https://www.pinterest.com/pin/329959110199599746/)
+### 722. [LINCOLN DUAL CYLINDER MOUNTING CART - Google Search | Feeder, Welding ...](https://www.pinterest.com/pin/329959110199599746/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini emniyet zinciriyle taşıyabilen ancak aynı zamanda kaynak makinesi rafına sahip profesyonel bir atölye taşıma ünitesidir.
@@ -23300,7 +23311,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 722. [Stair climbing hand truck with six wheels 3D Model $15 - .blend .obj ...](https://free3d.com/3d-model/stair-climbing-hand-truck-with-six-wheels-3796.html)
+### 723. [Stair climbing hand truck with six wheels 3D Model $15 - .blend .obj ...](https://free3d.com/3d-model/stair-climbing-hand-truck-with-six-wheels-3796.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 72` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, merdiven tırmanma özelliğine sahip ağır hizmet tipi bir taşıma arabasının teknik CAD modelidir; genel taşıma prensibi uyumlu olsa da tüp sabitleme zinciri gibi spesifik detaylar eksiktir.
@@ -23311,7 +23322,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 723. [ArtStation - TRI WHEEL STEP BLOCK STAIR CLIMBER HAND TRUCK CART SINGLE ...](https://www.artstation.com/marketplace/p/AJkd2/tri-wheel-step-block-stair-climber-hand-truck-cart-single-handle)
+### 724. [ArtStation - TRI WHEEL STEP BLOCK STAIR CLIMBER HAND TRUCK CART SINGLE ...](https://www.artstation.com/marketplace/p/AJkd2/tri-wheel-step-block-stair-climber-hand-truck-cart-single-handle)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, merdiven tırmanma mekanizmasına sahip, endüstriyel gaz tüplerini taşımak için tasarlanmış bir 3D CAD modelidir.
@@ -23322,7 +23333,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 724. [Dual Cylinder Cart Dolly 3d 3ds](https://www.turbosquid.com/3d-models/dual-cylinder-cart-dolly-3d-3ds/888801)
+### 725. [Dual Cylinder Cart Dolly 3d 3ds](https://www.turbosquid.com/3d-models/dual-cylinder-cart-dolly-3d-3ds/888801)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, iki tüp taşıma kapasiteli ve tekerlekli standart bir gaz tüpü arabasını gösteren 3 boyutlu bir CAD modelidir.
@@ -23333,7 +23344,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 725. [Max Oxygen Acetylene Cutter](https://www.turbosquid.com/3d-models/max-oxygen-acetylene-cutter/1012623)
+### 726. [Max Oxygen Acetylene Cutter](https://www.turbosquid.com/3d-models/max-oxygen-acetylene-cutter/1012623)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, üzerinde gaz tüpleri ve regülatörler bulunan üç boyutlu bir tüp arabası CAD modelidir ve hedef ürünü başarıyla temsil etmektedir.
@@ -23344,7 +23355,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 726. [3D design Oxy-Acetylene Gas Bottles - Tinkercad](https://www.tinkercad.com/things/gAox5QgapoU-oxy-acetylene-gas-bottles)
+### 727. [3D design Oxy-Acetylene Gas Bottles - Tinkercad](https://www.tinkercad.com/things/gAox5QgapoU-oxy-acetylene-gas-bottles)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, sanayi tipi tüplerin taşınması için tasarlanmış benzer bir gaz tüpü arabasının 3 boyutlu CAD modelini göstermektedir.
@@ -23355,7 +23366,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 727. [Magliner 1,000 lb. Motorized Hand Truck with 13" Foam Filled Wheels and ...](https://www.webstaurantstore.com/magline-mht75bb-1000-lb-motorized-hand-truck-with-foam-filled-wheels-and-cylinder-inflatables-plate-36v-800w/546MGMHT75BB.html)
+### 728. [Magliner 1,000 lb. Motorized Hand Truck with 13" Foam Filled Wheels and ...](https://www.webstaurantstore.com/magline-mht75bb-1000-lb-motorized-hand-truck-with-foam-filled-wheels-and-cylinder-inflatables-plate-36v-800w/546MGMHT75BB.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görüntüdeki aday ürün, endüstriyel gaz tüplerini güvenle taşımak için tasarlanmış çok tekerlekli ve emniyetli bağlama sistemine sahip bir tüp arabası olup referans ürünle tam olarak eşleşmektedir.
@@ -23366,7 +23377,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 728. [YESWELDER Welding Cart Review | Ricky's Welding Equipment](https://rickyswelding.com/yeswelder-welding-cart-review/)
+### 729. [YESWELDER Welding Cart Review | Ricky's Welding Equipment](https://rickyswelding.com/yeswelder-welding-cart-review/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü 2, kaynak tüpü taşıma işlevini ve güvenlik zinciri gibi temel gereksinimleri karşılayan alternatif bir endüstriyel tüp arabası tasarımı sunmaktadır.
@@ -23377,7 +23388,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 729. [Fort Jason CT209Y Cylinder Trolley With Lifting Plate - 700 X 610 X 1375mm | Aldea Group](https://aldeagroupuk.com/product/gpc-ct209y-cylinder-trolleys/)
+### 730. [Fort Jason CT209Y Cylinder Trolley With Lifting Plate - 700 X 610 X 1375mm | Aldea Group](https://aldeagroupuk.com/product/gpc-ct209y-cylinder-trolleys/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış ve zincirli emniyet kilitleri ile tekerlek yapıları referans ürüne büyük ölçüde benzeyen alternatif bir tüp arabası modelidir.
@@ -23388,7 +23399,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 730. [3d Model Oxygen Cart](https://www.turbosquid.com/3d-models/3d-model-oxygen-cart/925198)
+### 731. [3d Model Oxygen Cart](https://www.turbosquid.com/3d-models/3d-model-oxygen-cart/925198)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüpü taşıma arabasının üç boyutlu CAD modelidir ve temel fonksiyonel gereksinimleri karşılamaktadır.
@@ -23399,7 +23410,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 731. [Garvee Welding Cylinder Cart Heavy Duty Carbon Steel Oxygen Acetylene | Desertcart INDIA](https://www.desertcart.in/products/816711211-garvee-welding-cylinder-cart-heavy-duty-carbon-steel-oxygen-acetylene)
+### 732. [Garvee Welding Cylinder Cart Heavy Duty Carbon Steel Oxygen Acetylene | Desertcart INDIA](https://www.desertcart.in/products/816711211-garvee-welding-cylinder-cart-heavy-duty-carbon-steel-oxygen-acetylene)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, çift tüp taşıma kapasiteli ve emniyet zincirli benzer bir gaz tüpü taşıma arabasını göstermektedir.
@@ -23410,7 +23421,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 732. [GIOTORENT Dual Welding Cylinder Cart - Heavy Duty 3-Wheel Welding Cart for Oxygen Acetylene ...](https://www.wayfair.com/home-improvement/pdp/giotorent-dual-welding-cylinder-cart-heavy-duty-3-wheel-welding-cart-for-oxygen-acetylene-tanks-440lbs-capacity-10-inch-solid-wheels-gmto1125.html)
+### 733. [GIOTORENT Dual Welding Cylinder Cart - Heavy Duty 3-Wheel Welding Cart for Oxygen Acetylene ...](https://www.wayfair.com/home-improvement/pdp/giotorent-dual-welding-cylinder-cart-heavy-duty-3-wheel-welding-cart-for-oxygen-acetylene-tanks-440lbs-capacity-10-inch-solid-wheels-gmto1125.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürünle aynı tasarıma ve özelliklere sahip sanayi tipi gaz tüpü taşıma arabasını göstermektedir.
@@ -23421,7 +23432,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 733. [Gas bottle trolleys – Tagged "Featured Product"](https://theliftingcompany.com.au/collections/gas-bottle-trolleys-fab/featured-product)
+### 734. [Gas bottle trolleys – Tagged "Featured Product"](https://theliftingcompany.com.au/collections/gas-bottle-trolleys-fab/featured-product)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış farklı bir CAD tabanlı tüp arabası modeli sunmaktadır.
@@ -23432,7 +23443,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 734. [Magliner Aluminium Sack Trucks - Bottled Water Trolley 5 Bottle](https://handle-it.com/aluminium-sack-trucks-bottled-water-trolley-5-bottle/)
+### 735. [Magliner Aluminium Sack Trucks - Bottled Water Trolley 5 Bottle](https://handle-it.com/aluminium-sack-trucks-bottled-water-trolley-5-bottle/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, ana gaz silindiri taşıma işlevini ve tekerlekli yapıyı sağlasa da farklı bir tüp taşıma konfigürasyonuna sahiptir.
@@ -23443,7 +23454,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 735. [Solidworks tutorial #131 | Weld Trolley exercise for beginner | solidworks2020 tip - YouTube](https://www.youtube.com/watch?v=XfjcqI4bOSA)
+### 736. [Solidworks tutorial #131 | Weld Trolley exercise for beginner | solidworks2020 tip - YouTube](https://www.youtube.com/watch?v=XfjcqI4bOSA)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, SolidWorks ortamında tasarlanmış kaynak makinesi ve gaz tüpü taşıma arabası (weld trolley) CAD modelidir.
@@ -23454,7 +23465,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 736. [Cylinder Cart - Non-Sparking Poly Construction - for 2 Cylinders up to 15" - 7302-BK](https://www.denios.ca/cylinder-cart-non-sparking-poly-construction-for-2-cylinders-up-to-15-7302-bk-K521250/K521250)
+### 737. [Cylinder Cart - Non-Sparking Poly Construction - for 2 Cylinders up to 15" - 7302-BK](https://www.denios.ca/cylinder-cart-non-sparking-poly-construction-for-2-cylinders-up-to-15-7302-bk-K521250/K521250)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, gaz tüplerini taşımak için tasarlanmış polimer gövdeli farklı bir tüp arabası varyasyonudur.
@@ -23465,7 +23476,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 737. [Medium Dual Cylinder Cart](https://www.kmstools.com/medium-dual-cylinder-cart-cyt-6sh.html)
+### 738. [Medium Dual Cylinder Cart](https://www.kmstools.com/medium-dual-cylinder-cart-cyt-6sh.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış zincirli emniyet kilitli ve tekerlekli tüp arabası gereksinimini karşılayan eşdeğer bir üründür.
@@ -23476,7 +23487,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 738. [GasCaddy Single G-Size Cylinder Trolley - Cigweld](https://www.cigweld.com.au/products/gas-caddy-single-g-size-cylinder-trolley/)
+### 739. [GasCaddy Single G-Size Cylinder Trolley - Cigweld](https://www.cigweld.com.au/products/gas-caddy-single-g-size-cylinder-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürüne kıyasla farklı tekerlek ve destek düzenine sahip olsa da, aynı temel amaca hizmet eden endüstriyel tip tüp arabası gereksinimlerini karşılamaktadır.
@@ -23487,7 +23498,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 739. [Single gas bottle trolley B20 - B40 - B50 with pneumatic tires | Bottle trolleys | Autogenous ...](https://www.welda.be/en/single-gas-bottle-trolley-b20---small-bottles-20-litres---pneumatic-tyres)
+### 740. [Single gas bottle trolley B20 - B40 - B50 with pneumatic tires | Bottle trolleys | Autogenous ...](https://www.welda.be/en/single-gas-bottle-trolley-b20---small-bottles-20-litres---pneumatic-tyres)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, ana hedef ürün ile aynı işlevi gören endüstriyel tip gaz tüpü taşıma arabasıdır, ancak tekerlek sayısı ve destek yapısı bakımından hafif tasarım farklılıkları içermektedir.
@@ -23498,7 +23509,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 740. [Dual Cylinder Trolley Attachment for 242/270 MIG – Weld Shop Supply](https://www.weldshopsupply.com/products/dual-cylinder-trolley-attachment-for-242-270-mig)
+### 741. [Dual Cylinder Trolley Attachment for 242/270 MIG – Weld Shop Supply](https://www.weldshopsupply.com/products/dual-cylinder-trolley-attachment-for-242-270-mig)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, hedef ile aynı işlevi gören farklı bir gaz tüpü taşıma arabası tasarımıdır.
@@ -23509,7 +23520,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 741. [Oxygen/Acetylene 16& Tyres Dual Trolley](https://www.migtigarc.co.uk/oxygenacetylene-16-tyres-dual-trolley)
+### 742. [Oxygen/Acetylene 16& Tyres Dual Trolley](https://www.migtigarc.co.uk/oxygenacetylene-16-tyres-dual-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, iki tüp taşıma kapasitesine sahip çift tekerlekli farklı bir gaz tüpü arabası konfigürasyonunu göstermektedir ve temel işlevi karşılamaktadır.
@@ -23520,7 +23531,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 742. [Large Oxygen and Medium Acetylene Cylinder Transport Cart, SC-11 Wheels ...](https://www.firstindustrialsupplies.com/large-oxygen-and-medium-acetylene-cylinder-transport-cart-sc-11-wheels-for-rough-construction-terrain-861-16/)
+### 743. [Large Oxygen and Medium Acetylene Cylinder Transport Cart, SC-11 Wheels ...](https://www.firstindustrialsupplies.com/large-oxygen-and-medium-acetylene-cylinder-transport-cart-sc-11-wheels-for-rough-construction-terrain-861-16/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntüdeki aday, farklı bir tasarım yapısına sahip olsa da sanayi tipi gaz tüplerini taşımak için üretilmiş işlevsel bir tüp arabası sistemidir.
@@ -23531,7 +23542,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 743. [Grey,Green etc. Mild Steel Industrial Cylinder Cart at Rs 1500 in Ahmedabad](https://www.indiamart.com/proddetail/industrial-cylinder-cart-19243149533.html)
+### 744. [Grey,Green etc. Mild Steel Industrial Cylinder Cart at Rs 1500 in Ahmedabad](https://www.indiamart.com/proddetail/industrial-cylinder-cart-19243149533.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, üzerinde gaz tüpü bulunan, aynı tekerlek ve şasi konfigürasyonuna sahip tam eşleşen endüstriyel tüp arabasını göstermektedir.
@@ -23542,7 +23553,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 744. [Welding Cylinder Hand Truck #1](https://www.aepsurplus.com/program/auction.cfm?do=detail&auctionID=14474)
+### 745. [Welding Cylinder Hand Truck #1](https://www.aepsurplus.com/program/auction.cfm?do=detail&auctionID=14474)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüplerini taşımak ve güvenliğini sağlamak için tasarlanmış farklı bir konstrüksiyona sahip profesyonel bir tüp arabası (Saftcart) göstermektedir.
@@ -23553,7 +23564,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 745. [Vibrant Oxygen Tank Trolley 3D model for Creative Projects](https://www.coohom.com/3d-models/Medical-Machinery/vibrant-oxygen-tank-trolley-3d-model-for-creative-projects-mdtl~3FO3WYNHGPPP)
+### 746. [Vibrant Oxygen Tank Trolley 3D model for Creative Projects](https://www.coohom.com/3d-models/Medical-Machinery/vibrant-oxygen-tank-trolley-3d-model-for-creative-projects-mdtl~3FO3WYNHGPPP)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış farklı bir tekerlek ve emniyet yapısına sahip üç boyutlu bir tüp arabası CAD modelidir.
@@ -23564,7 +23575,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 746. [STL file scale garage oxy trolley 🪨・3D print design to download・Cults](https://cults3d.com/en/3d-model/game/scale-garage-oxy-trolley)
+### 747. [STL file scale garage oxy trolley 🪨・3D print design to download・Cults](https://cults3d.com/en/3d-model/game/scale-garage-oxy-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, sanayi tipi gaz tüplerini taşımak için tasarlanmış, gerekli güvenlik kriterlerine sahip bir gaz tüpü taşıma arabasının CAD modelidir.
@@ -23575,7 +23586,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 747. [Four-wheel Oxygen Acetylene Cylinder Trolley with Liquid Oxygen and Acetylene Cylinders Manual ...](https://www.alibaba.com/product-detail/Four-wheel-Oxygen-Acetylene-Cylinder-Trolley_1601644893628.html)
+### 748. [Four-wheel Oxygen Acetylene Cylinder Trolley with Liquid Oxygen and Acetylene Cylinders Manual ...](https://www.alibaba.com/product-detail/Four-wheel-Oxygen-Acetylene-Cylinder-Trolley_1601644893628.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış üç tekerlekli ve emniyet kilitli mekanizmasıyla hedef tüp arabasıyla birebir aynı işlevi görmektedir.
@@ -23586,7 +23597,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 748. [Justrite® - Gas Cylinder Cart: 1000.000 lb Capacity, 22" Wide, 20" Long, 56" High | MSC Direct](https://www.mscdirect.com/product/details/76582279)
+### 749. [Justrite® - Gas Cylinder Cart: 1000.000 lb Capacity, 22" Wide, 20" Long, 56" High | MSC Direct](https://www.mscdirect.com/product/details/76582279)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini güvenle taşımak için tasarlanmış üç tekerlekli, emniyet zincirli ve ergonomik tutamağa sahip standart bir endüstriyel tüp arabasını tam olarak temsil etmektedir.
@@ -23597,7 +23608,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 749. [E Model Gas Cylinder Hand Trolley Cart Special for Oxygen Propane Acetylene Gas Bottle with Fix ...](https://workercare.en.made-in-china.com/product/UERpYrvysDci/China-E-Model-Gas-Cylinder-Hand-Trolley-Cart-Special-for-Oxygen-Propane-Acetylene-Gas-Bottle-with-Fix-Chain.html)
+### 750. [E Model Gas Cylinder Hand Trolley Cart Special for Oxygen Propane Acetylene Gas Bottle with Fix ...](https://workercare.en.made-in-china.com/product/UERpYrvysDci/China-E-Model-Gas-Cylinder-Hand-Trolley-Cart-Special-for-Oxygen-Propane-Acetylene-Gas-Bottle-with-Fix-Chain.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referanstaki 3 tekerlekli sistem yerine 2 tekerlekli klasik bir gaz tüpü arabası tasarımını göstermektedir ancak temel fonksiyon ve kullanım amacını tam olarak karşılamaktadır.
@@ -23608,7 +23619,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 750. [Industrial Trolley - Double Oxygen Cylinder Trolley Manufacturer from Ahmedabad](https://www.dhairyaenterprise.com/industrial-trolley.html)
+### 751. [Industrial Trolley - Double Oxygen Cylinder Trolley Manufacturer from Ahmedabad](https://www.dhairyaenterprise.com/industrial-trolley.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, iki büyük gaz tüpünü taşıyabilen ve zincirli emniyet kilidine sahip farklı bir tip çelik tüp arabası göstermektedir.
@@ -23619,7 +23630,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 751. [HV Engineering Stainless Steel SS Double Gas Cylinder Trolley, For Industrial, Load Capacity ...](https://www.aajjo.com/product/hv-engineering-stainless-steel-ss-double-gas-cylinder-trolley-for-industrial-load-capacity-300-kg-in-vadodara-hv-engineering)
+### 752. [HV Engineering Stainless Steel SS Double Gas Cylinder Trolley, For Industrial, Load Capacity ...](https://www.aajjo.com/product/hv-engineering-stainless-steel-ss-double-gas-cylinder-trolley-for-industrial-load-capacity-300-kg-in-vadodara-hv-engineering)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referans ürünle aynı işlevi gören ancak çift tüp taşıma kapasitesine ve farklı gövde rengine sahip eşdeğer endüstriyel tüp arabasını göstermektedir.
@@ -23630,7 +23641,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 752. [Cylinder Handling Archives | American Standard Manufacturing, Inc.](https://amrstd.com/product-category/cylinder-handling/)
+### 753. [Cylinder Handling Archives | American Standard Manufacturing, Inc.](https://amrstd.com/product-category/cylinder-handling/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış farklı bir konfigürasyona sahip çoklu tüp taşıma arabasıdır.
@@ -23641,7 +23652,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 753. [Stainless Steel Double Gas Cylinder Trolley, Akshra Gas Equipments & Engg. Works | ID: 19150918055](https://www.indiamart.com/proddetail/double-gas-cylinder-trolley-19150918055.html)
+### 754. [Stainless Steel Double Gas Cylinder Trolley, Akshra Gas Equipments & Engg. Works | ID: 19150918055](https://www.indiamart.com/proddetail/double-gas-cylinder-trolley-19150918055.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, sanayi tipi gaz tüplerini taşımak için tasarlanmış üç tekerlekli, emniyet zincirli ve referans ürünle birebir eşleşen bir tüp arabası modelini göstermektedir.
@@ -23652,7 +23663,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 754. [3D digital render of a welding cart with acetylene and oxygen isolated on white background Stock ...](https://www.alamy.com/stock-photo-3d-digital-render-of-a-welding-cart-with-acetylene-and-oxygen-isolated-73306430.html)
+### 755. [3D digital render of a welding cart with acetylene and oxygen isolated on white background Stock ...](https://www.alamy.com/stock-photo-3d-digital-render-of-a-welding-cart-with-acetylene-and-oxygen-isolated-73306430.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi oksijen ve asetilen tüplerini bir arada taşıyabilen, güvenlik gereksinimlerini karşılayan işlevsel bir tüp taşıma arabasını temsil etmektedir.
@@ -23663,7 +23674,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 755. [Heavy Duty Cylindrical Gas Cylinder Transport Cart Stock Image - Image ...](https://www.dreamstime.com/heavy-duty-cylindrical-gas-cylinder-transport-cart-efficient-equipment-transporting-cylinders-providing-stability-various-image361906621)
+### 756. [Heavy Duty Cylindrical Gas Cylinder Transport Cart Stock Image - Image ...](https://www.dreamstime.com/heavy-duty-cylindrical-gas-cylinder-transport-cart-efficient-equipment-transporting-cylinders-providing-stability-various-image361906621)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, farklı bir tasarım ve renk şemasına sahip ancak aynı amaca hizmet eden bir gaz tüpü taşıma arabası CAD modelidir.
@@ -23674,7 +23685,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 756. [Cylinder Handling & Storage - Redhill Manufacturing](https://redhill.co.uk/products/material-handling/cylinder-handling-storage/)
+### 757. [Cylinder Handling & Storage - Redhill Manufacturing](https://redhill.co.uk/products/material-handling/cylinder-handling-storage/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, üzerinde gaz tüpü bulunan üç tekerlekli çelik tüp arabasıdır ve referans ürünle birebir işlevsel eşdeğerlik göstermektedir.
@@ -23685,7 +23696,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 757. [Industrial Trolleys - Hydraulic Lifting Trolley Manufacturer from Ahmedabad](https://www.shreejiindustries.in/industrial-trolleys.html)
+### 758. [Industrial Trolleys - Hydraulic Lifting Trolley Manufacturer from Ahmedabad](https://www.shreejiindustries.in/industrial-trolleys.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış farklı bir konfigürasyona sahip eşdeğer bir tüp arabası sistemidir.
@@ -23696,7 +23707,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 758. [PORTABLE MEDICAL OXYGEN BOTTLE CYLINDER HAND TRUCK TROLLEY CART 3D ...](https://www.cgtrader.com/3d-models/science/laboratory/portable-medical-oxygen-bottle-cylinder-hand-truck-trolley-cart)
+### 759. [PORTABLE MEDICAL OXYGEN BOTTLE CYLINDER HAND TRUCK TROLLEY CART 3D ...](https://www.cgtrader.com/3d-models/science/laboratory/portable-medical-oxygen-bottle-cylinder-hand-truck-trolley-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için tasarlanmış, emniyet kemerli ve standartlara uygun endüstriyel tip bir tüp taşıma arabası modelidir.
@@ -23707,7 +23718,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 759. [TENDERLY Double Cylinder Trolley AC20A – Durable and Efficient ...](https://www.proairductus.com/Gas-cylinder-trolley/1031041-tenderly-double-cylinder-trolley-ac20a-suitable-for-40-50l-cylinders-applicable-diameter-range-210240mm-cylinder-height-1200mm-1-unit.html)
+### 760. [TENDERLY Double Cylinder Trolley AC20A – Durable and Efficient ...](https://www.proairductus.com/Gas-cylinder-trolley/1031041-tenderly-double-cylinder-trolley-ac20a-suitable-for-40-50l-cylinders-applicable-diameter-range-210240mm-cylinder-height-1200mm-1-unit.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerinin güvenli taşınması için gerekli olan zincirli emniyet kilidi, ergonomik tutamak ve tekerlekli şasi donanımına sahip, belirtilen gereksinimlerle tam uyumlu bir taşıma arabasıdır.
@@ -23718,7 +23729,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 760. [Oxygen Cylinder Trolley 3d Obj](https://www.turbosquid.com/3d-models/oxygen-cylinder-trolley-3d-obj/993531)
+### 761. [Oxygen Cylinder Trolley 3d Obj](https://www.turbosquid.com/3d-models/oxygen-cylinder-trolley-3d-obj/993531)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüplerini güvenle taşımak için tasarlanmış, zincirli veya kafesli emniyet sistemine sahip standart bir tüp taşıma arabasının 3D modelidir.
@@ -23729,7 +23740,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 761. [Welding Cylinder Carts for Efficiency - Anthony Carts - Welding Carts & Cages](https://www.anthonycarts.com/products/welding-carts/)
+### 762. [Welding Cylinder Carts for Efficiency - Anthony Carts - Welding Carts & Cages](https://www.anthonycarts.com/products/welding-carts/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenli şekilde taşımak için tasarlanmış olup, biri manuel el arabası formunda, diğeri ise çoklu tüp taşıma kapasitesine sahip forklift/vinç uyumlu endüstriyel taşıma sistemi formundadır.
@@ -23740,7 +23751,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 762. [Customized Trolley - download free 3D model by imran07 - Cad Crowd](https://www.cadcrowd.com/3d-models/customized-trolley)
+### 763. [Customized Trolley - download free 3D model by imran07 - Cad Crowd](https://www.cadcrowd.com/3d-models/customized-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüpü taşıma arabasının temel fonksiyonlarını (tekerlekli şasi, tüp sabitleme yuvası ve taşıma platformu) içeren bir CAD modelidir.
@@ -23751,7 +23762,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 763. [Hand Truck CAD Model - 3D CAD Browser](https://www.3dcadbrowser.com/3d-model/hand-truck)
+### 764. [Hand Truck CAD Model - 3D CAD Browser](https://www.3dcadbrowser.com/3d-model/hand-truck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki model, endüstriyel tüp taşıma gereksinimlerini karşılayan, çelik konstrüksiyonlu ve tüp sabitleme mekanizması içerebilen bir 3D CAD tasarımıdır.
@@ -23762,7 +23773,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 764. [Chain Handle Gas Cylinder Steel Welding Trolley Cart - Welding Cart and ...](https://workercare.en.made-in-china.com/product/hZlGusiCCrRY/China-Chain-Handle-Gas-Cylinder-Steel-Welding-Trolley-Cart.html)
+### 765. [Chain Handle Gas Cylinder Steel Welding Trolley Cart - Welding Cart and ...](https://workercare.en.made-in-china.com/product/hZlGusiCCrRY/China-Chain-Handle-Gas-Cylinder-Steel-Welding-Trolley-Cart.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, kaynak makinesi için ek raf sistemine sahip olsa da sanayi tipi gaz tüplerini sabitleme zinciri ve ergonomik tutamak gibi temel gereksinimleri karşılayan işlevsel bir taşıma arabasıdır.
@@ -23773,7 +23784,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 765. [PPT - Create the Perfect Custom Magliner Hand Truck PowerPoint ...](https://www.slideserve.com/magliner/create-the-perfect-custom-magliner-hand-truck-powerpoint-ppt-presentation)
+### 766. [PPT - Create the Perfect Custom Magliner Hand Truck PowerPoint ...](https://www.slideserve.com/magliner/create-the-perfect-custom-magliner-hand-truck-powerpoint-ppt-presentation)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görüntülenen Magliner el arabası, endüstriyel gaz tüplerini taşımak için gerekli olan sağlam gövde yapısı, tekerlek düzeni ve taşıma kapasitesi ile kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -23784,7 +23795,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 766. [Industrial Hand Truck - 3D Model by Plutonius3d](https://www.renderhub.com/plutonius3d/industrial-hand-truck)
+### 767. [Industrial Hand Truck - 3D Model by Plutonius3d](https://www.renderhub.com/plutonius3d/industrial-hand-truck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel tüp taşıma arabasının temel konstrüksiyonuna sahip bir CAD modelidir; zincir ve emniyet kilidi detayı eksik olsa da form faktörü talep edilen ürünle tam uyumludur.
@@ -23795,7 +23806,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 767. [Dual Gas Cylinder Trolley for Oxygen and Nitrogen - Vision Industries](https://www.visionliftindia.com/dual-gas-cylinder-trolley-for-oxygen-and-nitrogen/)
+### 768. [Dual Gas Cylinder Trolley for Oxygen and Nitrogen - Vision Industries](https://www.visionliftindia.com/dual-gas-cylinder-trolley-for-oxygen-and-nitrogen/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, iki adet büyük sanayi tipi gaz tüpünü taşıyan, emniyet zincirli ve çok tekerlekli yapısıyla tüp arabası gereksinimlerini tam olarak karşılayan eşdeğer bir endüstriyel taşıma arabasıdır.
@@ -23806,7 +23817,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 768. [Dual Aluminium Gas Cylinder Bottle Trolley | Rotatruck - Custom ...](https://www.customtrolleys.com.au/product/dual-aluminium-gas-cylinder-bottle-trolley-rotatruck/)
+### 769. [Dual Aluminium Gas Cylinder Bottle Trolley | Rotatruck - Custom ...](https://www.customtrolleys.com.au/product/dual-aluminium-gas-cylinder-bottle-trolley-rotatruck/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel gaz tüplerini taşımak için tasarlanmış üç tekerlekli, emniyet kayışlı ve ergonomik tutamağa sahip eşdeğer bir tüp arabasıdır.
@@ -23817,7 +23828,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 769. [Trolleys](https://resolvedesigns.com.au/trolleys/)
+### 770. [Trolleys](https://resolvedesigns.com.au/trolleys/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış farklı bir 3 boyutlu CAD tüp arabası modelidir.
@@ -23828,7 +23839,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 770. [PORTABLE GAS BOTTLE CYLINDER TANK HAND TROLLEY TRUCK DOLLY CART 3D ...](https://www.turbosquid.com/3d-models/portable-gas-bottle-cylinder-tank-hand-trolley-truck-dolly-cart-3d-model-2554832)
+### 771. [PORTABLE GAS BOTTLE CYLINDER TANK HAND TROLLEY TRUCK DOLLY CART 3D ...](https://www.turbosquid.com/3d-models/portable-gas-bottle-cylinder-tank-hand-trolley-truck-dolly-cart-3d-model-2554832)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara tam uygun tüp arabası mekanizmasını ve üzerinde gaz silindiri taşıyan bir CAD modelini göstermektedir.
@@ -23839,7 +23850,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 771. [VEVOR Dual Welding Cylinder Cart Oxygen Acetylene Tank Cart with 440LBS ...](https://www.lowes.com/pd/VEVOR-Dual-Welding-Cylinder-Cart-Oxygen-Acetylene-Tank-Cart-with-440LBS-Static-Weight-Capacity-10-Inch-Solid-Wheels-and-Tank-Storage-Safety-Chains-Suitable-for-Double-12-5-Inch-Dia-Gas-Cylinders/7501496)
+### 772. [VEVOR Dual Welding Cylinder Cart Oxygen Acetylene Tank Cart with 440LBS ...](https://www.lowes.com/pd/VEVOR-Dual-Welding-Cylinder-Cart-Oxygen-Acetylene-Tank-Cart-with-440LBS-Static-Weight-Capacity-10-Inch-Solid-Wheels-and-Tank-Storage-Safety-Chains-Suitable-for-Double-12-5-Inch-Dia-Gas-Cylinders/7501496)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, iki adet sanayi tipi gaz tüpünü taşımak için tasarlanmış, tekerlekli ve zincirli emniyet kilidine sahip eşdeğer bir tüp arabası modelidir.
@@ -23850,7 +23861,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 772. [DIY Welding CART Plans [Standard & Metric] | Multipurpose Cart | Build](https://www.rathaprecisiondesign.com/products/diy-welding-cart-plans-standard-metric-multipurpose-cart-build-plans-fabrication)
+### 773. [DIY Welding CART Plans [Standard & Metric] | Multipurpose Cart | Build](https://www.rathaprecisiondesign.com/products/diy-welding-cart-plans-standard-metric-multipurpose-cart-build-plans-fabrication)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, kaynak makinesi taşıma özelliklerini de içeren ancak gaz silindiri taşıma amacını da sağlayan alternatif bir DIY kaynak arabası CAD modelidir.
@@ -23861,7 +23872,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 773. [Inaithiram FWDGCT300RP Double Gas Cylinder Trolley 300kg Capacity](https://inaithiram.com/products/inaithiram-fwdgct300rp-heavy-duty-four-wheel-double-gas-cylinder-trolley-300kg-capacity-made-of-mild-steel-with-red-polymer-wheels-plus-handlebar)
+### 774. [Inaithiram FWDGCT300RP Double Gas Cylinder Trolley 300kg Capacity](https://inaithiram.com/products/inaithiram-fwdgct300rp-heavy-duty-four-wheel-double-gas-cylinder-trolley-300kg-capacity-made-of-mild-steel-with-red-polymer-wheels-plus-handlebar)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi tüplerin güvenli taşınması için gerekli zincirli emniyet kilidine, ergonomik tutamağa ve tekerlekli gövde yapısına sahip standart bir gaz tüpü taşıma arabasıdır.
@@ -23872,7 +23883,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 774. [Welding Gas Bottle Holder at Susan Burke blog](https://storage.googleapis.com/djyancrdewdyie/welding-gas-bottle-holder.html)
+### 775. [Welding Gas Bottle Holder at Susan Burke blog](https://storage.googleapis.com/djyancrdewdyie/welding-gas-bottle-holder.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, kaynak makinesi için entegre raflara sahip ancak arka tüp taşıma platformu ve zincir mekanizmasıyla gaz tüpü arabası gereksinimlerini tam olarak karşılayan alternatif bir endüstriyel tasarımdır.
@@ -23883,7 +23894,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 775. [VEVOR VEVOR Welding Cart, 3-Tier Welder Cart Heavy Duty with 400 Lbs ...](https://www.vevor.com.au/welding-cart-c_12105/vevor-welding-cart-3-tier-welder-cart-heavy-duty-with-400-lbs-weight-capacity-360-swivel-wheels-tank-storage-safety-chains-rolling-mig-welder-cart-for-tig-arc-mma-plasma-cutter-welding-machine-p_010860377269)
+### 776. [VEVOR VEVOR Welding Cart, 3-Tier Welder Cart Heavy Duty with 400 Lbs ...](https://www.vevor.com.au/welding-cart-c_12105/vevor-welding-cart-3-tier-welder-cart-heavy-duty-with-400-lbs-weight-capacity-360-swivel-wheels-tank-storage-safety-chains-rolling-mig-welder-cart-for-tig-arc-mma-plasma-cutter-welding-machine-p_010860377269)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, ana gaz tüpü taşıma işlevini yerine getiren ancak ek kaynak ekipmanları için raflar içeren farklı bir endüstriyel tüp arabası varyasyonudur.
@@ -23894,7 +23905,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 776. [Welding Cart Roller three Tray Design with Safety Tank Chain - VoyagerTools](https://www.voyagertools.com/products/sf-voy-2014-55118)
+### 777. [Welding Cart Roller three Tray Design with Safety Tank Chain - VoyagerTools](https://www.voyagertools.com/products/sf-voy-2014-55118)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak ve sabitlemek için zincir mekanizmasına sahip, kaynaklı çelik konstrüksiyonlu farklı bir tüp arabası varyasyonunu göstermektedir.
@@ -23905,7 +23916,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 777. [Saf-T-Cart Pneumatic Cylinder Cart | Creative Coating](https://www.creativecoatingsolutions.com/sat-t-cart-cylinder-cart-with-pneumatic-wheels-and-dual-handle.aspx)
+### 778. [Saf-T-Cart Pneumatic Cylinder Cart | Creative Coating](https://www.creativecoatingsolutions.com/sat-t-cart-cylinder-cart-with-pneumatic-wheels-and-dual-handle.aspx)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için tasarlanmış, tekerlekli ve emniyet mekanizmasına sahip, belirtilen endüstriyel gereksinimleri karşılayan bir taşıma arabasıdır.
@@ -23916,7 +23927,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 778. [Saf-T-Cart Cylinder Cart With Pneumatic Wheels And Continuous Handle ...](https://www.urbanindustrialproducts.com/products/saf-t-cart-cylinder-cart-with-pneumatic-wheels-and-continuous-handle-includes-firewall)
+### 779. [Saf-T-Cart Cylinder Cart With Pneumatic Wheels And Continuous Handle ...](https://www.urbanindustrialproducts.com/products/saf-t-cart-cylinder-cart-with-pneumatic-wheels-and-continuous-handle-includes-firewall)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerini taşımak için tasarlanmış, emniyet kilitli ve endüstriyel standartlara uygun tekerlekli bir tüp taşıma arabasıdır.
@@ -23927,7 +23938,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 779. [Magliner 1500 lb Utility Cart in Caledonia, Michigan, United States ...](https://www.ironplanet.com/for-sale/Utility-Carts-Magliner-1500-lb-Utility-Cart-Michigan/7152667)
+### 780. [Magliner 1500 lb Utility Cart in Caledonia, Michigan, United States ...](https://www.ironplanet.com/for-sale/Utility-Carts-Magliner-1500-lb-Utility-Cart-Michigan/7152667)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, Magliner marka sanayi tipi gaz tüpü taşıma arabasının birebir endüstriyel karşılığıdır ve belirtilen tüm güvenlik ve fonksiyonel gereksinimleri karşılamaktadır.
@@ -23938,7 +23949,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 780. [Gas Cylinder Trolley with Lifting Hoist (Model: CTS02) - YouTube](https://www.youtube.com/watch?v=6G3nSBlGBUM)
+### 781. [Gas Cylinder Trolley with Lifting Hoist (Model: CTS02) - YouTube](https://www.youtube.com/watch?v=6G3nSBlGBUM)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, istenen zincirli emniyet kilidi ve tekerlekli yapıyı içeren, daha gelişmiş bir kaldırma vinci donanımıyla modifiye edilmiş endüstriyel tip bir gaz tüpü taşıma arabasını temsil etmektedir.
@@ -23949,7 +23960,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 781. [Gas Caddy 3D DWG Model for AutoCAD | Designs CAD](https://designscad.com/downloads/gas-caddy-3d-dwg-model-for-autocad/)
+### 782. [Gas Caddy 3D DWG Model for AutoCAD | Designs CAD](https://designscad.com/downloads/gas-caddy-3d-dwg-model-for-autocad/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, talep edilen sanayi tipi tüp taşıma arabasının teknik ölçülendirilmiş bir CAD modelidir ve belirtilen tüm fonksiyonel özellikleri karşılamaktadır.
@@ -23960,7 +23971,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 782. [Cylinders Brackets, Trolleys & Accessories Archives - Arc-i Welding ...](https://www.weld.com.au/product-category/gas-welding-equipment/cylinders-brackets-trolleys-accessories/)
+### 783. [Cylinders Brackets, Trolleys & Accessories Archives - Arc-i Welding ...](https://www.weld.com.au/product-category/gas-welding-equipment/cylinders-brackets-trolleys-accessories/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun, çift tüp kapasiteli ve emniyet zinciri mekanizmasına sahip profesyonel bir gaz tüpü taşıma arabası CAD modelidir.
@@ -23971,7 +23982,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 783. [MAGLINER, 500 lb Load Capacity, Corrosion-Resistant Modular Aluminum ...](https://www.grainger.com/product/MAGLINER-Corrosion-Resistant-Modular-8Z516)
+### 784. [MAGLINER, 500 lb Load Capacity, Corrosion-Resistant Modular Aluminum ...](https://www.grainger.com/product/MAGLINER-Corrosion-Resistant-Modular-8Z516)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara sahip Magliner marka bir el arabası olup, talep edilen gaz tüpü taşıma işlevini karşılayan profesyonel bir ekipmandır.
@@ -23982,7 +23993,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 784. [Stronghand Gas Cylinder Cart - Smartfox NZ | Durable & Ergonomic ...](https://smartfox.co.nz/products/stronghand-gas-cylinder-cart-each)
+### 785. [Stronghand Gas Cylinder Cart - Smartfox NZ | Durable & Ergonomic ...](https://smartfox.co.nz/products/stronghand-gas-cylinder-cart-each)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, endüstriyel standartlara uygun, gaz tüplerini güvenle taşımak için tasarlanmış mekanik bir tüp taşıma arabası olup kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -23993,7 +24004,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 785. [Gas Cylinder Lifting Handle _ Gas Bottle Lifter – TLAJ](https://box.zom-bot.com/gas-cylinder-lifting-handle-gas-bottle-lifter/)
+### 786. [Gas Cylinder Lifting Handle _ Gas Bottle Lifter – TLAJ](https://box.zom-bot.com/gas-cylinder-lifting-handle-gas-bottle-lifter/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel tüp taşımacılığı için kullanılan tekerlekli, zincir emniyetli ve ergonomik tutamağa sahip gaz silindir taşıma arabasının işlevsel ve benzer bir varyasyonudur.
@@ -24004,7 +24015,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 786. [Gas Bottle Trolleys | Gas Cylinder Welding Trolley : Double Gas ...](https://www.gasbottletrolleys.com.au/gas-cylinder-welding-trolley)
+### 787. [Gas Bottle Trolleys | Gas Cylinder Welding Trolley : Double Gas ...](https://www.gasbottletrolleys.com.au/gas-cylinder-welding-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, istenen sanayi tipi gaz tüpü taşıma gereksinimlerini karşılayan, güvenlik zinciri/kayış mekanizmalı ve çelik konstrüksiyonlu endüstriyel bir taşıma arabasıdır.
@@ -24015,7 +24026,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 787. [Storage Cage | Gas Cylinder Welding Trolley 4 Wheel](https://storagecage.com.au/gas-cylinder-welding-trolley-4-wheel)
+### 788. [Storage Cage | Gas Cylinder Welding Trolley 4 Wheel](https://storagecage.com.au/gas-cylinder-welding-trolley-4-wheel)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki aday ürün, sanayi tipi tüpleri taşımak için gerekli olan emniyet kemeri, sağlam şasi ve tekerlekli yapısı ile kullanıcı gereksinimlerini karşılayan endüstriyel bir taşıma arabasıdır.
@@ -24026,7 +24037,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 788. [Metal Fabrication - National Springs and Wire Products NZ Ltd](https://www.natspring.co.nz/metal-fabrication/)
+### 789. [Metal Fabrication - National Springs and Wire Products NZ Ltd](https://www.natspring.co.nz/metal-fabrication/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun zincir emniyetli ve tekerlekli tüp taşıma arabasını göstermektedir ancak tekerlek ve destek yapısı konfigürasyonunda küçük farklılıklar bulunmaktadır.
@@ -24037,7 +24048,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 789. [Wulfs Custom Welding](https://wulfscustomwelding.com/)
+### 790. [Wulfs Custom Welding](https://wulfscustomwelding.com/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak veya depolamak için tasarlanmış farklı bir CAD modeli (askılı/sabit tüp rafı) olup, temel uygulama amacını paylaşmaktadır ancak tekerlekli seyyar araba mekanizmasından farklıdır.
@@ -24048,7 +24059,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 790. [Oxy Acetylene 3D Models download - Free3D](https://free3d.com/premium-3d-models/oxy-acetylene)
+### 791. [Oxy Acetylene 3D Models download - Free3D](https://free3d.com/premium-3d-models/oxy-acetylene)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış farklı bir konfigürasyona sahip bir tüp arabası 3 boyutlu modelini göstermektedir.
@@ -24059,7 +24070,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 791. [Garvee Welding Cylinder CartHeavy Duty Carbon Steel Oxygen Acetylene ...](https://www.lowes.com/pd/Garvee-Welding-Cylinder-CartHeavy-Duty-Carbon-Steel-Oxygen-Acetylene-Tank-Cart-Rolling-Welder-Cart-with-Handle-and-Chains-Dual-Tanks/8918465)
+### 792. [Garvee Welding Cylinder CartHeavy Duty Carbon Steel Oxygen Acetylene ...](https://www.lowes.com/pd/Garvee-Welding-Cylinder-CartHeavy-Duty-Carbon-Steel-Oxygen-Acetylene-Tank-Cart-Rolling-Welder-Cart-with-Handle-and-Chains-Dual-Tanks/8918465)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, iki tüp taşıma kapasiteli ve ek saklama bölmelerine sahip farklı bir endüstriyel tüp arabası modeli sunmaktadır.
@@ -24070,7 +24081,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 792. [Stockman | Double cylinder hand truck with retractable stand 200 kg ...](https://www.stockman.fr/en/sack-trucks-trolleys--6/--132/--1/double-cylinder-hand-truck-with-retractable-stand-200-kg--SAC200.aspx)
+### 793. [Stockman | Double cylinder hand truck with retractable stand 200 kg ...](https://www.stockman.fr/en/sack-trucks-trolleys--6/--132/--1/double-cylinder-hand-truck-with-retractable-stand-200-kg--SAC200.aspx)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun zincir emniyet kilitli ve çok tekerlekli tüp arabasını tam olarak temsil etmektedir.
@@ -24081,7 +24092,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 793. [Oxygen Acetylene Welding Cart for sale| 163 ads for used Oxygen ...](https://www.used.forsale/oxygen-acetylene-welding-cart)
+### 794. [Oxygen Acetylene Welding Cart for sale| 163 ads for used Oxygen ...](https://www.used.forsale/oxygen-acetylene-welding-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, tüp taşıma özelliğini de içeren ancak kaynak makinesi sehpası olarak tasarlanmış işlevsel bir DIY kaynak arabası CAD modelidir.
@@ -24092,7 +24103,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 794. [Homemade Welding Cart Ideas - Homemade Ftempo](https://homemade.ftempo.com/homemade-welding-cart-ideas/)
+### 795. [Homemade Welding Cart Ideas - Homemade Ftempo](https://homemade.ftempo.com/homemade-welding-cart-ideas/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış kaynak makinesi ve tüp taşıma arabasının CAD modelini göstermektedir ve temel gereksinimleri karşılamaktadır.
@@ -24103,7 +24114,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 795. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hand-truck-14)
+### 796. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hand-truck-14)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntülenen CAD modeli, istenen sanayi tipi gaz tüpü taşıma arabasının temel konstrüksiyonunu, tekerlek düzenini ve yükleme platformunu doğru bir şekilde temsil etmektedir.
@@ -24114,7 +24125,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 796. [Process Station Gas Cylinder Racks – Karan and Associates, Inc.](https://karanandassociates.com/collections/process-station)
+### 797. [Process Station Gas Cylinder Racks – Karan and Associates, Inc.](https://karanandassociates.com/collections/process-station)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, istenen işlevsel gereksinimleri (gaz tüpü taşıma, zincirli emniyet kilidi, çelik konstrüksiyon) karşılayan bir CAD modelidir.
@@ -24125,7 +24136,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 797. [Premium PSD | Dual oxygen cylinder cart](https://www.freepik.com/premium-psd/dual-oxygen-cylinder-cart_29295968.htm)
+### 798. [Premium PSD | Dual oxygen cylinder cart](https://www.freepik.com/premium-psd/dual-oxygen-cylinder-cart_29295968.htm)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gereksinimleri karşılayan, gaz tüpü taşımaya uygun yapısal özelliklere ve emniyet kilidi düzeneğine sahip bir 3D modelleme çalışmasıdır.
@@ -24136,7 +24147,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 798. [440 LBS Welding Cylinder Hand Truck | Dual Oxygen Acetylene Tank Cart ...](https://www.amazon.com/Welding-Cylinder-Oxygen-Acetylene-Cart/dp/B0GQSTBSSZ)
+### 799. [440 LBS Welding Cylinder Hand Truck | Dual Oxygen Acetylene Tank Cart ...](https://www.amazon.com/Welding-Cylinder-Oxygen-Acetylene-Cart/dp/B0GQSTBSSZ)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini güvenle taşımak için gerekli olan çelik gövde, güvenlik zincirleri ve ergonomik taşıma yapısına sahip endüstriyel bir tüp arabasıdır.
@@ -24147,7 +24158,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 799. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/gas-bottle-load-transport-craddle-1)
+### 800. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/gas-bottle-load-transport-craddle-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüpü taşıma arabasının işlevsel bir CAD modelini göstermekte olup, referans üründeki temel güvenlik ve taşıma gereksinimlerini teknik olarak karşılamaktadır.
@@ -24158,7 +24169,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 800. [Oxy-Acetylene Cart 2 3D Model $14 - .fbx .xsi .lwo .gltf .blend .obj ...](https://free3d.com/3d-model/oxy-acetylene-cart-2-5873.html)
+### 801. [Oxy-Acetylene Cart 2 3D Model $14 - .fbx .xsi .lwo .gltf .blend .obj ...](https://free3d.com/3d-model/oxy-acetylene-cart-2-5873.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüpleri ile dolu, zincirli emniyet kilitli ve iki tekerlekli tüp arabasını gösteren bir 3D model/render çalışmasıdır.
@@ -24169,7 +24180,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 801. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hand-trolley-fleksibel-1)
+### 802. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hand-trolley-fleksibel-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görüntüdeki model, sanayi tipi gaz tüplerinin taşınması için tasarlanmış standart bir el arabası mekanizmasının 3D CAD tasarımıdır ve belirtilen gereksinimleri karşılamaktadır.
@@ -24180,7 +24191,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 802. [Heavy-Duty Stair Climbing Industrial Gas Cylinder Trolley - Nimton ...](https://nimton.in/product/kjdtreu6342782xsdl987/)
+### 803. [Heavy-Duty Stair Climbing Industrial Gas Cylinder Trolley - Nimton ...](https://nimton.in/product/kjdtreu6342782xsdl987/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış, zincirli emniyet kilitli ve çok tekerlekli sisteme sahip tüp arabasının tam bir eşdeğer modelidir.
@@ -24191,7 +24202,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 803. [soldier car with oxygen and acetylene tank 1-87 scale H0 3D model 3D ...](https://www.cgtrader.com/3d-print-models/miniatures/other/soldier-car-with-oxygen-and-acetylene-tank-1-87-scale-h0)
+### 804. [soldier car with oxygen and acetylene tank 1-87 scale H0 3D model 3D ...](https://www.cgtrader.com/3d-print-models/miniatures/other/soldier-car-with-oxygen-and-acetylene-tank-1-87-scale-h0)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, üzerinde gaz silindiri bulunan, benzer şasi yapısına ve tekerlek konfigürasyonuna sahip üç boyutlu bir CAD modelidir.
@@ -24202,7 +24213,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 804. [Trolley Cylinder G Size Oxygen/Acetylene + Lifting Frame – ATOM](https://www.atom.com.au/products/trolley-cylinder-g-size-oxygen-acetylene-lifting-frame)
+### 805. [Trolley Cylinder G Size Oxygen/Acetylene + Lifting Frame – ATOM](https://www.atom.com.au/products/trolley-cylinder-g-size-oxygen-acetylene-lifting-frame)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, çift tüp taşıma kapasiteli ve vinç kaldırma kancasına sahip alternatif bir tüp arabası modelidir.
@@ -24213,7 +24224,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 805. [Easyroll Heavy Duty Oxy Acetylene Trolley 250kg – EHI.com.au](https://www.ehi.com.au/products/easyroll-250kg-heavy-duty-oxy-acetylene-trolley-1pc)
+### 806. [Easyroll Heavy Duty Oxy Acetylene Trolley 250kg – EHI.com.au](https://www.ehi.com.au/products/easyroll-250kg-heavy-duty-oxy-acetylene-trolley-1pc)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, çelik konstrüksiyonlu, zincir emniyet kilitli ve sanayi tipi gaz tüpleriyle kullanıma uygun endüstriyel taşıma arabasıdır.
@@ -24224,7 +24235,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 806. [oxygen-trolley - download free 3D model by waqasazam89 - Cad Crowd](https://www.cadcrowd.com/3d-models/oxygen-trolley)
+### 807. [oxygen-trolley - download free 3D model by waqasazam89 - Cad Crowd](https://www.cadcrowd.com/3d-models/oxygen-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel gaz tüplerini güvenli şekilde taşımak için tasarlanmış, çekilebilir tipte ağır hizmet tipi bir taşıma sistemidir; referans ürün ile aynı amaç ve işlevselliğe sahiptir.
@@ -24235,7 +24246,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 807. [Ergonomic Acetylene Oxygen Cylinder Cart Comfortable Handling for Welding Professionals - China ...](https://lylishan.en.made-in-china.com/product/VQfrtWBDbycj/China-Ergonomic-Acetylene-Oxygen-Cylinder-Cart-Comfortable-Handling-for-Welding-Professionals.html)
+### 808. [Ergonomic Acetylene Oxygen Cylinder Cart Comfortable Handling for Welding Professionals - China ...](https://lylishan.en.made-in-china.com/product/VQfrtWBDbycj/China-Ergonomic-Acetylene-Oxygen-Cylinder-Cart-Comfortable-Handling-for-Welding-Professionals.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen sanayi tipi gaz tüplerini güvenle taşımak için gerekli olan çelik konstrüksiyon, emniyet kemeri/çemberi ve ergonomik tutamak özelliklerine sahip endüstriyel bir tüp taşıma arabasıdır.
@@ -24246,7 +24257,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 808. [Which Gas Cylinder Cart is Right for You? - Anthony Carts - Welding Carts & Cages](https://www.anthonycarts.com/news/which-gas-cylinder-cart-is-right-for-you/)
+### 809. [Which Gas Cylinder Cart is Right for You? - Anthony Carts - Welding Carts & Cages](https://www.anthonycarts.com/news/which-gas-cylinder-cart-is-right-for-you/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, çoklu tüp taşıma kapasitesine sahip, zincir emniyet kilitli ve endüstriyel standartlara uygun bir tüp taşıma arabasıdır.
@@ -24257,7 +24268,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 809. [Medical Oxygen Cylinder Cart with Wheels and Fix Chains for Easy Transport and Secure Storage of ...](https://www.amazon.co.uk/Medical-Oxygen-Cylinder-Transport-Storage/dp/B0G2J87HXY)
+### 810. [Medical Oxygen Cylinder Cart with Wheels and Fix Chains for Easy Transport and Secure Storage of ...](https://www.amazon.co.uk/Medical-Oxygen-Cylinder-Transport-Storage/dp/B0G2J87HXY)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, talep edilen teknik gereksinimleri (gaz tüpü sabitleme mekanizması, tekerlekli taşıma sistemi ve ergonomik tutamak) karşılayan fonksiyonel bir endüstriyel tüp taşıma arabasıdır.
@@ -24268,7 +24279,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 810. [DWG 3D Models | Medical | Gas Cylinders | RenderHub](https://www.renderhub.com/dwg-3d-models/medical/gas-cylinders)
+### 811. [DWG 3D Models | Medical | Gas Cylinders | RenderHub](https://www.renderhub.com/dwg-3d-models/medical/gas-cylinders)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, üzerinde gaz tüpü bulunan standart bir endüstriyel tüp arabasını (gas cylinder hand truck) göstermektedir ve işlevsel olarak referans ürünle uyumludur.
@@ -24279,7 +24290,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 811. [Gas Cylinder Cart, 4 Cylinder Capacity](https://www.herbertwilliams.com/gas-cylinder-cart-4-cylinder-capacity.html)
+### 812. [Gas Cylinder Cart, 4 Cylinder Capacity](https://www.herbertwilliams.com/gas-cylinder-cart-4-cylinder-capacity.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenli bir şekilde taşımak ve sabitlemek için tasarlanmış, zincirli veya kelepçeli emniyet sistemlerine sahip endüstriyel taşıma arabalarıdır.
@@ -24290,7 +24301,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 812. [Dual Oxygen Cylinder Cart - Download Free 3D model by gubulpomy1978 [9f648a2] - Sketchfab](https://sketchfab.com/3d-models/dual-oxygen-cylinder-cart-9f648a2bbfee446d84b133a2f1dcfb6e)
+### 813. [Dual Oxygen Cylinder Cart - Download Free 3D model by gubulpomy1978 [9f648a2] - Sketchfab](https://sketchfab.com/3d-models/dual-oxygen-cylinder-cart-9f648a2bbfee446d84b133a2f1dcfb6e)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, kullanıcı gereksinimlerini karşılayan, sanayi tipi gaz tüplerinin taşınması için tasarlanmış, zincir emniyet kilitlerine ve tekerlekli sisteme sahip endüstriyel bir gaz tüpü taşıma arabasının CAD modelidir.
@@ -24301,7 +24312,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 813. [Magliner MDC90B-1 1100 lb. Motorized Dewar Cart with 2 Ratchet Straps](https://www.webstaurantstore.com/cart-dewer-mtr-1100-2stp/546MGMDC90B1.html)
+### 814. [Magliner MDC90B-1 1100 lb. Motorized Dewar Cart with 2 Ratchet Straps](https://www.webstaurantstore.com/cart-dewer-mtr-1100-2stp/546MGMDC90B1.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, Magliner markasına ait endüstriyel standartlara uygun, çoklu tüp taşıma kapasitesine sahip, emniyet kemerli ve profesyonel bir gaz tüpü taşıma arabasıdır.
@@ -24312,7 +24323,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 814. [Gas Cylinder Truck - Little Giant](https://www.littlegiant-usa.com/product/gas-cylinder-truck/)
+### 815. [Gas Cylinder Truck - Little Giant](https://www.littlegiant-usa.com/product/gas-cylinder-truck/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerinin güvenle taşınması için tasarlanmış, zincirli emniyet kilitlerine sahip ve kullanıcı gereksinimlerini tam olarak karşılayan çoklu bir tüp taşıma arabasıdır.
@@ -24323,7 +24334,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 815. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hand-truck-15)
+### 816. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hand-truck-15)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, talep edilen endüstriyel tip gaz tüpü taşıma arabasının temel fonksiyonel özelliklerini (çelik çerçeve yapısı, taşıma plakası ve tekerlek düzeneği) karşılayan bir CAD modelidir.
@@ -24334,7 +24345,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 816. [Torch Cart Heavy Duty Welding Cart For MIG/TIG Welders - Mobile Welder ...](https://espace8emeart.fr/MIG-TIG-Welders-Mobile-Welder-Storage-With-Safety-Chain/1215425)
+### 817. [Torch Cart Heavy Duty Welding Cart For MIG/TIG Welders - Mobile Welder ...](https://espace8emeart.fr/MIG-TIG-Welders-Mobile-Welder-Storage-With-Safety-Chain/1215425)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, gaz tüplerini taşımak ve kaynak ekipmanlarını depolamak için tasarlanmış çok raflı bir tüp arabasıdır, ancak referans ürüne kıyasla daha çok çok katlı kaynak arabası formundadır.
@@ -24345,7 +24356,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 817. [Welding Cart 2-Tier 4 Drawers Welder Cart with 265 LBS Weight Capacity ...](https://www.crazysales.com.au/online-welding-cart-2-tier-4-drawers-welder-cart-with-265-lbs-weight-capacity-360-degree-swivel-wheels-tank-storage-safety-chains-heavy-duty-rolling-mig-352916.html)
+### 818. [Welding Cart 2-Tier 4 Drawers Welder Cart with 265 LBS Weight Capacity ...](https://www.crazysales.com.au/online-welding-cart-2-tier-4-drawers-welder-cart-with-265-lbs-weight-capacity-360-degree-swivel-wheels-tank-storage-safety-chains-heavy-duty-rolling-mig-352916.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, kaynak makinesi sehpası entegre edilmiş çok katlı bir tüp arabası olup, temel işlevi ve gaz tüpü taşıma özellikleriyle hedef ürünün işlevsel bir varyasyonudur.
@@ -24356,7 +24367,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 818. [Amazon.com: Welding Cart, Heavy Duty Large Storage 360° Rolling Welding ...](https://www.amazon.com/Welding-Storage-Rolling-Workshop-Organizer/dp/B0G2XDPF61)
+### 819. [Amazon.com: Welding Cart, Heavy Duty Large Storage 360° Rolling Welding ...](https://www.amazon.com/Welding-Storage-Rolling-Workshop-Organizer/dp/B0G2XDPF61)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referans ürünle aynı temel gaz tüpü taşıma ve tekerlekli şasi mekanizmasına sahiptir ancak ek olarak çekmeceli kaynak arabası fonksiyonları içermektedir.
@@ -24367,7 +24378,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 819. [METAL MAN Heavy Duty Single/Dual Bottle Welding Cart UWC4 for Sale ...](https://www.weldersupply.com/P/2882/METALMANHeavyDutySingleDualBottleWeldingCartUWC4)
+### 820. [METAL MAN Heavy Duty Single/Dual Bottle Welding Cart UWC4 for Sale ...](https://www.weldersupply.com/P/2882/METALMANHeavyDutySingleDualBottleWeldingCartUWC4)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, kaynak tüpü taşıma işlevini yerine getiren ancak farklı bir şasi ve raf yapısına sahip işlevsel bir varyasyondur.
@@ -24378,7 +24389,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 820. [Single Gas Cylinder Hand Truck w/Hoist Ring, 10.5' Pneumatic Wheels ...](https://www.pinterest.com/pin/single-gas-cylinder-hand-truck-whoist-ring-105-pneumatic-wheels--48484133481606741/)
+### 821. [Single Gas Cylinder Hand Truck w/Hoist Ring, 10.5' Pneumatic Wheels ...](https://www.pinterest.com/pin/single-gas-cylinder-hand-truck-whoist-ring-105-pneumatic-wheels--48484133481606741/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel tüp taşıma işlevini yerine getiren ancak farklı bir şasi ve tekerlek yapılandırmasına sahip eşdeğer bir gaz tüpü arabası varyasyonudur.
@@ -24389,7 +24400,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 821. [Wesco® Single Gas Cylinder Hand Truck 210123 250 Lb. Capacity | 984629 ...](https://www.globalindustrial.ca/p/wesco-single-gas-cylinder-hand-truck-250-lb-capacity)
+### 822. [Wesco® Single Gas Cylinder Hand Truck 210123 250 Lb. Capacity | 984629 ...](https://www.globalindustrial.ca/p/wesco-single-gas-cylinder-hand-truck-250-lb-capacity)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntülenen ürün, sanayi tipi gaz tüplerini güvenle taşımak için gerekli olan emniyet zinciri, tekerlek sistemi ve ergonomik tutamak özelliklerine sahip endüstriyel bir tüp taşıma arabasıdır.
@@ -24400,7 +24411,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 822. [Wesco® Twin Gas Cylinder Hand Truck 210124 500 Lb. Capacity](https://www.globalindustrial.com/p/wesco-twin-gas-cylinder-hand-truck-500-lb-capacity)
+### 823. [Wesco® Twin Gas Cylinder Hand Truck 210124 500 Lb. Capacity](https://www.globalindustrial.com/p/wesco-twin-gas-cylinder-hand-truck-500-lb-capacity)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel gaz tüplerini taşımak için tasarlanmış, emniyet zincirli ve dönüştürülebilir tekerlek yapısına sahip eşdeğer bir tüp arabası modelidir.
@@ -24411,7 +24422,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 823. [Amazon.com: RCARTICH Welding Cart,Heavy Duty Rolling Welder Cart with ...](https://www.amazon.com/RCIACRHT-Welding-Rolling-Welder-Wheels/dp/B0C1GHH7H3)
+### 824. [Amazon.com: RCARTICH Welding Cart,Heavy Duty Rolling Welder Cart with ...](https://www.amazon.com/RCIACRHT-Welding-Rolling-Welder-Wheels/dp/B0C1GHH7H3)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, gaz tüplerini güvenle taşımak için tasarlanmış, zincirli emniyet kilitlerine ve kaynaklı çelik gövdeye sahip, endüstriyel tip çok fonksiyonlu bir taşıma arabasıdır.
@@ -24422,7 +24433,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 824. [VEVOR Welding Cart, 2-Tier Heavy Duty Welder Cart with Anti-Theft ...](https://www.vevor.com/welding-cart-c_12105/vevor-welding-cart-2-tier-265lbs-welder-cart-with-anti-theft-lockable-cabinet-p_010837084026)
+### 825. [VEVOR Welding Cart, 2-Tier Heavy Duty Welder Cart with Anti-Theft ...](https://www.vevor.com/welding-cart-c_12105/vevor-welding-cart-2-tier-265lbs-welder-cart-with-anti-theft-lockable-cabinet-p_010837084026)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilidi, tekerlekli yapı ve sanayi tipi tüp taşıma işlevini karşılayan, kaynaklı çelikten üretilmiş endüstriyel bir kaynak ve tüp taşıma arabasıdır.
@@ -24433,7 +24444,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 825. [Snapklik.com : Welding Cart, Welding Carts For MIG/TIG Welder And ...](https://snapklik.com/en-ca/product/veiyoumo-welding-cart-welding-carts-for-mig-tig-welder-and-plasma-cutter-upgraded-cable-hook-tank-storage-safety-chain-welding-cart/0POX4PJ788OX5)
+### 826. [Snapklik.com : Welding Cart, Welding Carts For MIG/TIG Welder And ...](https://snapklik.com/en-ca/product/veiyoumo-welding-cart-welding-carts-for-mig-tig-welder-and-plasma-cutter-upgraded-cable-hook-tank-storage-safety-chain-welding-cart/0POX4PJ788OX5)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görseldeki kaynak arabası, gaz tüpü taşıma özelliklerine ve emniyet zincirine sahip olsa da, referans üründen farklı olarak çok raflı bir kaynak makinesi arabası formundadır.
@@ -24444,7 +24455,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 826. [Welding Bottle Trolley - 1 Bottle | Building Materials Online](https://buildingmaterials.com.my/products/details/welding-bottle-trolley-1-bottle-57705)
+### 827. [Welding Bottle Trolley - 1 Bottle | Building Materials Online](https://buildingmaterials.com.my/products/details/welding-bottle-trolley-1-bottle-57705)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilidi, kaynaklı çelik gövde ve ergonomik tutamak özelliklerine sahip sanayi tipi gaz tüpü taşıma arabası ile tam uyumludur.
@@ -24455,7 +24466,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 827. [Federal & State Regulations | Gas cylinder carts with patented ...](https://jjkellercompliancenetwork.com/regsense/gas-cylinder-carts-with-patented-engineered-steel-fire-barriers-compliance-with-1926350a10)
+### 828. [Federal & State Regulations | Gas cylinder carts with patented ...](https://jjkellercompliancenetwork.com/regsense/gas-cylinder-carts-with-patented-engineered-steel-fire-barriers-compliance-with-1926350a10)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış farklı bir konfigürasyona sahip eşdeğer bir tüp arabası modelini göstermektedir.
@@ -24466,7 +24477,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 828. [Ratha Precision Design DIY Mig + Tig Welding CART Plans [Inches ...](https://shop.app/products/8674130526371/diy-mig-tig-welding-cart-plans-inches-metric-units-multipurpose-cart-build-plans)
+### 829. [Ratha Precision Design DIY Mig + Tig Welding CART Plans [Inches ...](https://shop.app/products/8674130526371/diy-mig-tig-welding-cart-plans-inches-metric-units-multipurpose-cart-build-plans)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de sanayi tipi gaz tüplerini güvenli şekilde taşımak için zincirli emniyet kilidine ve tekerlekli şasi yapısına sahip, kaynak atölyeleri için uyumlu taşıma sistemleridir.
@@ -24477,7 +24488,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 829. [Amazon.com: Weldpro Multi Function 3 Tier Welding Cart. TIG, MIG, Stick ...](https://www.amazon.com/Weldpro-Function-Welding-accessory-storage/dp/B08G5CW3DY)
+### 830. [Amazon.com: Weldpro Multi Function 3 Tier Welding Cart. TIG, MIG, Stick ...](https://www.amazon.com/Weldpro-Function-Welding-accessory-storage/dp/B08G5CW3DY)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilidi, çelik yapı ve gaz tüpü taşıma işlevselliğini kapsayan, ek kaynak ekipmanı taşıma tablası ile genişletilmiş işlevsel bir tüp arabası varyasyonudur.
@@ -24488,7 +24499,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 830. [SUWAS TROLLEYSTRORE](https://www.suwastrolleystore.com/argon-cylinder-trolley.html)
+### 831. [SUWAS TROLLEYSTRORE](https://www.suwastrolleystore.com/argon-cylinder-trolley.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, kullanıcı gereksinimlerini karşılayan, zincirli emniyet kilidine, ergonomik tutamağa ve sanayi tipi tüplerin taşınması için uygun kaynaklı çelik konstrüksiyona sahip endüstriyel tip bir tüp taşıma arabasıdır.
@@ -24499,7 +24510,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 831. [Gas Cylinder Trolleys | Seton UK](https://www.seton.co.uk/coshh-1/gas-cylinder-handling/gas-cylinder-trolleys)
+### 832. [Gas Cylinder Trolleys | Seton UK](https://www.seton.co.uk/coshh-1/gas-cylinder-handling/gas-cylinder-trolleys)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilitleri, sağlam çelik konstrüksiyon ve manevra kabiliyeti sağlayan tekerlekli yapısı ile kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -24510,7 +24521,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 832. [Gas cylinder trolley - CYT/J1/ST - Bristol Maid Hospital Metalcraft ...](https://www.medicalexpo.com/prod/bristol-maid-hospital-metalcraft/product-67911-1134308.html)
+### 833. [Gas cylinder trolley - CYT/J1/ST - Bristol Maid Hospital Metalcraft ...](https://www.medicalexpo.com/prod/bristol-maid-hospital-metalcraft/product-67911-1134308.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, zincirli emniyet kilitli ve endüstriyel standartlara uygun gaz tüpü taşıma arabasının doğrudan bir eşleşmesidir.
@@ -24521,7 +24532,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 833. [SIP Large Cylinder Welding Trolley - SIP Industrial Products Official ...](https://www.sip-group.com/product/sip-large-cylinder-welding-trolley/05719)
+### 834. [SIP Large Cylinder Welding Trolley - SIP Industrial Products Official ...](https://www.sip-group.com/product/sip-large-cylinder-welding-trolley/05719)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilidi, kaynaklı çelik gövde yapısı ve sanayi tipi gaz tüpü taşıma fonksiyonu ile birebir uyumlu profesyonel bir endüstriyel tüp taşıma arabasıdır.
@@ -24532,7 +24543,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 834. [E Size Welding Cylinder Trolley (MED) Rubber wheel - Oxy Acetylene](https://www.hampdon.com.au/400151-bossweld-cylinder-trolley-med-e-size-rubber)
+### 835. [E Size Welding Cylinder Trolley (MED) Rubber wheel - Oxy Acetylene](https://www.hampdon.com.au/400151-bossweld-cylinder-trolley-med-e-size-rubber)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel tüp taşıma amaçlı kullanılan, ölçülendirilmiş mavi renkli bir tüp arabasıdır ve kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -24543,7 +24554,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 835. [Amazon.com: Dual Welding Cylinder Cart - 440lbs Capacity Large Deluxe ...](https://www.amazon.com/Dual-Welding-Cylinder-Cart-Cylinders/dp/B0DXKMTTXD)
+### 836. [Amazon.com: Dual Welding Cylinder Cart - 440lbs Capacity Large Deluxe ...](https://www.amazon.com/Dual-Welding-Cylinder-Cart-Cylinders/dp/B0DXKMTTXD)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için tasarlanmış, zincirli emniyet kilidine ve sağlam çelik konstrüksiyona sahip endüstriyel standartlara tam uyumlu bir tüp taşıma arabasıdır.
@@ -24554,7 +24565,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 836. [STL file welding gas 🧑🔧 ・3D printing model to download・Cults](https://cults3d.com/en/3d-model/tool/welding-gas-metatrons)
+### 837. [STL file welding gas 🧑🔧 ・3D printing model to download・Cults](https://cults3d.com/en/3d-model/tool/welding-gas-metatrons)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüplerinin taşınması için tasarlanmış, emniyetli taşıma arabasının 3D CAD modelidir ve belirtilen teknik gereksinimlerle tam uyumludur.
@@ -24565,7 +24576,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 837. [3D dual cylinder gas welding model - TurboSquid 1623315](https://www.turbosquid.com/3d-models/3d-dual-cylinder-gas-welding-model-1623315)
+### 838. [3D dual cylinder gas welding model - TurboSquid 1623315](https://www.turbosquid.com/3d-models/3d-dual-cylinder-gas-welding-model-1623315)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, istenen sanayi tipi gaz tüpü taşıma arabasının tüm işlevsel özelliklerini (emniyet kemerli, ağır hizmet tipi çelik gövde) içeren profesyonel bir 3D CAD modelidir.
@@ -24576,7 +24587,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 838. [3D model PBR Welding Set gas cylinders on cart VR / AR / low-poly ...](https://www.cgtrader.com/3d-models/industrial/industrial-machine/pbr-welding-set)
+### 839. [3D model PBR Welding Set gas cylinders on cart VR / AR / low-poly ...](https://www.cgtrader.com/3d-models/industrial/industrial-machine/pbr-welding-set)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, sanayi tipi gaz tüplerini taşımak için tasarlanmış farklı bir yapıda tüp arabası 3D modelini göstermektedir ve temel işlevi karşılamaktadır.
@@ -24587,7 +24598,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 839. [I've started drafting up my welding cart! : r/Welding](https://www.reddit.com/r/Welding/comments/x6k3tv/ive_started_drafting_up_my_welding_cart/)
+### 840. [I've started drafting up my welding cart! : r/Welding](https://www.reddit.com/r/Welding/comments/x6k3tv/ive_started_drafting_up_my_welding_cart/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, referans üründeki temel taşıma ve sabitleme mekanizmasını (tüp taşıma arabası) gösteren bir CAD taslağı olup, sanayi tipi tüp taşıma gereksinimlerini karşılamaktadır.
@@ -24598,7 +24609,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 840. [Double Gas Bottle Trolley - CASLAD](https://www.caslad.co.za/double-gas-bottle-trolley/)
+### 841. [Double Gas Bottle Trolley - CASLAD](https://www.caslad.co.za/double-gas-bottle-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, belirtilen gereksinimlere uygun olarak çelik konstrüksiyonlu, zincirli emniyet kilidine sahip endüstriyel gaz tüpü taşıma arabasının çalışma prensibini ve tasarımını tam olarak karşılamaktadır.
@@ -24609,7 +24620,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 841. [Magliner 3 in 1 Sack Truck Trolley Heavy Duty, Three Way Folding Hand ...](https://www.diy.com/departments/magliner-3-in-1-sack-truck-trolley-heavy-duty-three-way-folding-hand-truck-up-to-340kg-capacity/5055364002394_BQ.prd)
+### 842. [Magliner 3 in 1 Sack Truck Trolley Heavy Duty, Three Way Folding Hand ...](https://www.diy.com/departments/magliner-3-in-1-sack-truck-trolley-heavy-duty-three-way-folding-hand-truck-up-to-340kg-capacity/5055364002394_BQ.prd)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış, çok tekerlekli ve şasi yapısına sahip eşdeğer bir tüp arabası modelidir.
@@ -24620,7 +24631,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 842. [Amazon.com: Goplus 3-Tier Welding Cart, Heavy Duty Welder Cart w/2 Safety Chains, 360° Swivel ...](https://www.amazon.com/Goplus-Welding-Storage-Rolling-Machine/dp/B0D3HK2B2Q)
+### 843. [Amazon.com: Goplus 3-Tier Welding Cart, Heavy Duty Welder Cart w/2 Safety Chains, 360° Swivel ...](https://www.amazon.com/Goplus-Welding-Storage-Rolling-Machine/dp/B0D3HK2B2Q)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 72` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma bölmesine sahip çok amaçlı bir kaynak ekipman arabası olup teknik gereksinimleri karşılayan bir varyasyondur.
@@ -24631,7 +24642,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 843. [Dropship Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart With ...](https://www.doba.com/product/plKYDJNikeqf/dropshipping-dual-welding-cylinder-cart-oxygen-acetylene-tank-cart-with-440lbs-static-weight-capacity-10-inch-solid-wheels-and-tank-storage-safety-chains-suitable-for-double-125-inch-dia-gas-cylinders.html)
+### 844. [Dropship Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart With ...](https://www.doba.com/product/plKYDJNikeqf/dropshipping-dual-welding-cylinder-cart-oxygen-acetylene-tank-cart-with-440lbs-static-weight-capacity-10-inch-solid-wheels-and-tank-storage-safety-chains-suitable-for-double-125-inch-dia-gas-cylinders.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, iki tüp taşıma kapasitesine sahip alternatif bir gaz tüpü taşıma arabasını göstermektedir ve kullanıcı gereksinimlerini karşılamaktadır.
@@ -24642,7 +24653,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 844. [Convenient Acetylene Oxygen Cylinder Transport Cart with Locking ...](https://lylishan.en.made-in-china.com/product/eJYUHWFTgjcf/China-Convenient-Acetylene-Oxygen-Cylinder-Transport-Cart-with-Locking-Mechanism.html)
+### 845. [Convenient Acetylene Oxygen Cylinder Transport Cart with Locking ...](https://lylishan.en.made-in-china.com/product/eJYUHWFTgjcf/China-Convenient-Acetylene-Oxygen-Cylinder-Transport-Cart-with-Locking-Mechanism.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, iki tüp taşıma kapasitesine sahip farklı bir yapıda olsa da temel işlev ve endüstriyel tüp arabası gereksinimlerini karşılamaktadır.
@@ -24653,7 +24664,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 845. [Welding Cart 3-Tier Welder Cart with Swivel Wheels Safety Chains ...](https://shopee.ph/Welding-Cart-3-Tier-Welder-Cart-with-Swivel-Wheels-Safety-Chains-Rolling-Tank-Storage-i.790163553.27721803440)
+### 846. [Welding Cart 3-Tier Welder Cart with Swivel Wheels Safety Chains ...](https://shopee.ph/Welding-Cart-3-Tier-Welder-Cart-with-Swivel-Wheels-Safety-Chains-Rolling-Tank-Storage-i.790163553.27721803440)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak ve kaynak makinesi barındırmak için tasarlanmış, zincirli emniyet kilitlerine sahip fonksiyonel bir tüp taşıma arabasını göstermektedir.
@@ -24664,7 +24675,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 846. [Buy Oxygen Tank Cart Dolly with Retractable Wheels Propane Tank Cart ...](https://www.desertcart.lk/products/593699979-oxygen-tank-cart-dolly-with-retractable-wheels-propane-tank-cart-cylinder-cart-stainless-steel-gas-cylinder-cart-trolley-truck-for-acetylene-nitrogen-multi-function-handcart)
+### 847. [Buy Oxygen Tank Cart Dolly with Retractable Wheels Propane Tank Cart ...](https://www.desertcart.lk/products/593699979-oxygen-tank-cart-dolly-with-retractable-wheels-propane-tank-cart-cylinder-cart-stainless-steel-gas-cylinder-cart-trolley-truck-for-acetylene-nitrogen-multi-function-handcart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, referans gaz tüpü arabasıyla neredeyse tamamen aynı yapısal özelliklere ve tekerlek/zincir mekanizmasına sahip benzer bir ürünü göstermektedir.
@@ -24675,7 +24686,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 847. [VEVOR Welding Cart, 3-Tier Welder Cart Heavy Duty with 400 Lbs Weight ...](https://www.vevor.com/welding-cart-c_12105/vevor-welding-cart-3-tier-400-lbs-welder-welding-cart-with-360-swivel-wheels-p_010860377269)
+### 848. [VEVOR Welding Cart, 3-Tier Welder Cart Heavy Duty with 400 Lbs Weight ...](https://www.vevor.com/welding-cart-c_12105/vevor-welding-cart-3-tier-400-lbs-welder-welding-cart-with-360-swivel-wheels-p_010860377269)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerinin güvenli taşınması için gerekli olan zincirli emniyet kilidi, tekerlekli şasi ve ergonomik tasarım gereksinimlerini karşılayan profesyonel bir atölye taşıma arabasıdır.
@@ -24686,7 +24697,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 848. [Miller Multimatic 220 Welding Cart](https://www.all-a-cart.com/product-page/miller-multimatic-220-welding-cart)
+### 849. [Miller Multimatic 220 Welding Cart](https://www.all-a-cart.com/product-page/miller-multimatic-220-welding-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kaynak makinesi ve tüpleri bir arada taşıyan farklı bir tasarıma sahip gaz tüpü taşıma arabasının CAD modelidir.
@@ -24697,7 +24708,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 849. [Heavy Duty Gas Cylinder & Bottle Trolley 250kg – Industrial Welding Cy ...](https://www.ealita.com/ko/products/gas-bottle-trolley-1)
+### 850. [Heavy Duty Gas Cylinder & Bottle Trolley 250kg – Industrial Welding Cy ...](https://www.ealita.com/ko/products/gas-bottle-trolley-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, talep edilen teknik özelliklere tam olarak uyan, zincirli emniyet kilidi ve tekerlekli yapısı ile sanayi tipi gaz tüpü taşıma arabasının birebir karşılığıdır.
@@ -24708,7 +24719,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 850. [Oxygas Welding Trolley 3D Model $99 - .fbx .max - Free3D](https://free3d.com/3d-model/oxygas-welding-trolley-1833.html)
+### 851. [Oxygas Welding Trolley 3D Model $99 - .fbx .max - Free3D](https://free3d.com/3d-model/oxygas-welding-trolley-1833.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun, çift tüp taşıma kapasitesine sahip kaynaklı çelik konstrüksiyonlu bir gaz tüp taşıma arabasının üç boyutlu CAD modelidir.
@@ -24719,7 +24730,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 851. [Car Maintenance – Page 6 – Wulfs Custom Welding](https://wulfscustomwelding.com/product-category/car-maintenance/page/6/)
+### 852. [Car Maintenance – Page 6 – Wulfs Custom Welding](https://wulfscustomwelding.com/product-category/car-maintenance/page/6/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, sanayi tipi tüplerin taşınması için tasarlanmış çift tüplü bir taşıma arabasının CAD modelidir.
@@ -24730,7 +24741,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 852. [LiviNest Industrial Cylinder Cart for Welding Tanks: 440lbs Dual-Tank ...](https://www.walmart.com/ip/LiviNest-Industrial-Cylinder-Cart-Welding-Tanks-440lbs-Dual-Tank-Capacity-Move-2-Gas-Cylinders-One-Hand-Ease-10-Pneumatic-Wheels-Workshop-Constructio/19932102567)
+### 853. [LiviNest Industrial Cylinder Cart for Welding Tanks: 440lbs Dual-Tank ...](https://www.walmart.com/ip/LiviNest-Industrial-Cylinder-Cart-Welding-Tanks-440lbs-Dual-Tank-Capacity-Move-2-Gas-Cylinders-One-Hand-Ease-10-Pneumatic-Wheels-Workshop-Constructio/19932102567)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, istenen sanayi tipi tüp taşıma özelliklerini (zincirli kilit, çelik konstrüksiyon, ergonomik tutamak) karşılayan fonksiyonel ve endüstriyel bir gaz tüpü taşıma arabasıdır.
@@ -24741,7 +24752,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 853. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-cart-13)
+### 854. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-cart-13)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, tüp taşıma işlevini yerine getiren ve ek olarak depolama alanı sunan modifiye edilmiş bir endüstriyel taşıma arabası CAD modelidir.
@@ -24752,7 +24763,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 854. [800 lb, Single, Cylinder Hand Truck - 19G945|19G945 - Grainger](https://www.grainger.com/product/Ergonomic-Tilt-Back-Cylinder-19G945)
+### 855. [800 lb, Single, Cylinder Hand Truck - 19G945|19G945 - Grainger](https://www.grainger.com/product/Ergonomic-Tilt-Back-Cylinder-19G945)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, istenen özelliklere tam olarak uyan, zincirli emniyet kilitli, sanayi tipi tüp taşıma arabasının endüstriyel bir modelidir.
@@ -24763,7 +24774,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 855. [Justrite Double Cylinder Hand Truck With Firewall and Hoist Ring, 20" Steel Wheels, Tool Box ...](https://safetypluspro.ca/products/justrite-double-cylinder-hand-truck-with-firewall-and-hoist-ring-20-steel-wheels-tool-box)
+### 856. [Justrite Double Cylinder Hand Truck With Firewall and Hoist Ring, 20" Steel Wheels, Tool Box ...](https://safetypluspro.ca/products/justrite-double-cylinder-hand-truck-with-firewall-and-hoist-ring-20-steel-wheels-tool-box)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini güvenle taşımak için gerekli zincirli emniyet kilidi, kaynaklı çelik gövde ve ergonomik tutamak özelliklerini tam olarak karşılayan endüstriyel bir tüp taşıma arabasıdır.
@@ -24774,7 +24785,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 856. [handtruck zipped 3d dxf](https://www.turbosquid.com/3d-models/handtruck-zipped-3d-dxf/184927)
+### 857. [handtruck zipped 3d dxf](https://www.turbosquid.com/3d-models/handtruck-zipped-3d-dxf/184927)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel tip gaz tüpü taşıma arabasının tel kafes (wireframe) formatında hazırlanmış 3 boyutlu CAD modelidir ve belirtilen teknik gereksinimlerle tam uyumludur.
@@ -24785,7 +24796,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 857. [DE-24 Heavy Duty Cylinder Cart with 6 inch Casters](https://www.rehabmart.com/product/de24-heavy-duty-cylinder-cart-with-6-inch-casters-33730.html)
+### 858. [DE-24 Heavy Duty Cylinder Cart with 6 inch Casters](https://www.rehabmart.com/product/de24-heavy-duty-cylinder-cart-with-6-inch-casters-33730.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüplerini güvenle taşımak için tasarlanmış, zincir emniyetli ve tekerlekli yapıyı temsil eden teknik bir CAD modelidir.
@@ -24796,7 +24807,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 858. [MAGLINER, 600 lb, Dual-Loop, Appliance Hand Truck - 407ZG8|HDARB5CK2E-21WLR - Grainger](https://www.grainger.com/product/MAGLINER-Appliance-Hand-Truck-600-lb-407ZG8)
+### 859. [MAGLINER, 600 lb, Dual-Loop, Appliance Hand Truck - 407ZG8|HDARB5CK2E-21WLR - Grainger](https://www.grainger.com/product/MAGLINER-Appliance-Hand-Truck-600-lb-407ZG8)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, Magliner marka endüstriyel tüp taşıma arabasını göstermekte olup gaz silindiri taşıma gereksinimlerini tam olarak karşılamaktadır.
@@ -24807,7 +24818,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 859. [Magliner Convertible Hand Truck 3D model - 3DModels.org](https://3dmodels.org/3d-models/magliner-convertible-hand-truck/)
+### 860. [Magliner Convertible Hand Truck 3D model - 3DModels.org](https://3dmodels.org/3d-models/magliner-convertible-hand-truck/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Magliner Gemini, endüstriyel gaz tüplerini taşımaya uygun, zincir emniyet sistemi eklenebilen ve talep edilen yük taşıma kriterlerini karşılayan profesyonel bir çok fonksiyonlu taşıma arabasıdır.
@@ -24818,7 +24829,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 860. [🔦 Acetylene / oxygene gas cylinders 1/43rd・ OBJ File for 3D printing・Cults](https://cults3d.com/en/3d-model/game/bouteilles-gaz-acetylene-oxygene-1-43eme)
+### 861. [🔦 Acetylene / oxygene gas cylinders 1/43rd・ OBJ File for 3D printing・Cults](https://cults3d.com/en/3d-model/game/bouteilles-gaz-acetylene-oxygene-1-43eme)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, sanayi tipi tüplerin taşınmasına yönelik tasarlanmış bir gaz tüpü taşıma arabasının 3D CAD modelidir.
@@ -24829,7 +24840,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 861. [Oxygen acetylene torch welding 3D model - TurboSquid 1624934](https://www.turbosquid.com/3d-models/oxygen-acetylene-torch-welding-3d-model-1624934)
+### 862. [Oxygen acetylene torch welding 3D model - TurboSquid 1624934](https://www.turbosquid.com/3d-models/oxygen-acetylene-torch-welding-3d-model-1624934)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, üzerinde gaz tüpleri bulunan farklı bir endüstriyel tüp arabası CAD modelini göstermektedir.
@@ -24840,7 +24851,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 862. [Slippery Stairs Warning Sign Royalty Free SVG, Cliparts,, 53% OFF](https://www.pinnaxis.com/?k=slippery-stairs-warning-sign-royalty-free-svg-cliparts-vectors-ee-DmNLNMSM)
+### 863. [Slippery Stairs Warning Sign Royalty Free SVG, Cliparts,, 53% OFF](https://www.pinnaxis.com/?k=slippery-stairs-warning-sign-royalty-free-svg-cliparts-vectors-ee-DmNLNMSM)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, sanayi tipi tüpleri taşımak için tasarlanmış standart bir çelik gaz tüpü taşıma arabasının 3D CAD modelidir.
@@ -24851,7 +24862,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 863. [DIY Welding Cart Files to Make | Custom Cart With Hose and Cord Hanger | Unique Welding Cart ...](https://www.etsy.com/listing/1560770206/diy-welding-cart-files-to-make-custom)
+### 864. [DIY Welding Cart Files to Make | Custom Cart With Hose and Cord Hanger | Unique Welding Cart ...](https://www.etsy.com/listing/1560770206/diy-welding-cart-files-to-make-custom)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, kaynak makinesi taşıma ile entegre edilmiş bir gaz tüpü taşıma arabası için hazırlanmış profesyonel bir CAD tasarım dosyasıdır ve gereksinimleri karşılayan işlevsel bir varyasyondur.
@@ -24862,7 +24873,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 864. [Magliner Cart - Utopia](https://utopiacam.com/shop/magliner-cart/)
+### 865. [Magliner Cart - Utopia](https://utopiacam.com/shop/magliner-cart/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun dönüştürülebilir el arabası formunda olup gaz tüpü taşıma gereksinimlerini karşılamaktadır.
@@ -24873,7 +24884,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 865. [Aluminum Welding Cart Design](https://ar.inspiredpencil.com/pictures-2023/aluminum-welding-cart-design)
+### 866. [Aluminum Welding Cart Design](https://ar.inspiredpencil.com/pictures-2023/aluminum-welding-cart-design)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, temel gaz tüpü taşıma ve zincirle sabitleme mekanizmasını içeren ancak ek olarak kaynak makinesi ve alet tepsileri sunan çok fonksiyonlu bir atölye varyasyonudur.
@@ -24884,7 +24895,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 866. [Magliner C-Stand Cart - 247 Kit](https://247kit.tv/hire/magliner-c-stand-cart/)
+### 867. [Magliner C-Stand Cart - 247 Kit](https://247kit.tv/hire/magliner-c-stand-cart/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Magliner marka bu ürün, kullanıcı gereksinimlerini karşılayan, sektör standardı olan ve ergonomik tutamağa sahip yüksek kaliteli bir gaz tüpü taşıma arabası varyantıdır.
@@ -24895,7 +24906,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 867. [ZGCHT Zero Gas Cylinder Hand Truck - 3D model by Forest Master (@forest ...](https://sketchfab.com/3d-models/zgcht-zero-gas-cylinder-hand-truck-cdc0607bd02b4ace966eefe518ab56d8)
+### 868. [ZGCHT Zero Gas Cylinder Hand Truck - 3D model by Forest Master (@forest ...](https://sketchfab.com/3d-models/zgcht-zero-gas-cylinder-hand-truck-cdc0607bd02b4ace966eefe518ab56d8)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, istenen sanayi tipi gaz tüpü taşıma arabasının tüm temel özelliklerini (zincirli emniyet kilidi, çelik iskelet ve ergonomik tutamak) içeren profesyonel bir 3D CAD modelidir.
@@ -24906,7 +24917,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 868. [3d 3ds gas cylinder handtruck](https://www.turbosquid.com/FullPreview/1019800)
+### 869. [3d 3ds gas cylinder handtruck](https://www.turbosquid.com/FullPreview/1019800)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüpünü taşımak için tasarlanmış, tekerlekli, taşıma platformuna sahip ve kullanıcı gereksinimlerini tam olarak karşılayan standart bir endüstriyel tüp arabası modelidir.
@@ -24917,7 +24928,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 869. [UNI 4+3RD Wheel Gas Cylinder Trolley - Enhanced Maneuverability & Quick ...](https://www.theoxygenstore.com/uni-4-3rd-wheel-gas-cylinder-trolley.html)
+### 870. [UNI 4+3RD Wheel Gas Cylinder Trolley - Enhanced Maneuverability & Quick ...](https://www.theoxygenstore.com/uni-4-3rd-wheel-gas-cylinder-trolley.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış, üç tekerlekli dönüştürülebilir yapıya ve zincirli emniyet kilidine sahip eşdeğer bir tüp arabası modelidir.
@@ -24928,7 +24939,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 870. [Safety Cart CYLINDER CART, 213 25PB LF | Southwire](https://fity.club/lists/suggestions/Safety-Cart/)
+### 871. [Safety Cart CYLINDER CART, 213 25PB LF | Southwire](https://fity.club/lists/suggestions/Safety-Cart/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini güvenle taşımak ve yatay/eğik pozisyonda konumlandırmak için tasarlanmış, tekerlekli ve şasi yapısıyla benzer işlev gören farklı bir endüstriyel tüp arabası varyasyonudur.
@@ -24939,7 +24950,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 871. [3D model Gas Cylinder 3B VR / AR / low-poly | CGTrader](https://www.cgtrader.com/3d-models/industrial/industrial-part/gas-cylinder-3b)
+### 872. [3D model Gas Cylinder 3B VR / AR / low-poly | CGTrader](https://www.cgtrader.com/3d-models/industrial/industrial-part/gas-cylinder-3b)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel tüp taşıma gereksinimlerini karşılayan, çoklu tüp kapasitesine sahip profesyonel bir 3D modelleme/tasarım ürünüdür.
@@ -24950,7 +24961,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 872. [Oxygas Welding Trolley 3D Model - TurboSquid 2269465](https://www.turbosquid.com/3d-models/oxygas-welding-trolley-3d-model-2269465)
+### 873. [Oxygas Welding Trolley 3D Model - TurboSquid 2269465](https://www.turbosquid.com/3d-models/oxygas-welding-trolley-3d-model-2269465)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış farklı bir CAD model tüp arabasını göstermektedir.
@@ -24961,7 +24972,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 873. [Material Handling Carts & Custom Solutions | National Cart](https://nationalcart.com/product-category/material-handling/)
+### 874. [Material Handling Carts & Custom Solutions | National Cart](https://nationalcart.com/product-category/material-handling/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış standart iki tekerlekli zincirli tüp arabası CAD modelidir.
@@ -24972,7 +24983,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 874. [Heavy-Duty Acetylene Oxygen Cylinder Cart for Workshop Applications ...](https://lylishan.en.made-in-china.com/product/KEBUzxQDHjWC/China-Heavy-Duty-Acetylene-Oxygen-Cylinder-Cart-for-Workshop-Applications.html)
+### 875. [Heavy-Duty Acetylene Oxygen Cylinder Cart for Workshop Applications ...](https://lylishan.en.made-in-china.com/product/KEBUzxQDHjWC/China-Heavy-Duty-Acetylene-Oxygen-Cylinder-Cart-for-Workshop-Applications.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, iki tüp taşıma kapasitesine sahip farklı bir yapıda olsa da temel işlevi ve kullanım amacı aynı olan bir gaz tüpü taşıma arabasıdır.
@@ -24983,7 +24994,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 875. [Steel Bottle Truck for 1 Gas Cylinder MAX. Ø 235 mm (50 l )](https://www.salesbridges.ae/steel-bottle-truck-for-1-gas-cylinder-max-o-235-mm.html)
+### 876. [Steel Bottle Truck for 1 Gas Cylinder MAX. Ø 235 mm (50 l )](https://www.salesbridges.ae/steel-bottle-truck-for-1-gas-cylinder-max-o-235-mm.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, aynı işlevselliğe ve güvenlik özelliklerine sahip farklı bir tüp arabası CAD modelini göstermektedir.
@@ -24994,7 +25005,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 876. [Trolleys | Metal Trolleys To Suit Your Business](https://nationalmetalfabricators.co.nz/metal-fabrication/trolleys/)
+### 877. [Trolleys | Metal Trolleys To Suit Your Business](https://nationalmetalfabricators.co.nz/metal-fabrication/trolleys/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel standartlara uygun, zincirli emniyet kilitli ve pnömatik tekerlekli tüp arabalarını gösteren işlevsel bir varyasyondur.
@@ -25005,7 +25016,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 877. [Miller Multimatic Dual Cylinder Rack and Cart for sale (951770) Buy at ...](https://www.weldingsuppliesfromioc.com/products/miller-multimatic-dual-cylinder-rack-and-cart-951770)
+### 878. [Miller Multimatic Dual Cylinder Rack and Cart for sale (951770) Buy at ...](https://www.weldingsuppliesfromioc.com/products/miller-multimatic-dual-cylinder-rack-and-cart-951770)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referans ürünle aynı işlevi gören çok raflı ve zincirli emniyet kilidine sahip endüstriyel kaynak tüp arabasını temsil etmektedir.
@@ -25016,7 +25027,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 878. [Pneumatic clamp trolley for gas cylinders Ø440 - M822-288-001](https://www.lronning.com/products/pneumtic-clamp-trolley-for-gas-cylinders-400-kg-m822-288-001)
+### 879. [Pneumatic clamp trolley for gas cylinders Ø440 - M822-288-001](https://www.lronning.com/products/pneumtic-clamp-trolley-for-gas-cylinders-400-kg-m822-288-001)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış farklı bir mekanik yapıya ve tekerlek düzenine sahip olsa da aynı fonksiyonel amacı taşımaktadır.
@@ -25027,7 +25038,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 879. [Factory Customized Heavy-duty Gas Cylinder Vertical Safety Bracket ...](https://www.alibaba.com/product-detail/Factory-Customized-Heavy-duty-Gas-Cylinder_1601403454001.html)
+### 880. [Factory Customized Heavy-duty Gas Cylinder Vertical Safety Bracket ...](https://www.alibaba.com/product-detail/Factory-Customized-Heavy-duty-Gas-Cylinder_1601403454001.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış çoklu tüp taşıma arabasının CAD modelidir ve benzer güvenlik zincirleri ile tekerlekli yapıya sahiptir.
@@ -25038,7 +25049,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 880. [Amazon.com: Hymula 3-Tier Heavy Duty Welding Cart with 360° Swivel ...](https://www.amazon.com/Hymula-3-Tier-Welding-Capacity-Storage/dp/B0DGX3FVTL)
+### 881. [Amazon.com: Hymula 3-Tier Heavy Duty Welding Cart with 360° Swivel ...](https://www.amazon.com/Hymula-3-Tier-Welding-Capacity-Storage/dp/B0DGX3FVTL)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, kaynak makinesi taşıma rafı eklenmiş çok katlı bir gaz tüpü arabası varyasyonu olup temel işlevini sağlamaktadır.
@@ -25049,7 +25060,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 881. [VEVOR Welding Cart, 3-Tier Welder Cart Heavy Duty with 400Lbs Static ...](https://www.vevor.ca/welding-cart-c_12105/vevor-welding-cart-3-tier-welder-cart-heavy-duty-with-400-lbs-weight-capacity-360-swivel-wheels-tank-storage-safety-chains-rolling-mig-welder-cart-for-tig-arc-mma-plasma-cutter-welding-machine-p_010860377269)
+### 882. [VEVOR Welding Cart, 3-Tier Welder Cart Heavy Duty with 400Lbs Static ...](https://www.vevor.ca/welding-cart-c_12105/vevor-welding-cart-3-tier-welder-cart-heavy-duty-with-400-lbs-weight-capacity-360-swivel-wheels-tank-storage-safety-chains-rolling-mig-welder-cart-for-tig-arc-mma-plasma-cutter-welding-machine-p_010860377269)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, kaynak makinesi ve ekipmanlar için ek raflar içeren, gaz tüpü taşımaya uygun alternatif bir çok katlı atölye taşıma arabasıdır.
@@ -25060,7 +25071,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 882. [VEVOR Welding Cart, 3 Tier Welder Cart Heavy Duty with 400 Lbs Weight ...](https://www.bestbuy.com/product/vevor-welding-cart-3-tier-welder-cart-heavy-duty-with-400-lbs-weight-capacity-360-swivel-wheels-tank-storage-safety-chains-black/JJGHK4K9KP)
+### 883. [VEVOR Welding Cart, 3 Tier Welder Cart Heavy Duty with 400 Lbs Weight ...](https://www.bestbuy.com/product/vevor-welding-cart-3-tier-welder-cart-heavy-duty-with-400-lbs-weight-capacity-360-swivel-wheels-tank-storage-safety-chains-black/JJGHK4K9KP)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış kaynakçı arabası ve zincirli emniyet kilitleri içermesi nedeniyle hedef ürünle yüksek oranda eşleşmektedir.
@@ -25071,7 +25082,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 883. [150kg Load Capacity Stainless Steel Industrial Tools Gas Cylinder Hand ...](https://www.alibaba.com/product-detail/Gas-Cylinder-Hand-Truck-Trolley-Cart_1601386507294.html)
+### 884. [150kg Load Capacity Stainless Steel Industrial Tools Gas Cylinder Hand ...](https://www.alibaba.com/product-detail/Gas-Cylinder-Hand-Truck-Trolley-Cart_1601386507294.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, sağlam çelik gövde ve tekerlekli yapısıyla kullanıcı gereksinimlerini tam olarak karşılayan standart bir tüp taşıma arabasıdır.
@@ -25082,7 +25093,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 884. [Gas Cylinder Cart Canada](https://ar.inspiredpencil.com/pictures-2023/gas-cylinder-cart-canada)
+### 885. [Gas Cylinder Cart Canada](https://ar.inspiredpencil.com/pictures-2023/gas-cylinder-cart-canada)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, çift tüp taşıma kapasiteli ve emniyet zincirli farklı bir gaz tüpü arabası modelidir.
@@ -25093,7 +25104,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 885. [Metal Fab Oxygen Acetylene Cart 2 Wheel Propane Tank Dolly](https://www.metalfab-products.com/sale-36726537-metal-fab-oxygen-acetylene-cart-2-wheel-propane-tank-dolly.html)
+### 886. [Metal Fab Oxygen Acetylene Cart 2 Wheel Propane Tank Dolly](https://www.metalfab-products.com/sale-36726537-metal-fab-oxygen-acetylene-cart-2-wheel-propane-tank-dolly.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun, zincirli emniyet kilitli ve iki tekerlekli çelik tüp taşıma arabasını başarıyla temsil etmektedir.
@@ -25104,7 +25115,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 886. [Oxygen Tank Cart Dolly With Retractable Wheels Stainless Steel Gas ...](https://www.desertcart.lk/products/593699979-oxygen-tank-cart-dolly-with-retractable-wheels-stainless-steel-gas)
+### 887. [Oxygen Tank Cart Dolly With Retractable Wheels Stainless Steel Gas ...](https://www.desertcart.lk/products/593699979-oxygen-tank-cart-dolly-with-retractable-wheels-stainless-steel-gas)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, referans gaz tüpü arabasıyla neredeyse birebir aynı tasarıma, şasi yapısına, tekerlek düzenine ve emniyet zincirine sahiptir.
@@ -25115,7 +25126,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 887. [Steel Gas Cylinder Two Wheel Hand Cart Trolley - Trolley and Hand Trolley](https://chinahandtrolley.en.made-in-china.com/product/TXzxqHmMVDYU/China-Steel-Gas-Cylinder-Two-Wheel-Hand-Cart-Trolley.html)
+### 888. [Steel Gas Cylinder Two Wheel Hand Cart Trolley - Trolley and Hand Trolley](https://chinahandtrolley.en.made-in-china.com/product/TXzxqHmMVDYU/China-Steel-Gas-Cylinder-Two-Wheel-Hand-Cart-Trolley.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday ürün, kaynaklı çelik konstrüksiyonu, tekerlekleri ve tüp sabitleme mekanizması ile gaz silindiri taşıma arabası gereksinimlerini başarıyla karşılamaktadır.
@@ -25126,7 +25137,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 888. [Welding Cart Design](https://ar.inspiredpencil.com/pictures-2023/welding-cart-design)
+### 889. [Welding Cart Design](https://ar.inspiredpencil.com/pictures-2023/welding-cart-design)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan endüstriyel tip gaz tüpü taşıma mekanizmasını, kaynak makineleri için özelleştirilmiş bir kombine atölye arabası formunda sunmaktadır.
@@ -25137,7 +25148,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 889. [Oxygen cylinder rack,Portable Oxygen Tank Holder Cart with Wheels - Heavy Duty Single Cylinder ...](https://www.amazon.co.uk/Oxygen-cylinder-Portable-Holder-Wheels/dp/B0FR2ZBNJY)
+### 890. [Oxygen cylinder rack,Portable Oxygen Tank Holder Cart with Wheels - Heavy Duty Single Cylinder ...](https://www.amazon.co.uk/Oxygen-cylinder-Portable-Holder-Wheels/dp/B0FR2ZBNJY)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, gaz tüpünü güvenle sabitleyen emniyet zincirlerine, kaynaklı çelik gövdeye ve taşıma tekerleklerine sahip tekerlekli tüp arabası ve standı tasarımını temsil etmektedir.
@@ -25148,7 +25159,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 890. [Cylinder Carts - Anthony Carts - Welding Carts & Cages](https://www.anthonycarts.com/cylinder-carts-anthony-carts/)
+### 891. [Cylinder Carts - Anthony Carts - Welding Carts & Cages](https://www.anthonycarts.com/cylinder-carts-anthony-carts/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, çoklu tüp taşıma kapasitesine sahip alternatif bir gaz tüpü taşıma arabası modelidir.
@@ -25159,7 +25170,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 891. [Large Liquid Gas Cylinder Cart with Power Drive](https://uniquetruck.com/large-liquid-gas-cylinder-cart-with-power-drive/)
+### 892. [Large Liquid Gas Cylinder Cart with Power Drive](https://uniquetruck.com/large-liquid-gas-cylinder-cart-with-power-drive/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüpü taşıma gereksinimlerini karşılayan, güvenlik kilitli ve profesyonel kullanıma uygun mekanize bir taşıma arabası modelidir.
@@ -25170,7 +25181,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 892. [welding trolley 3D Models | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/welding-trolley/)
+### 893. [welding trolley 3D Models | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/welding-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 74` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referanstaki standart el arabası yerine gaz tüpü sabitleme ünitesi ve kaynak makinesi platformu barındıran çok amaçlı bir atölye kaynak/tüp taşıma arabasının CAD modelidir.
@@ -25181,7 +25192,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 893. [Welding Trolley - 3D model by bryden.armstrong [1fe118a] - Sketchfab](https://sketchfab.com/3d-models/welding-trolley-1fe118a515e0499e995f1b2d94b3629a)
+### 894. [Welding Trolley - 3D model by bryden.armstrong [1fe118a] - Sketchfab](https://sketchfab.com/3d-models/welding-trolley-1fe118a515e0499e995f1b2d94b3629a)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 72` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, arkasında korumalı gaz tüpü taşıma bölmesi ve önünde alet kutuları bulunan çok amaçlı bir atölye kaynak/tüp arabası CAD modelidir.
@@ -25192,7 +25203,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 894. [Cylinder Cart - 3D model by vUv (@vovaustimuk) [cd5be60] - Sketchfab](https://sketchfab.com/3d-models/cylinder-cart-cd5be60f0f2641aa9eaf5c3287bec211)
+### 895. [Cylinder Cart - 3D model by vUv (@vovaustimuk) [cd5be60] - Sketchfab](https://sketchfab.com/3d-models/cylinder-cart-cd5be60f0f2641aa9eaf5c3287bec211)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referans üründeki 4 tekerlekli tasarımın 2 tekerlekli ve çemberli emniyet sistemine sahip bir CAD model varyasyonunu temsil etmektedir.
@@ -25203,7 +25214,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 895. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hand-truck-2)
+### 896. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hand-truck-2)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüpü taşımak için tasarlanmış farklı bir 2 tekerlekli çelik taşıma arabasının CAD modelidir.
@@ -25214,7 +25225,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 896. [Gas Cylinder Hand Truck With Lift Assist | Rotatruck](https://www.rotacaster.com.au/shop-product/special-purpose-rotatruck/single-gas-cylinder-hand-trolley-lift-assist)
+### 897. [Gas Cylinder Hand Truck With Lift Assist | Rotatruck](https://www.rotacaster.com.au/shop-product/special-purpose-rotatruck/single-gas-cylinder-hand-trolley-lift-assist)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun farklı bir marka ve tasarıma sahip tüp taşıma arabasıdır.
@@ -25225,7 +25236,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 897. [Lift Assist Cylinder 150 Kg : Lift Assist 150 Kg Cylinder : Lift Assist ...](https://brickcages.com.au/rotatruck-sp-lift-assist-cylinder-load-capacity-150-kg)
+### 898. [Lift Assist Cylinder 150 Kg : Lift Assist 150 Kg Cylinder : Lift Assist ...](https://brickcages.com.au/rotatruck-sp-lift-assist-cylinder-load-capacity-150-kg)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşımak için tasarlanmış, tekerlekli ve emniyet elemanlarına sahip benzer bir endüstriyel tüp arabası mekanizmasını göstermektedir.
@@ -25236,7 +25247,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 898. [Gas-cylinder 3D models - Sketchfab](https://sketchfab.com/tags/gas-cylinder)
+### 899. [Gas-cylinder 3D models - Sketchfab](https://sketchfab.com/tags/gas-cylinder)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun gaz tüpü taşıma arabalarının 3D CAD modelidir ve talep edilen zincirli güvenlik sistemi ile fonksiyonel yapıyı başarıyla temsil etmektedir.
@@ -25247,7 +25258,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 899. [Premium 3D Model of Medical Oxygen Cylinder Transport Cart by 7DMax](https://www.renderhub.com/7dmax/premium-3d-model-of-medical-oxygen-cylinder-transport-cart)
+### 900. [Premium 3D Model of Medical Oxygen Cylinder Transport Cart by 7DMax](https://www.renderhub.com/7dmax/premium-3d-model-of-medical-oxygen-cylinder-transport-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel gaz tüpünü emniyet zinciri ve yönlendirilebilir tekerleklerle taşımak üzere tasarlanmış dikey tip bir tüp arabasının 3D CAD modelidir.
@@ -25258,7 +25269,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 900. [Workshop Pack 2 3D Model $15 - .unknown .lwo .xsi .obj .max - Free3D](https://free3d.com/3d-model/workshop-pack-2-9167.html)
+### 901. [Workshop Pack 2 3D Model $15 - .unknown .lwo .xsi .obj .max - Free3D](https://free3d.com/3d-model/workshop-pack-2-9167.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel gaz tüplerini taşımak için zincir emniyet kilitli, tekerlekli ve kaynaklı çelik konstrüksiyona sahip farklı bir tüp arabası modelini göstermektedir.
@@ -25269,7 +25280,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 901. [Mig Tig Welding CART Plans inches Metric Units - Etsy](https://www.etsy.com/listing/1157014834/mig-tig-welding-cart-plans-inches-metric)
+### 902. [Mig Tig Welding CART Plans inches Metric Units - Etsy](https://www.etsy.com/listing/1157014834/mig-tig-welding-cart-plans-inches-metric)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, gaz tüplerini zincirle emniyete alarak taşıma özelliğine sahip, ancak ek olarak kaynak makineleri için raflar içeren çok fonksiyonlu bir atölye arabası CAD tasarımını göstermektedir.
@@ -25280,7 +25291,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 902. [Gas bottle carrier - download free 3D model by Gr. WABIL - Cad Crowd](https://www.cadcrowd.com/3d-models/gas-bottle-carrier)
+### 903. [Gas bottle carrier - download free 3D model by Gr. WABIL - Cad Crowd](https://www.cadcrowd.com/3d-models/gas-bottle-carrier)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 82` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel gaz tüplerini güvenle taşımak üzere tasarlanmış kayışlı emniyet kelepçesine ve iki tekerlekli şasiye sahip bir tüp taşıma arabasının 3B CAD modelidir.
@@ -25291,7 +25302,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 903. [Gas Welding Torch Bottle Cart - Welding Cart and Cabinet](https://yongshuntemetal.en.made-in-china.com/product/COVTDIEGqfRt/China-Gas-Welding-Torch-Bottle-Cart.html)
+### 904. [Gas Welding Torch Bottle Cart - Welding Cart and Cabinet](https://yongshuntemetal.en.made-in-china.com/product/COVTDIEGqfRt/China-Gas-Welding-Torch-Bottle-Cart.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, kaynak makinesi ve çift tüp taşıma kapasitesine sahip, endüstriyel gereksinimleri karşılayan profesyonel bir CAD tasarımını temsil etmektedir.
@@ -25302,7 +25313,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 904. [Professional Gas Welding Tank 3D Model - Download](https://artgraphic3d.com/3d-models/gas-welding-tank/994-3d-bottle-gas-trolley.html)
+### 905. [Professional Gas Welding Tank 3D Model - Download](https://artgraphic3d.com/3d-models/gas-welding-tank/994-3d-bottle-gas-trolley.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerini taşımak için tasarlanmış, tekerlekli ve tüp sabitleme yapısına sahip endüstriyel taşıma arabasının üç boyutlu CAD modelini temsil etmektedir.
@@ -25313,7 +25324,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 905. [STL file welding trolley 1/10・3D print design to download・Cults](https://cults3d.com/en/3d-model/game/welding-trolley-1-10)
+### 906. [STL file welding trolley 1/10・3D print design to download・Cults](https://cults3d.com/en/3d-model/game/welding-trolley-1-10)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen gaz tüpü taşıma işlevini yerine getiren, kaynak makinesi entegreli modifiye bir 3D CAD modelidir.
@@ -25324,7 +25335,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 906. [Three Wheeled LPG Gas Cylinder Trolley - Puncture Proof Wheels | Sack ...](https://www.pinterest.com/pin/three-wheeled-lpg-gas-cylinder-trolley-puncture-proof-wheels--1016617315858178482/)
+### 907. [Three Wheeled LPG Gas Cylinder Trolley - Puncture Proof Wheels | Sack ...](https://www.pinterest.com/pin/three-wheeled-lpg-gas-cylinder-trolley-puncture-proof-wheels--1016617315858178482/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, kullanıcı gereksinimlerini karşılayan zincirli emniyet kilitli, tekerlekli ve gaz tüpü taşıma amacına uygun profesyonel bir çelik atölye arabasıdır.
@@ -25335,7 +25346,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 907. [Gas Cylinder Trolley with puncture proof Tyres - Arc-i Welding Industries](https://www.weld.com.au/product/gas-cylinder-trolley-with-pneumatic-tyres/)
+### 908. [Gas Cylinder Trolley with puncture proof Tyres - Arc-i Welding Industries](https://www.weld.com.au/product/gas-cylinder-trolley-with-pneumatic-tyres/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, kullanıcı gereksinimlerinde belirtilen kaynaklı çelik konstrüksiyon, zincirli emniyet kilidi ve endüstriyel tüp taşıma standartlarına tam uyum sağlamaktadır.
@@ -25346,7 +25357,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 908. [Dropship Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart With ...](https://www.doba.com/product/plKYDJNikeqf/dropshipping-vevor-dual-welding-cylinder-cart-oxygen-acetylene-tank-cart-with-440lbs-static-weight-capacity-10-inch-solid-wheels-and-tank-storage-safety-chains-suitable-for-double-125-inch-dia-gas-cylinders.html)
+### 909. [Dropship Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart With ...](https://www.doba.com/product/plKYDJNikeqf/dropshipping-vevor-dual-welding-cylinder-cart-oxygen-acetylene-tank-cart-with-440lbs-static-weight-capacity-10-inch-solid-wheels-and-tank-storage-safety-chains-suitable-for-double-125-inch-dia-gas-cylinders.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, istenen sanayi tipi gaz tüplerini taşıma, zincirli emniyet kilidi ve çelik konstrüksiyon özelliklerini tam olarak karşılayan işlevsel bir taşıma arabasıdır.
@@ -25357,7 +25368,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 909. [Dual Welding Cylinder Cart,Gas Cylinder Hand Truck with Safety Chains ...](https://www.walmart.com/ip/Dual-Welding-Cylinder-Cart-Gas-Cylinder-Hand-Truck-with-Safety-Chains-and-8-Tires-Black/20083068446)
+### 910. [Dual Welding Cylinder Cart,Gas Cylinder Hand Truck with Safety Chains ...](https://www.walmart.com/ip/Dual-Welding-Cylinder-Cart-Gas-Cylinder-Hand-Truck-with-Safety-Chains-and-8-Tires-Black/20083068446)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen endüstriyel standartlara uygun, emniyet zincirli ve çelik konstrüksiyonlu bir gaz tüpü taşıma arabasının tam bir eşleşmesidir.
@@ -25368,7 +25379,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 910. [Welding Cylinder Truck 3D - TurboSquid 1462319](https://www.turbosquid.com/3d-models/welding-cylinder-truck-3d-1462319)
+### 911. [Welding Cylinder Truck 3D - TurboSquid 1462319](https://www.turbosquid.com/3d-models/welding-cylinder-truck-3d-1462319)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülenen aday ürün, endüstriyel gaz tüplerini taşımak için tasarlanmış, zincir emniyetli ve tekerlekli yapısıyla belirtilen teknik gereksinimleri karşılayan bir kaynaklı çelik taşıma arabası modelidir.
@@ -25379,7 +25390,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 911. [Oxygen Cylinder Welding](https://www.animalia-life.club/qa/pictures/oxygen-cylinder-welding.html)
+### 912. [Oxygen Cylinder Welding](https://www.animalia-life.club/qa/pictures/oxygen-cylinder-welding.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, kullanıcı gereksinimlerini karşılayan, çift tüp taşıma kapasitesine sahip endüstriyel tip bir gaz tüpü taşıma arabasının 3D modelidir.
@@ -25390,7 +25401,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 912. [Versatile Acetylene Oxygen Cylinder Cart with Foldable Design for ...](https://lylishan.en.made-in-china.com/product/ZmUYrtNchCWu/China-Versatile-Acetylene-Oxygen-Cylinder-Cart-with-Foldable-Design-for-Compact-Storage.html)
+### 913. [Versatile Acetylene Oxygen Cylinder Cart with Foldable Design for ...](https://lylishan.en.made-in-china.com/product/ZmUYrtNchCWu/China-Versatile-Acetylene-Oxygen-Cylinder-Cart-with-Foldable-Design-for-Compact-Storage.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, sanayi tipi gaz tüplerini taşımak için tasarlanmış, emniyet zinciri ve sağlam gövde yapısı ile kullanıcı gereksinimlerini karşılayan endüstriyel bir tüp taşıma arabasıdır.
@@ -25401,7 +25412,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 913. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-cart-17)
+### 914. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-cart-17)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel bir gaz tüpü taşıma arabasının CAD modelidir ve belirtilen güvenlik zinciri ve tekerlekli şasi gereksinimlerini teknik olarak karşılamaktadır.
@@ -25412,7 +25423,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 914. [DIY Welding CART Plans standard & Metric Multipurpose Cart Build Plans ...](https://www.pinterest.com/pin/190769734205998667/)
+### 915. [DIY Welding CART Plans standard & Metric Multipurpose Cart Build Plans ...](https://www.pinterest.com/pin/190769734205998667/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel tip gaz tüpü taşıma arabasının çok raflı ve modüler bir varyasyonuna ait teknik CAD modelidir; temel taşıma işlevini ve güvenlik gereksinimlerini karşılamaktadır.
@@ -25423,7 +25434,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 915. [Heavy Duty Gas Cylinder Trolley for Large Diameter Cylinders at ₹ 2000 ...](https://www.indiamart.com/proddetail/heavy-duty-gas-cylinder-trolley-for-large-diameter-cylinders-2859086869588.html)
+### 916. [Heavy Duty Gas Cylinder Trolley for Large Diameter Cylinders at ₹ 2000 ...](https://www.indiamart.com/proddetail/heavy-duty-gas-cylinder-trolley-for-large-diameter-cylinders-2859086869588.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, sanayi tipi gaz tüplerini taşımak için gerekli olan zincirli emniyet kilidi, sağlam çelik iskelet ve ergonomik tutamak özelliklerini tam olarak karşılamaktadır.
@@ -25434,7 +25445,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 916. [Welding Cart Kits | All-a-cart](https://www.all-a-cart.com/welding-cart-kits)
+### 917. [Welding Cart Kits | All-a-cart](https://www.all-a-cart.com/welding-cart-kits)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel gaz tüplerini güvenle taşımak için tasarlanmış, kaynaklı çelik konstrüksiyona ve sabitleme özelliklerine sahip işlevsel bir taşıma arabası CAD modelidir.
@@ -25445,7 +25456,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 917. [Welding Cart (Single and Double Gas Bottle Variations) – Canaweld](https://canaweld.com/products/welding-cart-single-and-double-gas-bottle-variations)
+### 918. [Welding Cart (Single and Double Gas Bottle Variations) – Canaweld](https://canaweld.com/products/welding-cart-single-and-double-gas-bottle-variations)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülenen ürün, endüstriyel kaynak makineleri ile birlikte tüp taşımaya yönelik geliştirilmiş, çok fonksiyonlu ve ergonomik bir atölye taşıma arabası olup kullanıcı gereksinimlerini karşılamaktadır.
@@ -25456,7 +25467,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 918. [Cart for welding CO2 tank for easier transportation. - download free 3D ...](https://www.cadcrowd.com/3d-models/cart-for-welding-co2-tank-for-easier-transportatio)
+### 919. [Cart for welding CO2 tank for easier transportation. - download free 3D ...](https://www.cadcrowd.com/3d-models/cart-for-welding-co2-tank-for-easier-transportatio)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki aday, kullanıcı gereksinimlerinde belirtilen sanayi tipi gaz tüpü taşıma arabasının temel mekanik yapısını ve tasarımını tam olarak karşılayan bir CAD modelidir.
@@ -25467,7 +25478,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 919. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/two-wheel-hand-truck-1)
+### 920. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/two-wheel-hand-truck-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tüp taşıma arabasının temel fonksiyonlarını ve yapısını temsil eden 3D bir CAD modelidir.
@@ -25478,7 +25489,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 920. [Ergonomic Cylinder Trolley Capacity 80Kg Pneumatic Tyred Wheels - Hunt ...](https://huntoffice.co.uk/ergonomic-cylinder-trolley-sy373221.html)
+### 921. [Ergonomic Cylinder Trolley Capacity 80Kg Pneumatic Tyred Wheels - Hunt ...](https://huntoffice.co.uk/ergonomic-cylinder-trolley-sy373221.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, kullanıcı gereksinimlerini karşılayan zincirli emniyet kilidine, ergonomik tutamağa ve sanayi tipi tüp taşıma işlevine sahip profesyonel bir endüstriyel tüp taşıma arabası modelidir.
@@ -25489,7 +25500,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 921. [3-Tier Welding Cart Welder Trolley for Gas Bottles on Wheels with ...](https://www.diy.com/departments/3-tier-welding-cart-welder-trolley-for-gas-bottles-on-wheels-with-safety-chain/9313520299603_BQ.prd)
+### 922. [3-Tier Welding Cart Welder Trolley for Gas Bottles on Wheels with ...](https://www.diy.com/departments/3-tier-welding-cart-welder-trolley-for-gas-bottles-on-wheels-with-safety-chain/9313520299603_BQ.prd)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, talep edilen zincirli emniyet kilidi, gaz tüpü taşıma platformu ve ergonomik tasarım özelliklerini karşılayan kaynaklı çelik bir endüstriyel tüp taşıma arabasıdır.
@@ -25500,7 +25511,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 922. [Welding Bottle Trolley with Pneumatic Tyres - 2 Bottle - MDTools](https://www.mdtools.co.uk/product/welding-bottle-trolley-with-pneumatic-tyres-2-bottle/)
+### 923. [Welding Bottle Trolley with Pneumatic Tyres - 2 Bottle - MDTools](https://www.mdtools.co.uk/product/welding-bottle-trolley-with-pneumatic-tyres-2-bottle/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini karşılayan, çift tüp kapasiteli, emniyet zincirlerine ve ergonomik tutamaklara sahip endüstriyel tip çelik bir tüp taşıma arabasını temsil etmektedir.
@@ -25511,7 +25522,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 923. [Gas Cylinder Trolleys with Rear Castors | Welding table, Welding table ...](https://br.pinterest.com/pin/gas-cylinder-trolleys-with-rear-castors--784259722609836963/)
+### 924. [Gas Cylinder Trolleys with Rear Castors | Welding table, Welding table ...](https://br.pinterest.com/pin/gas-cylinder-trolleys-with-rear-castors--784259722609836963/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerinde belirtilen zincirli emniyet kilitli, tekerlekli ve sanayi tipi gaz tüplerini taşımaya uygun endüstriyel tüp arabası tasarımıyla tam uyumludur.
@@ -25522,7 +25533,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 924. [Best Cylinder Dollies: Top Picks for Safe and Easy Transport](https://toptenreviewed.com/best-cylinder-dollies/)
+### 925. [Best Cylinder Dollies: Top Picks for Safe and Easy Transport](https://toptenreviewed.com/best-cylinder-dollies/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, kullanıcı gereksinimlerini tam olarak karşılayan, güvenlik zinciri, destek tekerlekleri ve tüp taşıma platformu özelliklerine sahip endüstriyel tip bir tüp taşıma arabasının doğrudan bir eşleşmesidir.
@@ -25533,7 +25544,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 925. [Welding Gas Cylinder Transportation at Brian Lazzaro blog](https://storage.googleapis.com/djrikvvkloywde/welding-gas-cylinder-transportation.html)
+### 926. [Welding Gas Cylinder Transportation at Brian Lazzaro blog](https://storage.googleapis.com/djrikvvkloywde/welding-gas-cylinder-transportation.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Her iki görsel de sanayi tipi ağır gaz tüplerini taşımak için tasarlanmış, ergonomik kollu ve destek tekerlekli profesyonel taşıma sistemlerini temsil etmektedir.
@@ -25544,7 +25555,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 926. [Free STL file Co2 gas bottles on trolley 60mm .stl・3D printable model ...](https://cults3d.com/en/3d-model/tool/co2-gas-bottles-on-trolley-60mm-stl)
+### 927. [Free STL file Co2 gas bottles on trolley 60mm .stl・3D printable model ...](https://cults3d.com/en/3d-model/tool/co2-gas-bottles-on-trolley-60mm-stl)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma arabasının 3 boyutlu yazıcıdan alınmış prototip/maket bir varyasyonunu göstermektedir ve temel gereksinimleri karşılamaktadır.
@@ -25555,7 +25566,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 927. [HOHYN Dual Welding Cylinder Cart, torch cart, Oxygen Acetylene Tank ...](https://www.walmart.com/ip/HOHYN-Dual-Welding-Cylinder-Cart-torch-cart-Oxygen-Acetylene-Tank-Cart-440LBS-Static-Weight-Capacity-10-Inch-Solid-Wheels-Tank-Storage-Safety-Chains/19186555967)
+### 928. [HOHYN Dual Welding Cylinder Cart, torch cart, Oxygen Acetylene Tank ...](https://www.walmart.com/ip/HOHYN-Dual-Welding-Cylinder-Cart-torch-cart-Oxygen-Acetylene-Tank-Cart-440LBS-Static-Weight-Capacity-10-Inch-Solid-Wheels-Tank-Storage-Safety-Chains/19186555967)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, güvenlik zinciri ve arka destek tekerleklerine sahip çiftli endüstriyel gaz tüpü taşıma arabasının işlevsel bir 3D/CAD modelidir.
@@ -25566,7 +25577,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 928. [🛤️ welder・ STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/art/welder-explorerpaydi)
+### 929. [🛤️ welder・ STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/art/welder-explorerpaydi)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerini taşımak için tasarlanmış, zincir mekanizmalı ve tekerlekli taşıma arabasının 3D dijital modelini temsil etmektedir.
@@ -25577,7 +25588,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 929. [Gas Cylinder 3D model 3D printable | CGTrader](https://www.cgtrader.com/3d-print-models/miniatures/other/gas-cylinder-4d2bf2b8-380c-48ab-96cc-361ef6b733c2)
+### 930. [Gas Cylinder 3D model 3D printable | CGTrader](https://www.cgtrader.com/3d-print-models/miniatures/other/gas-cylinder-4d2bf2b8-380c-48ab-96cc-361ef6b733c2)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış farklı bir 3 boyutlu CAD tüp arabası modelini göstermektedir.
@@ -25588,7 +25599,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 930. [Bottle gas trolley 3D - TurboSquid 1524501](https://www.turbosquid.com/3d-models/bottle-gas-trolley-3d-1524501)
+### 931. [Bottle gas trolley 3D - TurboSquid 1524501](https://www.turbosquid.com/3d-models/bottle-gas-trolley-3d-1524501)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, istenen teknik gereksinimleri karşılayan endüstriyel tip gaz tüpü taşıma arabasının 3D modellemesini ve tasarım geometrisini doğru bir şekilde yansıtmaktadır.
@@ -25599,7 +25610,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 931. [Amazon.com: Holdwell S Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart with 440LBS Weight ...](https://www.amazon.com/Holdwell-Cylinder-Acetylene-12-5-Inch-Cylinders/dp/B0GK8N5YFT)
+### 932. [Amazon.com: Holdwell S Dual Welding Cylinder Cart, Oxygen Acetylene Tank Cart with 440LBS Weight ...](https://www.amazon.com/Holdwell-Cylinder-Acetylene-12-5-Inch-Cylinders/dp/B0GK8N5YFT)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, benzer zincirli emniyet kilidine ve çelik gövdeye sahip eşdeğer bir tüp arabası modelidir.
@@ -25610,7 +25621,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 932. [YESWELDER Welding Cart HJC-02 Instruction Manual](https://manuals.plus/asin/B0C6PPTP7W)
+### 933. [YESWELDER Welding Cart HJC-02 Instruction Manual](https://manuals.plus/asin/B0C6PPTP7W)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, gaz tüpü taşımak için tasarlanmış farklı bir konfigürasyona sahip endüstriyel tüp taşıma arabasını (kaynak arabası varyasyonu) göstermektedir.
@@ -25621,7 +25632,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 933. [🖼️ 4mm Scale Oxy-Acetylene Bottles and Frame・ STL File for ・Cults](https://cults3d.com/en/3d-model/game/4mm-scale-oxy-acetylene-bottles-and-frame)
+### 934. [🖼️ 4mm Scale Oxy-Acetylene Bottles and Frame・ STL File for ・Cults](https://cults3d.com/en/3d-model/game/4mm-scale-oxy-acetylene-bottles-and-frame)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüplerini taşımak için tasarlanmış, emniyet çerçeveli ve tekerlekli, kullanıcı gereksinimlerini karşılayan bir 3D CAD modelidir.
@@ -25632,7 +25643,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 934. [3D Double Oxygen Bottle Trolley Model - TurboSquid 2293466](https://www.turbosquid.com/3d-models/3d-double-oxygen-bottle-trolley-model-2293466)
+### 935. [3D Double Oxygen Bottle Trolley Model - TurboSquid 2293466](https://www.turbosquid.com/3d-models/3d-double-oxygen-bottle-trolley-model-2293466)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, iki adet basınçlı gaz tüpünü güvenle taşımak üzere tasarlanmış ergonomik tutamaklı ve tekerlekli bir tüp taşıma arabasının 3D CAD modelidir.
@@ -25643,7 +25654,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 935. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library?page=1&time=all_time&query=trolley)
+### 936. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library?page=1&time=all_time&query=trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerini taşımak için tasarlanmış standart bir çelik taşıma arabasının CAD modelidir ve kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -25654,7 +25665,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 936. [2 Cylinder Capacity, 1,000 lb Load Capacity, Firewall Welding Cylinder Hand Truck - 5WXF4|554 ...](https://www.grainger.com/product/SAFTCART-Firewall-Welding-Cylinder-5WXF4)
+### 937. [2 Cylinder Capacity, 1,000 lb Load Capacity, Firewall Welding Cylinder Hand Truck - 5WXF4|554 ...](https://www.grainger.com/product/SAFTCART-Firewall-Welding-Cylinder-5WXF4)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüplerini güvenli bir şekilde taşımak için gerekli olan çelik konstrüksiyon, tekerlekli sistem ve emniyet kilidi gereksinimlerini karşılayan endüstriyel bir taşıma arabasıdır.
@@ -25665,7 +25676,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 937. [Part 2 of building a small footprint welding cart - HomemadeTools.net](https://www.homemadetools.net/forum/part-2-building-small-footprint-welding-cart-103078)
+### 938. [Part 2 of building a small footprint welding cart - HomemadeTools.net](https://www.homemadetools.net/forum/part-2-building-small-footprint-welding-cart-103078)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, gaz tüpü taşıma fonksiyonuna ek olarak kaynak makinesi platformu da içeren entegre bir atölye taşıma arabasının teknik çizimlerini ve CAD modellerini göstermektedir.
@@ -25676,7 +25687,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 938. [Heavy Duty Welding Cart DXF CNC PDF - Plans for 5mm Sheet Metal, Reinforced Design, Diy Welding ...](https://www.etsy.com/listing/1855192114/heavy-duty-welding-cart-dxf-cnc-pdf)
+### 939. [Heavy Duty Welding Cart DXF CNC PDF - Plans for 5mm Sheet Metal, Reinforced Design, Diy Welding ...](https://www.etsy.com/listing/1855192114/heavy-duty-welding-cart-dxf-cnc-pdf)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, istenen sanayi tipi gaz tüpü taşıma arabasının fonksiyonel olarak geliştirilmiş, kaynak makinesi entegreli bir CAD tasarımını içermektedir.
@@ -25687,7 +25698,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 939. [Vestil Fork-Mounted Welding Cylinder Caddy - 6 Cylinder Capacity, Safety Chains, Powder-Coat ...](https://www.northerntool.com/products/vestil-cylinder-caddy-model-cyl-p-6-856430)
+### 940. [Vestil Fork-Mounted Welding Cylinder Caddy - 6 Cylinder Capacity, Safety Chains, Powder-Coat ...](https://www.northerntool.com/products/vestil-cylinder-caddy-model-cyl-p-6-856430)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, sanayi tipi gaz tüplerini sabitlemek ve taşımak için zincirli emniyet kilidine sahip, atölye kullanımına uygun profesyonel bir gaz tüp taşıma standı sistemidir.
@@ -25698,7 +25709,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 940. [Buy Welding Cart Plans & DXF Plasma Cut Files DIY Kit Online in India - Etsy](https://www.etsy.com/in-en/listing/1338070236/welding-cart-plans-dxf-plasma-cut-files)
+### 941. [Buy Welding Cart Plans & DXF Plasma Cut Files DIY Kit Online in India - Etsy](https://www.etsy.com/in-en/listing/1338070236/welding-cart-plans-dxf-plasma-cut-files)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüpü taşıma arabasının tüm fonksiyonel gereksinimlerini (güçlendirilmiş şasi, tüp sabitleme mekanizması ve ergonomik tasarım) içeren profesyonel bir 3D CAD modelidir.
@@ -25709,7 +25720,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 941. [Gas Cylinder Trolley Cage | Troden Equipment](https://www.troden.com.au/gas-cylinder-trolley-cage)
+### 942. [Gas Cylinder Trolley Cage | Troden Equipment](https://www.troden.com.au/gas-cylinder-trolley-cage)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de endüstriyel gaz tüplerini güvenle taşımak üzere tasarlanmış, emniyet kilit mekanizmasına ve sağlam çelik yapıya sahip, kullanıcı gereksinimlerini karşılayan taşıma arabalarıdır.
@@ -25720,7 +25731,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 942. [Magliner Gemini XL Convertible Hand Truck, 4-Ply Pneumatic Wheels](https://www.digitalbuyer.com/magliner-gemini-xl-convertible-hand-truck-4-ply-pneumatic-wheels.html)
+### 943. [Magliner Gemini XL Convertible Hand Truck, 4-Ply Pneumatic Wheels](https://www.digitalbuyer.com/magliner-gemini-xl-convertible-hand-truck-4-ply-pneumatic-wheels.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Magliner, gaz tüpü taşıma arabaları konusunda endüstri standardı olan bir markadır ve sunulan görsel, ergonomik tutamak sistemine sahip endüstriyel bir taşıma ekipmanı parçasıdır.
@@ -25731,7 +25742,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 943. [Ergonomic Acetylene Oxygen Cylinder Trolley for Easy Mobility - 2026 Gas Cylinder, Seamless ...](https://lylishan.en.made-in-china.com/product/rnKYBxdvAjVH/China-Ergonomic-Acetylene-Oxygen-Cylinder-Trolley-for-Easy-Mobility.html)
+### 944. [Ergonomic Acetylene Oxygen Cylinder Trolley for Easy Mobility - 2026 Gas Cylinder, Seamless ...](https://lylishan.en.made-in-china.com/product/rnKYBxdvAjVH/China-Ergonomic-Acetylene-Oxygen-Cylinder-Trolley-for-Easy-Mobility.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, istenen sanayi tipi gaz tüplerini güvenli taşıma ve sabitleme zinciri gereksinimlerini karşılayan standart bir endüstriyel tüp taşıma arabasıdır.
@@ -25742,7 +25753,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 944. [Convenient Acetylene Oxygen Cylinder Transport Cart for Job Site Efficiency - Gas Cylinder and ...](https://lylishan.en.made-in-china.com/product/RmurocIPssWx/China-Convenient-Acetylene-Oxygen-Cylinder-Transport-Cart-for-Job-Site-Efficiency.html)
+### 945. [Convenient Acetylene Oxygen Cylinder Transport Cart for Job Site Efficiency - Gas Cylinder and ...](https://lylishan.en.made-in-china.com/product/RmurocIPssWx/China-Convenient-Acetylene-Oxygen-Cylinder-Transport-Cart-for-Job-Site-Efficiency.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, çift tüp taşıma kapasiteli benzer bir gaz tüpü arabası (tüp arabası) mekanizmasını göstermektedir.
@@ -25753,7 +25764,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 945. [Ergonomic Acetylene Oxygen Cylinder Trolley with Multi-Directional Wheels - Gas Cylinder and ...](https://lylishan.en.made-in-china.com/product/cEBRNraMZsVk/China-Ergonomic-Acetylene-Oxygen-Cylinder-Trolley-with-Multi-Directional-Wheels.html)
+### 946. [Ergonomic Acetylene Oxygen Cylinder Trolley with Multi-Directional Wheels - Gas Cylinder and ...](https://lylishan.en.made-in-china.com/product/cEBRNraMZsVk/China-Ergonomic-Acetylene-Oxygen-Cylinder-Trolley-with-Multi-Directional-Wheels.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, iki tüp taşıma kapasitesine sahip farklı bir yapıda olsa da temel işlevi ve kullanım amacı açısından gaz tüpü arabası gereksinimlerini karşılamaktadır.
@@ -25764,7 +25775,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 946. [Cylinder Hand Trucks - GasEquipmentCatalog.net](https://www.gasequipmentcatalog.net/product/118)
+### 947. [Cylinder Hand Trucks - GasEquipmentCatalog.net](https://www.gasequipmentcatalog.net/product/118)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış üç tekerlekli, zincirli emniyet kilitli ve ergonomik tutamağa sahip endüstriyel tüp arabasıyla birebir aynı mekanik yapıya ve özelliklere sahiptir.
@@ -25775,7 +25786,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 947. [Welding Gas Cylinders - Loss Control Academy](https://losscontrolacademy.com/resources/welding-gas-cylinders/)
+### 948. [Welding Gas Cylinders - Loss Control Academy](https://losscontrolacademy.com/resources/welding-gas-cylinders/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, sanayi tipi gaz tüplerinin taşınması için kullanılan standart bir el arabasını içermektedir ve kullanıcı gereksinimlerini tam olarak karşılamaktadır.
@@ -25786,7 +25797,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 948. [How to Assemble a Welding Cart: Quick & Easy Step-by-Step Guide - ToolsGearLab](https://toolsgearlab.com/how-to-assemble-a-welding-cart/)
+### 949. [How to Assemble a Welding Cart: Quick & Easy Step-by-Step Guide - ToolsGearLab](https://toolsgearlab.com/how-to-assemble-a-welding-cart/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşıma işlevini de içeren çok katlı ve raflı bir kaynak arabası CAD tasarımını göstermektedir.
@@ -25797,7 +25808,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 949. [Stair Climber Handtruck with Two Gas Cylinder Capacity - 3D Model by surf3d](https://www.renderhub.com/surf3d/stair-climber-handtruck-with-two-gas-cylinder-capacity)
+### 950. [Stair Climber Handtruck with Two Gas Cylinder Capacity - 3D Model by surf3d](https://www.renderhub.com/surf3d/stair-climber-handtruck-with-two-gas-cylinder-capacity)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, merdiven çıkma tekerlek düzeneğine sahip ve çift tüp taşıyabilen profesyonel bir 3D CAD modelidir.
@@ -25808,7 +25819,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 950. [Old welding cylinders with cart - Download Free 3D model by Miłosz ...](https://sketchfab.com/3d-models/old-welding-cylinders-with-cart-6baaf9d0b81f44c0b213249996a5ba7a)
+### 951. [Old welding cylinders with cart - Download Free 3D model by Miłosz ...](https://sketchfab.com/3d-models/old-welding-cylinders-with-cart-6baaf9d0b81f44c0b213249996a5ba7a)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış farklı bir yapıda (iki tekerlekli) endüstriyel tüp arabası modelini göstermektedir.
@@ -25819,7 +25830,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 951. [Gas Cylinder Lifter and Gas Cylinder Lifter Trolley.](https://cylinderlifter.com/)
+### 952. [Gas Cylinder Lifter and Gas Cylinder Lifter Trolley.](https://cylinderlifter.com/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürünle aynı işlevi gören endüstriyel tip gaz tüpü taşıma arabasını ve kullanım şeklini eksiksiz olarak göstermektedir.
@@ -25830,7 +25841,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 952. [Wearing-resisting Usage Double Gas Cylinder Hand Trolley- Wuxi tongyang ...](https://www.yinglift.com/product/HandT/46.html)
+### 953. [Wearing-resisting Usage Double Gas Cylinder Hand Trolley- Wuxi tongyang ...](https://www.yinglift.com/product/HandT/46.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, çoklu tüp taşıma kapasitesine ve katlanabilir destek tekerleklerine sahip eşdeğer bir tüp arabası mekanizmasını göstermektedir.
@@ -25841,7 +25852,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 953. [Handtruck에 가스통 3D 모델 $15 - .3ds .blend .dae .fbx .obj - Free3D](https://free3d.com/ko/3d-model/gas-cylinder-on-handtruck-1299.html)
+### 954. [Handtruck에 가스통 3D 모델 $15 - .3ds .blend .dae .fbx .obj - Free3D](https://free3d.com/ko/3d-model/gas-cylinder-on-handtruck-1299.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz silindirlerini taşımak için tasarlanmış standart bir tüp arabasının 3 boyutlu CAD modelini göstermektedir.
@@ -25852,7 +25863,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 954. [3D model Welding cart VR / AR / low-poly | CGTrader](https://www.cgtrader.com/3d-models/industrial/industrial-machine/welding-cart)
+### 955. [3D model Welding cart VR / AR / low-poly | CGTrader](https://www.cgtrader.com/3d-models/industrial/industrial-machine/welding-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tip gaz tüplerini taşımak için tasarlanmış, emniyetli ve işlevsel bir kaynaklı çelik tüp taşıma arabasının 3D modelini temsil etmektedir.
@@ -25863,7 +25874,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 955. [Welding Cart - 3D model by Chamod1999 (@Chamodp) [ba489cb] - Sketchfab](https://sketchfab.com/3d-models/welding-cart-ba489cb57a8749eeb767001075656f48)
+### 956. [Welding Cart - 3D model by Chamod1999 (@Chamodp) [ba489cb] - Sketchfab](https://sketchfab.com/3d-models/welding-cart-ba489cb57a8749eeb767001075656f48)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, üzerinde oksijen ve asetilen tüpleri bulunan farklı bir tasarrufa sahip olsa da aynı endüstriyel tüp arabası mekanizmasını ve işlevini temsil etmektedir.
@@ -25874,7 +25885,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 956. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/bottle-welding-cart-design-economical-1)
+### 957. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/bottle-welding-cart-design-economical-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, kaynak makinesi ile birlikte argon/gaz tüpü taşımak üzere mafsallı tüp haznesine ve tekerlekli şasiye sahip bir atölye kaynak/tüp arabası CAD modelidir.
@@ -25885,7 +25896,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 957. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/convertible-hand-truck-1)
+### 958. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/convertible-hand-truck-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, sanayi tipi gaz tüpü taşıma arabasının teknik bir CAD modelidir ve kullanıcı gereksinimlerindeki temel yapısal özellikleri karşılamaktadır.
@@ -25896,7 +25907,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 958. [Gas Cylinder Handling Kit – Strong Hand Tools](https://www.stronghandtools.com/products/gas-cylinder-handling-kit)
+### 959. [Gas Cylinder Handling Kit – Strong Hand Tools](https://www.stronghandtools.com/products/gas-cylinder-handling-kit)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, gaz tüplerini güvenle taşımak için tasarlanmış farklı renk ve aparatlara sahip alternatif bir tüp arabası modelidir.
@@ -25907,7 +25918,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 959. [🛒 HandTruck・ STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/tool/handtruck)
+### 960. [🛒 HandTruck・ STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/tool/handtruck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, referans üründeki 4 tekerlekli destek yapısını, ergonomik tutamağı ve tüp sabitleme özelliklerini içeren profesyonel bir CAD modelidir.
@@ -25918,7 +25929,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 960. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hand-truck-13)
+### 961. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hand-truck-13)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel gaz tüplerini taşımak için tasarlanmış benzer bir tüp arabasının CAD modelidir.
@@ -25929,7 +25940,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 961. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/gas-cylinder-17)
+### 962. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/gas-cylinder-17)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (Görsel yapı ve kenar yoğunluğu doğrulandı (640x480px)) + Teknik Kaynak Doğrulaması.
@@ -25940,7 +25951,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 962. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/gas-cylinder-29)
+### 963. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/gas-cylinder-29)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (Görsel yapı ve kenar yoğunluğu doğrulandı (640x480px)) + Teknik Kaynak Doğrulaması.
@@ -25951,7 +25962,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 963. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/gas-cylinder-28)
+### 964. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/gas-cylinder-28)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (Görsel yapı ve kenar yoğunluğu doğrulandı (960x446px)) + Teknik Kaynak Doğrulaması.
@@ -25962,7 +25973,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 964. [Magliner Aluminium Hand Truck 115AAM1010V](https://www.doverco.ca/product/D01_MatHand/D01_MatHand_Mglnr/D401929)
+### 965. [Magliner Aluminium Hand Truck 115AAM1010V](https://www.doverco.ca/product/D01_MatHand/D01_MatHand_Mglnr/D401929)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış farklı bir markaya ait (Magliner) endüstriyel tip tüp arabası olup temel işlev ve gereksinimleri karşılamaktadır.
@@ -25973,7 +25984,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 965. [Gas Cylinder Hand Truck - Little Giant](https://www.littlegiant-usa.com/product/gas-cylinder-hand-truck/)
+### 966. [Gas Cylinder Hand Truck - Little Giant](https://www.littlegiant-usa.com/product/gas-cylinder-hand-truck/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun zincirli emniyet kilitli ve iki tekerlekli çelik gaz tüpü taşıma arabası gereksinimini tam olarak karşılamaktadır.
@@ -25984,7 +25995,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 966. [Justrite Double Gas-Cylinder Hand Trucks 2 Cylinders | Buy Online ...](https://www.fishersci.com/shop/products/double-gas-cylinder-hand-trucks/19085761)
+### 967. [Justrite Double Gas-Cylinder Hand Trucks 2 Cylinders | Buy Online ...](https://www.fishersci.com/shop/products/double-gas-cylinder-hand-trucks/19085761)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun, çift tüp kapasiteli ve benzer tekerlek/tutamak düzenine sahip eşdeğer bir gaz tüpü taşıma arabasıdır.
@@ -25995,7 +26006,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 967. [Build your own Magliner Truck Select from a list of standard parts ...](https://www.handtrucksdirect.co.uk/build-your-own-magliner-truck-select-from-a-list-of-standard-parts-prices-start-from-16-p.asp)
+### 968. [Build your own Magliner Truck Select from a list of standard parts ...](https://www.handtrucksdirect.co.uk/build-your-own-magliner-truck-select-from-a-list-of-standard-parts-prices-start-from-16-p.asp)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, Magliner marka gaz tüpü taşıma arabasının montaj şemasını (patlatılmış görünüm) göstermektedir ve kullanıcı gereksinimlerini teknik düzeyde karşılamaktadır.
@@ -26006,7 +26017,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 968. [CNC Plasma-cut DXF File | Oxy-acetylene Dolly | Digital Download - Etsy](https://www.etsy.com/listing/4476769733/cnc-plasma-cut-dxf-file-oxy-acetylene)
+### 969. [CNC Plasma-cut DXF File | Oxy-acetylene Dolly | Digital Download - Etsy](https://www.etsy.com/listing/4476769733/cnc-plasma-cut-dxf-file-oxy-acetylene)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış farklı bir konfigürasyona sahip eşdeğer bir tüp arabası CAD modelidir.
@@ -26017,7 +26028,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 969. [3D Cylinder Trolley - TurboSquid 2331246](https://www.turbosquid.com/3d-models/3d-cylinder-trolley-2331246)
+### 970. [3D Cylinder Trolley - TurboSquid 2331246](https://www.turbosquid.com/3d-models/3d-cylinder-trolley-2331246)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüpü taşımak için kullanılan endüstriyel el arabasının 3 boyutlu CAD modelini göstermektedir ve temel taşıma mekanizmasını yansıtmaktadır.
@@ -26028,7 +26039,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 970. [Dual Cylinder Cart / Dolly 3D Model $10 - .3ds .c4d .fbx .obj - Free3D](https://free3d.com/3d-model/dual-cylinder-cart-dolly-3208.html)
+### 971. [Dual Cylinder Cart / Dolly 3D Model $10 - .3ds .c4d .fbx .obj - Free3D](https://free3d.com/3d-model/dual-cylinder-cart-dolly-3208.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, üzerinde gaz tüpleri bulunan farklı bir şasi tasarımına sahip olsa da, aynı işlevi gören endüstriyel tüp taşıma arabasını temsil etmektedir.
@@ -26039,7 +26050,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 971. [Welding Cart Plans & DXF Plasma Cut Files DIY Kit - Etsy](https://www.etsy.com/listing/1338070236/welding-cart-plans-dxf-plasma-cut-files)
+### 972. [Welding Cart Plans & DXF Plasma Cut Files DIY Kit - Etsy](https://www.etsy.com/listing/1338070236/welding-cart-plans-dxf-plasma-cut-files)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, endüstriyel tüp taşıma gereksinimlerini karşılayan, kaynaklı çelik yapılı bir gaz tüpü taşıma arabasının teknik planlarını ve CAD modelini temsil etmektedir.
@@ -26050,7 +26061,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 972. [D28 Clamping Fixtures Pin Welding Tables Clamping Bolts - 3D Table Self ...](https://lemarwelding.en.made-in-china.com/product/JxSReCbGCyWV/China-D28-Clamping-Fixtures-Pin-Welding-Tables-Clamping-Bolts.html)
+### 973. [D28 Clamping Fixtures Pin Welding Tables Clamping Bolts - 3D Table Self ...](https://lemarwelding.en.made-in-china.com/product/JxSReCbGCyWV/China-D28-Clamping-Fixtures-Pin-Welding-Tables-Clamping-Bolts.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntü 2, referans verilen delikli 3D kaynak ve fikstür masası sistemini ve uyumlu modüler aksesuarlarını tam olarak doğrulamaktadır.
@@ -26061,7 +26072,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 973. [Plasma Table Projects Dxf - Etsy](https://www.etsy.com/market/plasma_table_projects_dxf)
+### 974. [Plasma Table Projects Dxf - Etsy](https://www.etsy.com/market/plasma_table_projects_dxf)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, hedef ürün için delik aralıklı, ağır şasili ve yan yanaklı modüler kaynak masası CAD tasarım paketini ve teknik planlarını göstermektedir.
@@ -26072,7 +26083,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 974. [3/8" Welding Table DXF File Bundle - Fixture Table Cut Files and PDF P ...](https://www.builditplans.ca/products/welding-fixture-table-plans-0-375-steel-dxf-cut-files-digital-download)
+### 975. [3/8" Welding Table DXF File Bundle - Fixture Table Cut Files and PDF P ...](https://www.builditplans.ca/products/welding-fixture-table-plans-0-375-steel-dxf-cut-files-digital-download)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referans alınan 3D modüler kaynak masası sisteminin delikli grid ve konstrüktif gereksinimlerini tam olarak karşılayan bir CAD çizimi ve DIY imalat planıdır.
@@ -26083,7 +26094,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 975. [Welding Fixture Table Dxf at Indiana Brownless blog](https://storage.googleapis.com/dbnvajoyjjvbee/welding-fixture-table-dxf.html)
+### 976. [Welding Fixture Table Dxf at Indiana Brownless blog](https://storage.googleapis.com/dbnvajoyjjvbee/welding-fixture-table-dxf.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, modüler kaynak masası sistemlerinin CAD ortamındaki tasarımını ve delikli yapı özelliklerini tam olarak doğrulamaktadır.
@@ -26094,7 +26105,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 976. [Buy 4x8 Welding Fixture Table Laser Cut File, DXF, Cut File Online in ...](https://www.etsy.com/in-en/listing/1066048926/4x8-welding-fixture-table-laser-cut-file)
+### 977. [Buy 4x8 Welding Fixture Table Laser Cut File, DXF, Cut File Online in ...](https://www.etsy.com/in-en/listing/1066048926/4x8-welding-fixture-table-laser-cut-file)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntü 2, delikli 3D kaynak ve fikstür masasının tüm teknik gereksinimlerini ve modüler yapı elemanlarını tam olarak karşılayan bir CAD modelidir.
@@ -26105,7 +26116,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 977. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-57)
+### 978. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-57)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, D28/D16 delik desenine ve yan yanaklara sahip, şasili 3 boyutlu modüler kaynak fikstür masasının tam bir CAD modelidir.
@@ -26116,7 +26127,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 978. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-14)
+### 979. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-14)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, delikli üst plakaları, ağır hizmet rijit şasi konstrüksiyonu ve yükseklik ayarlı ayaklarıyla 3D modüler kaynak masası gereksinimlerini tam olarak karşılayan bir CAD modelidir.
@@ -26127,7 +26138,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 979. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-38)
+### 980. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-table-38)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, referans verilen delikli 3D modüler kaynak masası ve gereksinimlerini tam olarak karşılayan bir CAD modeli sunmaktadır.
@@ -26138,7 +26149,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 980. [Welding 3D Models download - Free3D](https://free3d.com/premium-3d-models/welding)
+### 981. [Welding 3D Models download - Free3D](https://free3d.com/premium-3d-models/welding)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel 2, delikli 3D kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan, yan yanak delikleri ve sıkıştırma aparatlarıyla donatılmış profesyonel bir CAD modelidir.
@@ -26149,7 +26160,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 981. [New welding table build. | MIG Welding Forum](https://www.mig-welding.co.uk/forum/threads/new-welding-table-build.53061/)
+### 982. [New welding table build. | MIG Welding Forum](https://www.mig-welding.co.uk/forum/threads/new-welding-table-build.53061/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, SolidWorks ortamında modellenmiş delikli modüler kaynak ve fikstür masası CAD modelidir ve belirtilen teknik gereksinimleri tam olarak karşılamaktadır.
@@ -26160,7 +26171,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 982. [Buildpro Welding Tables – Strong Hand Tools](https://stronghandtools.com/pages/buildpro)
+### 983. [Buildpro Welding Tables – Strong Hand Tools](https://stronghandtools.com/pages/buildpro)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntü 2, delikli 3D modüler kaynak masası gereksinimlerini tam olarak karşılayan, kelepçelerle donatılmış endüstriyel tipte bir kaynak fikstür masasını göstermektedir.
@@ -26171,7 +26182,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 983. [D16 Table Legs | Cyclotron welding tables](https://weldingtable.in/d16-table-legs/)
+### 984. [D16 Table Legs | Cyclotron welding tables](https://weldingtable.in/d16-table-legs/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, D28/D16 delik sistemine ve modüler 3D yapıya sahip, yükseklik ayarlı ayakları olan profesyonel bir kaynak ve fikstür masası CAD modelini göstermektedir.
@@ -26182,7 +26193,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 984. [DIY Welding Table DXF Files 2000x1000x200mm D16 10mm Thickness - Etsy](https://www.etsy.com/listing/1438439543/diy-welding-table-dxf-files)
+### 985. [DIY Welding Table DXF Files 2000x1000x200mm D16 10mm Thickness - Etsy](https://www.etsy.com/listing/1438439543/diy-welding-table-dxf-files)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli 3D kaynak ve fikstür masasının D28/D16 grid sistemine ve yan yanaklara sahip tam bir CAD modelini göstermektedir.
@@ -26193,7 +26204,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 985. [Welding Table 2018 SolidWorks CAD Model ONLY DIY | Etsy | Welding table ...](https://www.pinterest.com/pin/welding-table-2018-solidworks-cad-model-only-diy--311100286765356307/)
+### 986. [Welding Table 2018 SolidWorks CAD Model ONLY DIY | Etsy | Welding table ...](https://www.pinterest.com/pin/welding-table-2018-solidworks-cad-model-only-diy--311100286765356307/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, SolidWorks ortamında tasarlanmış delikli 3D kaynak ve fikstür masası CAD modelini göstermektedir ve hedef gereksinimleri tam olarak karşılamaktadır.
@@ -26204,7 +26215,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 986. [Welding Table Jig Pins at Erin Love blog](https://storage.googleapis.com/drdxlgdmtztzle/welding-table-jig-pins.html)
+### 987. [Welding Table Jig Pins at Erin Love blog](https://storage.googleapis.com/drdxlgdmtztzle/welding-table-jig-pins.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, delikli 3D kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan endüstriyel tip modüler kaynak masasını göstermektedir.
@@ -26215,7 +26226,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 987. [Best Welding table manufacturer | Welding clamps, Cyclotron](https://weldingtable.in/)
+### 988. [Best Welding table manufacturer | Welding clamps, Cyclotron](https://weldingtable.in/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, delikli 3D kaynak ve fikstür masası gereksinimlerini ve endüstriyel standartları tam olarak karşılayan bir CAD modelidir.
@@ -26226,7 +26237,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 988. [Welding Table Pattern at Alex Mckean blog](https://storage.googleapis.com/dcgsbdycqyipfe/welding-table-pattern.html)
+### 989. [Welding Table Pattern at Alex Mckean blog](https://storage.googleapis.com/dcgsbdycqyipfe/welding-table-pattern.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntüdeki aday, standartlara uygun D28/D16 delik düzenine ve modüler fikstür aksesuarlarına sahip endüstriyel tip 3D kaynak masası sistemidir.
@@ -26237,7 +26248,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 989. [3D WELDING TABLE SYSTEM - MODULAR WELDING TABLES - WELD JIGS AND ...](https://www.youtube.com/watch?v=1puydwSd7pM)
+### 990. [3D WELDING TABLE SYSTEM - MODULAR WELDING TABLES - WELD JIGS AND ...](https://www.youtube.com/watch?v=1puydwSd7pM)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlara uygun modüler 3D kaynak ve fikstür masası sistemine ait bir CAD modelidir.
@@ -26248,7 +26259,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 990. [Home - Demmeler Maschinenbau - welding table / turntable / manipulators ...](https://www.demmeler.com/)
+### 991. [Home - Demmeler Maschinenbau - welding table / turntable / manipulators ...](https://www.demmeler.com/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, referans verilen D28/D16 delikli 3D modüler kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan profesyonel bir endüstriyel üründür.
@@ -26259,7 +26270,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 991. [Demmeler Modular Industrial Welding Table System | Carver & Co](https://carver-clamps.com/welding-products/welding-tables/)
+### 992. [Demmeler Modular Industrial Welding Table System | Carver & Co](https://carver-clamps.com/welding-products/welding-tables/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, D28/D16 delik sistemine ve modüler fikstür aksesuarlarına sahip endüstriyel standartta 3D kaynak ve fikstür masasının CAD modelini tam olarak göstermektedir.
@@ -26270,7 +26281,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 992. [Siegmund Welding Table - System 28 - Imperial Series](https://www.allfabcorp.com/welding-tables-system-28)
+### 993. [Siegmund Welding Table - System 28 - Imperial Series](https://www.allfabcorp.com/welding-tables-system-28)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, referans verilen D28/D16 delik aralıklı 3D modüler kaynak masası ve fikstür sistemi gereksinimlerini tam olarak karşılamaktadır.
@@ -26281,7 +26292,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 993. [D28 Accessories for Welding Tables - Free 3D Print Model - MakerWorld](https://makerworld.com/en/models/2161444-d28-accessories-for-welding-tables)
+### 994. [D28 Accessories for Welding Tables - Free 3D Print Model - MakerWorld](https://makerworld.com/en/models/2161444-d28-accessories-for-welding-tables)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, referans verilen delikli 3D kaynak ve fikstür masası sisteminin eksiksiz bir 3D CAD modelini ve uyumlu bağlama elemanlarını göstermektedir.
@@ -26292,7 +26303,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 994. [3D Welding Table (D28) - Narex Ind Tools and Equipment Trading](https://narexuae.com/product/3d-welding-table-d18-2/)
+### 995. [3D Welding Table (D28) - Narex Ind Tools and Equipment Trading](https://narexuae.com/product/3d-welding-table-d18-2/)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki teknik özelliklere tam olarak uyan, delikli 3D modüler kaynak ve fikstür masasının gerçek bir ürün uygulamasını göstermektedir.
@@ -26303,7 +26314,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 995. [Welding Table Cad Drawings at Leah Woodcock blog](https://storage.googleapis.com/dkdtunlbrntune/welding-table-cad-drawings.html)
+### 996. [Welding Table Cad Drawings at Leah Woodcock blog](https://storage.googleapis.com/dkdtunlbrntune/welding-table-cad-drawings.html)
 - **Hedef Parça:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen D28/D16 delik sistemine sahip, modüler kaynak fikstür masasının tüm teknik gereksinimlerini (yan yanaklar, delikli yüzey, rijit şasi ve ayarlanabilir ayaklar) karşılayan 3D bir CAD modelidir.
@@ -26314,7 +26325,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 996. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/gas-cylinder-2)
+### 997. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/gas-cylinder-2)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (Görsel yapı ve kenar yoğunluğu doğrulandı (960x540px)) + Teknik Kaynak Doğrulaması.
@@ -26325,7 +26336,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 997. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/lpg-gas-cylinder-4)
+### 998. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/lpg-gas-cylinder-4)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (Görsel yapı ve kenar yoğunluğu doğrulandı (640x480px)) + Teknik Kaynak Doğrulaması.
@@ -26336,7 +26347,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 998. [Gas Cylinder on Handtruck 3D Model $15 - .3ds .blend .dae .fbx .obj - Free3D](https://free3d.com/3d-model/gas-cylinder-on-handtruck-1299.html)
+### 999. [Gas Cylinder on Handtruck 3D Model $15 - .3ds .blend .dae .fbx .obj - Free3D](https://free3d.com/3d-model/gas-cylinder-on-handtruck-1299.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki aday, referans ürünle aynı işlevsel amacı taşıyan bir gaz tüpü taşıma arabasının 3D modelidir.
@@ -26347,7 +26358,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 999. [Gas Cylinder Hand Trucks | Secure & Efficient Cylinder Transport ...](https://www.denios-us.com/shop/handling-equipment-and-accessories/gas-cylinder-handling/gas-cylinder-hand-trucks/)
+### 1000. [Gas Cylinder Hand Trucks | Secure & Efficient Cylinder Transport ...](https://www.denios-us.com/shop/handling-equipment-and-accessories/gas-cylinder-handling/gas-cylinder-hand-trucks/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görseldeki tüp arabası, referans ürünle aynı tasarıma sahip olup, pratik kullanımda gaz silindirleriyle birlikte gösterilmektedir.
@@ -26358,7 +26369,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1000. [Double Gas Cylinder Hand Truck w/Firewall, 20" Steel Wheels](https://www.thecarycompany.com/double-gas-cylinder-hand-truck-with-firewall-20-inch-steel-wheels)
+### 1001. [Double Gas Cylinder Hand Truck w/Firewall, 20" Steel Wheels](https://www.thecarycompany.com/double-gas-cylinder-hand-truck-with-firewall-20-inch-steel-wheels)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de gaz silindirlerini taşımak için tasarlanmış benzer işlevli tüp arabası mekanizmalarını göstermektedir.
@@ -26369,7 +26380,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1001. [collapsible gas cylinder hand trucks 3D Models | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/collapsible-gas-cylinder-hand-trucks/)
+### 1002. [collapsible gas cylinder hand trucks 3D Models | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/collapsible-gas-cylinder-hand-trucks/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp arabasıyla aynı amaca hizmet eden farklı bir 3D CAD/oyun modeli varyasyonudur.
@@ -26380,7 +26391,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1002. [Mild Steel Gas Cylinder Trolley at ₹ 7060/piece in Coimbatore | ID ...](https://www.indiamart.com/proddetail/gas-cylinder-trolley-10468679030.html)
+### 1003. [Mild Steel Gas Cylinder Trolley at ₹ 7060/piece in Coimbatore | ID ...](https://www.indiamart.com/proddetail/gas-cylinder-trolley-10468679030.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 88` (working_variation)
 - **AI Teknik İncelemesi:** Görüntüdeki tüp arabası, referans ürünle aynı fonksiyona sahip olup, farklı renk ve ufak yapısal detay farklılıkları içeren benzer bir çalışma varyasyonudur.
@@ -26391,7 +26402,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1003. [Portable Oxygen Tank Trolley 3D Model – Low-Poly Medical Asset](https://www.coohom.com/3d-models/Medical-Machinery/portable-oxygen-tank-trolley-3d-model-mdtl~3FO3WYLUPRFR)
+### 1004. [Portable Oxygen Tank Trolley 3D Model – Low-Poly Medical Asset](https://www.coohom.com/3d-models/Medical-Machinery/portable-oxygen-tank-trolley-3d-model-mdtl~3FO3WYLUPRFR)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntüdeki aday ürün, tüp taşıma arabası işlevini yerine getiren farklı bir tasarıma sahip modeldir.
@@ -26402,7 +26413,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1004. [Amazon.com: Datanly Oxygen Tank Cart Dolly with Retractable Wheels ...](https://www.amazon.com/Datanly-Retractable-Cylinder-Stainless-Acetylene/dp/B0CMXPCYLT)
+### 1005. [Amazon.com: Datanly Oxygen Tank Cart Dolly with Retractable Wheels ...](https://www.amazon.com/Datanly-Retractable-Cylinder-Stainless-Acetylene/dp/B0CMXPCYLT)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 92` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görseldeki tüp arabası, referans ürünle neredeyse tamamen aynı yapısal özelliklere ve tekerlek düzenine sahiptir.
@@ -26413,7 +26424,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1005. [🫡 soldier car with oxygen and acetylene tank scale 1-87 H0・ STL File for ・Cults](https://cults3d.com/en/3d-model/various/soldier-car-with-oxygen-and-acetylene-tank-scale-1-87-h0)
+### 1006. [🫡 soldier car with oxygen and acetylene tank scale 1-87 H0・ STL File for ・Cults](https://cults3d.com/en/3d-model/various/soldier-car-with-oxygen-and-acetylene-tank-scale-1-87-h0)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürünle aynı amaca hizmet eden iki tüplü bir tüp arabasının CAD modelidir ancak yapısal detayları farklılık göstermektedir.
@@ -26424,7 +26435,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1006. [Archivo STL soldier car with oxygen and acetylene tank scale 1-87 H0 🫡 ・Diseño para descargar y ...](https://cults3d.com/es/modelo-3d/variado/soldier-car-with-oxygen-and-acetylene-tank-scale-1-87-h0)
+### 1007. [Archivo STL soldier car with oxygen and acetylene tank scale 1-87 H0 🫡 ・Diseño para descargar y ...](https://cults3d.com/es/modelo-3d/variado/soldier-car-with-oxygen-and-acetylene-tank-scale-1-87-h0)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referans tüp arabasıyla aynı fonksiyona sahip bir tüp taşıma arabasını 3 boyutlu CAD modeli olarak göstermektedir.
@@ -26435,7 +26446,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1007. [Cylinder Cart - Non-Sparking Poly Construction - for 2 Cylinders up to 15" - 7302-BK](https://www.denios-us.com/cylinder-cart-non-sparking-poly-construction-for-2-cylinders-up-to-15-7302-bk-K521250/K521250)
+### 1008. [Cylinder Cart - Non-Sparking Poly Construction - for 2 Cylinders up to 15" - 7302-BK](https://www.denios-us.com/cylinder-cart-non-sparking-poly-construction-for-2-cylinders-up-to-15-7302-bk-K521250/K521250)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de tüp taşıma arabası işlevini yerine getirse de, referans ürün metal boru şasiye sahipken aday görsel plastik gövdeli çiftli bir modeldir.
@@ -26446,7 +26457,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1008. [Dual Welding Cylinder Cart Oxygen Acetylene Tank Cart with 10" Solid Wheels | eBay](https://www.ebay.com/itm/235895690891)
+### 1009. [Dual Welding Cylinder Cart Oxygen Acetylene Tank Cart with 10" Solid Wheels | eBay](https://www.ebay.com/itm/235895690891)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, iki tüp taşıma kapasiteli ve farklı bir şasi tasarımına sahip olsa da temel işlevi ve yapısı aynı olan bir gaz tüpü arabasıdır.
@@ -26457,7 +26468,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1009. [Gas Cylinder Trolley wholesale heavy duty metal gravu gas Oxygen ...](https://www.alibaba.com/product-detail/Gas-Cylinder-Trolley-wholesale-heavy-duty_62245642238.html)
+### 1010. [Gas Cylinder Trolley wholesale heavy duty metal gravu gas Oxygen ...](https://www.alibaba.com/product-detail/Gas-Cylinder-Trolley-wholesale-heavy-duty_62245642238.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görseldeki tüp arabası, referans ürünle aynı fonksiyona ve benzer tekerlek/şasi düzenine sahip çalışan bir varyasyondur.
@@ -26468,7 +26479,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1010. [SUWAS TROLLEYSTRORE](https://www.suwastrolleystore.com/oxygen-cylinder-handling-trolley.html)
+### 1011. [SUWAS TROLLEYSTRORE](https://www.suwastrolleystore.com/oxygen-cylinder-handling-trolley.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, tüp taşıma arabasının farklı tekerlek ve tutamak detaylarına sahip işlevsel bir varyasyonudur.
@@ -26479,7 +26490,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1011. [Cylinder 3D Models for Free Download and Print | Tripo AI](https://studio.tripo3d.ai/3d-model-gallery/cylinder)
+### 1012. [Cylinder 3D Models for Free Download and Print | Tripo AI](https://studio.tripo3d.ai/3d-model-gallery/cylinder)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz silindirlerini yatay ve dikey olarak taşımak üzere tasarlanmış farklı bir konfigürasyona sahip bir tüp arabası CAD modelidir.
@@ -26490,7 +26501,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1012. [Fork Hand Truck Cart Stair Climber for Climbing and Lift - 3D Model by surf3d](https://www.renderhub.com/surf3d/stair-climber-climbing-forklift-hand-truck-cart-pallet-tilt)
+### 1013. [Fork Hand Truck Cart Stair Climber for Climbing and Lift - 3D Model by surf3d](https://www.renderhub.com/surf3d/stair-climber-climbing-forklift-hand-truck-cart-pallet-tilt)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp arabası ürününün üç boyutlu bilgisayar destekli tasarım (CAD) modelidir.
@@ -26501,7 +26512,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1013. [Electric Hand Truck with Stair Climbing Motor Powered - 3D Model by surf3d](https://www.renderhub.com/surf3d/electric-hand-truck-with-stair-climbing-motor-powered)
+### 1014. [Electric Hand Truck with Stair Climbing Motor Powered - 3D Model by surf3d](https://www.renderhub.com/surf3d/electric-hand-truck-with-stair-climbing-motor-powered)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de tüp veya silindirik yük taşımaya uygun taşıma arabası mekanizmalarını temsil etmektedir, ancak yapısal tasarım ve tekerlek dizilimi açısından farklı varyasyonlardır.
@@ -26512,7 +26523,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1014. [Hand Truck Stair Climbing with Adjustable Plate Toe Position - 3D Model by surf3d](https://www.renderhub.com/surf3d/hand-truck-stair-climbing-with-adjustable-plate-toe-position)
+### 1015. [Hand Truck Stair Climbing with Adjustable Plate Toe Position - 3D Model by surf3d](https://www.renderhub.com/surf3d/hand-truck-stair-climbing-with-adjustable-plate-toe-position)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, referans üründeki temel işlevselliğe sahip ancak farklı konfigürasyonlara ve daha karmaşık bir yapıya sahip 3D bir CAD modelidir.
@@ -26523,7 +26534,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1015. [Transport Trolley 3D Models - Download](https://artgraphic3d.com/3d-models/207-transport-trolley)
+### 1016. [Transport Trolley 3D Models - Download](https://artgraphic3d.com/3d-models/207-transport-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görüntüdeki aday, gaz tüpü taşıma arabasının üç boyutlu bir CAD modellemesidir ve referans ürünle aynı mekanik işlevselliğe sahiptir.
@@ -26534,7 +26545,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1016. [Industrial Gas Cylinder Trolley](https://qaqooking.wiki/all/how-to/industrial-gas-cylinder-trolley)
+### 1017. [Industrial Gas Cylinder Trolley](https://qaqooking.wiki/all/how-to/industrial-gas-cylinder-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de gaz silindiri taşıma işlevini gören endüstriyel taşıma arabalarıdır, ancak aday görsel daha karmaşık ve çift silindirli bir yapıya sahip farklı bir mekanik tasarımdır.
@@ -26545,7 +26556,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1017. [How to Ensure Safety When Using Cylinder Carts? - Challenging Skills](https://elzn.net/2024/how-to-ensure-safety-when-using-cylinder-carts.html)
+### 1018. [How to Ensure Safety When Using Cylinder Carts? - Challenging Skills](https://elzn.net/2024/how-to-ensure-safety-when-using-cylinder-carts.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki ürün, referans ürünü ile aynı mekanik tasarıma sahip bir tüp taşıma arabasıdır.
@@ -26556,7 +26567,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1018. [Types of Trolleys: 16 Industrial & Warehouse Varieties](https://gujratsteel.com/blog/types-of-trolley/)
+### 1019. [Types of Trolleys: 16 Industrial & Warehouse Varieties](https://gujratsteel.com/blog/types-of-trolley/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de endüstriyel tüp taşıma arabası işlevini görmektedir, ancak tasarım detayları ve yapısal mekanizmaları farklılıklar göstermektedir.
@@ -26567,7 +26578,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1019. [Platform Heavy Duty Cylinder Trolley, Capacity: 100-500 kg at ₹ 3000 ...](https://www.indiamart.com/proddetail/heavy-duty-cylinder-trolley-25496886130.html)
+### 1020. [Platform Heavy Duty Cylinder Trolley, Capacity: 100-500 kg at ₹ 3000 ...](https://www.indiamart.com/proddetail/heavy-duty-cylinder-trolley-25496886130.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de aynı çalışma prensibine sahip, tüp taşımaya yarayan benzer bir mekanik gövde yapısı ve tekerlekli şasi tasarımına sahip tüp taşıma arabalarıdır.
@@ -26578,7 +26589,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1020. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/gas-cylinder-lifting-stand-solid-works-modelling-1)
+### 1021. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/gas-cylinder-lifting-stand-solid-works-modelling-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, referans ürünle aynı işlevselliğe sahip, farklı bir yapısal tasarıma sahip tüp taşıma arabasının CAD modelleme görüntüsünü içermektedir.
@@ -26589,7 +26600,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1021. [Horizontal Cylinder Cart - Made in the USA - Ergo Safe Inc.](https://ergosafeinc.com/horizontal-cylinder-cart/)
+### 1022. [Horizontal Cylinder Cart - Made in the USA - Ergo Safe Inc.](https://ergosafeinc.com/horizontal-cylinder-cart/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Her iki mekanizma da gaz silindirlerini güvenli bir şekilde taşımak için tasarlanmış endüstriyel taşıma arabalarıdır, ancak görseldeki model farklı bir konfigürasyona ve yük sabitleme yöntemine sahiptir.
@@ -26600,7 +26611,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1022. [Hand Truck・ OBJ File for 3D printing・Cults](https://cults3d.com/en/3d-model/tool/hand-truck)
+### 1023. [Hand Truck・ OBJ File for 3D printing・Cults](https://cults3d.com/en/3d-model/tool/hand-truck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de gaz tüplerini taşımak için tasarlanmış benzer tekerlekli taşıma mekanizmalarını temsil etmektedir.
@@ -26611,7 +26622,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1023. [Archivo OBJ Hand Truck (STEP)・Modelo para descargar e imprimir en 3D・Cults](https://cults3d.com/es/modelo-3d/herramientas/hand-truck)
+### 1024. [Archivo OBJ Hand Truck (STEP)・Modelo para descargar e imprimir en 3D・Cults](https://cults3d.com/es/modelo-3d/herramientas/hand-truck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülenen CAD modeli, tüp taşıma arabasının taban ve tekerlek mekanizmasını temsil eden benzer bir işlevsel yapıya sahiptir.
@@ -26622,7 +26633,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1024. [Hand Truck 3D model - Download Tools on 3DModels.org](https://3dmodels.org/3d-models/hand-truck/)
+### 1025. [Hand Truck 3D model - Download Tools on 3DModels.org](https://3dmodels.org/3d-models/hand-truck/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, tüp taşıma arabasının tekerlek ve taban yapısını detaylandıran bir CAD modelidir, referans ürünle aynı fonksiyonel amaca hizmet etmektedir.
@@ -26633,7 +26644,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1025. [3D GAS Cylinder Trolley - TurboSquid 2330262](https://www.turbosquid.com/3d-models/3d-gas-cylinder-trolley-2330262)
+### 1026. [3D GAS Cylinder Trolley - TurboSquid 2330262](https://www.turbosquid.com/3d-models/3d-gas-cylinder-trolley-2330262)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de silindirik nesneleri taşımak için tasarlanmış benzer tekerlekli taşıma mekanizmalarını temsil etmektedir, ancak aday görsel yangın tüpü taşımaya yönelik modifiye edilmiş bir CAD modelidir.
@@ -26644,7 +26655,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1026. [Dual Cylinder Gas Welding Cart 3D Model $33 - .3ds .blend .c4d .fbx ...](https://free3d.com/3d-model/dual-cylinder-gas-welding-cart-3113.html)
+### 1027. [Dual Cylinder Gas Welding Cart 3D Model $33 - .3ds .blend .c4d .fbx ...](https://free3d.com/3d-model/dual-cylinder-gas-welding-cart-3113.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Görüntüdeki model, gaz tüpü taşıma arabası işlevini gören 3D bir CAD tasarımıdır ancak yapısal olarak referans üründen farklı bir taşıma sistemine sahiptir.
@@ -26655,7 +26666,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1027. [ArtStation - STAIR CLIMBER GAS CYLINDER HAND TRUCK CART TROLLEY SINGLE ...](https://www.artstation.com/marketplace/p/j72XY/stair-climber-gas-cylinder-hand-truck-cart-trolley-single-handle)
+### 1028. [ArtStation - STAIR CLIMBER GAS CYLINDER HAND TRUCK CART TROLLEY SINGLE ...](https://www.artstation.com/marketplace/p/j72XY/stair-climber-gas-cylinder-hand-truck-cart-trolley-single-handle)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referanstaki gaz tüpü taşıma arabasının merdiven çıkabilen üçlü yıldız tekerlek sistemine sahip bir CAD tel kafes model varyasyonudur.
@@ -26666,7 +26677,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1028. [Gas Cylinder Cart 3d model](https://3dmdb.com/en/3d-model/gas-cylinder-cart/13139244/)
+### 1029. [Gas Cylinder Cart 3d model](https://3dmdb.com/en/3d-model/gas-cylinder-cart/13139244/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, üzerinde gaz tüpü bulunan farklı renkte ve yıpranmış kaplamaya sahip üç tekerlekli bir tüp arabası 3D modelidir.
@@ -26677,7 +26688,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1029. [Double Gas Cylinder Trolley - Material: Steel at 7500.00 INR in Boisar ...](https://www.tradeindia.com/products/double-gas-cylinder-trolley-with-3-4-wheels-c8760280.html)
+### 1030. [Double Gas Cylinder Trolley - Material: Steel at 7500.00 INR in Boisar ...](https://www.tradeindia.com/products/double-gas-cylinder-trolley-with-3-4-wheels-c8760280.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürünle aynı amaca hizmet eden iki tüp kapasiteli farklı bir tüp arabası varyasyonudur.
@@ -26688,7 +26699,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1030. [Oxygen/Propane Double Gas Bottle Trolley with Rare Wheels | PARRS](https://www.parrs.co.uk/oxygen-propane-double-gas-bottle-trolley-with-rear-wheels-200kg-p13636)
+### 1031. [Oxygen/Propane Double Gas Bottle Trolley with Rare Wheels | PARRS](https://www.parrs.co.uk/oxygen-propane-double-gas-bottle-trolley-with-rear-wheels-200kg-p13636)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de tüp arabası olmasına rağmen, aday görsel üçlü tüp taşıma kapasitesine sahip farklı bir varyanttır.
@@ -26699,7 +26710,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1031. [Portable Acetylene Oxygen Cylinder Cart with Caster Wheels - Gas ...](https://lylishan.en.made-in-china.com/product/yESYXpdrfChL/China-Portable-Acetylene-Oxygen-Cylinder-Cart-with-Caster-Wheels.html)
+### 1032. [Portable Acetylene Oxygen Cylinder Cart with Caster Wheels - Gas ...](https://lylishan.en.made-in-china.com/product/yESYXpdrfChL/China-Portable-Acetylene-Oxygen-Cylinder-Cart-with-Caster-Wheels.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de gaz tüplerini taşımak için tasarlanmış benzer bir tüp arabası mekanizmasını temsil etmektedir.
@@ -26710,7 +26721,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1032. [Oxy Acetylene Trolley | Double Cylinder Trolley | STOREMASTA](https://shop.storemasta.com.au/collections/crane-liftable-gas-trolley)
+### 1033. [Oxy Acetylene Trolley | Double Cylinder Trolley | STOREMASTA](https://shop.storemasta.com.au/collections/crane-liftable-gas-trolley)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de gaz silindirlerini taşımak için tasarlanmış tekerlekli tüp arabalarıdır, ancak aday görsel koruyucu dolaplı ve kaynak ekipmanlı farklı bir varyanttır.
@@ -26721,7 +26732,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1033. [🦸 Diorama 1:72 Scale Oxy Acetylene Welding Kit・ STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/game/diorama-1-72-scale-oxy-acetylene-welding-kit)
+### 1034. [🦸 Diorama 1:72 Scale Oxy Acetylene Welding Kit・ STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/game/diorama-1-72-scale-oxy-acetylene-welding-kit)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referanstaki tek tüp taşımaya yönelik destek tekerli tasarımın çift tüp taşımaya uygun 2 tekerlekli çalışan bir CAD varyasyonudur.
@@ -26732,7 +26743,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1034. [STL file Mig Welder and cart・3D printable model to download・Cults](https://cults3d.com/en/3d-model/various/mig-welder-and-cart)
+### 1035. [STL file Mig Welder and cart・3D printable model to download・Cults](https://cults3d.com/en/3d-model/various/mig-welder-and-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de gaz tüplerini taşımak için tasarlanmış mekanik arabaları göstermektedir; ikinci görsel aynı işlevi gören iki tüp kapasiteli bir CAD modelidir.
@@ -26743,7 +26754,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1035. [Industrial Stainless Steel Oxygen Cylinder Trolley 3D Model - TurboSquid 2371406](https://www.turbosquid.com/3d-models/industrial-stainless-steel-oxygen-cylinder-trolley-3d-model-2371406)
+### 1036. [Industrial Stainless Steel Oxygen Cylinder Trolley 3D Model - TurboSquid 2371406](https://www.turbosquid.com/3d-models/industrial-stainless-steel-oxygen-cylinder-trolley-3d-model-2371406)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, birinci görseldeki gaz silindiri arabasının (tüp arabası) CAD ortamında modellenmiş üstten görünümüdür.
@@ -26754,7 +26765,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1036. [Enhanced gas cylinder trolley range delivers improved safety ...](https://fueloilnews.co.uk/2023/07/enhanced-gas-cylinder-trolley-range-delivers-improved-safety-efficiency/)
+### 1037. [Enhanced gas cylinder trolley range delivers improved safety ...](https://fueloilnews.co.uk/2023/07/enhanced-gas-cylinder-trolley-range-delivers-improved-safety-efficiency/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görseldeki tüp arabaları, referans ürünle aynı amaca hizmet eden ve benzer tekerlek ile taşıma mekanizmalarına sahip varyasyonlar içermektedir.
@@ -26765,7 +26776,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1037. [Acetylene 3D Models download - Free3D](https://free3d.com/premium-3d-models/acetylene)
+### 1038. [Acetylene 3D Models download - Free3D](https://free3d.com/premium-3d-models/acetylene)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de tüp taşıma arabasını temsil etmekte olup, ikinci görsel çift tüplü farklı bir tasarım varyasyonudur.
@@ -26776,7 +26787,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1038. [Dual Cylinder Gas Welding Cart Old 3D Model $39 - .3ds .blend .c4d .fbx ...](https://free3d.com/3d-model/dual-cylinder-gas-welding-cart-old-9142.html)
+### 1039. [Dual Cylinder Gas Welding Cart Old 3D Model $39 - .3ds .blend .c4d .fbx ...](https://free3d.com/3d-model/dual-cylinder-gas-welding-cart-old-9142.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürünle aynı amaca hizmet eden farklı bir tipte gaz tüpü taşıma arabasının CAD modelidir.
@@ -26787,7 +26798,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1039. [ArtStation - BLUE GREEN GAS CYLINDER TANK STAIR CLIMBER HAND TRUCK DOLLY CART | Resources](https://www.artstation.com/marketplace/p/6eGv3/blue-green-gas-cylinder-tank-stair-climber-hand-truck-dolly-cart)
+### 1040. [ArtStation - BLUE GREEN GAS CYLINDER TANK STAIR CLIMBER HAND TRUCK DOLLY CART | Resources](https://www.artstation.com/marketplace/p/6eGv3/blue-green-gas-cylinder-tank-stair-climber-hand-truck-dolly-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp arabasının tasarımıyla eşleşen üç boyutlu bir CAD modelini göstermektedir.
@@ -26798,7 +26809,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1040. [Rotatruck Gas Cylinder Hand Trucks](https://www.rotacaster.com.au/rotatruck-gas-cylinder-hand-trucks.html)
+### 1041. [Rotatruck Gas Cylinder Hand Trucks](https://www.rotacaster.com.au/rotatruck-gas-cylinder-hand-trucks.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, tüp taşıma arabasının üzerinde tüplerin bulunduğu, farklı bir üreticiye ait benzer bir çalışma varyasyonunu göstermektedir.
@@ -26809,7 +26820,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1041. [3D model Gas Cylinder Cart VR / AR / low-poly | CGTrader](https://www.cgtrader.com/3d-models/industrial/industrial-part/gas-cylinder-cart)
+### 1042. [3D model Gas Cylinder Cart VR / AR / low-poly | CGTrader](https://www.cgtrader.com/3d-models/industrial/industrial-part/gas-cylinder-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp arabası mekanizmasının üzerinde bir gaz tüpü bulunan üç boyutlu CAD modelini göstermektedir.
@@ -26820,7 +26831,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1042. [Stair Climber Hand Truck Dolly Cart Hold a Gas Cylinder Tank - 3D Model by surf3d](https://www.renderhub.com/surf3d/stair-climber-hand-truck-dolly-cart-hold-a-gas-cylinder-tank)
+### 1043. [Stair Climber Hand Truck Dolly Cart Hold a Gas Cylinder Tank - 3D Model by surf3d](https://www.renderhub.com/surf3d/stair-climber-hand-truck-dolly-cart-hold-a-gas-cylinder-tank)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referans gaz silindiri arabasının CAD modelidir ve üzerinde tüp ile birlikte aynı işlevsel mekanik tasarımı sergilemektedir.
@@ -26831,7 +26842,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1043. [Gas Cylinder Cart - Buy Royalty Free 3D model by Vanessa Araújo (@vanessa3d) [ce4f761 ...](https://sketchfab.com/3d-models/gas-cylinder-cart-ce4f761c16874849adc517bd26e52db2)
+### 1044. [Gas Cylinder Cart - Buy Royalty Free 3D model by Vanessa Araújo (@vanessa3d) [ce4f761 ...](https://sketchfab.com/3d-models/gas-cylinder-cart-ce4f761c16874849adc517bd26e52db2)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, üzerinde gaz tüpü bulunan üç tekerlekli tüp arabasının 3 boyutlu CAD veya render modelini göstermektedir.
@@ -26842,7 +26853,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1044. [Gas cylinders with the cart - Buy Royalty Free 3D model by irs1182 [71ab43e] - Sketchfab Store](https://sketchfab.com/3d-models/gas-cylinders-with-the-cart-71ab43e9b46544a8a41cba4211206d10)
+### 1045. [Gas cylinders with the cart - Buy Royalty Free 3D model by irs1182 [71ab43e] - Sketchfab Store](https://sketchfab.com/3d-models/gas-cylinders-with-the-cart-71ab43e9b46544a8a41cba4211206d10)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış farklı bir tüp arabası modeli göstermektedir.
@@ -26853,7 +26864,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1045. [From Storage to Transport: The ABCs of Gas Cylinder Safety Equipment](https://www.absorbentsonline.com/spill-containment-blog/from-storage-to-transport-the-abcs-of-gas-cylinder-safety-equipment/)
+### 1046. [From Storage to Transport: The ABCs of Gas Cylinder Safety Equipment](https://www.absorbentsonline.com/spill-containment-blog/from-storage-to-transport-the-abcs-of-gas-cylinder-safety-equipment/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp arabasının gerçek kullanım ortamındaki bitmiş halini göstermektedir.
@@ -26864,7 +26875,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1046. [3D Oxy-acetylene Cart - TurboSquid 1379988](https://www.turbosquid.com/3d-models/3d-oxy-acetylene-cart-1379988)
+### 1047. [3D Oxy-acetylene Cart - TurboSquid 1379988](https://www.turbosquid.com/3d-models/3d-oxy-acetylene-cart-1379988)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referans tüp arabası mekanizmasını ve ek olarak üzerindeki gaz silindirlerini gösteren bir CAD tel kafes (wireframe) modelidir.
@@ -26875,7 +26886,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1047. [🪖 Diorama Oxygen Acetylene Torch tank and cart set・ STL File for ・Cults](https://cults3d.com/en/3d-model/various/diorama-oxygen-acetylene-torch-tank-and-cart-set)
+### 1048. [🪖 Diorama Oxygen Acetylene Torch tank and cart set・ STL File for ・Cults](https://cults3d.com/en/3d-model/various/diorama-oxygen-acetylene-torch-tank-and-cart-set)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, tüp arabasının üzerine gaz tüpleri yerleştirilmiş üç boyutlu bir CAD modelidir ve aynı amaca hizmet eden alternatif bir varyasyonu temsil etmektedir.
@@ -26886,7 +26897,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1048. [3d Oxygen Model](https://ar.inspiredpencil.com/pictures-2023/3d-oxygen-model)
+### 1049. [3d Oxygen Model](https://ar.inspiredpencil.com/pictures-2023/3d-oxygen-model)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, üzerinde gaz silindiri bulunan farklı bir tasarımda bir tüp arabası CAD modelini göstermektedir.
@@ -26897,7 +26908,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1049. [folding trolley with two gas cylinder 3d model](https://3dmdb.com/en/3d-model/folding-trolley-with-two-gas-cylinder/12506163/)
+### 1050. [folding trolley with two gas cylinder 3d model](https://3dmdb.com/en/3d-model/folding-trolley-with-two-gas-cylinder/12506163/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görseli, referans tüp arabasıyla aynı amaca hizmet eden iki tekerlekli tüp taşıma arabasının CAD modelidir.
@@ -26908,7 +26919,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1050. [Gas Cylinder Cart](https://ar.inspiredpencil.com/pictures-2023/gas-cylinder-cart)
+### 1051. [Gas Cylinder Cart](https://ar.inspiredpencil.com/pictures-2023/gas-cylinder-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, farklı gaz silindiri boyutlarını taşıyabilen alternatif bir tüp arabası CAD modelidir.
@@ -26919,7 +26930,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1051. [Trolley For Oxygen Tank Dia 10 Inc 3D CAD Model Library, 49% OFF](https://www.pinnaxis.com/?k=trolley-for-oxygen-tank-dia-10-inc-3d-cad-ee-EXWy25I2)
+### 1052. [Trolley For Oxygen Tank Dia 10 Inc 3D CAD Model Library, 49% OFF](https://www.pinnaxis.com/?k=trolley-for-oxygen-tank-dia-10-inc-3d-cad-ee-EXWy25I2)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp arabası mekanizmasının iki tüp taşıma kapasitesine sahip bir CAD modelidir.
@@ -26930,7 +26941,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1052. [3d Model Airport Gas Cylinder Cart](https://www.turbosquid.com/3d-models/3d-model-airport-gas-cylinder-cart/480895)
+### 1053. [3d Model Airport Gas Cylinder Cart](https://www.turbosquid.com/3d-models/3d-model-airport-gas-cylinder-cart/480895)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, üzerinde gaz tüpü bulunan farklı bir tasarıma sahip ancak aynı amaçla kullanılan 3D CAD tüp arabası modelidir.
@@ -26941,7 +26952,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1053. [Pin on Fichier stl](https://www.pinterest.com/pin/fichier-stl--433119689182293712/)
+### 1054. [Pin on Fichier stl](https://www.pinterest.com/pin/fichier-stl--433119689182293712/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, tüp taşıma arabasının üzerinde gaz tüpleriyle birlikte dijital ortamda modellenmiş 3 boyutlu bir CAD versiyonunu göstermektedir.
@@ -26952,7 +26963,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1054. [3D Oxy-Acetylene Cart Model - TurboSquid 2269460](https://www.turbosquid.com/3d-models/3d-oxyacetylene-cart-model-2269460)
+### 1055. [3D Oxy-Acetylene Cart Model - TurboSquid 2269460](https://www.turbosquid.com/3d-models/3d-oxyacetylene-cart-model-2269460)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de gaz tüplerini taşımak için tasarlanmış mekanik sistemlerdir; ancak aday görsel, daha gelişmiş bir endüstriyel kaynak arabası varyasyonunu temsil eden bir CAD modelidir.
@@ -26963,7 +26974,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1055. [Professional Gas Welding Tank 3D Model - Download](https://artgraphic3d.com/3d-models/industrial-tank/994-3d-bottle-gas-trolley.html)
+### 1056. [Professional Gas Welding Tank 3D Model - Download](https://artgraphic3d.com/3d-models/industrial-tank/994-3d-bottle-gas-trolley.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülenen ürün her ne kadar 3D modelleme çalışması olsa da, referans görseldeki tüp taşıma arabasının mekanik konstrüksiyonu ve temel fonksiyonel yapısıyla birebir örtüşmektedir.
@@ -26974,7 +26985,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1056. [3d oxy-acetylene cart](https://www.turbosquid.com/3d-models/3d-oxy-acetylene-cart/888378)
+### 1057. [3d oxy-acetylene cart](https://www.turbosquid.com/3d-models/3d-oxy-acetylene-cart/888378)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de gaz tüplerini taşımak için tasarlanmış mekanik tekerlekli taşıma arabalarıdır ancak yapısal tasarım ve tekerlek tipi açısından farklılık göstermektedir.
@@ -26985,7 +26996,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1057. [🍽️ 27wxx 135 scale gas cylinder trolley, miniature scene accessory ...](https://cults3d.com/en/3d-model/home/27wxx-135-scale-gas-cylinder-trolley-miniature-scene-accessory-model)
+### 1058. [🍽️ 27wxx 135 scale gas cylinder trolley, miniature scene accessory ...](https://cults3d.com/en/3d-model/home/27wxx-135-scale-gas-cylinder-trolley-miniature-scene-accessory-model)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntüdeki aday, gaz tüpü taşıma arabası ile aynı temel mekanik işleve sahip bir taşıma arabası modelidir.
@@ -26996,7 +27007,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1058. [🎠 H0 TT Gas cylinder wagon・Free STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/game/h-tt-gasflaschenwagen-bimbolunic)
+### 1059. [🎠 H0 TT Gas cylinder wagon・Free STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/game/h-tt-gasflaschenwagen-bimbolunic)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Görüntüdeki modeller, her ikisi de gaz tüpü taşıma işlevine sahip farklı mekanik tasarımlar sunan 3B CAD çalışmalarıdır.
@@ -27007,7 +27018,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1059. [Oxygas Welding Trolley 3D Model $29 - .max .fbx .obj - Free3D](https://free3d.com/3d-model/oxygas-welding-trolley-7783.html)
+### 1060. [Oxygas Welding Trolley 3D Model $29 - .max .fbx .obj - Free3D](https://free3d.com/3d-model/oxygas-welding-trolley-7783.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, referans üründeki temel işlevsel taşıyıcı mekanizmayı (tüp arabası) içeren, ancak üzerinde oksijen-asetilen gibi endüstriyel tüplerin ve regülatörlerin monte edilmiş olduğu 3 boyutlu bir tasarım modelidir.
@@ -27018,7 +27029,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1060. [Welding Gast Tanks - Trolley - UE Ready - Buy Royalty Free 3D model by ...](https://sketchfab.com/3d-models/welding-gast-tanks-trolley-ue-ready-8aa5ab5d13ce49ff9c5645b35bef3a0d)
+### 1061. [Welding Gast Tanks - Trolley - UE Ready - Buy Royalty Free 3D model by ...](https://sketchfab.com/3d-models/welding-gast-tanks-trolley-ue-ready-8aa5ab5d13ce49ff9c5645b35bef3a0d)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış benzer bir endüstriyel taşıma arabasının 3D dijital modelidir.
@@ -27029,7 +27040,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1061. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/carrinho-de-gas-1)
+### 1062. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/carrinho-de-gas-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de gaz silindirlerini taşımak için tasarlanmış benzer mekanik yapıya sahip tüp arabalarını temsil etmektedir.
@@ -27040,7 +27051,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1062. [welding cart miller 3D Models | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/welding-cart-miller/)
+### 1063. [welding cart miller 3D Models | Page 1 | STLFinder](https://www.stlfinder.com/3dmodels/welding-cart-miller/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de tüp taşıma amacıyla tasarlanmış tekerlekli mekanizmaları temsil etmektedir, ancak aday görsel ek ekipman taşıma modülleriyle modifiye edilmiş bir CAD modelidir.
@@ -27051,7 +27062,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1063. [Welding cart 1:14 with gas cylinders and torch - Free 3D Print Model ...](https://makerworld.com/en/models/2365063-welding-cart-1-14-with-gas-cylinders-and-torch)
+### 1064. [Welding cart 1:14 with gas cylinders and torch - Free 3D Print Model ...](https://makerworld.com/en/models/2365063-welding-cart-1-14-with-gas-cylinders-and-torch)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülenen CAD modeli, referans üründeki gibi tüp taşıma işlevine sahip ancak yapısal tasarım ve tekerlek yerleşimi bakımından farklılık gösteren bir varyasyondur.
@@ -27062,7 +27073,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1064. [3d 3ds gas cylinder handtruck](https://www.turbosquid.com/3d-models/3d-3ds-gas-cylinder-handtruck/1019800)
+### 1065. [3d 3ds gas cylinder handtruck](https://www.turbosquid.com/3d-models/3d-3ds-gas-cylinder-handtruck/1019800)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, referans ürünle aynı işlevsel amaca hizmet eden temel bir gaz tüpü taşıma arabası modelidir.
@@ -27073,7 +27084,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1065. [SX Gas Cylinder Trolley Model A Single with Bracket, Blue - STC03 ...](https://www.proairductus.com/Gas-cylinder-trolley/1030975-sx-gas-cylinder-trolley-model-a-single-with-bracket-blue-stc03-2235138cm-1-unit.html)
+### 1066. [SX Gas Cylinder Trolley Model A Single with Bracket, Blue - STC03 ...](https://www.proairductus.com/Gas-cylinder-trolley/1030975-sx-gas-cylinder-trolley-model-a-single-with-bracket-blue-stc03-2235138cm-1-unit.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Her iki görsel de aynı tasarım prensibine, tekerlek dizilimine ve güvenlik zinciri mekanizmasına sahip tüp taşıma arabasını göstermektedir.
@@ -27084,7 +27095,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1066. [Workshop welding trolley with space for a gas cylinder with 3 shelves ...](https://www.wasserman.eu/en/p/workshop-welding-trolley-with-space-for-a-gas-cylinder-with-3-shelves-handle-up-to-80-kg-331535)
+### 1067. [Workshop welding trolley with space for a gas cylinder with 3 shelves ...](https://www.wasserman.eu/en/p/workshop-welding-trolley-with-space-for-a-gas-cylinder-with-3-shelves-handle-up-to-80-kg-331535)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İki ürün de gaz silindiri taşıma fonksiyonuna sahip olsa da, aday ürün daha kapsamlı bir kaynak arabası tasarımı olup tüp sabitleme ve taşıma işlevini içeren bir varyasyondur.
@@ -27095,7 +27106,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1067. [Welding Cart DXF CNC PDF - Project for Welding Station, Gas Tank Holder ...](https://www.etsy.com/au/listing/1808311082/welding-cart-dxf-cnc-pdf-project-for)
+### 1068. [Welding Cart DXF CNC PDF - Project for Welding Station, Gas Tank Holder ...](https://www.etsy.com/au/listing/1808311082/welding-cart-dxf-cnc-pdf-project-for)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de tüp taşıma amacıyla tasarlanmış tekerlekli mekanizmalardır, ancak yapısal tasarım ve gövde konstrüksiyonu bakımından farklılıklar içermektedir.
@@ -27106,7 +27117,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1068. [Archivo STL welding gas 🧑🔧 ・Modelo imprimible en 3D para descargar・Cults](https://cults3d.com/es/modelo-3d/herramientas/welding-gas-metatrons)
+### 1069. [Archivo STL welding gas 🧑🔧 ・Modelo imprimible en 3D para descargar・Cults](https://cults3d.com/es/modelo-3d/herramientas/welding-gas-metatrons)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, referans üründeki temel işlevselliğe ve gövde tasarımına sahip, iki tüp kapasiteli 3D bir tüp taşıma arabası modelidir.
@@ -27117,7 +27128,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1069. [3d model welding tanks](https://www.turbosquid.com/3d-models/3d-model-welding-tanks/503496)
+### 1070. [3d model welding tanks](https://www.turbosquid.com/3d-models/3d-model-welding-tanks/503496)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, gaz tüplerini taşımak için tasarlanmış mekanik bir el arabasıdır ve referans ürünle aynı işlevsel kategoride yer almaktadır.
@@ -27128,7 +27139,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1070. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/trolley-cylinders-1)
+### 1071. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/trolley-cylinders-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** Görüntülenen aday, referans üründeki gaz tüpü taşıma arabasının benzer bir konfigürasyona sahip üç boyutlu CAD modelidir.
@@ -27139,7 +27150,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1071. [🛒 HandTruck・ STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/tool/handtruck-hardstone)
+### 1072. [🛒 HandTruck・ STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/tool/handtruck-hardstone)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de gaz tüpü taşıma arabası formundadır, ancak aday görsel standart bir el arabası tasarımına sahipken referans görsel daha spesifik bir endüstriyel taşıma mekanizmasıdır.
@@ -27150,7 +27161,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1072. [Hand Truck DWG Block for AutoCAD • Designs CAD](https://designscad.com/downloads/hand-truck-dwg-block-autocad/)
+### 1073. [Hand Truck DWG Block for AutoCAD • Designs CAD](https://designscad.com/downloads/hand-truck-dwg-block-autocad/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görüntülenen CAD modeli, referans görseldeki tüp taşıma arabası ile aynı mekanik yapıya ve temel şasi tasarımına sahiptir.
@@ -27161,7 +27172,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1073. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/design-and-assembly-of-hand-truck-1)
+### 1074. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/design-and-assembly-of-hand-truck-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de tüp veya silindirik yüklerin taşınması için tasarlanmış benzer tekerlekli taşıma mekanizmalarını temsil etmektedir.
@@ -27172,7 +27183,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1074. [Trolley and Gas Cylinder - Single Asset free VR / AR / low-poly 3D model | CGTrader](https://www.cgtrader.com/free-3d-models/science/laboratory/gas-cylinder-with-trolley-pbr-game-ready)
+### 1075. [Trolley and Gas Cylinder - Single Asset free VR / AR / low-poly 3D model | CGTrader](https://www.cgtrader.com/free-3d-models/science/laboratory/gas-cylinder-with-trolley-pbr-game-ready)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, referans üründen farklı bir şasi tasarımına sahip olsa da, aynı amaçla kullanılan endüstriyel bir tüp taşıma arabası modelidir.
@@ -27183,7 +27194,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1075. [3ds max trolley gas](https://www.turbosquid.com/3d-models/3ds-max-trolley-gas/840990)
+### 1076. [3ds max trolley gas](https://www.turbosquid.com/3d-models/3ds-max-trolley-gas/840990)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülenen ürün, tekli tüp taşıma yerine çiftli kaynak tüpü taşıma arabası konfigürasyonunda olsa da, temel mekanik çalışma prensibi ve tüp sabitleme sistemi açısından referans ürünle aynı kategoridedir.
@@ -27194,7 +27205,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1076. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hi-power-24volt-powered-handtruck-1)
+### 1077. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hi-power-24volt-powered-handtruck-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü, tüp taşıma arabasının benzer fonksiyonel özelliklere sahip üç boyutlu bir CAD modelini göstermektedir.
@@ -27205,7 +27216,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1077. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-trolley-for-a-gas-cylinder-of-40-liters-and-the-aurora-apparatus-1)
+### 1078. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-trolley-for-a-gas-cylinder-of-40-liters-and-the-aurora-apparatus-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 80` (working_variation)
 - **AI Teknik İncelemesi:** Her iki ürün de gaz silindirlerini taşımak için tasarlanmış tekerlekli taşıma arabalarıdır, ancak aday görsel çoklu ekipman taşıyan bir CAD tasarımıdır.
@@ -27216,7 +27227,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1078. [👽 Welding tanks on a dolly 1/10 scale・ STL File for ・Cults](https://cults3d.com/en/3d-model/various/welding-tanks-on-a-dolly-1-10-scale)
+### 1079. [👽 Welding tanks on a dolly 1/10 scale・ STL File for ・Cults](https://cults3d.com/en/3d-model/various/welding-tanks-on-a-dolly-1-10-scale)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış benzer bir mekanizmanın üç boyutlu dijital modelidir.
@@ -27227,7 +27238,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1079. [Welding Cart Plans DXF PDF | DIY Laser Cut Gas Cylinder Trolley ...](https://www.etsy.com/listing/4487353566/welding-cart-plans-dxf-pdf-diy-laser-cut)
+### 1080. [Welding Cart Plans DXF PDF | DIY Laser Cut Gas Cylinder Trolley ...](https://www.etsy.com/listing/4487353566/welding-cart-plans-dxf-pdf-diy-laser-cut)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, tüp taşıma amacıyla tasarlanmış farklı bir CAD tüp arabası modelini göstermektedir.
@@ -27238,7 +27249,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1080. [Gas Cylinder Trolleys - Buy Royalty Free 3D model by ...](https://sketchfab.com/3d-models/gas-cylinder-trolleys-a1b6f1d02df04d56b9e74e1d1518db9c)
+### 1081. [Gas Cylinder Trolleys - Buy Royalty Free 3D model by ...](https://sketchfab.com/3d-models/gas-cylinder-trolleys-a1b6f1d02df04d56b9e74e1d1518db9c)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, tüp taşıma arabası işlevini yerine getiren farklı bir tasarıma sahip 3 boyutlu CAD modelidir.
@@ -27249,7 +27260,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1081. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/cylinder-transport-trolley-1)
+### 1082. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/cylinder-transport-trolley-1)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 82` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referans ürüne benzer bir tüp arabasının 3 boyutlu CAD modelini göstermektedir, ancak tasarım detayları ve tekerlek yapıları farklılık arz etmektedir.
@@ -27260,7 +27271,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1082. [Welding Cart DXF CNC PDF - Plans for Welder and Gas Tank, Mobile ...](https://www.etsy.com/listing/1338070236/welding-cart-dxf-cnc-pdf-plans-for)
+### 1083. [Welding Cart DXF CNC PDF - Plans for Welder and Gas Tank, Mobile ...](https://www.etsy.com/listing/1338070236/welding-cart-dxf-cnc-pdf-plans-for)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 82` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, tüp taşıma işlevini yerine getiren farklı bir tasarıma sahip bir CAD modelidir.
@@ -27271,7 +27282,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1083. [Hand Truck For Gas Cylinder at Jonathan Whelchel blog](https://storage.googleapis.com/dnsqdcsduqouye/hand-truck-for-gas-cylinder.html)
+### 1084. [Hand Truck For Gas Cylinder at Jonathan Whelchel blog](https://storage.googleapis.com/dnsqdcsduqouye/hand-truck-for-gas-cylinder.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görüntü de tüp taşıma arabasını temsil eder, ancak aday görsel farklı bir CAD model tasarımıdır.
@@ -27282,7 +27293,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1084. [ArtStation - Gas Cylinder on Handtruck | Game Assets](https://www.artstation.com/marketplace/p/Ywjva/gas-cylinder-on-handtruck)
+### 1085. [ArtStation - Gas Cylinder on Handtruck | Game Assets](https://www.artstation.com/marketplace/p/Ywjva/gas-cylinder-on-handtruck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz silindiri taşıma amacına hizmet eden farklı bir tüp arabası CAD modelini göstermektedir.
@@ -27293,7 +27304,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1085. [Gas Cylinder Hand Truck with Hoist | Bottle Trolley — Safe Drum Handling Company](https://www.safedrumhandling.com/gas-cylinder-hand-truck-with-lifting-hoist)
+### 1086. [Gas Cylinder Hand Truck with Hoist | Bottle Trolley — Safe Drum Handling Company](https://www.safedrumhandling.com/gas-cylinder-hand-truck-with-lifting-hoist)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, referans tüp arabası tasarımıyla büyük ölçüde eşleşen ve gaz silindiri taşıyan gerçek bir üründür.
@@ -27304,7 +27315,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1086. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-trolley-2)
+### 1087. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/welding-trolley-2)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 82` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü 2, gaz silindiri taşıma amacına hizmet eden ancak ek ekipman rafı içeren farklı bir CAD model varyasyonudur.
@@ -27315,7 +27326,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1087. [Gas Welder Bottles at Neta Humphrey blog](https://storage.googleapis.com/dnljfctaoejwqe/gas-welder-bottles.html)
+### 1088. [Gas Welder Bottles at Neta Humphrey blog](https://storage.googleapis.com/dnljfctaoejwqe/gas-welder-bottles.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de gaz tüpü taşımak için tasarlanmış tüp arabası mekanizmasını temsil etmektedir ancak taşıma kapasitesi ve tekerlek yapıları farklılık göstermektedir.
@@ -27326,7 +27337,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1088. [Dual Oxygen Cylinder Cart With Cylinder - Download Free 3D model by DJ DIAKA (@djdiaka) [063660b ...](https://sketchfab.com/3d-models/dual-oxygen-cylinder-cart-with-cylinder-063660bfa9b442e3b1d88be4d68b991f)
+### 1089. [Dual Oxygen Cylinder Cart With Cylinder - Download Free 3D model by DJ DIAKA (@djdiaka) [063660b ...](https://sketchfab.com/3d-models/dual-oxygen-cylinder-cart-with-cylinder-063660bfa9b442e3b1d88be4d68b991f)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de tüp taşıma arabasını temsil etmektedir, ancak ikinci görsel üzerindeki gaz silindirleri ile birlikte bir CAD modelidir.
@@ -27337,7 +27348,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1089. [🪖 1/10 DUAL TANK WELDERS CART・ STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/various/1-10-dual-tank-welders-cart)
+### 1090. [🪖 1/10 DUAL TANK WELDERS CART・ STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/various/1-10-dual-tank-welders-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, tüp taşıma arabasının (gas cylinder truck) çift tüp taşıma kapasitesine sahip bir CAD modelidir.
@@ -27348,7 +27359,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1090. [Gas Cylinder Trolley Kuwait at Shirley Gonzalez blog](https://storage.googleapis.com/daqgyprcesitje/gas-cylinder-trolley-kuwait.html)
+### 1091. [Gas Cylinder Trolley Kuwait at Shirley Gonzalez blog](https://storage.googleapis.com/daqgyprcesitje/gas-cylinder-trolley-kuwait.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, gaz tüplerini taşımak için tasarlanmış farklı bir tüp arabası modeli ve 3D CAD render görseli içermektedir.
@@ -27359,7 +27370,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1091. [Tig Welding Cart Plans](https://ar.inspiredpencil.com/pictures-2023/tig-welding-cart-plans)
+### 1092. [Tig Welding Cart Plans](https://ar.inspiredpencil.com/pictures-2023/tig-welding-cart-plans)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, kaynak tüpü taşıma arabası (tüp arabası) için tasarlanmış bir CAD modelidir ve hedef ürünle aynı işlevsel kategoriye aittir.
@@ -27370,7 +27381,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1092. [Trolley Gas 3d Model](https://www.turbosquid.com/3d-models/trolley-gas-3d-model/966799)
+### 1093. [Trolley Gas 3d Model](https://www.turbosquid.com/3d-models/trolley-gas-3d-model/966799)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de gaz tüpü taşıma amacı taşıyan benzer mekanik şasili el arabalarıdır, ancak ikinci görsel çift tüp kapasiteli bir kaynak arabası varyasyonudur.
@@ -27381,7 +27392,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1093. [🛒 Industrial Welding Cart CAD Files | STEP DXF Gas Cylinder Trolley Plans・ 3D File for 3D ...](https://cults3d.com/en/3d-model/tool/industrial-gas-cylinder-trolley-ergonomic-heavy-duty-design)
+### 1094. [🛒 Industrial Welding Cart CAD Files | STEP DXF Gas Cylinder Trolley Plans・ 3D File for 3D ...](https://cults3d.com/en/3d-model/tool/industrial-gas-cylinder-trolley-ergonomic-heavy-duty-design)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, tüp taşıma mekanizmasının benzer fonksiyonel yapısını gösteren, endüstriyel tasarıma uygun bir tüp arabası modellemesidir.
@@ -27392,7 +27403,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1094. [Fuel Cell Design Parameters at Isabella Embry blog](https://storage.googleapis.com/dhqtiujcrqalae/fuel-cell-design-parameters.html)
+### 1095. [Fuel Cell Design Parameters at Isabella Embry blog](https://storage.googleapis.com/dhqtiujcrqalae/fuel-cell-design-parameters.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sisteminin iç bileşenlerini ve katmanlarını gösteren açıklayıcı bir CAD modelidir.
@@ -27403,7 +27414,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1095. [Plates](https://www.fuelcellstore.com/plates)
+### 1096. [Plates](https://www.fuelcellstore.com/plates)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görsel, yakıt hücresi sistemlerinin temel bileşenlerinden biri olan bipolar akışkan plakalarını göstermektedir.
@@ -27414,7 +27425,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1096. [Innovation launched to enhance hydrogen fuel cell efficiency - Electric ...](https://www.electrichybridvehicletechnology.com/news/fuel-cell-technology/innovation-launched-to-enhance-hydrogen-fuel-cell-efficiency.html)
+### 1097. [Innovation launched to enhance hydrogen fuel cell efficiency - Electric ...](https://www.electrichybridvehicletechnology.com/news/fuel-cell-technology/innovation-launched-to-enhance-hydrogen-fuel-cell-efficiency.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** İkinci görselde yer alan bileşen, yakıt hücresi sisteminin temelini oluşturan bir bipolar plaka olup, sistemin alt seviye mekanik bir parçasını temsil etmektedir.
@@ -27425,7 +27436,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1097. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/green-hydrogen-from-space-1)
+### 1098. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/green-hydrogen-from-space-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü, yakıt hücresi sistemlerinde kullanılan yardımcı bileşenlerin (pompa, valf, tank ve hatlar) teknik bir CAD modelini temsil etmektedir.
@@ -27436,7 +27447,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1098. [Three-dimensional Rendering of a Compact Hydrogen Energy Generator ...](https://www.dreamstime.com/three-dimensional-rendering-compact-hydrogen-energy-generator-three-dimensional-rendering-compact-hydrogen-energy-image444312823)
+### 1099. [Three-dimensional Rendering of a Compact Hydrogen Energy Generator ...](https://www.dreamstime.com/three-dimensional-rendering-compact-hydrogen-energy-generator-three-dimensional-rendering-compact-hydrogen-energy-image444312823)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de hidrojen yakıt hücresi sistemlerinin teknik bileşenlerini ve çalışma prensiplerini gösteren endüstriyel tasarımlardır.
@@ -27447,7 +27458,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1099. [3D Hydrogen Generator - TurboSquid 1280110](https://www.turbosquid.com/3d-models/3d-hydrogen-generator-1280110)
+### 1100. [3D Hydrogen Generator - TurboSquid 1280110](https://www.turbosquid.com/3d-models/3d-hydrogen-generator-1280110)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Referans görseldeki yakıt hücresi sistemi ile aday görseldeki bileşenler, hidrojen yakıt hücresi teknolojisinin temel çalışma prensibini ve mekanik yapısını temsil etmektedir.
@@ -27458,7 +27469,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1100. [Robotic Technologies for Proton Exchange Membrane Fuel Cell Assembly ...](https://www.intechopen.com/chapters/57505)
+### 1101. [Robotic Technologies for Proton Exchange Membrane Fuel Cell Assembly ...](https://www.intechopen.com/chapters/57505)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 1 bir yakıt hücresi sisteminin genel paketleme tasarımını ve gelişimini gösterirken, görsel 2 bu sistemin temelini oluşturan yakıt hücresi yığınının (stack) teknik CAD modelini göstermektedir.
@@ -27469,7 +27480,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1101. [3D model Proton Exchange Membrane Fuel Cell Stack - TurboSquid 1848618](https://www.turbosquid.com/3d-models/3d-model-proton-exchange-membrane-fuel-cell-stack-1848618)
+### 1102. [3D model Proton Exchange Membrane Fuel Cell Stack - TurboSquid 1848618](https://www.turbosquid.com/3d-models/3d-model-proton-exchange-membrane-fuel-cell-stack-1848618)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, yakıt hücresi sisteminin temelini oluşturan ve Görsel 1'deki sistemin içinde kullanılan hidrojen yakıt hücresi yığını bileşenini (stack) temsil etmektedir.
@@ -27480,7 +27491,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1102. [Hydrogen Fuel Cell Engine](https://ar.inspiredpencil.com/pictures-2023/hydrogen-fuel-cell-engine)
+### 1103. [Hydrogen Fuel Cell Engine](https://ar.inspiredpencil.com/pictures-2023/hydrogen-fuel-cell-engine)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Her iki görsel de hidrojen yakıt hücresi sisteminin temel bileşenlerini ve teknik tasarım yapısını sergileyen profesyonel mühendislik modelleridir.
@@ -27491,7 +27502,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1103. [Precision Chemical Machining for Bipolar Plate Manufacturing](https://www.photofabrication.com/why-photochemical-etching-is-ideal-for-bipolar-plates/)
+### 1104. [Precision Chemical Machining for Bipolar Plate Manufacturing](https://www.photofabrication.com/why-photochemical-etching-is-ideal-for-bipolar-plates/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntüdeki parça, yakıt hücresi sisteminin temel bileşeni olan çift kutuplu plakayı (bipolar plate) temsil etmektedir.
@@ -27502,7 +27513,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1104. [3D model Pragma Industries PEM Fuel Cell Stack - TurboSquid 1848559](https://www.turbosquid.com/3d-models/3d-model-pragma-industries-pem-fuel-cell-stack-1848559)
+### 1105. [3D model Pragma Industries PEM Fuel Cell Stack - TurboSquid 1848559](https://www.turbosquid.com/3d-models/3d-model-pragma-industries-pem-fuel-cell-stack-1848559)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel bir yakıt hücresi sisteminin temel çalışma prensibini gösteren modüler bir yakıt hücresi yığını (stack) tasarımını temsil etmektedir.
@@ -27513,7 +27524,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1105. [Proton Exchange Membrane Fuel Cell Stack 3D Model $33 - .3ds .blend ...](https://free3d.com/3d-model/proton-exchange-membrane-fuel-cell-stack-9167.html)
+### 1106. [Proton Exchange Membrane Fuel Cell Stack 3D Model $33 - .3ds .blend ...](https://free3d.com/3d-model/proton-exchange-membrane-fuel-cell-stack-9167.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, referans sistemindeki yakıt hücresi yığınının (stack) tek bir modüler prototip bileşenini temsil eden teknik bir 3D modeldir.
@@ -27524,7 +27535,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1106. [Homemade Hydrogen Fuel Cell Horizon DIY Fuel Cell Science Classroom](https://fity.club/lists/suggestions/homemade-hydrogen-fuel-cell/)
+### 1107. [Homemade Hydrogen Fuel Cell Horizon DIY Fuel Cell Science Classroom](https://fity.club/lists/suggestions/homemade-hydrogen-fuel-cell/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, though the reference shows the GenCore design evolution while the candidate displays a generic hydrogen fuel cell power generator cart with CAD and physical build views.
@@ -27535,7 +27546,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1107. [Hydrogen Fuel Cell 3D Model - TurboSquid 2269715](https://www.turbosquid.com/3d-models/hydrogen-fuel-cell-3d-model-2269715)
+### 1108. [Hydrogen Fuel Cell 3D Model - TurboSquid 2269715](https://www.turbosquid.com/3d-models/hydrogen-fuel-cell-3d-model-2269715)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 depicts a detailed CAD model of a multi-stack fuel cell core, which represents the core internal component of the fuel cell system shown in Image 1.
@@ -27546,7 +27557,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1108. [Hydrogen Energy Fuel Cell Stack - Gas Diffusion and Energy Storage](https://ssiconveyer.en.made-in-china.com/product/bwgtixIUYCYL/China-Hydrogen-Energy-Fuel-Cell-Stack.html)
+### 1109. [Hydrogen Energy Fuel Cell Stack - Gas Diffusion and Energy Storage](https://ssiconveyer.en.made-in-china.com/product/bwgtixIUYCYL/China-Hydrogen-Energy-Fuel-Cell-Stack.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, though Image 1 shows the GenCore design evolution while Image 2 illustrates a modular fuel cell stack assembly breakdown.
@@ -27557,7 +27568,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1109. [What Is Toyota Hydrogen Fuel Cell](https://storage.googleapis.com/rzkjpr79v3bc/what-is-toyota-hydrogen-fuel-cell.html)
+### 1110. [What Is Toyota Hydrogen Fuel Cell](https://storage.googleapis.com/rzkjpr79v3bc/what-is-toyota-hydrogen-fuel-cell.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, though Image 2 focuses on an internal automotive FC stack assembly rather than the GenCore stationary cabinet design in Image 1.
@@ -27568,7 +27579,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1110. [3D Fuel Cell Bipolarplate2 - TurboSquid 1727041](https://www.turbosquid.com/3d-models/3d-fuel-cell-bipolarplate2-1727041)
+### 1111. [3D Fuel Cell Bipolarplate2 - TurboSquid 1727041](https://www.turbosquid.com/3d-models/3d-fuel-cell-bipolarplate2-1727041)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 shows a CAD model of a fuel cell bipolar plate stack, which is a key internal component of the fuel cell system shown in Image 1.
@@ -27579,7 +27590,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1111. [The Status of On-Board Hydrogen Storage in Fuel Cell Electric Vehicles](https://www.mdpi.com/2411-9660/7/4/97)
+### 1112. [The Status of On-Board Hydrogen Storage in Fuel Cell Electric Vehicles](https://www.mdpi.com/2411-9660/7/4/97)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed exploded CAD assembly of a PEM fuel cell stack component which is functionally related to the GenCore fuel cell system shown in the reference image.
@@ -27590,7 +27601,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1112. [Efficient Fuel Cell Flow Field Design Guide](https://tmnetch.com/efficient-fuel-cell-flow-field-design-guide/)
+### 1113. [Efficient Fuel Cell Flow Field Design Guide](https://tmnetch.com/efficient-fuel-cell-flow-field-design-guide/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Although Image 1 depicts a complete GenCore fuel cell cabinet system and Image 2 shows detailed fuel cell flow field bipolar plates, both pertain directly to the core technology of fuel cell systems.
@@ -27601,7 +27612,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1113. [Optimization of Cooling Channel Structure of Bipolar Plate for Proton ...](https://www.mdpi.com/1996-1073/16/16/5858)
+### 1114. [Optimization of Cooling Channel Structure of Bipolar Plate for Proton ...](https://www.mdpi.com/1996-1073/16/16/5858)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 shows an exploded CAD model of a fuel cell component layer which is functionally related to the fuel cell system shown in Image 1.
@@ -27612,7 +27623,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1114. [Fuel Cells Bipolar Plate - Interplex](https://interplex.com/fuel-cell-bipolar-plate/)
+### 1115. [Fuel Cells Bipolar Plate - Interplex](https://interplex.com/fuel-cell-bipolar-plate/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing the complete GenCore fuel cell system assembly and Image 2 detailing its internal components like the bipolar plates and flow channels.
@@ -27623,7 +27634,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1115. [Recent Development of Fuel Cell Core Components and Key Materials: A Review](https://www.mdpi.com/1996-1073/16/5/2099)
+### 1116. [Recent Development of Fuel Cell Core Components and Key Materials: A Review](https://www.mdpi.com/1996-1073/16/5/2099)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Although Image 1 shows a complete GenCore fuel cell system cabinet design and Image 2 shows an exploded CAD view of a fuel cell stack core component, they both clearly represent parts of the same overarching fuel cell system technology.
@@ -27634,7 +27645,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1116. [(PDF) Study of PEM Fuel Cell End Plate Design by Structural Analysis ...](https://www.academia.edu/71211899/Study_of_PEM_Fuel_Cell_End_Plate_Design_by_Structural_Analysis_Based_on_Contact_Pressure)
+### 1117. [(PDF) Study of PEM Fuel Cell End Plate Design by Structural Analysis ...](https://www.academia.edu/71211899/Study_of_PEM_Fuel_Cell_End_Plate_Design_by_Structural_Analysis_Based_on_Contact_Pressure)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 1 shows a complete GenCore fuel cell system cabinet overview, whereas Image 2 illustrates a detailed exploded CAD model schematic of the internal PEMFC stack component.
@@ -27645,7 +27656,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1117. [Endplate Design and Topology Optimization of Fuel Cell Stack Clamped ...](https://www.mdpi.com/2071-1050/14/8/4730)
+### 1118. [Endplate Design and Topology Optimization of Fuel Cell Stack Clamped ...](https://www.mdpi.com/2071-1050/14/8/4730)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 shows an exploded CAD model of a fuel cell component (PEM fuel cell single cell stack layers), which is intrinsically related to the GenCore fuel cell system in Image 1.
@@ -27656,7 +27667,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1118. [Water Management Strategies for Proton Exchange Membrane Fuel Cells: A ...](https://www.mdpi.com/2673-3293/6/4/38)
+### 1119. [Water Management Strategies for Proton Exchange Membrane Fuel Cells: A ...](https://www.mdpi.com/2673-3293/6/4/38)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing a full commercial system design evolution and Image 2 showing a detailed CAD exploded view of a component fuel cell stack.
@@ -27667,7 +27678,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1119. [Toyota Hydrogen Fuel Cell Diagram](https://www.animalia-life.club/qa/pictures/toyota-hydrogen-fuel-cell-diagram.html)
+### 1120. [Toyota Hydrogen Fuel Cell Diagram](https://www.animalia-life.club/qa/pictures/toyota-hydrogen-fuel-cell-diagram.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems and related hardware architectures, though Image 2 focuses on a specific internal core stack assembly rather than the full enclosure shown in Image 1.
@@ -27678,7 +27689,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1120. [Green Energy Hydrogen Technology with Exploded Parts View Stock ...](https://www.dreamstime.com/d-technical-illustration-hydrogen-fuel-cell-stack-exploded-view-educational-diagram-proton-exchange-membrane-pem-image425398497)
+### 1121. [Green Energy Hydrogen Technology with Exploded Parts View Stock ...](https://www.dreamstime.com/d-technical-illustration-hydrogen-fuel-cell-stack-exploded-view-educational-diagram-proton-exchange-membrane-pem-image425398497)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 shows an exploded CAD rendering of a fuel cell stack core component, which is a key subsystem of the overall fuel cell system shown in Image 1.
@@ -27689,7 +27700,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1121. [PRODUKTE - Hydrogen Innovation GmbH](https://hydrogen-innovation.de/en/produkte/)
+### 1122. [PRODUKTE - Hydrogen Innovation GmbH](https://hydrogen-innovation.de/en/produkte/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** While Image 1 depicts an entire GenCore fuel cell system cabinet and Image 2 shows a specific internal fuel cell stack CAD model, both represent the same fundamental technology domain of hydrogen fuel cell systems.
@@ -27700,7 +27711,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1122. [Graebener Bipolar Plate Technologies – ZPUFG](https://energy.otoko-diet.com/graebener-bipolar-plate-technologies/)
+### 1123. [Graebener Bipolar Plate Technologies – ZPUFG](https://energy.otoko-diet.com/graebener-bipolar-plate-technologies/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** While image 1 shows the complete GenCore fuel cell system housing and image 2 shows an individual metallic bipolar plate component, both are fundamentally related as components within the same hydrogen fuel cell stack architecture.
@@ -27711,7 +27722,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1123. [[FreeCAD Showcase] Simulating a hydrogen fuel cell bipolar plate gasket ...](https://grabcad.com/groups/freecad-help-showcase/discussions/freecad-showcase-simulating-a-hydrogen-fuel-cell-bipolar-plate-gasket-using-open-source-software)
+### 1124. [[FreeCAD Showcase] Simulating a hydrogen fuel cell bipolar plate gasket ...](https://grabcad.com/groups/freecad-help-showcase/discussions/freecad-showcase-simulating-a-hydrogen-fuel-cell-bipolar-plate-gasket-using-open-source-software)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image shows a CAD model of a fuel cell bipolar plate, which is a core internal component of the fuel cell system shown in the reference.
@@ -27722,7 +27733,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1124. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hydrogen-fuel-cell-bipolar-plate-with-gasket-and-collector-1)
+### 1125. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/hydrogen-fuel-cell-bipolar-plate-with-gasket-and-collector-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 displays a CAD model of a bipolar plate, which is an internal component of the fuel cell stack referenced in Image 1.
@@ -27733,7 +27744,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1125. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/bipolar-plate-1)
+### 1126. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/bipolar-plate-1)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 displays a fuel cell bipolar plate CAD model which is an essential internal component of the fuel cell system shown in Image 1.
@@ -27744,7 +27755,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1126. [Bipolar plates and stack components - Components for the hydrogen ...](https://www.hoerbiger.com/en/products-and-services/components-for-the-hydrogen-industry/bipolar-plates-and-stack-components.html)
+### 1127. [Bipolar plates and stack components - Components for the hydrogen ...](https://www.hoerbiger.com/en/products-and-services/components-for-the-hydrogen-industry/bipolar-plates-and-stack-components.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 1 shows a complete GenCore fuel cell system assembly while Image 2 displays a detailed CAD model of an internal component (bipolar plate with flow channels and manifold seals) belonging to the same fuel cell technology.
@@ -27755,7 +27766,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1127. [Hydrogen Fuel Cell Stack System Electricity Power Supply Battery Energy ...](https://taijipower.en.made-in-china.com/product/MQhROVCdQyck/China-Hydrogen-Fuel-Cell-Stack-System-Electricity-Power-Supply-Battery-Energy-Storage.html)
+### 1128. [Hydrogen Fuel Cell Stack System Electricity Power Supply Battery Energy ...](https://taijipower.en.made-in-china.com/product/MQhROVCdQyck/China-Hydrogen-Fuel-Cell-Stack-System-Electricity-Power-Supply-Battery-Energy-Storage.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems with internal components, stack modules, and auxiliary plumbing housed in an enclosure or frame.
@@ -27766,7 +27777,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1128. [Graphite Bipolar Plate – An Important Part in Hydrogen Fuel Cell](https://www.xrgraphite.com/graphite-products/graphite-special-shaped-parts/graphite-bipolar-plates.html)
+### 1129. [Graphite Bipolar Plate – An Important Part in Hydrogen Fuel Cell](https://www.xrgraphite.com/graphite-products/graphite-special-shaped-parts/graphite-bipolar-plates.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 1 shows an assembled fuel cell system enclosure, while Image 2 shows individual bipolar flow field plates which are core internal components of the same fuel cell technology.
@@ -27777,7 +27788,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1129. [How Does PEM Technology Work? 2025 Electrolysis & Fuel Cell Guide](https://heletitaniumhydrogen.com/how-pem-technology-works-hydrogen-electrolysis-guide/)
+### 1130. [How Does PEM Technology Work? 2025 Electrolysis & Fuel Cell Guide](https://heletitaniumhydrogen.com/how-pem-technology-works-hydrogen-electrolysis-guide/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing the complete GenCore design evolution and Image 2 illustrating the internal membrane electrode assembly (MEA) stack components.
@@ -27788,7 +27799,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1130. [Hydrogen Fuel Cell Powertrains](https://www.schoolcraft.edu/workforce/training-programs/electrified-mobility/hydrogen-fuel-cell-powertrains/)
+### 1131. [Hydrogen Fuel Cell Powertrains](https://www.schoolcraft.edu/workforce/training-programs/electrified-mobility/hydrogen-fuel-cell-powertrains/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 1 shows a complete GenCore fuel cell system design evolution, while Image 2 shows a detailed exploded CAD model of the specific internal fuel cell stack components used within such systems.
@@ -27799,7 +27810,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1131. [Portable Prototype of Hydrogen Fuel Cells for Educational Training](https://www.mdpi.com/2076-3417/13/1/608)
+### 1132. [Portable Prototype of Hydrogen Fuel Cells for Educational Training](https://www.mdpi.com/2076-3417/13/1/608)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, though Image 1 shows a complete GenCore cabinet enclosure design while Image 2 illustrates the internal component breakdown and assembly of a fuel cell stack.
@@ -27810,7 +27821,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1132. [1.5W Air Cooled Pem Hydrogen Fuel Cell Stack - China Stack and Hydrogen](https://edeb8150fe8a868d.en.made-in-china.com/product/QxIURkCHJLWK/China-1-5W-Air-Cooled-Pem-Hydrogen-Fuel-Cell-Stack.html)
+### 1133. [1.5W Air Cooled Pem Hydrogen Fuel Cell Stack - China Stack and Hydrogen](https://edeb8150fe8a868d.en.made-in-china.com/product/QxIURkCHJLWK/China-1-5W-Air-Cooled-Pem-Hydrogen-Fuel-Cell-Stack.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 displays a PEM fuel cell stack core which is the internal functional component of the GenCore fuel cell system shown in Image 1.
@@ -27821,7 +27832,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1133. [GAC Group rolls off first self-developed 140kW hydrogen fuel cell stack ...](https://hydrogen-central.com/gac-group-rolls-off-first-self-developed-140kw-hydrogen-fuel-cell-stack/)
+### 1134. [GAC Group rolls off first self-developed 140kW hydrogen fuel cell stack ...](https://hydrogen-central.com/gac-group-rolls-off-first-self-developed-140kw-hydrogen-fuel-cell-stack/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 1 shows an evolutionary overview of a complete GenCore fuel cell system, while Image 2 shows a detailed physical fuel cell stack core component belonging to a similar hydrogen power system.
@@ -27832,7 +27843,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1134. [Do you understand the power principle of hydrogen fuel cell vehicles ...](https://tmnetch.com/understanding-how-hydrogen-fuel-cell-vehicles-work/)
+### 1135. [Do you understand the power principle of hydrogen fuel cell vehicles ...](https://tmnetch.com/understanding-how-hydrogen-fuel-cell-vehicles-work/)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing a cabinet-enclosed GenCore design and Image 2 displaying a detailed CAD assembly of internal fuel cell components.
@@ -27843,7 +27854,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1135. [Pragma Industries PEM Fuel Cell Stack 3D Model $39 - .3ds .blend .c4d ...](https://free3d.com/3d-model/pragma-industries-pem-fuel-cell-stack-6279.html)
+### 1136. [Pragma Industries PEM Fuel Cell Stack 3D Model $39 - .3ds .blend .c4d ...](https://free3d.com/3d-model/pragma-industries-pem-fuel-cell-stack-6279.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 1 shows an entire GenCore fuel cell system housing and evolution chart, while Image 2 shows a detailed CAD model of a fuel cell stack component which is functionally part of the same technology family.
@@ -27854,7 +27865,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1136. [HTPEM Fuel Cell Stack - 3D model by 2D3DYESD [550b850] - Sketchfab](https://sketchfab.com/3d-models/htpem-fuel-cell-stack-550b850180624a7091d3e375c38977a3)
+### 1137. [HTPEM Fuel Cell Stack - 3D model by 2D3DYESD [550b850] - Sketchfab](https://sketchfab.com/3d-models/htpem-fuel-cell-stack-550b850180624a7091d3e375c38977a3)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 depicts a detailed CAD model of a fuel cell stack, which is the core internal mechanism of the fuel cell system shown in the reference image.
@@ -27865,7 +27876,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1137. [PEM Electrolyzer Stack](https://www.pfsamembrane.com/photo/PEM-Electrolyzer-Stack.html)
+### 1138. [PEM Electrolyzer Stack](https://www.pfsamembrane.com/photo/PEM-Electrolyzer-Stack.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict fuel cell systems, with Image 1 showing the complete GenCore cabinet assembly and Image 2 showing a detailed CAD model of the internal fuel cell stack.
@@ -27876,7 +27887,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1138. [Fuel Cell Bipolar Plate Design at Alexis Whitaker blog](https://storage.googleapis.com/duhjhswxihtbwe/fuel-cell-bipolar-plate-design.html)
+### 1139. [Fuel Cell Bipolar Plate Design at Alexis Whitaker blog](https://storage.googleapis.com/duhjhswxihtbwe/fuel-cell-bipolar-plate-design.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 illustrates an exploded CAD model of a fuel cell stack (membrane electrode assembly and bipolar plates), which directly relates to the internal components of the fuel cell system shown in Image 1.
@@ -27887,7 +27898,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1139. [ZSW: Stack technology](https://www.zsw-bw.de/en/research/fuel-cells/topics/stack-technology.html)
+### 1140. [ZSW: Stack technology](https://www.zsw-bw.de/en/research/fuel-cells/topics/stack-technology.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 presents an exploded CAD assembly of internal fuel cell components which corresponds to the fuel cell system architecture referenced in Image 1.
@@ -27898,7 +27909,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1140. [PEM Hydrogen Fuel Cell Stack - Efficient Energy Solution](https://www.alibaba.com/product-detail/PEM-Hydrogen-Fuel-Cell-stack_1600444682621.html)
+### 1141. [PEM Hydrogen Fuel Cell Stack - Efficient Energy Solution](https://www.alibaba.com/product-detail/PEM-Hydrogen-Fuel-Cell-stack_1600444682621.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** The reference image shows the overall GenCore fuel cell system housing and evolution, while the candidate image depicts a detailed CAD model of a fuel cell core/stack with fluid manifolds, representing a core internal component of the same technology family.
@@ -27909,7 +27920,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1141. [5-150kw Water-Cooled High-Power Fuel Cell Stack Customization ...](https://h2etech.en.made-in-china.com/product/knmUhXIcsERC/China-5-150kw-Water-Cooled-High-Power-Fuel-Cell-Stack-Customization.html)
+### 1142. [5-150kw Water-Cooled High-Power Fuel Cell Stack Customization ...](https://h2etech.en.made-in-china.com/product/knmUhXIcsERC/China-5-150kw-Water-Cooled-High-Power-Fuel-Cell-Stack-Customization.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 displays a generic fuel cell stack assembly which is a core component contained within the larger GenCore system enclosures depicted in Image 1.
@@ -27920,7 +27931,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1142. [10-150kw Custom High-Power Hydrogen Fuel Cell Stack Liquid-Cooled ...](https://h2etech.en.made-in-china.com/product/LFkGwVnOMdpo/China-10-150kw-Custom-High-Power-Hydrogen-Fuel-Cell-Stack-Liquid-Cooled.html)
+### 1143. [10-150kw Custom High-Power Hydrogen Fuel Cell Stack Liquid-Cooled ...](https://h2etech.en.made-in-china.com/product/LFkGwVnOMdpo/China-10-150kw-Custom-High-Power-Hydrogen-Fuel-Cell-Stack-Liquid-Cooled.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 1 shows the complete GenCore fuel cell system cabinet, while Image 2 provides a detailed CAD representation of the fuel cell stack core component used within such systems.
@@ -27931,7 +27942,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1143. [Fuel Cell Stack 3D Model $29 - .3ds .obj .c4d .ma .max - Free3D](https://free3d.com/3d-model/fuel-cell-stack-3756.html)
+### 1144. [Fuel Cell Stack 3D Model $29 - .3ds .obj .c4d .ma .max - Free3D](https://free3d.com/3d-model/fuel-cell-stack-3756.html)
 - **Hedef Parça:** `Fuel cell system / Yakıt hücresi sistemi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 displays a 3D CAD model of a fuel cell stack, which is the core functional component housed within the GenCore fuel cell system depicted in the reference image.
@@ -27942,7 +27953,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1144. [CNC Plasma Machines: Bend-Tech Tube and Pipe Cutters](https://www.bend-tech.com/bend-tech-dragon/)
+### 1145. [CNC Plasma Machines: Bend-Tech Tube and Pipe Cutters](https://www.bend-tech.com/bend-tech-dragon/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Image 2 is a high-fidelity CAD render of the specific industrial pipe and profile cutting machine referenced by the descriptive text in Image 1.
@@ -27953,7 +27964,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1145. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/pipe-cutter-virax)
+### 1146. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/pipe-cutter-virax)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** The reference implies a device for cutting pipes and profiles, and the CAD model is a standard manual pipe cutter mechanism that serves the same functional purpose.
@@ -27964,7 +27975,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1146. [Version 10 Pipe Cutting CAD/CAM/CNC for Round Pipe, with Rotary Support ...](https://www.flashcutcnc.com/product/software/flashcut-cad-cam-cnc-for-round-pipe-v10-add-on/)
+### 1147. [Version 10 Pipe Cutting CAD/CAM/CNC for Round Pipe, with Rotary Support ...](https://www.flashcutcnc.com/product/software/flashcut-cad-cam-cnc-for-round-pipe-v10-add-on/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image displays specialized CAD/CAM software used for programming pipe and profile cutting machines, which is directly relevant to the reference subject.
@@ -27975,7 +27986,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1147. [5 Essential Answers to Your Pipe Profile Cutting Machine Questions: The ...](https://www.qgweld.com/5-essential-answers-to-your-pipe-profile-cutting-machine-questions-the-2025-gui/)
+### 1148. [5 Essential Answers to Your Pipe Profile Cutting Machine Questions: The ...](https://www.qgweld.com/5-essential-answers-to-your-pipe-profile-cutting-machine-questions-the-2025-gui/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** The reference image contains text referencing an industrial pipe and profile machine, and the candidate image provides a high-fidelity 3D technical illustration of exactly such a machine.
@@ -27986,7 +27997,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1148. [CNC Plasma Large Diameter Pipe Cutter Beveling Machines and Industrial ...](https://www.watts-specialties.com/watts-pipe-cutting-beveling-machines.php)
+### 1149. [CNC Plasma Large Diameter Pipe Cutter Beveling Machines and Industrial ...](https://www.watts-specialties.com/watts-pipe-cutting-beveling-machines.php)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** The candidate image depicts an industrial pipe and profile cutting machine, which directly corresponds to the reference product category.
@@ -27997,7 +28008,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1149. [🧞♂️ industrial 3D model Pipe cutting machine・ 3D File for ・Cults](https://cults3d.com/en/3d-model/tool/industrial-3d-model-pipe-cutting-machine-automaticmachinepro)
+### 1150. [🧞♂️ industrial 3D model Pipe cutting machine・ 3D File for ・Cults](https://cults3d.com/en/3d-model/tool/industrial-3d-model-pipe-cutting-machine-automaticmachinepro)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image displays a detailed 3D CAD model of an automated industrial machine mechanism consistent with the structural components of pipe and profile processing equipment.
@@ -28008,7 +28019,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1150. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/4-axis-side-cutting-machine-1)
+### 1151. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/4-axis-side-cutting-machine-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image provides a high-fidelity 3D CAD representation of the industrial pipe and profile processing equipment described in the reference text.
@@ -28019,7 +28030,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1151. [CNC pipe cutting machine 46529910 Vector Art at Vecteezy](https://www.vecteezy.com/vector-art/46529910-cnc-pipe-cutting-machine)
+### 1152. [CNC pipe cutting machine 46529910 Vector Art at Vecteezy](https://www.vecteezy.com/vector-art/46529910-cnc-pipe-cutting-machine)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image displays a highly detailed CAD model of an industrial CNC pipe/profile cutting machine, matching the technical description of the reference object.
@@ -28030,7 +28041,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1152. [Zenith Electric CNC Pipe Profile Cutting Machine, 220 V, Automation ...](https://www.indiamart.com/proddetail/cnc-pipe-profile-cutting-machine-2853565481348.html)
+### 1153. [Zenith Electric CNC Pipe Profile Cutting Machine, 220 V, Automation ...](https://www.indiamart.com/proddetail/cnc-pipe-profile-cutting-machine-2853565481348.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** The candidate image is a clear, professional visual representation of a CNC pipe and profile cutting machine, which matches the descriptive context provided in the reference image.
@@ -28041,7 +28052,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1153. [Xg-300j Pipe CNC Profiling Shape Cutting Machine - CNC and CNC Flame Cutter](https://huawei-sh.en.made-in-china.com/product/MKdmAFuGAZca/China-Xg-300j-Pipe-CNC-Profiling-Shape-Cutting-Machine.html)
+### 1154. [Xg-300j Pipe CNC Profiling Shape Cutting Machine - CNC and CNC Flame Cutter](https://huawei-sh.en.made-in-china.com/product/MKdmAFuGAZca/China-Xg-300j-Pipe-CNC-Profiling-Shape-Cutting-Machine.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** The reference text describes a pipe and profile cutting machine, which corresponds exactly to the industrial pipe-cutting mechanism shown in the candidate image.
@@ -28052,7 +28063,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1154. [Premium Vector | CNC pipe cutting machine blueprints](https://www.freepik.com/premium-vector/cnc-pipe-cutting-machine-blueprints_236615556.htm)
+### 1155. [Premium Vector | CNC pipe cutting machine blueprints](https://www.freepik.com/premium-vector/cnc-pipe-cutting-machine-blueprints_236615556.htm)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image is a technical CAD drawing of an industrial pipe and profile cutting machine, perfectly aligning with the mechanical specifications described in the reference.
@@ -28063,7 +28074,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1155. [DIY 5 axis CNC with a double slide on the X axis. - DIY CNC - Maker Forums](https://forum.makerforums.info/t/diy-5-axis-cnc-with-a-double-slide-on-the-x-axis/21039)
+### 1156. [DIY 5 axis CNC with a double slide on the X axis. - DIY CNC - Maker Forums](https://forum.makerforums.info/t/diy-5-axis-cnc-with-a-double-slide-on-the-x-axis/21039)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image shows a CAD model of a multi-axis CNC cutting assembly, which aligns with the functional requirements of a profile cutting machine.
@@ -28074,7 +28085,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1156. [Homemade Cnc Plasma Pipe Cutter - Homemade Ftempo](https://homemade.ftempo.com/homemade-cnc-plasma-pipe-cutter/)
+### 1157. [Homemade Cnc Plasma Pipe Cutter - Homemade Ftempo](https://homemade.ftempo.com/homemade-cnc-plasma-pipe-cutter/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Image 2 is a high-fidelity 3D CAD render of the portable industrial pipe and profile cutting machine referenced by the descriptive text in Image 1.
@@ -28085,7 +28096,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1157. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/semi-automatic-pipe-and-profile-bending-machine-1)
+### 1158. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/semi-automatic-pipe-and-profile-bending-machine-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 is a 3D CAD model of an industrial pipe and profile cutting/bending mechanism, which directly corresponds to the product category mentioned in the text of Image 1.
@@ -28096,7 +28107,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1158. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/angle-pipe-cutting-machine-1)
+### 1159. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/angle-pipe-cutting-machine-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** The candidate image provides a high-fidelity 3D CAD representation of a pneumatic pipe and profile cutting/notching mechanism that aligns with the described function of the reference text.
@@ -28107,7 +28118,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1159. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/pipe-cuter-cnc-1)
+### 1160. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/pipe-cuter-cnc-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** The image is a clear 3D CAD model representing an industrial pipe and profile cutting machine, which aligns with the text description in the reference.
@@ -28118,7 +28129,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1160. [3D file industrial 3D model Pipe cutting machine・3D printing template ...](https://cults3d.com/en/3d-model/tool/industrial-3d-model-pipe-cutting-machine)
+### 1161. [3D file industrial 3D model Pipe cutting machine・3D printing template ...](https://cults3d.com/en/3d-model/tool/industrial-3d-model-pipe-cutting-machine)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** The image is a detailed CAD representation of an industrial pipe or profile processing mechanism, matching the functional intent of the reference description.
@@ -28129,7 +28140,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1161. [High power laser automatic pipe cutting machine 3D model | CGTrader](https://www.cgtrader.com/3d-models/industrial/industrial-machine/high-power-laser-automatic-pipe-cutting-machine)
+### 1162. [High power laser automatic pipe cutting machine 3D model | CGTrader](https://www.cgtrader.com/3d-models/industrial/industrial-machine/high-power-laser-automatic-pipe-cutting-machine)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image depicts a 3D CAD model of an industrial pipe and profile cutting machine, which functionally aligns with the machine type described in the reference text.
@@ -28140,7 +28151,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1162. [3d gas cart in AutoCAD | Download CAD free (141.76 KB) | Bibliocad](https://www.bibliocad.com/en/library/3d-gas-cart_70833/)
+### 1163. [3d gas cart in AutoCAD | Download CAD free (141.76 KB) | Bibliocad](https://www.bibliocad.com/en/library/3d-gas-cart_70833/)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 presents a CAD model of a gas cylinder truck with dimensions, matching the general structural concept and purpose of the reference product in Image 1.
@@ -28151,7 +28162,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1163. [Oxygen and Acetylene Torch Welding Cart Set Old 3D Model $79 - .3ds ...](https://free3d.com/3d-model/oxygen-and-acetylene-torch-welding-cart-set-old-5290.html)
+### 1164. [Oxygen and Acetylene Torch Welding Cart Set Old 3D Model $79 - .3ds ...](https://free3d.com/3d-model/oxygen-and-acetylene-torch-welding-cart-set-old-5290.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images represent gas cylinder trucks designed for transporting pressurized tanks, though the candidate features a dual-cylinder welding cart configuration with a central support spine rather than the folding single-cylinder frame of the reference.
@@ -28162,7 +28173,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1164. [Industrial Welding Cylinder Cart CAD Files | STEP DXF Plans for ...](https://www.etsy.com/listing/4510220069/ndustrial-gas-cylinder-cart-cad-files)
+### 1165. [Industrial Welding Cylinder Cart CAD Files | STEP DXF Plans for ...](https://www.etsy.com/listing/4510220069/ndustrial-gas-cylinder-cart-cad-files)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 shows a CAD assembly of components (base plate, axle, and wheels) that correspond directly to the lower base and wheel assembly of the gas cylinder truck in Image 1.
@@ -28173,7 +28184,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1165. [Gas Bottle Cylinder Tank Mounted on Single Handle Hand Truck - 3D Model ...](https://www.renderhub.com/surf3d/gas-bottle-cylinder-tank-mounted-on-single-handle-hand-truck)
+### 1166. [Gas Bottle Cylinder Tank Mounted on Single Handle Hand Truck - 3D Model ...](https://www.renderhub.com/surf3d/gas-bottle-cylinder-tank-mounted-on-single-handle-hand-truck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 78` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 is a 3D CAD model of a two-wheel gas cylinder hand truck, representing a common working variation of the four-wheel cylinder cart shown in Image 1.
@@ -28184,7 +28195,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1166. [Manual Cart with Mono Handle for Dual Gas Cylinder Capacity - 3D Model ...](https://www.renderhub.com/surf3d/manual-mono-handle-hand-truck-with-two-gas-cylinder-capacity)
+### 1167. [Manual Cart with Mono Handle for Dual Gas Cylinder Capacity - 3D Model ...](https://www.renderhub.com/surf3d/manual-mono-handle-hand-truck-with-two-gas-cylinder-capacity)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 represents a CAD model of a gas cylinder truck designed for dual cylinders, sharing the core structural concept and function of the reference product.
@@ -28195,7 +28206,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1167. [Oxygen and Acetylene Torch Welding Cart Set 3D Model $69 - .3ds .blend ...](https://free3d.com/3d-model/oxygen-and-acetylene-torch-welding-cart-set-6008.html)
+### 1168. [Oxygen and Acetylene Torch Welding Cart Set 3D Model $69 - .3ds .blend ...](https://free3d.com/3d-model/oxygen-and-acetylene-torch-welding-cart-set-6008.html)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 shows a dual-cylinder welding cart with similar structural frame geometry and safety chain, representing a functional variation of the reference gas cylinder truck.
@@ -28206,7 +28217,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1168. [Dual Welding Cylinder Cart Oxygen Acetylene Tank Cart with 10" Solid ...](https://www.vevor.com/welding-cart-c_12105/dual-welding-cylinder-cart-oxygen-acetylene-tank-cart-with-10-solid-wheels-p_010647925665)
+### 1169. [Dual Welding Cylinder Cart Oxygen Acetylene Tank Cart with 10" Solid ...](https://www.vevor.com/welding-cart-c_12105/dual-welding-cylinder-cart-oxygen-acetylene-tank-cart-with-10-solid-wheels-p_010647925665)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 shows a dual-cylinder welding cart which serves the same functional purpose as the single-cylinder truck in Image 1, though with a modified frame and dual platform layout.
@@ -28217,7 +28228,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1169. [ArtStation - GAS BOTTLE CYLINDER TANK HAND TRUCK TROLLEY DOLLY BARROW ...](https://www.artstation.com/marketplace/p/0aGJ3/gas-bottle-cylinder-tank-hand-truck-trolley-dolly-barrow-cart)
+### 1170. [ArtStation - GAS BOTTLE CYLINDER TANK HAND TRUCK TROLLEY DOLLY BARROW ...](https://www.artstation.com/marketplace/p/0aGJ3/gas-bottle-cylinder-tank-hand-truck-trolley-dolly-barrow-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 represents a CAD model of a similar gas cylinder truck mechanism with dual wheels and a loading plate, though featuring a different structural frame configuration.
@@ -28228,7 +28239,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1170. [Gas Bottle Trolley 3d Obj](https://www.turbosquid.com/3d-models/gas-bottle-trolley-3d-obj/668194)
+### 1171. [Gas Bottle Trolley 3d Obj](https://www.turbosquid.com/3d-models/gas-bottle-trolley-3d-obj/668194)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Both images depict gas cylinder trucks designed for transporting pressurized gas bottles, though Image 2 features a two-cylinder platform cart design rather than the single-cylinder leaning frame shown in Image 1.
@@ -28239,7 +28250,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1171. [Gas Bottle Cylinder Tank on Hand Truck Trolley Barrow Cart - 3D Model ...](https://www.renderhub.com/surf3d/gas-bottle-cylinder-tank-hand-set-truck-trolley-barrow-cart)
+### 1172. [Gas Bottle Cylinder Tank on Hand Truck Trolley Barrow Cart - 3D Model ...](https://www.renderhub.com/surf3d/gas-bottle-cylinder-tank-hand-set-truck-trolley-barrow-cart)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 shows a CAD model of a gas cylinder truck with the same functional design, layout, and securing chain as the reference, though rendered in yellow with loaded cylinders.
@@ -28250,7 +28261,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 1172. [Gas Cylinder on Handtruck - 3D Model by firdz3d](https://www.renderhub.com/firdz3d/gas-cylinder-on-handtruck)
+### 1173. [Gas Cylinder on Handtruck - 3D Model by firdz3d](https://www.renderhub.com/firdz3d/gas-cylinder-on-handtruck)
 - **Hedef Parça:** `Gas cylinder truck / Tüp arabası`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Image 2 represents a 3D CAD model of a gas cylinder truck holding a gas tank, which serves the same functional purpose as the reference product despite minor design variations.

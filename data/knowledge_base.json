@@ -33857,6 +33857,17 @@
       "variant_type": "technical_drawing",
       "reason": "Görsel, D28 standartlarına uygun modüler kaynak fikstür sistemine ait teknik çizim ve ölçülendirme detaylarını içermektedir.",
       "discovered_at": "2026-12-18 17:34:46"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Horizontal Machine Center Vertical Machine Center Cnc Horizontal Boring ...",
+      "page_url": "https://www.pexels.com/search/Horizontal+Machine+Center+Vertical+Machine+Center+CNC+Horizontal+Boring+&+Milling+Machine+CNC+Swiss+Type+Automatic+Lathe+5+axis+machines/",
+      "candidate_image_url": "https://images.pexels.com/photos/10406128/pexels-photo-10406128.jpeg?cs=srgb&dl=pexels-daniel-smyth-83914874-10406128.jpg&fm=jpg",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, 3D kaynak masalarının hassas frezelenmiş yüzey işleme sürecini temsil eden CNC işleme operasyonunu göstermektedir; bu, teknik üretim aşamasıyla doğrudan uyumludur.",
+      "discovered_at": "2026-12-18 21:39:47"
     }
   ]
 }
