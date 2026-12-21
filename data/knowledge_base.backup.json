@@ -36574,6 +36574,28 @@
       "variant_type": "exact_match",
       "reason": "Aday görsel, delikli grid sistemi, modüler fikstür aparatları ve ağır hizmet şasisi ile hedef 3D kaynak ve fikstür masası gereksinimlerini tam olarak karşılamaktadır.",
       "discovered_at": "2026-12-21 03:57:44"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "5 Must-Know Tips for the Perfect Laser Cut Signage",
+      "page_url": "https://www.lightninglaser.com.au/5-must-know-tips-for-the-perfect-laser-cut-signage/",
+      "candidate_image_url": "https://www.lightninglaser.com.au/wp-content/uploads/2023/05/iStock-143269859831.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "exact_match",
+      "reason": "İkinci görsel, birinci görselde tanımlanan modüler kaynak masası yüzeyinin CNC/lazer ile delik delme veya işleme sürecini temsil eden endüstriyel bir görseldir.",
+      "discovered_at": "2026-12-21 11:36:40"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Laser Cutting Acrylic: A Complete Guide to Cutting & Engraving ...",
+      "page_url": "https://flacrylic.com/guide-to-cutting-engraving/",
+      "candidate_image_url": "https://flacrylic.com/wp-content/uploads/2025/11/Laser-Cutting-Acrylic-1-1024x574.jpg",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, delikli 3D kaynak masalarının imalatında kullanılan temel üretim teknolojisi olan lazer kesim işlemini temsil etmektedir ve belirtilen D28/D16 delik sistemlerinin üretim aşamasıyla doğrudan ilişkilidir.",
+      "discovered_at": "2026-12-21 11:36:49"
     }
   ]
 }
