@@ -36497,6 +36497,83 @@
       "variant_type": "technical_drawing",
       "reason": "Görsel, 3D kaynak masalarında kullanılan standart delik ızgara (grid plate) sisteminin teknik çizimini temsil etmektedir.",
       "discovered_at": "2026-12-19 22:52:15"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Table SIEGMUND Basic 8.7 – 1500x1000x25 Plasma nitrided Specs and ...",
+      "page_url": "https://encycam.com/component-library/siegmund-basic-8-7-1500x1000x25-plasma-nitrided/",
+      "candidate_image_url": "https://encycam.com/_next/image/?url=https://encycam.com/wp-content/uploads/2024/10/A0CDC2CD-495A-4C14-83F2-6E38085CC682.png&w=1920&q=75",
+      "score": 95,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Görsel, belirtilen D28/D16 standartlarına uygun, delikli ızgara sistemine sahip endüstriyel bir 3D kaynak ve fikstür masasının teknik CAD modelini temsil etmektedir.",
+      "discovered_at": "2026-12-21 03:53:56"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "US288340.XD8PL, 5 x 10 foot Siegmund Welding Fixture Table Bundle",
+      "page_url": "https://www.trick-tools.com/US288340XD8PL-5x10-foot-Siegmund-Welding-Fixture-Table-Bundle-20030",
+      "candidate_image_url": "https://www.trick-tools.com/common/images/products/large/us288340xd8pl.jpg",
+      "score": 98,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Aday görsel, delikli yan yanaklara, hassas delik ızgarasına ve eksiksiz fikstür/bağlantı aksesuarlarına sahip profesyonel bir 3D modüler kaynak masası sistemini göstermektedir.",
+      "discovered_at": "2026-12-21 03:54:20"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "GPPH ECO welding table on wheels 2400x1200 mm fi16 mm 100x100 grid ...",
+      "page_url": "https://metal-kovis.hr/webshop/price/16903/stol-za-zavarivanje-eco-2400x1200-mm-3d-nitrirani-d16-mm-100x100-mm-gpph",
+      "candidate_image_url": "https://metal-kovis.hr/images/uploads/16903/welding-table-eco-2400-x-1200-mm_(1).jpg",
+      "score": 95,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görüntü, belirtilen D16 delik sistemi, 100x100mm ızgara aralığı ve yüksekliği ayarlanabilir ayaklara sahip modüler kaynak masasının teknik çizimini tam olarak karşılamaktadır.",
+      "discovered_at": "2026-12-21 03:54:22"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "DIY Welding Table Blueprint Plans PDF",
+      "page_url": "https://ballwool.com/products/261704",
+      "candidate_image_url": "https://cdn.ballwool.com/products/1080_1440/f1769462619dab93bb79c67f2258a3ca.webp",
+      "score": 85,
+      "category": "diy_project",
+      "variant_type": "working_variation",
+      "reason": "Aday görsel, modüler delikli kaynak masası gereksinimlerini karşılayan, kendin-yap tarzı çıtalı bir kaynak ve fikstür masası projesini göstermektedir.",
+      "discovered_at": "2026-12-21 03:54:27"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "WELDING TABLE SYSTEM - 3D WELDING TABLE - MODULAR WELDING TABLES, JIGS ...",
+      "page_url": "https://www.youtube.com/watch?v=v4qDNutu9k4",
+      "candidate_image_url": "https://i.ytimg.com/vi/v4qDNutu9k4/maxresdefault.jpg",
+      "score": 95,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Aday görsel, Forster Welding Systems markasına ait modüler delikli 3D kaynak ve fikstür masası sistemini tam olarak temsil etmektedir.",
+      "discovered_at": "2026-12-21 03:55:49"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Welding fixture online",
+      "page_url": "https://www.namibian.com.na/?n=221624317",
+      "candidate_image_url": "https://cdn.thefabricator.com/a/a-guide-to-modular-fixturing-1579284937.jpg",
+      "score": 95,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Görsel, D28/D16 delik sistemine sahip, modüler kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan endüstriyel bir uygulamayı göstermektedir.",
+      "discovered_at": "2026-12-21 03:57:11"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Assembly Fixtures: Types, Design Rules & Benefits",
+      "page_url": "https://richconn.com/assembly-fixtures/",
+      "candidate_image_url": "https://richconn.com/wp-content/uploads/2025/07/Welding-fixtures.jpg",
+      "score": 95,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Aday görsel, delikli grid sistemi, modüler fikstür aparatları ve ağır hizmet şasisi ile hedef 3D kaynak ve fikstür masası gereksinimlerini tam olarak karşılamaktadır.",
+      "discovered_at": "2026-12-21 03:57:44"
     }
   ]
 }
