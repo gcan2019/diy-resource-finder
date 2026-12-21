@@ -36596,6 +36596,17 @@
       "variant_type": "technical_drawing",
       "reason": "Görsel, delikli 3D kaynak masalarının imalatında kullanılan temel üretim teknolojisi olan lazer kesim işlemini temsil etmektedir ve belirtilen D28/D16 delik sistemlerinin üretim aşamasıyla doğrudan ilişkilidir.",
       "discovered_at": "2026-12-21 11:36:49"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "13 Sites with Free 3D CAD Models | Free Downloads | Scan2CAD",
+      "page_url": "https://www.scan2cad.com/blog/cad/free-3d-cad-models/",
+      "candidate_image_url": "https://www.scan2cad.com/blog/wp-content/uploads/2018/11/screenshot-of-grabcad-library.jpg",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel 2 içerisinde yer alan 'Weld Fixture' başlıklı CAD dosyası, referans verilen delikli 3D kaynak masası sisteminin teknik gereksinimlerini karşılayan dijital bir modeldir.",
+      "discovered_at": "2026-12-21 21:05:20"
     }
   ]
 }
