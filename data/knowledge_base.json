@@ -39786,6 +39786,226 @@
       "variant_type": "exact_match",
       "reason": "Görsel 2, endüstriyel standartları belirleyen Demmeler markasına ait profesyonel bir 3D kaynak ve fikstürleme sistemini temsil etmekte olup, talep edilen teknik gereksinimlerle tam uyumludur.",
       "discovered_at": "2026-12-24 04:59:39"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "1200x1200mm Siegmund welding table 28mm Basic 8.7 | 28mm Basic 8.7 ...",
+      "page_url": "https://www.welda.be/en/1200x1200mm-siegmund-welding-table-28mm-basic-87",
+      "candidate_image_url": "https://www.welda.be/images/photolib/865x615/187827/w94442_06.png",
+      "score": 100,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Görsel, belirtilen endüstri standardı olan Siegmund marka 3D kaynak ve fikstür masasının ve modüler aksesuarlarının teknik olarak tam eşleşen bir temsilidir.",
+      "discovered_at": "2026-12-25 13:01:39"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Steel Laser Cut Welding Table Plans: DIY Metalworking Blueprint (PDF ...",
+      "page_url": "https://www.etsy.com/au/listing/1787884014/steel-laser-cut-welding-table-plans-diy",
+      "candidate_image_url": "https://i.etsystatic.com/42566260/r/il/a6bd41/6309899892/il_fullxfull.6309899892_7jhz.jpg",
+      "score": 90,
+      "category": "technical_drawing",
+      "variant_type": "technical_drawing",
+      "reason": "Görsel, 3D modüler kaynak masası için gerekli teknik ölçülendirmeleri, delik yapısını ve şasi tasarımını içeren bir üretim teknik çizimidir.",
+      "discovered_at": "2026-12-25 13:01:43"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "STL file Welding Square・3D printer model to download・Cults",
+      "page_url": "https://cults3d.com/en/3d-model/tool/welding-square",
+      "candidate_image_url": "https://files.cults3d.com/uploaders/29563810/illustration-file/a2d95fa3-f996-4d22-ae29-1d03e1eed520/IMG_20230731_084406.jpg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "working_variation",
+      "reason": "Görseldeki parçalar, modüler kaynak fikstür sistemlerinin (D28/D16) ayrılmaz bir parçası olan, iş parçalarını sabitlemeye yarayan açısal konumlandırma bloklarıdır.",
+      "discovered_at": "2026-12-25 13:02:03"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Shop BuildPro Universal Flange Clamping Plate, for 28mm Tables | Canada ...",
+      "page_url": "https://canadaweldingsupply.ca/products/buildpro-universal-flange-clamping-plate-for-28mm-tables",
+      "candidate_image_url": "https://canadaweldingsupply.ca/cdn/shop/files/T28-98550-app1_2000x_5692b0d1-f26e-43d7-a190-7772461ae86a.webp?v=1702324093&width=1200",
+      "score": 95,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Aday görsel, delikli 3D kaynak ve fikstür masası gereksinimlerini tam olarak karşılayan CAD modelidir.",
+      "discovered_at": "2026-12-25 13:02:20"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "USAP280602.N: Adapter For Double Screw Clamps (Nitrided) – Siegmund ...",
+      "page_url": "https://weldingtablesandfixtures.com/products/usap280602-n-adapter-for-double-screw-clamps-nitrided",
+      "candidate_image_url": "https://weldingtablesandfixtures.com/cdn/shop/files/usap280602n-adapter-for-double-screw-clamps-nitrided-28mm-imperial-series-welding-table-accessories-usap280602n-siegmund-welding-tables-usa-an-official-division-467083.jpg?v=1727986042",
+      "score": 100,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Görsel, sektör standardı olan Siegmund markasına ait modüler bir kaynak masası ve fikstürleme ekipmanlarını temsil etmekte olup, talep edilen D28/D16 delikli sistem teknik gereksinimlerini tam olarak karşılamaktadır.",
+      "discovered_at": "2026-12-25 13:05:38"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Detailview - Demmeler Maschinenbau - soudage de table / plateau ...",
+      "page_url": "https://www.demmeler.com/fr/produits-et-boutique/systeme-de-serrage-3d-original/supports/detailview?tx_dxproduktkatalog_pk[action]=show&tx_dxproduktkatalog_pk[artikel]=67&tx_dxproduktkatalog_pk[controller]=artikel",
+      "candidate_image_url": "https://www.demmeler.com/fileadmin/prodkatalog_images/D16-06004-000_1.jpg",
+      "score": 100,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Görsel, D16/D28 delik sistemi ve lazer işlenmiş ölçü skalasına sahip, endüstriyel standartlardaki modüler kaynak fikstür masasının ve donanımının birebir uygulamasıdır.",
+      "discovered_at": "2026-12-25 13:05:41"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Free CAD Designs, Files & 3D Models | The GrabCAD Community Library",
+      "page_url": "https://grabcad.com/library/weld-on-non-adjustable-folding-stop-for-welding-fixtures-1",
+      "candidate_image_url": "https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/10cef7f2b38c3137140aae04e45961af/large.png",
+      "score": 85,
+      "category": "cad_model",
+      "variant_type": "working_variation",
+      "reason": "Görsel 2, kaynak masalarında kullanılan modüler bir bağlama/sabitleme aparatının (toggle clamp) 3D CAD tasarımıdır; ana ürün olan kaynak masasını değil, onunla birlikte kullanılan tamamlayıcı bir fikstür mekanizmasını temsil etmektedir.",
+      "discovered_at": "2026-12-25 13:05:56"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Buildpro Welding Table Accessories at Victor Fox blog",
+      "page_url": "https://storage.googleapis.com/dexthbcpgqmone/buildpro-welding-table-accessories.html",
+      "candidate_image_url": "https://www.trick-tools.com/common/images/products/main/tmq54746-q223.jpg",
+      "score": 95,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Görsel 2, referans verilen D28/D16 modüler kaynak masası sisteminin endüstri standardı ekipmanları ve fikstür aksesuarları ile tamamlanmış 3D model halidir.",
+      "discovered_at": "2026-12-25 13:05:58"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Essential Welding Table Accessories for Precision Fabrication",
+      "page_url": "https://www.precisionweldingtable.com/post/welding-table-accessories",
+      "candidate_image_url": "https://static.wixstatic.com/media/4338b6_2eee9db17d544ad6aa728d5ad806f3c5~mv2.webp/v1/fill/w_980,h_735,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/4338b6_2eee9db17d544ad6aa728d5ad806f3c5~mv2.webp",
+      "score": 95,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "İkinci görsel, D28/D16 delik sistemine sahip modüler kaynak fikstür tablasını ve beraberinde kullanılan standart bağlantı ekipmanlarını (kıskaçlar ve gönyeler) net bir şekilde temsil etmektedir.",
+      "discovered_at": "2026-12-25 13:06:01"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Buildpro | Welding table, Diy welding, Welding tables",
+      "page_url": "https://www.pinterest.com/pin/buildpro--317855686213199930/",
+      "candidate_image_url": "https://i.pinimg.com/736x/b7/49/cb/b749cb0f1eed638af69d329a4f3ba17f.jpg",
+      "score": 95,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Aday görsel, modüler delikli kaynak masası ve fikstür kelepçe sistemlerinin 3 boyutlu CAD modelini göstermektedir ve hedef ürün gereksinimleriyle tam uyumludur.",
+      "discovered_at": "2026-12-25 13:06:21"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "TMA57838, Strong Hand BuildPro Welding Table Jig Fixture | Welding ...",
+      "page_url": "https://www.pinterest.com/pin/215891375867208756/",
+      "candidate_image_url": "https://i.pinimg.com/736x/ac/33/9e/ac339e1c75b76baf3799394044bd133d.jpg",
+      "score": 95,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Görsel, modüler 3D kaynak ve fikstürleme sisteminin standart delikli plaka konfigürasyonunu ve kullanım amacını tam olarak karşılamaktadır.",
+      "discovered_at": "2026-12-25 13:06:22"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "42pc Welding Table Clamping & Fixturing Kit WT28 KIT42 - Hare & Forbes ...",
+      "page_url": "https://www.machineryhouse.com.au/w08280",
+      "candidate_image_url": "https://images.machineryhouse.com.au/products/W08280/700/1_Kit-Components_1706761736.jpg",
+      "score": 95,
+      "category": "technical_drawing",
+      "variant_type": "exact_match",
+      "reason": "Görsel, D28/D16 standartlarına uygun modüler kaynak fikstür tablasını ve tamamlayıcı ekipmanlarını (kıskaçlar, dayamalar, pimler) içeren endüstriyel bir ürünü temsil etmektedir.",
+      "discovered_at": "2026-12-25 13:06:24"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Heavy Duty Industrial Nitriding 3D Welding Table with Fixture D16 D28 ...",
+      "page_url": "https://bttjglj.en.made-in-china.com/product/WFmTogHJHSaN/China-Heavy-Duty-Industrial-Nitriding-3D-Welding-Table-with-Fixture-D16-D28.html",
+      "candidate_image_url": "https://image.made-in-china.com/203f0j00PZOWMAlKKwGJ/Heavy-Duty-Industrial-Nitriding-3D-Welding-Table-with-Fixture-D16-D28.webp",
+      "score": 95,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Görseldeki ürün, D28/D16 standartlarına uygun, delikli modüler yapısı, fikstür aparatları ve ağır hizmet tipi şasisi ile talep edilen 3D kaynak masası gereksinimlerini tam olarak karşılamaktadır.",
+      "discovered_at": "2026-12-25 13:19:28"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "3D Flexible Welding Table with Fixture D28 D16 Welding Table - 3D ...",
+      "page_url": "https://bttjglj.en.made-in-china.com/product/MwBaexiCEqAH/China-3D-Flexible-Welding-Table-with-Fixture-D28-D16-Welding-Table.html",
+      "candidate_image_url": "https://image.made-in-china.com/202f0j00JKkWLozBLmRr/3D-Flexible-Welding-Table-with-Fixture-D28-D16-Welding-Table.webp",
+      "score": 95,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Görsel, talep edilen D28/D16 modüler kaynak fikstür masası özelliklerini, standart delik aralıkları ve gerekli aparatlarıyla tam olarak karşılayan endüstriyel bir ürünü temsil etmektedir.",
+      "discovered_at": "2026-12-25 13:19:30"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "D16 D28 Reusable 3D Welding Table, Fixed Welding Table with Fixture ...",
+      "page_url": "https://bttjglj.en.made-in-china.com/product/YEPpHajLqwrR/China-D16-D28-Reusable-3D-Welding-Table-Fixed-Welding-Table-with-Fixture.html",
+      "candidate_image_url": "https://image.made-in-china.com/2f0j00mvrbpeSWLBzh/D16-D28-Reusable-3D-Welding-Table-Fixed-Welding-Table-with-Fixture.jpg",
+      "score": 95,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Görseldeki ürün, D28/D16 standardına uygun, delikli ızgara sistemi, yan yanaklar ve modüler fikstür aparatları ile kullanıcı gereksinimlerini tam olarak karşılayan endüstriyel bir 3D kaynak masasıdır.",
+      "discovered_at": "2026-12-25 13:19:32"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Casting Industry 3D Flexible Welding Table with Welding Fixture D16 D28 ...",
+      "page_url": "https://bttjglj.en.made-in-china.com/product/znQruDCKXZYO/China-Casting-Industry-3D-Flexible-Welding-Table-with-Welding-Fixture-D16-D28.html",
+      "candidate_image_url": "https://image.made-in-china.com/202f0j00ItAKSjsaMHkN/Casting-Industry-3D-Flexible-Welding-Table-with-Welding-Fixture-D16-D28.webp",
+      "score": 95,
+      "category": "technical_drawing",
+      "variant_type": "exact_match",
+      "reason": "Görsel, talep edilen D28/D16 delik sistemine, modüler fikstürleme aparatlarına ve endüstriyel kaynak masası standartlarına sahip tam ölçekli bir ürünü temsil etmektedir.",
+      "discovered_at": "2026-12-25 13:19:34"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "3D Accessory Welding Table with D28 D16 Platform Steel Cast Iron ...",
+      "page_url": "https://www.alibaba.com/product-detail/3D-Accessory-Welding-Table-with-D28_1601363179578.html",
+      "candidate_image_url": "https://sc04.alicdn.com/kf/H2a841fce2a334ef58440d9021858ac3cJ/240128572/H2a841fce2a334ef58440d9021858ac3cJ.png",
+      "score": 95,
+      "category": "technical_drawing",
+      "variant_type": "exact_match",
+      "reason": "İkinci görsel, referans verilen D28/D16 modüler kaynak masası sisteminin endüstriyel standartlarına, delik ızgara yapısına ve yan yanak donanımlarına tam olarak uyan fiziksel bir uygulamasıdır.",
+      "discovered_at": "2026-12-25 13:19:36"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Complete CNC Plasma Cutting Welding Table Plans - DIY 1400x2400 Mm ...",
+      "page_url": "https://www.etsy.com/listing/4316991010/complete-cnc-plasma-cutting-welding",
+      "candidate_image_url": "https://i.etsystatic.com/52502367/r/il/acbd3e/6038928036/il_794xN.6038928036_ssgi.jpg",
+      "score": 95,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Görseldeki ürün, D28/D16 sistem standartlarına uygun delik dizilimi, yan yanak yapısı ve modüler kaynak masası gereksinimlerini tam olarak karşılayan endüstriyel bir 3D kaynak ve fikstür masasıdır.",
+      "discovered_at": "2026-12-25 13:19:47"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Complete CNC Plasma Cutting Welding Table Plans - DIY 200x2200 Mm ...",
+      "page_url": "https://www.etsy.com/listing/4323534664/complete-cnc-plasma-cutting-welding",
+      "candidate_image_url": "https://i.etsystatic.com/52502367/r/il/4d784a/7005886629/il_fullxfull.7005886629_179e.jpg",
+      "score": 95,
+      "category": "diy_project",
+      "variant_type": "working_variation",
+      "reason": "Görsel, belirtilen D28/D16 standartlarına uygun delik ızgaralı modüler kaynak fikstür masasının sahada aktif olarak kullanılan endüstriyel bir örneğini göstermektedir.",
+      "discovered_at": "2026-12-25 13:19:50"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Welding Table Plans: CNC Plasma Cut Drawing (PDF Download, 1200x2000 Mm ...",
+      "page_url": "https://www.etsy.com/ie/listing/1785114944/welding-table-plans-cnc-plasma-cut",
+      "candidate_image_url": "https://i.etsystatic.com/52502367/r/il/20b459/6287992580/il_794xN.6287992580_kj2d.jpg",
+      "score": 95,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Görseldeki ürün, D28/D16 sistem standartlarına uygun delik ızgaralı, yan yanakları ve rijit şasisi ile talep edilen modüler 3D kaynak ve fikstür masası özelliklerini tam olarak karşılamaktadır.",
+      "discovered_at": "2026-12-25 13:19:54"
     }
   ]
 }
