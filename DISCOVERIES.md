@@ -3,7 +3,7 @@
 
 **Hedef Ürün:** `Tüm Ürünler Genel Kataloğu`
 **Doğrulanmış Kaynak Sayısı:** 3617 adet
-**Son Güncelleme:** 2026-12-24 20:12:37
+**Son Güncelleme:** 2026-12-25 00:14:57
 
 ---
 
