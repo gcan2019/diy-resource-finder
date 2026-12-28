@@ -41172,6 +41172,61 @@
       "variant_type": "exact_match",
       "reason": "Aday görsel, hedef teknik özelliklere ve modüler delikli 3D kaynak masası gereksinimlerine tam olarak uyan endüstriyel tipte bir 3D kaynak ve fikstür masasını göstermektedir.",
       "discovered_at": "2026-12-27 23:46:52"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Beginners Guide To TIG Welding (GTAW) Techniques",
+      "page_url": "https://weldingpros.net/beginners-guide-to-tig-welding-techniques/",
+      "candidate_image_url": "https://weldingpros.net/wp-content/uploads/2023/03/tig-welding-in-restoration-1024x536.webp",
+      "score": 85,
+      "category": "diy_video",
+      "variant_type": "working_variation",
+      "reason": "Görüntü, endüstriyel standartlara uygun delikli bir kaynak masası üzerinde yapılan TIG kaynak işlemini göstermektedir, bu da sistemin uygulama alanını doğrulamaktadır.",
+      "discovered_at": "2026-12-28 15:50:56"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "1,999,800+ Fabrication Stock Photos, Pictures & Royalty-Free Images ...",
+      "page_url": "https://www.istockphoto.com/photos/fabrication",
+      "candidate_image_url": "https://media.istockphoto.com/id/1443208359/photo/welder-welding-sheet-metal.jpg?s=612x612&w=0&k=20&c=tLkaRMkx4q0GDZTCb4rLatk-qnzWpDl8ksbx-ryjIz8=",
+      "score": 95,
+      "category": "technical_drawing",
+      "variant_type": "exact_match",
+      "reason": "Görsel 2, endüstriyel standartlarda delikli 3D kaynak ve fikstür masasının tipik bir kullanım alanını, delik ızgarası yapısını ve yanal bağlantı donanımını açıkça doğrulamaktadır.",
+      "discovered_at": "2026-12-28 15:55:16"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Fabrication Welding Microcredential",
+      "page_url": "https://www.mvcc.edu/microcredentials/fabrication-welding.php",
+      "candidate_image_url": "https://www.mvcc.edu/microcredentials/images/standalone/cover-fabrication-welding.jpg",
+      "score": 95,
+      "category": "diy_project",
+      "variant_type": "working_variation",
+      "reason": "Görsel, belirtilen teknik gereksinimlere (delikli 3D kaynak masası sistemi, D28/D16 standartları ve modüler fikstür kullanımı) tam olarak uyan, operasyonel bir çalışma alanı sergilemektedir.",
+      "discovered_at": "2026-12-28 15:55:18"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Sheet Metal Fabrication: From Design to Production",
+      "page_url": "https://mekalite.com/sheet-metal-fabrication-from-design-to-production/",
+      "candidate_image_url": "https://mekalite.com/wp-content/uploads/2025/04/Sheet-Metal-Fabrication.jpeg",
+      "score": 85,
+      "category": "technical_drawing",
+      "variant_type": "exact_match",
+      "reason": "Görsel, lazer kesim operasyonu devam eden, kullanıcı gereksinimlerinde belirtilen D28/D16 delik desenli modüler bir kaynak masasının üretim aşamasını temsil etmektedir.",
+      "discovered_at": "2026-12-28 15:55:21"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Badger Sheet Metal Works Features Rare Steel Fabrication Shop ...",
+      "page_url": "https://www.bsmw.com/badger-sheet-metal-works-features-rare-steel-fabrication-shop-capabilities/",
+      "candidate_image_url": "https://www.bsmw.com/wp-content/uploads/2017/01/IMG_1721.jpg",
+      "score": 95,
+      "category": "diy_project",
+      "variant_type": "working_variation",
+      "reason": "Görsel, endüstriyel standartlara uygun delikli bir 3D kaynak ve fikstür masasının üzerinde aktif olarak çalışma yapıldığını gösteren gerçek bir uygulama örneğidir.",
+      "discovered_at": "2026-12-28 15:55:29"
     }
   ]
 }
