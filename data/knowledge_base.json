@@ -42778,6 +42778,39 @@
       "variant_type": "exact_match",
       "reason": "Görsel, istenen modüler kaynak masası özelliklerine sahip, delikli ızgara sistemli ve endüstriyel fikstür ekipmanlarıyla donatılmış profesyonel bir 3D kaynak ve fikstür masasını göstermektedir.",
       "discovered_at": "2026-12-30 13:46:27"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "577-LA Vault 4'-2\" x 6'-6\" | Oldcastle Infrastructure",
+      "page_url": "https://oldcastleinfrastructure.com/product/577-la-vault-4-2-x-6-6/",
+      "candidate_image_url": "https://oldcastleinfrastructure.com/wp-content/uploads/2018/10/13060_wa_aub_577LA_011-300x270.jpeg",
+      "score": 90,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Görsel, D28/D16 sistem standartlarına uygun delikli yapıya, yan yüzey bağlantı deliklerine ve 3D kaynak masası konfigürasyonuna sahip bir CAD modelidir.",
+      "discovered_at": "2026-12-30 23:41:54"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "Cyclotron Welding table in India | Fixture tables",
+      "page_url": "https://cyclotronautomation.com/welding-table-in-india/",
+      "candidate_image_url": "https://cyclotronautomation.com/wp-content/uploads/2023/12/bed-fram-welding-fixture-1.jpg",
+      "score": 95,
+      "category": "cad_model",
+      "variant_type": "exact_match",
+      "reason": "Görsel, belirtilen D28/D16 standartlarına uygun modüler kaynak fikstür masasının ve üzerindeki sabitleme ekipmanlarının tipik bir endüstriyel CAD temsilidir.",
+      "discovered_at": "2026-12-30 23:44:29"
+    },
+    {
+      "target_name": "Delikli 3D kaynak ve fikstür masaları (D28 / D16)",
+      "title": "24\"*48\" Welding Table 3D Adjustable Welding Workbench D16 Hole System - 2026 3D Welding Table ...",
+      "page_url": "https://lemarwelding.en.made-in-china.com/product/OUVrsbXEAnhB/China-24-48-Welding-Table-3D-Adjustable-Welding-Workbench-D16-Hole-System.html",
+      "candidate_image_url": "https://image.made-in-china.com/318f0j00pQvUznKcHlqH/3D-Strong-Hold-Welding-Table-mp4.jpg",
+      "score": 95,
+      "category": "technical_drawing",
+      "variant_type": "exact_match",
+      "reason": "Görsel 2, D28/D16 delik sistemine sahip, modüler 3D kaynak ve fikstür tablası gereksinimlerini tam olarak karşılayan endüstriyel bir ürünü temsil etmektedir.",
+      "discovered_at": "2026-12-30 23:44:31"
     }
   ]
 }
