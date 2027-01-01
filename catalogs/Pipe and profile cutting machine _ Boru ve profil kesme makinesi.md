@@ -2,16 +2,181 @@
 > Bu katalog, Otonom Görsel Araştırma Ajanı tarafından taranmış ve **Gemini Vision** ile doğrulanmış kaynakları içerir.
 
 **Hedef Ürün:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
-**Doğrulanmış Kaynak Sayısı:** 215 adet
-**Son Güncelleme:** 2027-01-01 18:11:47
+**Doğrulanmış Kaynak Sayısı:** 266 adet
+**Son Güncelleme:** 2027-01-01 23:30:20
 > 💡 **Ürün Tanımı / Notlar:** Atölye tipi hassas boru ve profil kesme makinesi. Mengene sabitleme, açılı kesim (0-45 derece) ve motor/testere mafsal mekanizması.
 
 ---
 
-## 📐 Teknik Çizimler, Ölçüler & Kesit Planları (83 adet)
+## 📐 Teknik Çizimler, Ölçüler & Kesit Planları (98 adet)
 _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
-### 1. [Heavy Duty Abrasive Cut-off Saw with Quick Clamps For Cutting ...](https://mtikorea.co.kr/product/heavy-duty-abrasive-cut-off-saw-with-quick-clamps-for-cutting-metallog/6021/)
+### 1. [Vise Clamp Projects :: Photos, videos, logos, illustrations and ...](https://www.behance.net/search/projects/Vise+clamp)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (technical_drawing)
+- **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme makinelerinde kullanılan mengene mekanizmasının teknik resim montaj şemasını göstermektedir.
+- **Tarih:** 2027-01-01 23:29:23
+
+![Önizleme](https://mir-s3-cdn-cf.behance.net/projects/404/b4e4e3159595295.Y3JvcCwxNDA2LDExMDAsMTYwLDA.png)
+
+
+---
+
+### 2. [Machine Vise Parts List and Details | PDF | Metalworking | Tools](https://www.scribd.com/document/880863875/PDF-Machine-Vise-Working-Drawing-Compress)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (technical_drawing)
+- **AI Teknik İncelemesi:** Aday görsel, boru ve profil kesme makinesinde kullanılan mengene mekanizmasının teknik resim ve montaj çizimlerini içermektedir.
+- **Tarih:** 2027-01-01 23:29:20
+
+![Önizleme](https://imgv2-2-f.scribdassets.com/img/document/880863875/original/3e10d3d507/1?v=1)
+
+
+---
+
+### 3. [Mechanical saw in AutoCAD | Download CAD free (74.76 KB) | Bibliocad](https://www.bibliocad.com/en/library/mechanical-saw_72718/)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (technical_drawing)
+- **AI Teknik İncelemesi:** Görüntü, boru ve profil kesme makinesinin mil, pulpa, rulman ve testere bağlantı detaylarını gösteren teknik bir çizimdir.
+- **Tarih:** 2027-01-01 23:29:17
+
+![Önizleme](https://thumb.bibliocad.com/images/content/00070000/2000/72718.jpg?v=1707311960278)
+
+
+---
+
+### 4. [Chine removal machine: saw arm: right | AgResearch](https://agresearch.recollect.co.nz/nodes/view/175)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (technical_drawing)
+- **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme makinesinin motor ve testere mafsal mekanizmasına ait detaylı teknik resmini ve ölçülendirmelerini içermektedir.
+- **Tarih:** 2027-01-01 23:29:14
+
+![Önizleme](https://agresearch.recollect.co.nz/assets/display/350-max?u=79450c5c895dbe345ae83784d2b73214)
+
+
+---
+
+### 5. [Downloads Archive • Page 15462 of 19149 • Designs CAD](https://designscad.com/downloads/page/15462/)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (technical_drawing)
+- **AI Teknik İncelemesi:** İkinci görsel, açılı boru ve profil kesme makinesine ait detaylı teknik çizimler, montaj şemaları ve CAD görünüşleri içermektedir.
+- **Tarih:** 2027-01-01 23:29:12
+
+![Önizleme](https://designscad.com/wp-content/uploads/2017/01/circular_saw_montage_dwg_detail_for_autocad_38326-600x450.gif)
+
+
+---
+
+### 6. [Behringer Eisele](https://www.behringer.net/en/behringer-group/behringer-eisele.html)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (technical_drawing)
+- **AI Teknik İncelemesi:** İkinci görsel, Eisele markasına ait profesyonel bir boru ve profil kesme makinesinin teknik çizimini ve kesit detaylarını göstermektedir.
+- **Tarih:** 2027-01-01 23:22:01
+
+![Önizleme](https://www.behringer.net/fileadmin/user_upload/Behringer.net/behringer-group/Eisele/behringer_gruppe_eisele_kachel-1.jpg)
+
+
+---
+
+### 7. [Einhell Sliding Mitre Saw TC-SM 216](https://www.einhell.hr/en/p/4300380-tc-sm-216/)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 90` (technical_drawing)
+- **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme/gönyetme makinesinin parçalanmış montaj şemasını (exploded view) göstermektedir.
+- **Tarih:** 2027-01-01 23:18:32
+
+![Önizleme](https://d2c5rvsfjg2eub.cloudfront.net/asset/208244749100/image_h356lhrlul70b71hnauvr2t31a/4300380_21022_001.jpg)
+
+
+---
+
+### 8. [Saw blade clamping mechanism for a power tool - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20060266183A1)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 90` (technical_drawing)
+- **AI Teknik İncelemesi:** Görüntü, boru ve profil kesme makinelerinde kullanılan testere mafsal ve bağlantı mekanizmasının detaylı teknik montaj çizimini göstermektedir.
+- **Tarih:** 2027-01-01 23:18:24
+
+![Önizleme](https://images-eureka.patsnap.com/patent_img/c031c8b4-9fed-4eb8-b5bc-aec538eb52c5/US20060266183A1-20061130-D00000.png)
+
+
+---
+
+### 9. [Sawing Accessories | Sawing Machine Parts – Page 4](https://www.kakaindustrial.com/collections/sawing-machine-accessories?page=4)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (technical_drawing)
+- **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme makinesine ait şanzıman ve mafsal mekanizmasının teknik montaj resmidir.
+- **Tarih:** 2027-01-01 23:18:22
+
+![Önizleme](https://www.kakaindustrial.com/cdn/shop/products/bladerollerguide.jpg?v=1652903891&width=460)
+
+
+---
+
+### 10. [Eisele VMS und andere manual spareparts list - Used Metal processing ...](https://www.worldmach.com/eisele-vms-und-andere-manual-spareparts-list.html)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 90` (technical_drawing)
+- **AI Teknik İncelemesi:** İkinci görsel, endüstriyel metal kesme makineleri konusunda referans marka olan Eisele'nin PSU modeline ait teknik dokümantasyonunu içermektedir ve talep edilen sistemle doğrudan uyumludur.
+- **Tarih:** 2027-01-01 23:18:15
+
+![Önizleme](https://www.worldmach.com/uploads/2022/1_1/eisele-vms-und-andere-manual-spareparts-list_1.jpg)
+
+
+---
+
+### 11. [Kapex KS120 Detailed Dimensions | Diy miter saw station plans, Drawings ...](https://www.pinterest.com/pin/drawingsforamitterstation-800435--480126010260527925/)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (technical_drawing)
+- **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme işlevine uygun açılı kesim ve mafsal mekanizmasına sahip bir miter testerenin teknik çizim şemasını göstermektedir.
+- **Tarih:** 2027-01-01 23:18:13
+
+![Önizleme](https://i.pinimg.com/originals/ad/15/67/ad156727685dc3dd33572a0d0552b2cd.jpg)
+
+
+---
+
+### 12. [Ridgid Miter Saw MS12900 (2012) Help: Learn How to Fix It Yourself.](https://www.ifixit.com/Device/Ridgid_Miter_Saw_MS12900_2012)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (technical_drawing)
+- **AI Teknik İncelemesi:** Görsel, boru ve profil kesme makinelerinde kullanılan açılı kesim tablası ve mafsal mekanizmasına ait teknik parça çizimidir.
+- **Tarih:** 2027-01-01 23:18:10
+
+![Önizleme](https://guide-images.cdn.ifixit.com/igi/e2SYLPnhRaJYATC5.medium)
+
+
+---
+
+### 13. [Cutting machine with built-in miter cutting feature - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20050257657A1)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (technical_drawing)
+- **AI Teknik İncelemesi:** Görsel, atölye tipi boru ve profil kesme makinesinin mafsallı motor sistemi, mengene düzeneği ve şasi yapısını detaylandıran teknik bir patent çizimidir.
+- **Tarih:** 2027-01-01 23:17:30
+
+![Önizleme](https://images-eureka.patsnap.com/patent_img/9ef8e51e-09e9-4a6d-9879-adb467d4a02e/US20050257657A1-20051124-D00000.png)
+
+
+---
+
+### 14. [Evolution S14MCS | Cold Cut Miter Chop Saw | Chop Saws — Evolution ...](https://store.evolutionpowertools.com/products/s14mcs)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (exact_match)
+- **AI Teknik İncelemesi:** Aday görsel, istenen atölye tipi boru ve profil kesme makinesi kriterlerini, mengene mekanizması ve dairesel testere sistemi ile tam olarak karşılayan profesyonel bir metal kesme makinesidir.
+- **Tarih:** 2027-01-01 23:15:22
+
+![Önizleme](https://store.evolutionpowertools.com/cdn/shop/files/Evolution_S14CPS_Metal_Cutting_Chop_Saw_With_14_in._EVOMAX14ST.jpg?v=1752687435)
+
+
+---
+
+### 15. [Px 26 43S Miter Band Saw Machine For Metal Cutting - keensaw](http://www.keensaw.com/product/px-26-43s-miter-band-saw-machine-for-metal-cutting)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 90` (exact_match)
+- **AI Teknik İncelemesi:** Görsel, endüstriyel boru ve profil kesme makinelerinde bulunan hassas mengeneli sabitleme ve açılı kesim düzeneğinin mekanik yapısını net bir şekilde yansıtmaktadır.
+- **Tarih:** 2027-01-01 23:15:21
+
+![Önizleme](http://www.keensaw.com/wp-content/uploads/2025/06/PX-26-43S-4.jpg)
+
+
+---
+
+### 16. [Heavy Duty Abrasive Cut-off Saw with Quick Clamps For Cutting ...](https://mtikorea.co.kr/product/heavy-duty-abrasive-cut-off-saw-with-quick-clamps-for-cutting-metallog/6021/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, belirtilen gereksinimleri karşılayan, hassas kesim yapabilen endüstriyel tip bir aşındırıcılı boru ve profil kesme makinesidir.
@@ -22,7 +187,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 2. [Efficient Aluminum Profile Cutting Machines for Doors & Windows](https://www.alibaba.com/product-detail/45-Degree-Aluminum-Profile-Cutting-Machine_1601166422745.html)
+### 17. [Efficient Aluminum Profile Cutting Machines for Doors & Windows](https://www.alibaba.com/product-detail/45-Degree-Aluminum-Profile-Cutting-Machine_1601166422745.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki makine, atölye tipi hassas kesim gereksinimlerini karşılayan, pnömatik mengene sistemine sahip endüstriyel bir profil kesme makinesidir.
@@ -33,7 +198,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 3. [Machine de découpe de profilés en aluminium CNC entièrement automatique ...](https://www.alekvs.com/fr/fully-automatic-cnc-aluminum-profile-cutting-machine/)
+### 18. [Machine de découpe de profilés en aluminium CNC entièrement automatique ...](https://www.alekvs.com/fr/fully-automatic-cnc-aluminum-profile-cutting-machine/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görüntülenen makine, endüstriyel tip otomatik boru ve profil kesme işlevlerine sahip, mengene mekanizması ve koruyucu muhafaza içeren profesyonel bir kesim sistemidir.
@@ -44,7 +209,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 4. [cutting aluminum profiles](https://www.ljametal.com/product/circular-saw-aluminum-saw-4)
+### 19. [cutting aluminum profiles](https://www.ljametal.com/product/circular-saw-aluminum-saw-4)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel tip otomatik boru ve profil kesme makinesini temsil etmekte olup, kullanıcının belirttiği işlevselliğe (mengene sistemi ve kesme mekanizması) sahip bir üretim makinesidir.
@@ -55,7 +220,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 5. [Kalamazoo Industries 14" Industrial Abrasive Chop Saw, Bench Model, 5HP ...](https://www.penntoolco.com/kalamazoo-industries-14-industrial-abrasive-chop-saw-bench-model-5hp-3-phase-220v-k12-14b-3-220/)
+### 20. [Kalamazoo Industries 14" Industrial Abrasive Chop Saw, Bench Model, 5HP ...](https://www.penntoolco.com/kalamazoo-industries-14-industrial-abrasive-chop-saw-bench-model-5hp-3-phase-220v-k12-14b-3-220/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, bir aşındırıcı kesme makinesinin (abrasive cut-off saw) motor ve kesme derinliği ayar mekanizmasını teknik bir perspektifle göstermektedir.
@@ -66,7 +231,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 6. [VEVOR Miter Gauge, 18″ Table Saw Miter Gauge, Precision Miter Saw Fence ...](https://bigamart.com/product/vevor-miter-gauge-18-table-saw-miter-gauge-precision-miter-saw-fence-w-laser-marking-scale-aluminum-table-saw-sled-w-60-degree-angled-ends-for-max-stock-support-and-a-repetitive-cut-flip-stop/)
+### 21. [VEVOR Miter Gauge, 18″ Table Saw Miter Gauge, Precision Miter Saw Fence ...](https://bigamart.com/product/vevor-miter-gauge-18-table-saw-miter-gauge-precision-miter-saw-fence-w-laser-marking-scale-aluminum-table-saw-sled-w-60-degree-angled-ends-for-max-stock-support-and-a-repetitive-cut-flip-stop/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, hedeflenen boru ve profil kesme makinelerinde bulunan açılı kesim (gönye) mekanizmasının detaylı bir bileşenidir ve kullanıcı gereksinimlerini karşılamaktadır.
@@ -77,7 +242,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 7. [Atom VS Leather Swing Arm Cutting Machine Manual | PDF](https://www.scribd.com/document/660497382/atom-VS-leather-swing-arm-cutting-machine-manual)
+### 22. [Atom VS Leather Swing Arm Cutting Machine Manual | PDF](https://www.scribd.com/document/660497382/atom-VS-leather-swing-arm-cutting-machine-manual)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, belirtilen atölye tipi endüstriyel boru ve profil kesme makinesine ait detaylı bir parça listeli teknik şemayı (patlamış görünüm) temsil etmektedir.
@@ -88,7 +253,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 8. [Mitre saw blade concept Stock Photo - Alamy](https://www.alamy.com/mitre-saw-blade-concept-image227483204.html)
+### 23. [Mitre saw blade concept Stock Photo - Alamy](https://www.alamy.com/mitre-saw-blade-concept-image227483204.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, hedeflenen boru ve profil kesme makinesinin detaylı teknik çizimini (CAD model taslağı) göstermektedir ve mekanik gereksinimleri tam olarak karşılamaktadır.
@@ -99,7 +264,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 9. [141537-9 EXPLSION DRAWING-Miter Saw | PDF](https://www.scribd.com/document/894157364/141537-9-EXPLSION-DRAWING-Miter-Saw)
+### 24. [141537-9 EXPLSION DRAWING-Miter Saw | PDF](https://www.scribd.com/document/894157364/141537-9-EXPLSION-DRAWING-Miter-Saw)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, belirtilen atölye tipi boru ve profil kesme makinesinin parçalarını içeren detaylı bir teknik patlatılmış montaj şemasıdır.
@@ -110,7 +275,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 10. [Mitre saw blade concept Stock Photo - Alamy](https://www.alamy.com/mitre-saw-blade-concept-image227483236.html)
+### 25. [Mitre saw blade concept Stock Photo - Alamy](https://www.alamy.com/mitre-saw-blade-concept-image227483236.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntülenen teknik çizim, menteşeli motor mekanizması ve açılı kesim tablası ile atölye tipi metal profil kesme makinesi yapısını tam olarak karşılamaktadır.
@@ -121,7 +286,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 11. [Amazon.com: Electric Automatic Pipe Cutting Machine, Heavy Duty ...](https://www.amazon.com/Electric-Automatic-Stainless-Precision-Plumbing/dp/B0FB91SZQQ)
+### 26. [Amazon.com: Electric Automatic Pipe Cutting Machine, Heavy Duty ...](https://www.amazon.com/Electric-Automatic-Stainless-Precision-Plumbing/dp/B0FB91SZQQ)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görüntüdeki cihaz, boru ve profil kesimi için tasarlanmış taşınabilir, mekanik bir kenetleme ve kesme sistemine sahip profesyonel bir endüstriyel ekipmandır.
@@ -132,7 +297,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 12. [Open Source Cold Saw - First Prototype Test | Open Source Ecology](https://www.opensourceecology.org/open-source-cold-saw-first-prototype-test/)
+### 27. [Open Source Cold Saw - First Prototype Test | Open Source Ecology](https://www.opensourceecology.org/open-source-cold-saw-first-prototype-test/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, bir boru ve profil kesme makinesinin temel bileşeni olan mengene (sabitleme) mekanizmasının teknik çizimini göstermektedir; bu, talep edilen sistemin kritik bir parçasıdır.
@@ -143,7 +308,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 13. [Heinrich Company - Camlock Vise - Racine, Wisconsin](https://heinrichco.com/camlock.htm)
+### 28. [Heinrich Company - Camlock Vise - Racine, Wisconsin](https://heinrichco.com/camlock.htm)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, boru ve profil kesme makinelerinde kullanılan temel bir mengene sabitleme mekanizmasının detaylı teknik çizimidir ve kullanıcı gereksinimindeki mengene bileşeniyle örtüşmektedir.
@@ -154,7 +319,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 14. [Swat: Pivot Arm Assembly](https://vikingtarps.com/swat-pivot-arm-assembly/)
+### 29. [Swat: Pivot Arm Assembly](https://vikingtarps.com/swat-pivot-arm-assembly/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, atölye tipi bir boru ve profil kesme veya işleme makinesine ait detaylı bir patlatılmış montaj teknik çizimidir ve istenen mekanik standartlara uygundur.
@@ -165,7 +330,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 15. [Evolution R185SMS+ Sliding Miter Saw Spare Parts (Base Section)](https://store.evolutionpowertools.com/products/r185sms-plus-base-spare-parts)
+### 30. [Evolution R185SMS+ Sliding Miter Saw Spare Parts (Base Section)](https://store.evolutionpowertools.com/products/r185sms-plus-base-spare-parts)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, hedef ürüne ait mafsallı mekanizma, gönye açısı ayar sistemi ve mengene bağlantı noktalarını detaylandıran teknik bir montaj şemasıdır.
@@ -176,7 +341,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 16. [Abrasive Cut-Off Saw 3PH 230V/460V | AB-14 | JET Abrasive Saws ...](https://www.diamondtoolstore.com/products/abrasive-cut-off-saw-3ph-230v-460v-ab-14)
+### 31. [Abrasive Cut-Off Saw 3PH 230V/460V | AB-14 | JET Abrasive Saws ...](https://www.diamondtoolstore.com/products/abrasive-cut-off-saw-3ph-230v-460v-ab-14)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, talep edilen atölye tipi hassas boru ve profil kesme makinesi (cold saw) kriterlerini tam olarak karşılayan endüstriyel bir makinedir.
@@ -187,7 +352,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 17. [Metabo KGSV 72 Xact Mitre Saw (Model 611216000) User Manual](https://manuals.plus/asin/B01KZ0XFJW)
+### 32. [Metabo KGSV 72 Xact Mitre Saw (Model 611216000) User Manual](https://manuals.plus/asin/B01KZ0XFJW)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel standartlara uygun, gönye kesme mekanizmasına ve mengene sabitleme özelliklerine sahip bir Metabo KGSV 72 Xact modelinin teknik çizimidir.
@@ -198,7 +363,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 18. [VEVOR Mini Miter Cut-off Chop Saw J1F-DC50 User Manual](https://manuals.plus/asin/B0BTP1MCPN)
+### 33. [VEVOR Mini Miter Cut-off Chop Saw J1F-DC50 User Manual](https://manuals.plus/asin/B0BTP1MCPN)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, belirtilen 0-45 derece açılı kesim ve mengene sabitleme mekanizmasına sahip atölye tipi metal kesme makinesi gereksinimlerini tam olarak karşılamaktadır.
@@ -209,7 +374,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 19. [Bevel adjustment mechanism for a compound miter saw - Eureka | Patsnap](https://eureka.patsnap.com/patent-US7021186B2)
+### 34. [Bevel adjustment mechanism for a compound miter saw - Eureka | Patsnap](https://eureka.patsnap.com/patent-US7021186B2)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, boru ve profil kesme makinelerinde kullanılan motor mafsal ve açı ayar mekanizmasının teknik patent çizimidir.
@@ -220,7 +385,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 20. [cut off saw hand drawing 2303408 Vector Art at Vecteezy](https://www.vecteezy.com/vector-art/2303408-cut-off-saw-hand-drawing)
+### 35. [cut off saw hand drawing 2303408 Vector Art at Vecteezy](https://www.vecteezy.com/vector-art/2303408-cut-off-saw-hand-drawing)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseldeki ürün, mengene sistemi, motor mafsalı ve koruyucu siper yapısıyla talep edilen atölye tipi metal kesme makinesi mekanizmasını teknik çizim formatında tam olarak temsil etmektedir.
@@ -231,7 +396,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 21. [Ozito Metal Cutting Saw MCS-2355](https://www.ozito.com.au/p/4503136-mcs-2355/)
+### 36. [Ozito Metal Cutting Saw MCS-2355](https://www.ozito.com.au/p/4503136-mcs-2355/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, boru ve profil kesme makinesine ait detaylı parça listeli teknik montaj çizimini (patlatılmış görünüm) göstermektedir.
@@ -242,7 +407,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 22. [High-Speed Portable Pipe Cutter Design | PDF | Cylinder (Engine) | Machines](https://www.scribd.com/document/258719545/High-Speed-Portable-Pipe-Cutting-Machine)
+### 37. [High-Speed Portable Pipe Cutter Design | PDF | Cylinder (Engine) | Machines](https://www.scribd.com/document/258719545/High-Speed-Portable-Pipe-Cutting-Machine)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, talep edilen boru ve profil kesme makinesinin temel çalışma prensibini ve mekanik şemasını (mafsallı kesim sistemi) açıklayan teknik bir döküman içermektedir.
@@ -253,7 +418,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 23. [Patents Patent Miter Saw Drawing Compound Sketch Coloring Page](https://www.sketchite.com/patents-patent-miter-saw-drawing-compound/cGF0ZW50aW1hZ2VzKnN0b3JhZ2UqZ29vZ2xlYXBpcypjb218VVM2ODEwNzgwQjJ8VVMwNjgxMDc4MC0yMDA0MTEwMi1EMDAwMDYqcG5n_Z29vZ2xlKmNvbXxwYXRlbnRzfFVTNjgxMDc4MA/)
+### 38. [Patents Patent Miter Saw Drawing Compound Sketch Coloring Page](https://www.sketchite.com/patents-patent-miter-saw-drawing-compound/cGF0ZW50aW1hZ2VzKnN0b3JhZ2UqZ29vZ2xlYXBpcypjb218VVM2ODEwNzgwQjJ8VVMwNjgxMDc4MC0yMDA0MTEwMi1EMDAwMDYqcG5n_Z29vZ2xlKmNvbXxwYXRlbnRzfFVTNjgxMDc4MA/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, boru ve profil kesme makinesine ait detaylı teknik çizim ve patent çizimi olup mafsal mekanizması ve açı ayar elemanlarını tam olarak doğrulamaktadır.
@@ -264,7 +429,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 24. [SawStop tech in a Miter Saw? Festool is working on it - Machine Atlas](https://machineatlas.com/news/sawstop-tech-in-a-miter-saw-festool-is-working-on-it/)
+### 39. [SawStop tech in a Miter Saw? Festool is working on it - Machine Atlas](https://machineatlas.com/news/sawstop-tech-in-a-miter-saw-festool-is-working-on-it/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme makinesine ait detaylı parça numaraları içeren teknik bir patent çizimidir.
@@ -275,7 +440,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 25. [SawDust : Swing Away Guard : Rotating Arm](http://sawdust.online.fr/Project/Guard_PlanerJointer/en_Swing7_RotatingArm.php)
+### 40. [SawDust : Swing Away Guard : Rotating Arm](http://sawdust.online.fr/Project/Guard_PlanerJointer/en_Swing7_RotatingArm.php)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, atölye tipi boru ve profil kesme makinelerinin mafsal mekanizması için tasarlanmış teknik detay çizimlerini ve yapısal parçalarını içermektedir.
@@ -286,7 +451,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 26. [New HEM Saw KTC-120SP Circular Cold Saws | MARTECH Machinery ...](https://martechcnc.com/equipment/7550278-hem-saw-ktc-120sp-circular-cold-saws)
+### 41. [New HEM Saw KTC-120SP Circular Cold Saws | MARTECH Machinery ...](https://martechcnc.com/equipment/7550278-hem-saw-ktc-120sp-circular-cold-saws)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme makinesine ait detaylı teknik resim ve mafsal mekanizması şemasını göstermektedir.
@@ -297,7 +462,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 27. [KALAMAZOO FA350SA Circular Cold Saws #614722 - MachineTools.com](https://www.machinetools.com/en/for-sale/614722-kalamazoo-fa350sa-circular-cold-saws)
+### 42. [KALAMAZOO FA350SA Circular Cold Saws #614722 - MachineTools.com](https://www.machinetools.com/en/for-sale/614722-kalamazoo-fa350sa-circular-cold-saws)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme makinesine ait ölçülendirilmiş teknik çizim ve kesit görünümünü göstermektedir.
@@ -308,7 +473,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 28. [Makita LS0816F 8-1/2" Slide Compound Miter Saw Instruction Manual](https://manuals.plus/asin/B0CRHR8FBC)
+### 43. [Makita LS0816F 8-1/2" Slide Compound Miter Saw Instruction Manual](https://manuals.plus/asin/B0CRHR8FBC)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen atölye tipi boru ve profil kesme makinesinin mafsal mekanizması, açı skalası ve sabitleme detaylarını içeren yüksek kaliteli teknik bir detay görüntüsüdür.
@@ -319,7 +484,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 29. [Hoteche 7-1/4-Inch Miter Saw (Model P805219A) Instruction Manual](https://manuals.plus/asin/B0FJ7Y43QS)
+### 44. [Hoteche 7-1/4-Inch Miter Saw (Model P805219A) Instruction Manual](https://manuals.plus/asin/B0FJ7Y43QS)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, talep edilen gönye kesme, açılı ayar ve mafsallı motor mekanizması özelliklerini karşılayan atölye tipi bir gönye testeresidir.
@@ -330,7 +495,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 30. [Swi Cut Off Saw Abrasive Saw | PDF | Personal Protective Equipment](https://www.scribd.com/document/787594932/swi-cut-off-saw-abrasive-saw-1)
+### 45. [Swi Cut Off Saw Abrasive Saw | PDF | Personal Protective Equipment](https://www.scribd.com/document/787594932/swi-cut-off-saw-abrasive-saw-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, referans edilen metal profil kesme makinesi tipini teknik doküman formatında doğru şekilde temsil etmektedir.
@@ -341,7 +506,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 31. [45 Degree 90 Degree Aluminum Profile Metal Miter Cutting Machine Photo ...](https://kovimachine.en.made-in-china.com/product/aEmRXGUxjHpd/China-45-Degree-90-Degree-Aluminum-Profile-Metal-Miter-Cutting-Machine-Photo-Frame-Angle-Cutter-Machine-Price.html)
+### 46. [45 Degree 90 Degree Aluminum Profile Metal Miter Cutting Machine Photo ...](https://kovimachine.en.made-in-china.com/product/aEmRXGUxjHpd/China-45-Degree-90-Degree-Aluminum-Profile-Metal-Miter-Cutting-Machine-Photo-Frame-Angle-Cutter-Machine-Price.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen endüstriyel standartlara uygun, pnömatik mengene sistemine sahip otomatik bir boru ve profil kesme makinesini göstermektedir.
@@ -352,7 +517,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 32. [Allied High Tech Products - PowerCut 10x™ Abrasive Cut off Saw](http://alliedhightech.com/Equipment/powercut-10-abrasive-cut-off-saw)
+### 47. [Allied High Tech Products - PowerCut 10x™ Abrasive Cut off Saw](http://alliedhightech.com/Equipment/powercut-10-abrasive-cut-off-saw)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, atölye tipi hassas kesim işlemlerinde kullanılan, mengene sabitleme mekanizmasına sahip endüstriyel boru ve profil kesme makinesini doğrudan temsil etmektedir.
@@ -363,7 +528,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 33. [SOLVED: The figure below shows the drive mechanism of a cold saw. The ...](https://www.numerade.com/ask/question/mechanisms-the-figure-below-shows-the-drive-mechanism-of-a-cold-sawthe-frame-holding-the-blade-moves-forward-and-back-after-a-slide-railthe-power-is-transmitted-from-the-gear-wheel-via-the-d-53363/)
+### 48. [SOLVED: The figure below shows the drive mechanism of a cold saw. The ...](https://www.numerade.com/ask/question/mechanisms-the-figure-below-shows-the-drive-mechanism-of-a-cold-sawthe-frame-holding-the-blade-moves-forward-and-back-after-a-slide-railthe-power-is-transmitted-from-the-gear-wheel-via-the-d-53363/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, belirtilen boru ve profil kesme makinesinin mekanik çalışma prensibini açıklayan teknik bir şema ve hareket analizi çizimidir.
@@ -374,7 +539,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 34. [Swing arm type feeding and discharging mechanism - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN112917222A)
+### 49. [Swing arm type feeding and discharging mechanism - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN112917222A)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel bir boru ve profil işleme makinesinin teknik montaj şemasını ve mekanik parçalarını detaylandıran profesyonel bir teknik çizimdir.
@@ -385,7 +550,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 35. [Mitre saw blade concept Stock Vector Image & Art - Alamy](https://www.alamy.com/mitre-saw-blade-concept-image220247763.html)
+### 50. [Mitre saw blade concept Stock Vector Image & Art - Alamy](https://www.alamy.com/mitre-saw-blade-concept-image220247763.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseldeki teknik çizim, atölye tipi boru ve profil kesme makinelerinde bulunan mengene, mafsal mekanizması ve testere donanımını tam olarak karşılayan bir sistem modelidir.
@@ -396,7 +561,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 36. [Mitre saw blade concept Stock Photo - Alamy](https://www.alamy.com/mitre-saw-blade-concept-image227483463.html)
+### 51. [Mitre saw blade concept Stock Photo - Alamy](https://www.alamy.com/mitre-saw-blade-concept-image227483463.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, atölye tipi bir gönye testere makinesinin teknik çizimini içermektedir ve istenen boru/profil kesme makinesi mekanizması ile tam uyumludur.
@@ -407,7 +572,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 37. [STEELBEAST 14" METAL CUTTING SAW](https://www.jeiuk.com/steelbeast-14-metal-cutting-saw)
+### 52. [STEELBEAST 14" METAL CUTTING SAW](https://www.jeiuk.com/steelbeast-14-metal-cutting-saw)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, talep edilen atölye tipi boru ve profil kesme makinesinin ölçülerini ve mafsal mekanizmasını gösteren teknik bir çizimdir.
@@ -418,7 +583,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 38. [Hoteche 14-Inch Metal Cutting Chop Saw 2600W Instruction Manual](https://manuals.plus/asin/B0FDJXD7MJ)
+### 53. [Hoteche 14-Inch Metal Cutting Chop Saw 2600W Instruction Manual](https://manuals.plus/asin/B0FDJXD7MJ)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, belirtilen atölye tipi boru ve profil kesme makinesinin parçalarını (mengene, motor, mafsal mekanizması) detaylandıran teknik bir şema içermektedir.
@@ -429,7 +594,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 39. [Miter saw with support devices - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20080302224A1)
+### 54. [Miter saw with support devices - Eureka | Patsnap](https://eureka.patsnap.com/patent-US20080302224A1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, açılı kesim, mengene mekanizması ve mafsallı testere yapısına sahip endüstriyel tip boru ve profil kesme makinesine ait detaylı bir teknik patent çizimidir.
@@ -440,7 +605,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 40. [Engineering materials (materials property chart) | PDF](https://www.slideshare.net/slideshow/engineering-materials-materials-property-chart/44821440)
+### 55. [Engineering materials (materials property chart) | PDF](https://www.slideshare.net/slideshow/engineering-materials-materials-property-chart/44821440)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, talep edilen boru ve profil kesme makinelerinin en kritik bileşenlerinden biri olan mengene (vice) mekanizmasının teknik çizimini içermektedir.
@@ -451,7 +616,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 41. [Swing Arm Assembly Parts List | PDF | Mechanical Engineering ...](https://www.scribd.com/document/936619264/ACCESS-SWING-ARM-30-SEP-2024)
+### 56. [Swing Arm Assembly Parts List | PDF | Mechanical Engineering ...](https://www.scribd.com/document/936619264/ACCESS-SWING-ARM-30-SEP-2024)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme makinesi için mafsal (swing arm) mekanizmasına ait teknik resim ve montaj çizimlerini içermektedir.
@@ -462,7 +627,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 42. [Swing Arm Design Concept Challenge for THRIVE on Behance](https://www.behance.net/gallery/104860065/Swing-Arm-Design-Concept-Challenge-for-THRIVE)
+### 57. [Swing Arm Design Concept Challenge for THRIVE on Behance](https://www.behance.net/gallery/104860065/Swing-Arm-Design-Concept-Challenge-for-THRIVE)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, bir boru ve profil kesme makinesinin temel bileşeni olan motor/testere mafsal koluna ait teknik bir çizim ve montaj detaylarını göstermektedir.
@@ -473,7 +638,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 43. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/drilling-machine-vise-clamping-devise-1)
+### 58. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/drilling-machine-vise-clamping-devise-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, atölye tipi kesme makinelerinde kullanılan temel bir mengene mekanizmasının teknik montaj çizimidir ve talep edilen sistemin sabitleme bileşenini temsil etmektedir.
@@ -484,7 +649,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 44. [Bench Vice in 2025 | Mechanical engineering design, Mechanical design ...](https://ca.pinterest.com/pin/bench-vice--1131951687578657050/)
+### 59. [Bench Vice in 2025 | Mechanical engineering design, Mechanical design ...](https://ca.pinterest.com/pin/bench-vice--1131951687578657050/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, boru ve profil kesme makinelerinde kullanılan temel bir bileşen olan mengene mekanizmasının teknik çizimini içermektedir ve sistem gereksinimlerini teknik düzeyde desteklemektedir.
@@ -495,7 +660,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 45. [(PDF) IRJET- Design and Modification in Clamping System](https://www.academia.edu/40210935/IRJET_Design_and_Modification_in_Clamping_System)
+### 60. [(PDF) IRJET- Design and Modification in Clamping System](https://www.academia.edu/40210935/IRJET_Design_and_Modification_in_Clamping_System)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme makinelerinde kullanılan mengene sabitleme mekanizmasının teknik çizimidir ve kullanıcı gereksinimlerindeki temel bileşenle uyumludur.
@@ -506,7 +671,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 46. [Mechanical Vise — EngineerJasmine.com](https://www.engineerjasmine.com/mechanical-vise/)
+### 61. [Mechanical Vise — EngineerJasmine.com](https://www.engineerjasmine.com/mechanical-vise/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 80` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseldeki teknik çizim, boru ve profil kesme makinelerinde kullanılan temel mengene mekanizmasının parçalanmış (exploded view) montaj detaylarını göstermektedir.
@@ -517,7 +682,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 47. [Vise Assembly | Mysite](https://www.volheimarchitecturedesign.com/copy-of-cpp-arch-studio/vise-assembly)
+### 62. [Vise Assembly | Mysite](https://www.volheimarchitecturedesign.com/copy-of-cpp-arch-studio/vise-assembly)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, boru ve profil kesme makinelerinde kullanılan temel bir mengene mekanizmasının teknik çizimini göstermektedir; bu bileşen, kullanıcı talebindeki mengene sabitleme gereksinimini doğrudan karşılayan teknik bir alt montajdır.
@@ -528,7 +693,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 48. [Machinist Vise Project by Joseph Straws at Coroflot.com](https://www.coroflot.com/josephstraws/Machinist-Vise-Project)
+### 63. [Machinist Vise Project by Joseph Straws at Coroflot.com](https://www.coroflot.com/josephstraws/Machinist-Vise-Project)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, boru ve profil kesme makinelerinde kullanılan temel bir bileşen olan mengene mekanizmasının teknik çizimini göstermektedir ve talep edilen mengene sabitleme gereksinimi ile uyumludur.
@@ -539,7 +704,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 49. [Saw Mechanism Parts List and Technical Reference (1) - Studocu](https://www.studocu.com/en-us/document/havelock-high/electrical-construction-and-engineering-cte/saw-mechanism-parts-list-and-technical-reference-1/153337574)
+### 64. [Saw Mechanism Parts List and Technical Reference (1) - Studocu](https://www.studocu.com/en-us/document/havelock-high/electrical-construction-and-engineering-cte/saw-mechanism-parts-list-and-technical-reference-1/153337574)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Sunulan teknik çizim, atölye tipi boru ve profil kesme makinelerinin temel dişli kutusu, motor ve testere mafsal mekanizmasını detaylı bir şekilde temsil etmektedir.
@@ -550,7 +715,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 50. [The image shows a detailed engineering drawing of a pipe vice assembly, i..](https://askfilo.com/user-question-answers-smart-solutions/the-image-shows-a-detailed-engineering-drawing-of-a-pipe-3336393635383937)
+### 65. [The image shows a detailed engineering drawing of a pipe vice assembly, i..](https://askfilo.com/user-question-answers-smart-solutions/the-image-shows-a-detailed-engineering-drawing-of-a-pipe-3336393635383937)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, atölye tipi boru ve profil kesme makinelerinin temel bir bileşeni olan mengene sabitleme mekanizmasının detaylı teknik çizimidir.
@@ -561,7 +726,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 51. [Piping Assembly Drawing at Shelly Hampton blog](https://storage.googleapis.com/dljlhqcognlsoe/piping-assembly-drawing.html)
+### 66. [Piping Assembly Drawing at Shelly Hampton blog](https://storage.googleapis.com/dljlhqcognlsoe/piping-assembly-drawing.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, boru ve profil kesme makinelerinde kullanılan temel bir mengene düzeneğinin detaylı teknik resmidir ve kullanıcı gereksinimindeki sabitleme mekanizması ile doğrudan örtüşmektedir.
@@ -572,7 +737,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 52. [Building a chop saw](https://backyardmetalcasting.com/chopsaw01.html)
+### 67. [Building a chop saw](https://backyardmetalcasting.com/chopsaw01.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, bir boru ve profil kesme makinesinin temel kinematik yapısını ve mafsal mekanizmasını gösteren bir teknik çizim içermektedir.
@@ -583,7 +748,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 53. [Cold Saw Parts at Patrice Hassinger blog](https://storage.googleapis.com/dxuakagejlluae/cold-saw-parts.html)
+### 68. [Cold Saw Parts at Patrice Hassinger blog](https://storage.googleapis.com/dxuakagejlluae/cold-saw-parts.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, talep edilen atölye tipi metal kesme makinesinin detaylı teknik patlamış görünüm (exploded view) şemasını ve montaj parçalarını içermektedir.
@@ -594,7 +759,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 54. [Cut-off saw - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN1224482C)
+### 69. [Cut-off saw - Eureka | Patsnap](https://eureka.patsnap.com/patent-CN1224482C)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü 2, talep edilen boru ve profil kesme makinesinin mafsal mekanizmasını, mengene sabitleme sistemini ve genel konstrüksiyonunu detaylı bir şekilde gösteren teknik bir çizimdir.
@@ -605,7 +770,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 55. [BROBO S350D Manual Circular Metal Cutting Cold Saw - Akhurst Machinery LTD](https://www.akhurst.com/product/brobo-s350d-manual-circular-metal-cutting-cold-saw-2/)
+### 70. [BROBO S350D Manual Circular Metal Cutting Cold Saw - Akhurst Machinery LTD](https://www.akhurst.com/product/brobo-s350d-manual-circular-metal-cutting-cold-saw-2/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, talep edilen atölye tipi hassas boru ve profil kesme makinesinin mengene, döner tabla ve kesme başlığı mekanizmasını tam olarak yansıtmaktadır.
@@ -616,7 +781,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 56. [Dewalt Chop Saw - Free CAD Drawings](https://freecadfloorplans.com/dewalt-chop-saw/)
+### 71. [Dewalt Chop Saw - Free CAD Drawings](https://freecadfloorplans.com/dewalt-chop-saw/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, atölye tipi metal profil kesme makinesinin temel mekanik tasarımını ve mafsal yapısını gösteren teknik bir çizimdir.
@@ -627,7 +792,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 57. [Vise Drawing at GetDrawings | Free download](https://getdrawings.com/vise-drawing)
+### 72. [Vise Drawing at GetDrawings | Free download](https://getdrawings.com/vise-drawing)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen boru ve profil kesme makinelerinin temel bir bileşeni olan mengene (vise) mekanizmasının detaylı teknik montaj resmidir.
@@ -638,7 +803,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 58. [Machine Vise Assembly Parts List | PDF](https://www.scribd.com/doc/316206786/Machine-Vise-Working-Drawing)
+### 73. [Machine Vise Assembly Parts List | PDF](https://www.scribd.com/doc/316206786/Machine-Vise-Working-Drawing)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme makinelerinde kullanılan mengene mekanizmasının detaylı teknik çizimlerini (exploded view ve ölçülendirme) içermektedir.
@@ -649,7 +814,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 59. [KALAMAZOO KM20AS 22 in. Abrasive Chop Saw - Sheet Metal Machines](https://sheetmetalmachines.com/product/kalamazoo-km20as-abrasive-saw/)
+### 74. [KALAMAZOO KM20AS 22 in. Abrasive Chop Saw - Sheet Metal Machines](https://sheetmetalmachines.com/product/kalamazoo-km20as-abrasive-saw/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, talep edilen boru ve profil kesme makinesinin mafsallı kol yapısını, motor yerleşimini ve çalışma mekanizmasını detaylı bir şekilde gösteren teknik bir çizimdir.
@@ -660,7 +825,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 60. [Miter Saw Diagram | Quizlet](https://quizlet.com/322629748/miter-saw-diagram/)
+### 75. [Miter Saw Diagram | Quizlet](https://quizlet.com/322629748/miter-saw-diagram/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, belirtilen mengene sabitleme, açılı kesim ve mafsal mekanizmasına sahip motorlu bir gönye testerenin teknik şemasını içermektedir.
@@ -671,7 +836,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 61. [Miter saw in AutoCAD | Download CAD free (40.87 KB) | Bibliocad](https://www.bibliocad.com/en/library/miter-saw_91715/)
+### 76. [Miter saw in AutoCAD | Download CAD free (40.87 KB) | Bibliocad](https://www.bibliocad.com/en/library/miter-saw_91715/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, belirtilen endüstriyel boru ve profil kesme makinesinin üstten görünüş teknik çizimini yansıtmaktadır.
@@ -682,7 +847,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 62. [ViseEXPLODED | PDF](https://www.slideshare.net/slideshow/viseexploded-47752269/47752269)
+### 77. [ViseEXPLODED | PDF](https://www.slideshare.net/slideshow/viseexploded-47752269/47752269)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme makinelerinde kullanılan mengene mekanizmasının teknik bir montaj çizimidir ve makinenin en temel bileşenlerinden birini detaylandırmaktadır.
@@ -693,7 +858,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 63. [Cam Lock Vise-16" Miter - Everett Industries, LLC](https://everettindustries.com/product/cam-lock-vise-16-miter/)
+### 78. [Cam Lock Vise-16" Miter - Everett Industries, LLC](https://everettindustries.com/product/cam-lock-vise-16-miter/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, boru ve profil kesme makinelerinde kullanılan standart bir mengeneyi göstermektedir; bu parça, talep edilen sistemin kritik bir alt bileşenidir.
@@ -704,7 +869,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 64. [VISE- EXPLODED VIEW | PDF](https://www.slideshare.net/slideshow/vise-exploded-view/45046578)
+### 79. [VISE- EXPLODED VIEW | PDF](https://www.slideshare.net/slideshow/vise-exploded-view/45046578)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, boru ve profil kesme makinelerinde iş parçasını sabitlemek için kullanılan mekanik mengeneyi detaylandıran teknik bir montaj çizimidir.
@@ -715,7 +880,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 65. [Evolution S380CPS Metal Chop Saw – denhac](https://denhac.org/wiki/evolution-s380cps-metal-chop-saw)
+### 80. [Evolution S380CPS Metal Chop Saw – denhac](https://denhac.org/wiki/evolution-s380cps-metal-chop-saw)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, endüstriyel bir boru ve profil kesme makinesindeki mengene sabitleme mekanizmasını ve iş parçası yerleşimini gösteren teknik bir açıklama çizimidir.
@@ -726,7 +891,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 66. [Table Saw Cad Block at Donald Peterson blog](https://storage.googleapis.com/dqnryvhpzojjye/table-saw-cad-block.html)
+### 81. [Table Saw Cad Block at Donald Peterson blog](https://storage.googleapis.com/dqnryvhpzojjye/table-saw-cad-block.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, talep edilen atölye tipi boru ve profil kesme makinesinin mafsal mekanizması, mengene sistemi ve temel geometrisini gösteren teknik bir çizimdir.
@@ -737,7 +902,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 67. [Deer! Weld It Yourself With Digital Plan for Metal. Set of Digital ...](https://www.etsy.com/listing/4299907679/deer-weld-it-yourself-with-digital-plan)
+### 82. [Deer! Weld It Yourself With Digital Plan for Metal. Set of Digital ...](https://www.etsy.com/listing/4299907679/deer-weld-it-yourself-with-digital-plan)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme makinesinin imalatı için hazırlanmış lazer kesim dxf teknik çizimlerini göstermektedir.
@@ -748,7 +913,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 68. [Metal Cutting Processes - Thermal and mechanical](https://weldingpros.net/metal-cutting-processes/)
+### 83. [Metal Cutting Processes - Thermal and mechanical](https://weldingpros.net/metal-cutting-processes/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntülenen makine, bir endüstriyel soğuk testere (cold saw) mekanizmasına sahip olup, belirtilen profil kesme ve mengene sabitleme gereksinimlerini tam olarak karşılayan bir endüstriyel sistemdir.
@@ -759,7 +924,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 69. [New 2023 mep TIGER 372 SX EVO Automatic Cold Saws (30525)](https://www.machines4u.com.au/view/advert/BEST-COLD-SAW-SOLUTION-FOR-YOUR-BUSINESS-MEP-Tiger-372SX-Evo-Extra-Heavy-Duty-Vertical-Coldsaw/30525/)
+### 84. [New 2023 mep TIGER 372 SX EVO Automatic Cold Saws (30525)](https://www.machines4u.com.au/view/advert/BEST-COLD-SAW-SOLUTION-FOR-YOUR-BUSINESS-MEP-Tiger-372SX-Evo-Extra-Heavy-Duty-Vertical-Coldsaw/30525/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görseldeki MEP marka makine, endüstriyel soğuk testere (cold saw) sınıfında olup atölye tipi boru ve profil kesme gereksinimlerini ve mafsallı mekanizma özelliklerini tam olarak karşılamaktadır.
@@ -770,7 +935,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 70. [Cold Sawing Machine,B5. Sawing Machine](https://www.feistech.com/cold-sawing-machine-p00164p1.html)
+### 85. [Cold Sawing Machine,B5. Sawing Machine](https://www.feistech.com/cold-sawing-machine-p00164p1.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel tip bir boru ve profil kesme makinesinin detaylı teknik çizimidir ve mengene sistemi ile kesme mekanizması gereksinimlerini karşılamaktadır.
@@ -781,7 +946,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 71. [Industrial Cold Saw Machine for Tube & Pipe Manufacturing](https://www.aistubemill.com/news/cold-saw-cutting-machine-for-tube-pipe-productio.html)
+### 86. [Industrial Cold Saw Machine for Tube & Pipe Manufacturing](https://www.aistubemill.com/news/cold-saw-cutting-machine-for-tube-pipe-productio.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, atölye tipi otomatik boru ve profil kesme makinesine ait teknik çizim olup, mafsallı kesim mekanizması ve sistem yapısı ile endüstriyel gereksinimleri tam olarak karşılamaktadır.
@@ -792,7 +957,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 72. [Locking construction for a miter saw having a hinged linear guide ...](https://eureka.patsnap.com/patent-US20110303065A1)
+### 87. [Locking construction for a miter saw having a hinged linear guide ...](https://eureka.patsnap.com/patent-US20110303065A1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen atölye tipi boru ve profil kesme makinesinin mafsal mekanizması, motor grubu ve mengene yapısını içeren detaylı bir teknik çizimidir.
@@ -803,7 +968,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 73. [Automatic Pipe Cutting Machine for Conveyor Idler Rollers Manufacturer ...](https://www.tlpathakgroup.com/product/automatic-pipe-cutting-machine-for-conveyor-idler-rollers)
+### 88. [Automatic Pipe Cutting Machine for Conveyor Idler Rollers Manufacturer ...](https://www.tlpathakgroup.com/product/automatic-pipe-cutting-machine-for-conveyor-idler-rollers)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 provides a detailed technical schematic of an industrial pipe cutting mechanism, which matches the functional description of the reference target.
@@ -814,7 +979,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 74. [3d Illustration of Pipe Cutter Stock Illustration - Illustration of ...](https://www.dreamstime.com/stock-illustration-d-illustration-pipe-cutter-above-engineering-drawing-image93482610)
+### 89. [3d Illustration of Pipe Cutter Stock Illustration - Illustration of ...](https://www.dreamstime.com/stock-illustration-d-illustration-pipe-cutter-above-engineering-drawing-image93482610)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image depicts a detailed technical drawing of a manual tube cutter, which falls under the functional classification of pipe and profile cutting mechanisms.
@@ -825,7 +990,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 75. [CNC Pipe Profile Cutting Machine - Plasma Cutting and Pipe Cutting](https://sunrisecnc.en.made-in-china.com/product/sjzJywBdQghU/China-CNC-Pipe-Profile-Cutting-Machine.html)
+### 90. [CNC Pipe Profile Cutting Machine - Plasma Cutting and Pipe Cutting](https://sunrisecnc.en.made-in-china.com/product/sjzJywBdQghU/China-CNC-Pipe-Profile-Cutting-Machine.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** The reference text describes a pipe and profile cutting machine, and the candidate image is a professional industrial CNC pipe and profile cutting machine matching that description.
@@ -836,7 +1001,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 76. [CNC Pipe Profile Cutting Machine - Technocrats Plasma | PDF](https://www.slideshare.net/slideshow/cnc-pipe-profile-cutting-machine-technocrats-plasma/263259677)
+### 91. [CNC Pipe Profile Cutting Machine - Technocrats Plasma | PDF](https://www.slideshare.net/slideshow/cnc-pipe-profile-cutting-machine-technocrats-plasma/263259677)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image is a technical specification brochure for a pipe and profile cutting machine, which matches the target subject matter perfectly.
@@ -847,7 +1012,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 77. [Pipe Profile Cutting Machine at Beth Meeks blog](https://storage.googleapis.com/dgxsubmuvfonxe/pipe-profile-cutting-machine.html)
+### 92. [Pipe Profile Cutting Machine at Beth Meeks blog](https://storage.googleapis.com/dgxsubmuvfonxe/pipe-profile-cutting-machine.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 100` (exact_match)
 - **AI Teknik İncelemesi:** The candidate image shows the professional industrial pipe and profile cutting machine matching the description provided in the reference text.
@@ -858,7 +1023,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 78. [ProfileCut / Pipe & profile cutting machines / Machines - MicroStep](https://www.microstep.eu/machines/pipe-profile-cutting-machines/profilecut/)
+### 93. [ProfileCut / Pipe & profile cutting machines / Machines - MicroStep](https://www.microstep.eu/machines/pipe-profile-cutting-machines/profilecut/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** The candidate image shows an industrial profile cutting machine, which directly matches the descriptive intent of the reference text provided.
@@ -869,7 +1034,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 79. [CNC Pipe Profile Plasma / Gas Cutting Machines - Technocrats Plasma ...](https://www.technocratplasma.com/cnc-plasma-gas-profile-cutting-machines/)
+### 94. [CNC Pipe Profile Plasma / Gas Cutting Machines - Technocrats Plasma ...](https://www.technocratplasma.com/cnc-plasma-gas-profile-cutting-machines/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** The candidate image depicts an industrial pipe and profile cutting machine that matches the requested mechanical category.
@@ -880,7 +1045,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 80. [Tube Cutting Cnc Machine at Agnes Hendricks blog](https://storage.googleapis.com/dingfrsnrafmje/tube-cutting-cnc-machine.html)
+### 95. [Tube Cutting Cnc Machine at Agnes Hendricks blog](https://storage.googleapis.com/dingfrsnrafmje/tube-cutting-cnc-machine.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** The candidate image shows a professional-grade pipe and profile cutting machine with plasma torch assembly and adjustable pipe support cradles, matching the intended industrial classification.
@@ -891,7 +1056,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 81. [5-axis beveling round pipe plasma cutting machine](https://www.fwincnc.com/5-axis-beveling-round-pipe-plasma-cutting-machine/)
+### 96. [5-axis beveling round pipe plasma cutting machine](https://www.fwincnc.com/5-axis-beveling-round-pipe-plasma-cutting-machine/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** The reference image contains text identifying a portable industrial pipe and profile cutting machine, and the candidate image is a high-fidelity visual of exactly such an industrial pipe processing machine.
@@ -902,7 +1067,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 82. [5 axis CNC Plasma Pipe Tube Cutting Beveling Machine from China ...](https://www.eastrisecnc.com/5-axis-CNC-Plasma-Pipe-Tube-Cutting-Beveling-Machine-pd20918067.html)
+### 97. [5 axis CNC Plasma Pipe Tube Cutting Beveling Machine from China ...](https://www.eastrisecnc.com/5-axis-CNC-Plasma-Pipe-Tube-Cutting-Beveling-Machine-pd20918067.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** The reference input provided text describing an industrial pipe and profile cutting machine, and the candidate image displays an industrial-grade CNC plasma pipe cutting machine that matches that description perfectly.
@@ -913,7 +1078,7 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-### 83. [6 axis Plasma pipe cutting machine](https://pclgroupcncmachine.com/round-pipe-cutting-and-bevel-machine/)
+### 98. [6 axis Plasma pipe cutting machine](https://pclgroupcncmachine.com/round-pipe-cutting-and-bevel-machine/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image provides a detailed CAD-style technical blueprint of a multi-axis pipe and profile machining system, which aligns with the functional description of the reference product.
@@ -924,10 +1089,241 @@ _2D teknik resimler, ölçü tabloları ve montaj kesitleri_
 
 ---
 
-## 🖨️ 3D CAD Modelleri & 3D Yazıcı Dosyaları (GrabCAD / STL) (114 adet)
+## 🖨️ 3D CAD Modelleri & 3D Yazıcı Dosyaları (GrabCAD / STL) (135 adet)
 _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
-### 1. [Iron Chop Saw Miter 3D - TurboSquid 1815820](https://www.turbosquid.com/3d-models/iron-chop-saw-miter-3d-1815820)
+### 1. [Cutter Head (assembly) at Best Price in Rajkot, Gujarat | Genesis ...](https://www.tradeindia.com/products/cutter-head-assembly-5703626.html)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (technical_drawing)
+- **AI Teknik İncelemesi:** Görüntü 2, boru ve profil kesme makinesi için tasarlanmış mafsal ve açı ayar mekanizmasının CAD modelini göstermektedir.
+- **Tarih:** 2027-01-01 23:28:56
+
+![Önizleme](https://tiimg.tistatic.com/fp/1/005/703/cutter-head-assembly--626.jpg)
+
+
+---
+
+### 2. [#_shorts Smooth metal cutting cold saw machine - YouTube](https://www.youtube.com/shorts/i1zeAfaKq4g)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (exact_match)
+- **AI Teknik İncelemesi:** Görüntüdeki makine, mengene sabitleme, mafsallı testere ve soğutma sıvısı püskürtme sistemine sahip endüstriyel tip boru ve profil kesme makinesidir.
+- **Tarih:** 2027-01-01 23:22:37
+
+![Önizleme](https://i.ytimg.com/vi/i1zeAfaKq4g/oar2.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLCzkbO0cbs_yfrGOgtBinOWPuSsOA&usqp=CCk)
+
+
+---
+
+### 3. [Behringer Eisele VMS Circular saw](https://www.nenok.com/en/used-machines/manufacturers/behringer/eisele-vms.html)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (exact_match)
+- **AI Teknik İncelemesi:** Görüntüdeki makine, dairesel testere bıçağı, mengene sistemi ve mafsal mekanizması ile endüstriyel boru ve profil kesme makinesi gereksinimlerini tam olarak karşılamaktadır.
+- **Tarih:** 2027-01-01 23:22:16
+
+![Önizleme](https://www.nenok.com/fileadmin/user_upload/pagetree_root/01_Herstellerseiten/Behringer/Eisele_VMS350/Eisele_VMS350__2_.JPG)
+
+
+---
+
+### 4. [Handheld Cut Off Saw M1 - 3D Model by Zurel](https://www.renderhub.com/zurel/handheld-cut-off-saw-m1)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 90` (technical_drawing)
+- **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme makinesine ait detaylı bir wireframe CAD modelini göstermektedir ve talep edilen mekanik özelliklerle uyumludur.
+- **Tarih:** 2027-01-01 23:21:55
+
+![Önizleme](https://cdn.renderhub.com/zurel/handheld-cut-off-saw-m1/handheld-cut-off-saw-m1-11.jpg)
+
+
+---
+
+### 5. [Cut off saw 3D Model - FlatPyramid](https://www.flatpyramid.com/3d-models/industrial-3d-models/tools/cut-off-saw/)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 90` (exact_match)
+- **AI Teknik İncelemesi:** Aday görsel, istenen boru ve profil kesme makinesi mekanizmasının CAD modelini ve testere mafsal yapısını tam olarak temsil etmektedir.
+- **Tarih:** 2027-01-01 23:21:48
+
+![Önizleme](https://assets.flatpyramid.com/wp-content/uploads/uploads/3d-models/images/tools/cut-off-saw-3d-model-91452.jpg)
+
+
+---
+
+### 6. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/automatic-saw-1)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (technical_drawing)
+- **AI Teknik İncelemesi:** Aday görsel, motorlu mafsal mekanizmasına ve şasiye sahip endüstriyel tip bir şerit testere/profil kesme makinesinin CAD modelini göstermektedir.
+- **Tarih:** 2027-01-01 23:21:44
+
+![Önizleme](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/acf9697f7066459a02f46fb94aa6dc01/large.bmp)
+
+
+---
+
+### 7. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/bench-vise-105)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (working_variation)
+- **AI Teknik İncelemesi:** Aday görsel, boru ve profil kesme makinesinde iş parçasını sabitlemek için kullanılan mengene mekanizmasının CAD modelini göstermektedir.
+- **Tarih:** 2027-01-01 23:20:32
+
+![Önizleme](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/318e30fe7042d32794e0103f0aa39902/large.JPG)
+
+
+---
+
+### 8. [6177-20 Fits Milwaukee 14 in. Abrasive Cut-Off Machine](https://manuals.plus/asin/B0D315RZXS)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (exact_match)
+- **AI Teknik İncelemesi:** Görüntüdeki mekanizma, mengene ve kesme kafası detaylarıyla boru ve profil kesme makinesi gereksinimlerini tam olarak karşılamaktadır.
+- **Tarih:** 2027-01-01 23:18:02
+
+![Önizleme](https://m.media-amazon.com/images/I/61PQdTeDT0L._AC_SL1000_.jpg)
+
+
+---
+
+### 9. [FMB Saturn +G - Manual double mitre bandsaw with gravity feed - Maskin ...](https://erlandsson-hjorth.se/en/machines-for-sale/sawing-machines/metal-strapping-agar/manual-band-saws/fmb-saturn-g-manual-double-mitre-bandsaw-with-gravity-feed/)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (technical_drawing)
+- **AI Teknik İncelemesi:** Görseldeki CAD modeli, boru ve profil kesme makinelerinde kullanılan testere tahrik ve rulman yataklama mekanizmasını teknik bir düzeyde temsil etmektedir.
+- **Tarih:** 2027-01-01 23:17:32
+
+![Önizleme](https://erlandsson-hjorth.se/wp-content/uploads/2026/02/2fd4f82fFMB_manual_bandsaw_machine_saturnG_flange_assembly_900px.jpg)
+
+
+---
+
+### 10. [Introducing the S355MCS Heavy-Duty Metal-Cutting Chop Mitre Saw ...](https://shop.evolutionpowertools.com/blogs/news-and-stories/introducing-the-s355mcs-heavy-duty-metal-cutting-chop-mitre-saw)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (exact_match)
+- **AI Teknik İncelemesi:** İkinci görsel, mengene sabitleme mekanizması, açılı kesim tablası ve mafsallı testere başlığı ile boru ve profil kesme makinesi gereksinimlerini tam olarak karşılamaktadır.
+- **Tarih:** 2027-01-01 23:17:06
+
+![Önizleme](https://shop.evolutionpowertools.com/cdn/shop/articles/s355mcs_1908x1074_crop_center.jpg?v=1734694788)
+
+
+---
+
+### 11. [Evolution S355MCS 355mm Heavy Duty Chop Mitre Saw & Wheeled Stand Bund ...](https://shop.evolutionpowertools.com/collections/price-drops/products/evolution-s355mcs-355mm-heavy-duty-chop-mitre-saw-wheeled-stand-bundle)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (exact_match)
+- **AI Teknik İncelemesi:** Görüntüdeki makine, profil kesme için tasarlanmış mengene ve mafsal mekanizmasına sahip endüstriyel tip bir soğuk kesim testeresidir.
+- **Tarih:** 2027-01-01 23:17:04
+
+![Önizleme](https://shop.evolutionpowertools.com/cdn/shop/products/evolution-s355mcs-355mm-mitre-chop-saw-heavy-duty-metal-cutting-554100_1024x1024.jpg?v=1745419607)
+
+
+---
+
+### 12. [160+ Orange Vise Stock Photos, Pictures & Royalty-Free Images - iStock](https://www.istockphoto.com/photos/orange-vise)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (exact_match)
+- **AI Teknik İncelemesi:** İkinci görsel, mengene mekanizması, mafsal yapısı ve dairesel testeresiyle tam olarak boru ve profil kesme makinesi kriterlerini karşılamaktadır.
+- **Tarih:** 2027-01-01 23:17:02
+
+![Önizleme](https://media.istockphoto.com/id/2232806757/photo/close-up-of-a-metal-cutting-saw-with-a-circular-blade-and-orange-guard-showing-the-vise.jpg?s=612x612&w=0&k=20&c=9HNioJG6McoM7vL-E8SOqdOR6s4uUae-wJSWPpHW1Ks=)
+
+
+---
+
+### 13. [Mechanical pipe cutting and beveling all-in-one machine](https://www.qizhimachine.com/mechanical-pipe-cutting-and-beveling-all-in-one-machine-product/)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (working_variation)
+- **AI Teknik İncelemesi:** Görsel, büyük çaplı boru ve profiller için tasarlanmış endüstriyel bir kesme sistemini temsil etmekte olup, temel çalışma prensibi (mengene ve döner kesme ünitesi) istenen atölye tipi makine kriterleri ile uyumludur.
+- **Tarih:** 2027-01-01 23:16:53
+
+![Önizleme](https://www.qizhimachine.com/uploads/Mechanical-pipe-cutting-and-beveling-all-in-one-machine3.jpg)
+
+
+---
+
+### 14. [⚙️ Automatic Feeding Pipe and Tube Cutting Machine 3D CAD Model・ 3D ...](https://cults3d.com/en/3d-model/tool/automatic-feeding-pipe-and-tube-cutting-machine-3d-cad-model)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (technical_drawing)
+- **AI Teknik İncelemesi:** Görsel, endüstriyel tip boru ve profil kesme işlevi gören, besleme hattı ve koruma kabini içeren detaylı bir CAD modelini temsil etmektedir.
+- **Tarih:** 2027-01-01 23:16:45
+
+![Önizleme](https://fbi.cults3d.com/uploaders/42792956/illustration-file/cade76a9-f869-4ff9-add4-0cdf71726e76/02.jpg)
+
+
+---
+
+### 15. [Miter Saw Station | Mitre saw station, Miter saw, Miter saw stand plans](https://www.pinterest.com/pin/miter-saw-station--616148792753796738/)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 75` (working_variation)
+- **AI Teknik İncelemesi:** Görsel, atölye tipi bir kesim istasyonu için hazırlanmış bir CAD modelidir ve belirtilen mekanik kesim işlevselliğini (gönye ve kesim standı) karşılamaktadır.
+- **Tarih:** 2027-01-01 23:16:41
+
+![Önizleme](https://i.pinimg.com/736x/e7/4c/4f/e74c4f269c5c503b06f277c993021816.jpg)
+
+
+---
+
+### 16. [Cold Saws for Metal Cutting China,Metal Cutting Cold Saw Factory ...](https://www.faith-machinery.com/Pipe-Cold-Flying-Saw-Cold-Saw-Cold-Cutting-Saw-pd47738431.html)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (exact_match)
+- **AI Teknik İncelemesi:** Görseldeki makine, endüstriyel tip bir soğuk kesim (cold saw) mekanizmasına ve profil sabitleme sistemine sahip, hedeflenen boru ve profil kesme makinesi ile tam uyumludur.
+- **Tarih:** 2027-01-01 23:16:21
+
+![Önizleme](https://iprorwxhjlojlk5q.ldycdn.com/cloud/lmBpoKmiloSRmkilqojiiq/weixintupian_20241224094525.jpg)
+
+
+---
+
+### 17. [YOSIMFUR 12 inch Dual Bevel Sliding Miter Saw with Laser Guide 80T ...](https://www.lowes.com/pd/YOSIMFUR-12-inch-Dual-Bevel-Sliding-Miter-Saw-with-Laser-Guide-80T-Blade-0-45-Degrees-Bevel-15Amp-Miter-Saw-with-Extension-Table-4-2-x-13-in-Cutting-Capacity-ETL-certificate/8710065)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (exact_match)
+- **AI Teknik İncelemesi:** Aday görsel, boru ve profil kesme için kullanılan açılı kesim özellikli kızaklı miter testere mekanizmasıyla tam uyumludur.
+- **Tarih:** 2027-01-01 23:15:52
+
+![Önizleme](https://mobileimages.lowes.com/productimages/39fa3bd1-297d-43ee-9a87-4178a56192bf/87147643.jpeg?size=pdhism)
+
+
+---
+
+### 18. [miter-saw-dws727-2 - download free 3D model by PeterKabaria - Cad Crowd](https://www.cadcrowd.com/3d-models/miter-saw-dws727-2)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (working_variation)
+- **AI Teknik İncelemesi:** Görsel, belirtilen atölye tipi boru ve profil kesme makinesinin mekanik gereksinimlerini karşılayan bir gönye testere (miter saw) 3D modelidir.
+- **Tarih:** 2027-01-01 23:15:50
+
+![Önizleme](https://cdn.cadcrowd.com/3d-models/97/b3/97b38c91-e5aa-474f-92ca-f4bad143da75/gallery/41bedcd7-d143-4da8-a650-fa5f9d2fa73b/medium.jpg)
+
+
+---
+
+### 19. [YOSIMFUR 10inch Dual Bevel Double Speed Sliding Miter Saw with LED 48T ...](https://www.lowes.com/pd/YOSIMFUR-10inch-Dual-Bevel-Double-Speed-Sliding-Miter-Saw-with-LED-48T-Blade-0-45-degrees-Bevel-2-Speed-5000-3200-RPM-15Amp-Miter-Saw-with-Extension-Table-3-5-x13-in-Cutting-Capacity/8642687)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 90` (working_variation)
+- **AI Teknik İncelemesi:** Aday görsel, boru ve profil kesme için uygun açılı kesim mekanizmasına ve mengene/tablo sistemine sahip bir miter testere modelidir.
+- **Tarih:** 2027-01-01 23:15:48
+
+![Önizleme](https://mobileimages.lowes.com/productimages/f8c2dee5-77f1-4a81-bba6-60ff7063aff2/87150884.jpeg?size=pdhism)
+
+
+---
+
+### 20. [Miter- Saw - 3D model by mbhs-pitzer [ea0dad4] - Sketchfab](https://sketchfab.com/3d-models/miter-saw-ea0dad4ef8114793bf4738e288e57442)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 90` (working_variation)
+- **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme işlevine uygun açılı kesim ve mengene mekanizmasına sahip bir DeWalt miter testerenin CAD modelini göstermektedir.
+- **Tarih:** 2027-01-01 23:15:45
+
+![Önizleme](https://media.sketchfab.com/models/ea0dad4ef8114793bf4738e288e57442/thumbnails/1876c0513c7f4f43a747cbd12f4d0798/93dfaa6a67f048e8aa41da63cd31f110.jpeg)
+
+
+---
+
+### 21. [Coldsaw 350mm with Mitre Cutting, 240V - Asset Plant & Machinery ...](https://assetplant.com.au/products/steelmaster-350-coldsaw-240v)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (exact_match)
+- **AI Teknik İncelemesi:** İkinci görsel, mengene mekanizması, mafsal yapısı ve açılı kesim tablası ile talep edilen atölye tipi boru ve profil kesme makinesi standartlarına tam uyum sağlamaktadır.
+- **Tarih:** 2027-01-01 23:15:19
+
+![Önizleme](https://assetplant.com.au/cdn/shop/files/coldsaw-350mm-quick-action-mitre-steelmaster-350v-415v-18.webp?v=1771816164&width=1214)
+
+
+---
+
+### 22. [Iron Chop Saw Miter 3D - TurboSquid 1815820](https://www.turbosquid.com/3d-models/iron-chop-saw-miter-3d-1815820)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseldeki ürün, talep edilen atölye tipi taşınabilir metal kesme makinesi (metal cut-off saw) ile mekanik ve işlevsel olarak tam uyumludur.
@@ -938,7 +1334,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 2. [Iron Chop Saw 3D model animated rigged | CGTrader](https://www.cgtrader.com/3d-models/industrial/industrial-machine/chop-saw)
+### 23. [Iron Chop Saw 3D model animated rigged | CGTrader](https://www.cgtrader.com/3d-models/industrial/industrial-machine/chop-saw)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, istenen atölye tipi hassas boru ve profil kesme makinesi mekanizmasının detaylı bir CAD modelini (BOSCH marka) temsil etmektedir.
@@ -949,7 +1345,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 3. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/mechanism-166)
+### 24. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/mechanism-166)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki parça, boru ve profil kesme makinelerinde iş parçasını sabitlemek için kullanılan mekanik mengene mekanizmasının bir CAD tasarım örneğidir.
@@ -960,7 +1356,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 4. [393934-00SV ARM ASSEMBLY Chop Saw For Stanley Black and Decker DeWalt ...](https://www.ebay.com/itm/325548964929)
+### 25. [393934-00SV ARM ASSEMBLY Chop Saw For Stanley Black and Decker DeWalt ...](https://www.ebay.com/itm/325548964929)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseldeki parça, endüstriyel tip bir boru ve profil kesme makinesinin motor ve testere mafsal mekanizmasını oluşturan döküm gövde yapısı ile birebir örtüşmektedir.
@@ -971,7 +1367,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 5. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/kurt-vise-stop-design-by-art-crane-1)
+### 26. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/kurt-vise-stop-design-by-art-crane-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseldeki parça, boru ve profil kesme makinelerinde kullanılan endüstriyel tip bir mengene mekanizmasının teknik CAD modelidir.
@@ -982,7 +1378,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 6. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/kurt-xl6-vise-1)
+### 27. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/kurt-xl6-vise-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, boru ve profil kesme makinelerinde kullanılan bir mengene mekanizmasının CAD modelini temsil etmektedir; bu parça sistemin temel bileşenlerinden biridir.
@@ -993,7 +1389,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 7. [DIY Miter Saw Hood - Build a Miter Saw Dust Hood in 2025 | Miter saw ...](https://www.pinterest.com/pin/diy-miter-saw-hood-build-a-miter-saw-dust-hood--393994667419411385/)
+### 28. [DIY Miter Saw Hood - Build a Miter Saw Dust Hood in 2025 | Miter saw ...](https://www.pinterest.com/pin/diy-miter-saw-hood-build-a-miter-saw-dust-hood--393994667419411385/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, atölye tipi boru ve profil kesme işlevini yerine getiren, kullanıcı gereksinimlerine uygun bir gönye testere ve tezgâh tasarımını gösteren bir CAD modelidir.
@@ -1004,7 +1400,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 8. [Tools & Spare Parts STL Download - HF Mini Rotary Tool Chop Sawby Chris H.](https://www.crealitycloud.com/model-detail/66f46af58b2f34a688874ca6)
+### 29. [Tools & Spare Parts STL Download - HF Mini Rotary Tool Chop Sawby Chris H.](https://www.crealitycloud.com/model-detail/66f46af58b2f34a688874ca6)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntülenen 3D CAD model, bir boru ve profil kesme makinesinin temel mafsal, gövde ve mengene mekanizması bileşenlerini içeren teknik bir tasarım dosyasıdır.
@@ -1015,7 +1411,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 9. [🪚 Chop Saw Stop Block・Free STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/tool/chop-saw-stop-block)
+### 30. [🪚 Chop Saw Stop Block・Free STL File for 3D printing・Cults](https://cults3d.com/en/3d-model/tool/chop-saw-stop-block)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görüntülenen ürün, atölye tipi hassas kesim gereksinimlerini karşılayan, mengene mekanizmasına ve açı ayarlı tabana sahip mini bir kesme makinesidir.
@@ -1026,7 +1422,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 10. [Automatic Aluminum Profile Cutting Machine 3D Model - TurboSquid 1985843](https://www.turbosquid.com/3d-models/automatic-aluminum-profile-cutting-machine-3d-model-1985843)
+### 31. [Automatic Aluminum Profile Cutting Machine 3D Model - TurboSquid 1985843](https://www.turbosquid.com/3d-models/automatic-aluminum-profile-cutting-machine-3d-model-1985843)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel tip otomatik boru ve profil kesme makinesine ait bir CAD tasarımını temsil etmekte olup kullanıcı gereksinimlerini teknik düzeyde karşılamaktadır.
@@ -1037,7 +1433,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 11. [🧞♂️ 3D CAD Model CNC Plasma Cutting Machine | Automatic CNC Profile ...](https://cults3d.com/en/3d-model/tool/3d-cad-model-cnc-plasma-cutting-machine-automatic-cnc-profile-cutting-equipmen)
+### 32. [🧞♂️ 3D CAD Model CNC Plasma Cutting Machine | Automatic CNC Profile ...](https://cults3d.com/en/3d-model/tool/3d-cad-model-cnc-plasma-cutting-machine-automatic-cnc-profile-cutting-equipmen)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel bir boru ve profil işleme makinesinin detaylı 3D CAD modelini içermektedir ve talep edilen mekanik yapı ile uyumludur.
@@ -1048,7 +1444,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 12. [18 Hydraulic Finished Saw (1000 Strokes) SolidWorks - EngineeringDL ...](https://engineeringdl.com/project/18-hydraulic-finished-saw-1000-strokes-solidworks/)
+### 33. [18 Hydraulic Finished Saw (1000 Strokes) SolidWorks - EngineeringDL ...](https://engineeringdl.com/project/18-hydraulic-finished-saw-1000-strokes-solidworks/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, istenen teknik gereksinimleri karşılayan endüstriyel tip bir boru ve profil kesme makinesinin CAD model tasarımını içermektedir.
@@ -1059,7 +1455,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 13. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/miter-saw-1)
+### 34. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/miter-saw-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, atölye tipi bir gönye testere (miter saw) mekanizmasını temsil etmektedir ve mengene, açılı kesim ve mafsal özellikleri ile istenen boru/profil kesme makinesi işlevselliğiyle uyumludur.
@@ -1070,7 +1466,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 14. [🧞♂️ thin wire cutting machine cam mechanism-industrial 3D model・ 3D ...](https://cults3d.com/en/3d-model/tool/thin-wire-cutting-machine-cam-mechanism-industrial-3d-model)
+### 35. [🧞♂️ thin wire cutting machine cam mechanism-industrial 3D model・ 3D ...](https://cults3d.com/en/3d-model/tool/thin-wire-cutting-machine-cam-mechanism-industrial-3d-model)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, boru ve profil kesme makinelerinde kullanılan mekanik bir baskı ve hareket iletim sistemine ait detaylı bir teknik CAD tasarımını temsil etmektedir.
@@ -1081,7 +1477,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 15. [PIPE VISE CUTTING MACHINE PROJECT PART-01 - YouTube](https://www.youtube.com/watch?v=xUSIwakPXbw)
+### 36. [PIPE VISE CUTTING MACHINE PROJECT PART-01 - YouTube](https://www.youtube.com/watch?v=xUSIwakPXbw)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, boru ve profil kesme makinelerinde kullanılan temel bir mengene mekanizmasının SolidWorks ortamındaki teknik CAD modelini temsil etmektedir.
@@ -1092,7 +1488,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 16. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/vise-35)
+### 37. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/vise-35)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki CAD modeli, boru ve profil kesme makinelerinin temel bir bileşeni olan döner tablalı mengene mekanizmasını temsil etmektedir.
@@ -1103,7 +1499,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 17. [Pin Vise Cad Model at Armando Mendoza blog](https://storage.googleapis.com/dzihepbixxdzwe/pin-vise-cad-model.html)
+### 38. [Pin Vise Cad Model at Armando Mendoza blog](https://storage.googleapis.com/dzihepbixxdzwe/pin-vise-cad-model.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki mekanizma, boru ve profil kesme makinelerinin temel bileşeni olan mengene sabitleme ünitesinin CAD modelidir; makinenin tamamını temsil etmese de istenen işlevin kritik bir parçasıdır.
@@ -1114,7 +1510,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 18. [Sliding Compound Miter Saw 3D Model $79 - .3ds .blend .c4d .fbx .ma ...](https://free3d.com/3d-model/sliding-compound-miter-saw-22.html)
+### 39. [Sliding Compound Miter Saw 3D Model $79 - .3ds .blend .c4d .fbx .ma ...](https://free3d.com/3d-model/sliding-compound-miter-saw-22.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme işleri için kullanılan açılı kesim özellikli bir miter testerenin CAD modelidir.
@@ -1125,7 +1521,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 19. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/miter-saw-own-conception-1)
+### 40. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/miter-saw-own-conception-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen atölye tipi boru ve profil kesme makinesinin temel mekanizmasını (döner tabla, mafsallı kol ve kesme düzeneği) içeren bir CAD modelini temsil etmektedir.
@@ -1136,7 +1532,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 20. [Band saw - FMB - for pipes / semi-automatic / with V vise](https://www.directindustry.com/prod/fmb/product-16217-1977822.html)
+### 41. [Band saw - FMB - for pipes / semi-automatic / with V vise](https://www.directindustry.com/prod/fmb/product-16217-1977822.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, endüstriyel standartlarda bir FMB marka bantlı testere makinesinin detaylı CAD modelini göstermektedir ve talep edilen boru/profil kesme işlevini tam olarak karşılamaktadır.
@@ -1147,7 +1543,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 21. [SOLIDWORKS: Improving Assembly Performance with Simplified Components](https://hawkridgesys.com/blog/solidworks-improving-assembly-performance-simplified-components)
+### 42. [SOLIDWORKS: Improving Assembly Performance with Simplified Components](https://hawkridgesys.com/blog/solidworks-improving-assembly-performance-simplified-components)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, metal kesme işlemlerinde kullanılan gönye testere (miter saw) mekanizmasının detaylı bir CAD modelini göstermektedir ve belirtilen atölye tipi kesme makinesi gereksinimlerini karşılayan teknik bir tasarımdır.
@@ -1158,7 +1554,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 22. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/quick-release-vice-type-2-1)
+### 43. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/quick-release-vice-type-2-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü 2, boru ve profil kesme makinelerinde iş parçasını sabitlemek için kullanılan mekanik mengene sisteminin CAD modelini göstermektedir.
@@ -1169,7 +1565,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 23. [3d metal cutter in AutoCAD | CAD download (924.49 KB) | Bibliocad](https://www.bibliocad.com/en/library/3d-metal-cutter_93646/)
+### 44. [3d metal cutter in AutoCAD | CAD download (924.49 KB) | Bibliocad](https://www.bibliocad.com/en/library/3d-metal-cutter_93646/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, hedeflenen atölye tipi boru ve profil kesme makinesinin mekanik yapısını (mafsallı kesim kolu, koruma muhafazası ve sabit taban) temsil eden detaylı bir CAD modelidir.
@@ -1180,7 +1576,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 24. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/aluminium-cutting-machine-1)
+### 45. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/aluminium-cutting-machine-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Aday görsel, istenen boru ve profil kesme makinesinin temel tabla, gövde yapısı ve kesim hattı mekanizmasını gösteren teknik bir CAD tasarımıdır.
@@ -1191,7 +1587,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 25. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/cutting-machine-35)
+### 46. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/cutting-machine-35)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, belirtilen endüstriyel boru ve profil kesme makinesinin mekanik aksamlarını ve şasi yapısını detaylandıran bir CAD tasarım modelidir.
@@ -1202,7 +1598,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 26. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/vise-101)
+### 47. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/vise-101)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki parça, boru ve profil kesme makinelerinde kullanılan mekanik bir mengene düzeneğidir ve talep edilen sabitleme mekanizması gereksinimi ile uyumludur.
@@ -1213,7 +1609,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 27. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/machine-vise-28)
+### 48. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/machine-vise-28)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme makinelerinde kullanılan mengene mekanizmasının teknik CAD patlatılmış görünümüdür ve talep edilen sabitleme düzeneğiyle uyumludur.
@@ -1224,7 +1620,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 28. [MACHINIST VISE ASSEMBLY - download free 3D model by Shivam Tiwari - Cad ...](https://www.cadcrowd.com/3d-models/machinist-vise-assembly)
+### 49. [MACHINIST VISE ASSEMBLY - download free 3D model by Shivam Tiwari - Cad ...](https://www.cadcrowd.com/3d-models/machinist-vise-assembly)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, atölye tipi boru kesme makinelerinde kullanılan mekanik mengene sisteminin teknik montaj ve CAD modelini başarıyla temsil etmektedir.
@@ -1235,7 +1631,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 29. [Free STL file Foredom Flex shaft 30 cutoff saw 🪚 (STEP)・Template to ...](https://cults3d.com/en/3d-model/tool/foredom-flex-shaft-30-cutoff-saw/makes)
+### 50. [Free STL file Foredom Flex shaft 30 cutoff saw 🪚 (STEP)・Template to ...](https://cults3d.com/en/3d-model/tool/foredom-flex-shaft-30-cutoff-saw/makes)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, belirtilen atölye tipi boru ve profil kesme makinesinin temel çalışma prensibini ve kesici uç mekanizmasını gösteren bir CAD tasarımıdır.
@@ -1246,7 +1642,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 30. [3D Printable Clamping Vise by Rogerio Chaves Gattis](https://www.myminifactory.com/object/3d-print-clamping-vise-73259)
+### 51. [3D Printable Clamping Vise by Rogerio Chaves Gattis](https://www.myminifactory.com/object/3d-print-clamping-vise-73259)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki parçalar, boru ve profil kesme makinelerinde kullanılan mengene sıkıştırma mekanizmasının 3D yazıcı ile üretilmiş prototip bileşenleridir ve bu tür makinelerin temel işlevini yerine getirmek için kullanılabilir.
@@ -1257,7 +1653,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 31. [Tools & Spare Parts STL Download - Multiangle Vise Clampby xhobby1](https://www.crealitycloud.com/model-detail/multiangle-vise-clamp)
+### 52. [Tools & Spare Parts STL Download - Multiangle Vise Clampby xhobby1](https://www.crealitycloud.com/model-detail/multiangle-vise-clamp)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, boru ve profil kesme makinelerinde kullanılan mengene mekanizmasının SolidWorks ortamında hazırlanmış teknik CAD modelini temsil etmektedir.
@@ -1268,7 +1664,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 32. [vise clamp 3D model | CGTrader](https://www.cgtrader.com/3d-models/industrial/tool/vise-clamp)
+### 53. [vise clamp 3D model | CGTrader](https://www.cgtrader.com/3d-models/industrial/tool/vise-clamp)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel 2, boru ve profil kesme makinelerinde kullanılan mekanik mengene sisteminin 3D CAD modelidir ve talep edilen sabitleme fonksiyonu ile uyumludur.
@@ -1279,7 +1675,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 33. [🎛️ 3D CAD Model Numerical Control Pipe Bending Machine for Precision ...](https://cults3d.com/en/3d-model/tool/3d-cad-model-numerical-control-pipe-bending-machine-for-precision-tubular-fabric)
+### 54. [🎛️ 3D CAD Model Numerical Control Pipe Bending Machine for Precision ...](https://cults3d.com/en/3d-model/tool/3d-cad-model-numerical-control-pipe-bending-machine-for-precision-tubular-fabric)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel tipte bir boru işleme ve kesme hattının teknik CAD modelini içermektedir ve talep edilen hassas profil kesme sistemi gereksinimlerini karşılamaktadır.
@@ -1290,7 +1686,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 34. [45 Degree Double Head Saw Aluminum Profile Cutting Machine (Already In ...](https://engineeringdl.com/project/45-degree-double-head-saw-aluminum-profile-cutting-machine-already-in-production-solidworks/)
+### 55. [45 Degree Double Head Saw Aluminum Profile Cutting Machine (Already In ...](https://engineeringdl.com/project/45-degree-double-head-saw-aluminum-profile-cutting-machine-already-in-production-solidworks/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, atölye tipi endüstriyel boru ve profil kesme makinesinin detaylı bir CAD modelini göstermektedir ve belirtilen teknik gereksinimlerle tam uyumludur.
@@ -1301,7 +1697,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 35. [Automatic Saw Model SolidWorks - EngineeringDL | Free Mechanical 3D ...](https://engineeringdl.com/project/automatic-saw-model-solidworks/)
+### 56. [Automatic Saw Model SolidWorks - EngineeringDL | Free Mechanical 3D ...](https://engineeringdl.com/project/automatic-saw-model-solidworks/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen boru ve profil kesme makinesi kriterlerine (mengene, mafsallı kesim mekanizması ve soğutma sistemi) tam uyum sağlayan profesyonel bir CAD modelidir.
@@ -1312,7 +1708,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 36. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/saw-automatic-1)
+### 57. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/saw-automatic-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, atölye tipi boru ve profil kesme makinesinin mekanik tasarımını içeren detaylı bir CAD modelidir ve belirtilen teknik gereksinimleri karşılamaktadır.
@@ -1323,7 +1719,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 37. [CNC Machining Al6061 Compound Miter Saw Base Assembly Part - FacFox](https://facfox.com/case/mechanics-case/cnc-machining-al6061-compound-miter-saw-base-assembly-part/)
+### 58. [CNC Machining Al6061 Compound Miter Saw Base Assembly Part - FacFox](https://facfox.com/case/mechanics-case/cnc-machining-al6061-compound-miter-saw-base-assembly-part/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2'deki parça, boru ve profil kesme makinelerinde kullanılan hassas gönyeli kesim mekanizmasının temel döküm gövdesini temsil eden teknik bir bileşendir.
@@ -1334,7 +1730,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 38. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/cylindrical-wood-cutting-saw-module-1)
+### 59. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/cylindrical-wood-cutting-saw-module-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, belirtilen boru ve profil kesme makinelerinde kullanılan motor-testere tahrik ünitesinin detaylı bir CAD tasarımıdır.
@@ -1345,7 +1741,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 39. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/precision-saw)
+### 60. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/precision-saw)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, istenen teknik gereksinimlere uygun bir açılı manuel testere mekanizmasının 3D CAD modelidir.
@@ -1356,7 +1752,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 40. [Tube Notcher Plans for Hole Saw | DXF PDF Files | Pipe Notching Tool ...](https://www.etsy.com/listing/4305150614/tube-notcher-plans-for-hole-saw-dxf-pdf)
+### 61. [Tube Notcher Plans for Hole Saw | DXF PDF Files | Pipe Notching Tool ...](https://www.etsy.com/listing/4305150614/tube-notcher-plans-for-hole-saw-dxf-pdf)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü 2, boru ve profillerin birleştirilmesi için açılı delik açma (notcher) mekanizmasına ait dijital tasarım ve imalat varyasyonunu göstermektedir.
@@ -1367,7 +1763,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 41. [Professional Metal Band Saw Plans | 220mm Capacity | DXF & PDF Files ...](https://www.etsy.com/listing/4305297864/professional-metal-band-saw-plans-220mm)
+### 62. [Professional Metal Band Saw Plans | 220mm Capacity | DXF & PDF Files ...](https://www.etsy.com/listing/4305297864/professional-metal-band-saw-plans-220mm)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** Görüntüdeki aday, atölye tipi şerit testere tabanlı boru ve profil kesme makinesi olup mafsal mekanizması, mengene ve dijital plan (PDF/DXF) indirme özellikleriyle gereksinimleri tam olarak karşılamaktadır.
@@ -1378,7 +1774,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 42. [Automatic Aluminium Profile Miter Saw CNC Double Head Cutting Sawing ...](https://ranling-intelligent.en.made-in-china.com/product/SmFphcQPsWRx/China-Automatic-Aluminium-Profile-Miter-Saw-CNC-Double-Head-Cutting-Sawing-Machine.html)
+### 63. [Automatic Aluminium Profile Miter Saw CNC Double Head Cutting Sawing ...](https://ranling-intelligent.en.made-in-china.com/product/SmFphcQPsWRx/China-Automatic-Aluminium-Profile-Miter-Saw-CNC-Double-Head-Cutting-Sawing-Machine.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntüdeki endüstriyel çift kafa kesim makinesi, boru ve profil işleme gereksinimlerini karşılayan, mengene ve mafsal mekanizmalarına sahip tam donanımlı bir sistemdir.
@@ -1389,7 +1785,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 43. [CNC-550*4200 Automatic Windows and Doors Frame Cut Double Head Miter ...](https://ranling-intelligent.en.made-in-china.com/product/KxdrugsSfkYv/China-CNC-550-4200-Automatic-Windows-and-Doors-Frame-Cut-Double-Head-Miter-Saw-Aluminum-Profile-Cutting-Machine.html)
+### 64. [CNC-550*4200 Automatic Windows and Doors Frame Cut Double Head Miter ...](https://ranling-intelligent.en.made-in-china.com/product/KxdrugsSfkYv/China-CNC-550-4200-Automatic-Windows-and-Doors-Frame-Cut-Double-Head-Miter-Saw-Aluminum-Profile-Cutting-Machine.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki endüstriyel çift kafa kesme makinesi, boru ve profil kesme için pnömatik mengene ve mafsallı testere sistemine sahip olup gereksinimleri karşılamaktadır.
@@ -1400,7 +1796,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 44. [90 Degree 45 Degree Double Head Aluminum Profile Cutting Machine ...](https://kovimachine.en.made-in-china.com/product/onjUbpYxVRrV/China-90-Degree-45-Degree-Double-Head-Aluminum-Profile-Cutting-Machine-Cutting-Machine-with-Feeding-Rack-Digital-Indicator.html)
+### 65. [90 Degree 45 Degree Double Head Aluminum Profile Cutting Machine ...](https://kovimachine.en.made-in-china.com/product/onjUbpYxVRrV/China-90-Degree-45-Degree-Double-Head-Aluminum-Profile-Cutting-Machine-Cutting-Machine-with-Feeding-Rack-Digital-Indicator.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Aday görsel, boru ve profil kesme makinesi kriterlerini, pnömatik mengene ve açılı kesim özellikleriyle tam olarak karşılamaktadır.
@@ -1411,7 +1807,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 45. [Homemade mite rsaw](https://woodgears.ca/reader/pekka/mitersaw.html)
+### 66. [Homemade mite rsaw](https://woodgears.ca/reader/pekka/mitersaw.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, istenilen atölye tipi boru ve profil kesme makinesinin temel çalışma prensiplerini (motor, kayış-kasnak aktarımı, mafsal mekanizması ve kesici disk) içeren bir CAD tasarımıdır.
@@ -1422,7 +1818,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 46. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/braced-swing-arm-assembly-1)
+### 67. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/braced-swing-arm-assembly-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, endüstriyel tip boru ve profil kesme makinelerinin temelini oluşturan mafsallı motor-testere bağlantı mekanizmasının teknik bir CAD modelidir.
@@ -1433,7 +1829,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 47. [Precision Aluminum Cutting Machine Drawing: Free Download! - MechStream](https://www.mechstream.com/aluminum-cutting-machine-drawing/)
+### 68. [Precision Aluminum Cutting Machine Drawing: Free Download! - MechStream](https://www.mechstream.com/aluminum-cutting-machine-drawing/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel tip bir boru ve profil kesme makinesinin detaylı 3D CAD modelini göstermekte olup, talep edilen konveyör ve kesim mekanizması yapısı ile örtüşmektedir.
@@ -1444,7 +1840,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 48. [Mitre Saw Blade Concept Draw Miter Engineering Vector, Draw, Miter ...](https://pngtree.com/freepng/mitre-saw-blade-concept-draw-miter-engineering-vector_10085278.html)
+### 69. [Mitre Saw Blade Concept Draw Miter Engineering Vector, Draw, Miter ...](https://pngtree.com/freepng/mitre-saw-blade-concept-draw-miter-engineering-vector_10085278.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, hedeflenen atölye tipi boru ve profil kesme makinesinin mafsal mekanizmasına ve testere yapısına sahip teknik bir CAD modelini temsil etmektedir.
@@ -1455,7 +1851,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 49. [3D design chop saw - Tinkercad](https://www.tinkercad.com/things/gojEjQePyvd-chop-saw)
+### 70. [3D design chop saw - Tinkercad](https://www.tinkercad.com/things/gojEjQePyvd-chop-saw)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseldeki CAD modeli, talep edilen boru ve profil kesme makinesinin temel mafsal mekanizmasını, mengene alanı ve kesici ünite tasarımıyla doğru bir şekilde temsil etmektedir.
@@ -1466,7 +1862,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 50. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/complete-saw)
+### 71. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/complete-saw)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntülenen CAD modeli, endüstriyel bir boru ve profil kesme makinesinin temel mekanik bileşenlerini, mengene ve kesim ekseni düzeneklerini detaylı bir şekilde temsil etmektedir.
@@ -1477,7 +1873,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 51. [Chop saw 3D Model $6 - .3ds .dae .dwg .dxf .fbx .unknown .obj .skp .wrl ...](https://free3d.com/3d-model/chop-saw-3586.html)
+### 72. [Chop saw 3D Model $6 - .3ds .dae .dwg .dxf .fbx .unknown .obj .skp .wrl ...](https://free3d.com/3d-model/chop-saw-3586.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen boru ve profil kesme makinesinin mafsal mekanizması, testere siperi ve gövde yapısını gösteren net bir teknik CAD modelidir.
@@ -1488,7 +1884,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 52. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/mechanical-vise-5)
+### 73. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/mechanical-vise-5)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntülenen parça, boru ve profil kesme makinelerinde kullanılan temel bir bileşen olan mengene mekanizmasının CAD modelidir ve belirtilen gereksinimlerle doğrudan uyumludur.
@@ -1499,7 +1895,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 53. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/gearbox-74)
+### 74. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/gearbox-74)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, boru kesme makinelerinde kullanılan şanzıman veya testere başlığı hareket mekanizmasının detaylı bir CAD modelini temsil etmektedir.
@@ -1510,7 +1906,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 54. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/machine-vise-31)
+### 75. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/machine-vise-31)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, boru ve profil kesme makinelerinin temel bileşeni olan mengene ve sabitleme mekanizmasının bir CAD tasarımını temsil etmektedir.
@@ -1521,7 +1917,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 55. [Mitre Saw Blade Concept Incline Engineering Drawing Miter Vector ...](https://pngtree.com/freepng/mitre-saw-blade-concept-incline-engineering-drawing-miter-vector_10085280.html)
+### 76. [Mitre Saw Blade Concept Incline Engineering Drawing Miter Vector ...](https://pngtree.com/freepng/mitre-saw-blade-concept-incline-engineering-drawing-miter-vector_10085280.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, istenen boru ve profil kesme makinesinin mafsal ve açılı kesim mekanizmalarını net bir şekilde gösteren bir CAD modelidir.
@@ -1532,7 +1928,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 56. [Precision Miter Saw Drawing: Free Download! - MechStream](https://www.mechstream.com/miter-saw-drawing/)
+### 77. [Precision Miter Saw Drawing: Free Download! - MechStream](https://www.mechstream.com/miter-saw-drawing/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Aday görsel, istenen boru ve profil kesme makinesi kriterlerine tam olarak uyan açılı kesim ve mafsal mekanizmasına sahip bir CAD modelidir.
@@ -1543,7 +1939,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 57. [Homemade mite rsaw](https://woodgears.ca/reader/pekka/mitersaw.html?epik=dj0yJnU9LVktN0JvNER1eTRBRkxQR0pydEE5RnZQY190SkI1akcmcD0wJm49cWg3b0w2bUN1dFJvck9qRjc3SXBQUSZ0PUFBQUFBR0FXUEpz)
+### 78. [Homemade mite rsaw](https://woodgears.ca/reader/pekka/mitersaw.html?epik=dj0yJnU9LVktN0JvNER1eTRBRkxQR0pydEE5RnZQY190SkI1akcmcD0wJm49cWg3b0w2bUN1dFJvck9qRjc3SXBQUSZ0PUFBQUFBR0FXUEpz)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, belirtilen atölye tipi boru ve profil kesme makinesinin temel çalışma prensibini (motor, kayış-kasnak aktarımı ve mafsallı kesme mekanizması) içeren fonksiyonel bir CAD tasarımını temsil etmektedir.
@@ -1554,7 +1950,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 58. [Cold Saw/V1 Design Files/Vise Assembly - Open Source Ecology](https://wiki.opensourceecology.org/wiki/Cold_Saw/V1_Design_Files/Vise_Assembly)
+### 79. [Cold Saw/V1 Design Files/Vise Assembly - Open Source Ecology](https://wiki.opensourceecology.org/wiki/Cold_Saw/V1_Design_Files/Vise_Assembly)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseldeki CAD modeli, boru ve profil kesme makinelerinde iş parçasını sabitlemek için kullanılan mekanik mengene sistemini temsil etmektedir.
@@ -1565,7 +1961,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 59. [Cold Saw/Vise - Open Source Ecology](https://wiki.opensourceecology.org/wiki/Cold_Saw/Vise)
+### 80. [Cold Saw/Vise - Open Source Ecology](https://wiki.opensourceecology.org/wiki/Cold_Saw/Vise)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, boru ve profil kesme makinelerinde iş parçasını sabitlemek için kullanılan mengene mekanizmasının bir parçası olan hassas bir CAD montaj çizimidir.
@@ -1576,7 +1972,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 60. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/diy-vise-2)
+### 81. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/diy-vise-2)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, boru ve profil kesme makinelerinde kullanılan mengene sabitleme mekanizmasının teknik CAD çizimidir ve belirtilen atölye tipi hassas kesim ihtiyacıyla teknik olarak örtüşmektedir.
@@ -1587,7 +1983,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 61. [Technical Drawing Clamping Device Construction Project Stock Vector ...](https://www.shutterstock.com/image-vector/technical-drawing-clamping-device-construction-project-402209827)
+### 82. [Technical Drawing Clamping Device Construction Project Stock Vector ...](https://www.shutterstock.com/image-vector/technical-drawing-clamping-device-construction-project-402209827)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel tip bir boru ve profil işleme makinesinin teknik çizimini/CAD modelini yansıtmaktadır ve mekanik gereksinimlerle uyumludur.
@@ -1598,7 +1994,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 62. [Mini Bench Saw Machine Mechanical Project Kit](https://nevonprojects.com/mini-bench-saw-machine-project/)
+### 83. [Mini Bench Saw Machine Mechanical Project Kit](https://nevonprojects.com/mini-bench-saw-machine-project/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, istenen boru ve profil kesme makinesinin temel mekanik prensiplerini (mafsallı kol, testere ve sabitleme düzeneği) temsil eden basit bir CAD tasarımını göstermektedir.
@@ -1609,7 +2005,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 63. [Allied High Tech Products - PowerCut 10x™ Abrasive Cut off Saw](https://www.alliedhightech.com/Equipment/powercut-10-abrasive-cut-off-saw)
+### 84. [Allied High Tech Products - PowerCut 10x™ Abrasive Cut off Saw](https://www.alliedhightech.com/Equipment/powercut-10-abrasive-cut-off-saw)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, atölye tipi hassas boru kesme makinesinin mengene mekanizmasını ve kesici disk detaylarını içeren, endüstriyel standartlara uygun bir ürün görüntüsüdür.
@@ -1620,7 +2016,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 64. [Cold Saw/V1 Design Rationale/Hold System/Vise - Open Source Ecology](https://wiki.opensourceecology.org/wiki/Cold_Saw/V1_Design_Rationale/Hold_System/Vise)
+### 85. [Cold Saw/V1 Design Rationale/Hold System/Vise - Open Source Ecology](https://wiki.opensourceecology.org/wiki/Cold_Saw/V1_Design_Rationale/Hold_System/Vise)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü, boru ve profil kesme makinesi için tasarlanmış özel bir mengene mekanizmasının CAD modelini göstermektedir.
@@ -1631,7 +2027,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 65. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/circular-pipe-cut-machine-1)
+### 86. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/circular-pipe-cut-machine-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, boru ve profil üzerinde hassas delme/kesme işlemi yapmaya yarayan mengene destekli bir mekanizmayı temsil eden 3D CAD modelidir.
@@ -1642,7 +2038,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 66. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/haus-pipe-cutting-spm-machine-1)
+### 87. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/haus-pipe-cutting-spm-machine-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntülenen CAD modeli, endüstriyel bir boru ve profil kesme makinesinin temel mekanik bileşenlerini (motor, redüktör, mengene sistemi ve gövde) teknik gereksinimlere uygun şekilde yansıtmaktadır.
@@ -1653,7 +2049,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 67. [Automatic Pipe Cutting Machine 3D model | CGTrader](https://www.cgtrader.com/3d-models/industrial/industrial-machine/automatic-pipe-cutting-machine-38a526c1-4a3c-4f85-b69a-2db0bf8ee152)
+### 88. [Automatic Pipe Cutting Machine 3D model | CGTrader](https://www.cgtrader.com/3d-models/industrial/industrial-machine/automatic-pipe-cutting-machine-38a526c1-4a3c-4f85-b69a-2db0bf8ee152)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntü, endüstriyel boru ve profil kesme makinesine ait detaylı bir CAD modelini ve çalışma mekanizmasını tam olarak göstermektedir.
@@ -1664,7 +2060,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 68. [Mitre Saw Blade Concept Engineering Drawing Precision Technology Vector ...](https://pngtree.com/freepng/mitre-saw-blade-concept-engineering-drawing-precision-technology-vector_10084969.html)
+### 89. [Mitre Saw Blade Concept Engineering Drawing Precision Technology Vector ...](https://pngtree.com/freepng/mitre-saw-blade-concept-engineering-drawing-precision-technology-vector_10084969.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, hedeflenen boru ve profil kesme makinesinin mafsal mekanizmasına, motor gövdesine ve tabla yapısına sahip teknik bir CAD çizimidir.
@@ -1675,7 +2071,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 69. [Miter Saw Station Plans](https://shop.thehandymansdaughter.com/product/miter-saw-station/)
+### 90. [Miter Saw Station Plans](https://shop.thehandymansdaughter.com/product/miter-saw-station/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, atölye tipi gönye kesme testeresi (miter saw) ile oluşturulmuş, iş parçası sabitleme ve ölçülendirme özelliklerine sahip bir kesme istasyonu tasarımıdır.
@@ -1686,7 +2082,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 70. [Cutting Machine SolidWorks - EngineeringDL | Free Mechanical 3D Models ...](https://engineeringdl.com/project/cutting-machine-solidworks/)
+### 91. [Cutting Machine SolidWorks - EngineeringDL | Free Mechanical 3D Models ...](https://engineeringdl.com/project/cutting-machine-solidworks/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme makinesinin mengene ve kızak mekanizmasını gösteren eksiksiz bir CAD modelidir.
@@ -1697,7 +2093,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 71. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/cutting-machine-29)
+### 92. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/cutting-machine-29)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, belirtilen atölye tipi boru ve profil kesme makinesi gereksinimlerini karşılayan bir soğuk kesim testere mekanizmasının 3D CAD modelini temsil etmektedir.
@@ -1708,7 +2104,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 72. [Progress on Miter Saw - SketchUp - SketchUp Community](https://forums.sketchup.com/t/progress-on-miter-saw/217029)
+### 93. [Progress on Miter Saw - SketchUp - SketchUp Community](https://forums.sketchup.com/t/progress-on-miter-saw/217029)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görseldeki CAD modeli, menteşeli motor/testere mekanizması ve gövde yapısı ile atölye tipi boru ve profil kesme makinesi gereksinimlerini tam olarak karşılayan bir teknik tasarımdır.
@@ -1719,7 +2115,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 73. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/39086)
+### 94. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/39086)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, istenen boru ve profil kesme makinesinin temel mekanik tasarımını, mengene ve mafsallı kesim sistemini içeren üç boyutlu bir CAD modelidir.
@@ -1730,7 +2126,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 74. [Dynamic Performance Optimization of Circular Sawing Machine Gearbox](https://www.mdpi.com/2076-3417/9/20/4458)
+### 95. [Dynamic Performance Optimization of Circular Sawing Machine Gearbox](https://www.mdpi.com/2076-3417/9/20/4458)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** İkinci görsel, boru ve profil kesme makinesine ait dişli kutusu, testere ve besleme yönünü gösteren detaylı bir CAD modelidir.
@@ -1741,7 +2137,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 75. [Miter Saw Drawing at Isla Poole blog](https://storage.googleapis.com/ddeeubwzqdrmye/miter-saw-drawing.html)
+### 96. [Miter Saw Drawing at Isla Poole blog](https://storage.googleapis.com/ddeeubwzqdrmye/miter-saw-drawing.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, endüstriyel tip bir soğuk testere veya profil kesme makinesine ait detaylı bir CAD modelini temsil etmektedir.
@@ -1752,7 +2148,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 76. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/centre-clamping-devices-1)
+### 97. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/centre-clamping-devices-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, boru ve profil kesme makinelerinde kullanılan temel mengene sabitleme mekanizmasının detaylı bir CAD modelidir.
@@ -1763,7 +2159,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 77. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/clamping-mechanism-16)
+### 98. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/clamping-mechanism-16)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, boru ve profil kesme makinelerinde kullanılan temel mengene sabitleme mekanizmasının CAD modelini temsil etmektedir.
@@ -1774,7 +2170,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 78. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/clamping-mechanism-13)
+### 99. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/clamping-mechanism-13)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki parça, boru ve profil kesme makinelerinde iş parçasını sabitlemek için kullanılan mekanik mengene sisteminin teknik bir bileşenidir.
@@ -1785,7 +2181,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 79. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/clamping-mechanism-18)
+### 100. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/clamping-mechanism-18)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, boru ve profil kesme makinelerinde kullanılan mekanik mengene sisteminin teknik bir CAD tasarımını temsil etmektedir.
@@ -1796,7 +2192,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 80. [Exploded view | PPTX | Drawing and Sketching | Arts and Crafts](https://www.slideshare.net/slideshow/exploded-view-113456738/113456738)
+### 101. [Exploded view | PPTX | Drawing and Sketching | Arts and Crafts](https://www.slideshare.net/slideshow/exploded-view-113456738/113456738)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, boru ve profil kesme makinelerinde kullanılan mengene mekanizmasının teknik montaj resmidir; makinenin sadece bir alt bileşenini detaylandırmaktadır.
@@ -1807,7 +2203,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 81. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/machine-vise-assembly-1)
+### 102. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/machine-vise-assembly-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntü, boru ve profil kesme makinelerinde kullanılan temel bir bileşen olan mengene sabitleme mekanizmasının bir CAD modelidir.
@@ -1818,7 +2214,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 82. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/vice-assembly-1)
+### 103. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/vice-assembly-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel 2, boru ve profil kesme makinelerinde kullanılan temel bir mengene sabitleme mekanizmasının CAD modelini temsil etmektedir.
@@ -1829,7 +2225,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 83. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/saw-42)
+### 104. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/saw-42)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görüntülenen CAD modeli, endüstriyel bir şerit testere mekanizmasını temsil etmekte olup boru ve profil kesme gereksinimleri ile uyumludur.
@@ -1840,7 +2236,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 84. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/automatic-cutting-machine-1)
+### 105. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/automatic-cutting-machine-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, boru ve profil işleme için kullanılan bir mekanizmanın 3D tasarımını göstermekte olup, gövde şasisi, iletim mekanizmaları ve yapısal gereksinimleri karşılayan teknik bir modeldir.
@@ -1851,7 +2247,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 85. [Best Way to Cut Steel Pipes Square Tubing Cutter Small Cold Saw Machine ...](https://beyongmachine.en.made-in-china.com/product/hBgJRqobXkUW/China-Best-Way-to-Cut-Steel-Pipes-Square-Tubing-Cutter-Small-Cold-Saw-Machine.html)
+### 106. [Best Way to Cut Steel Pipes Square Tubing Cutter Small Cold Saw Machine ...](https://beyongmachine.en.made-in-china.com/product/hBgJRqobXkUW/China-Best-Way-to-Cut-Steel-Pipes-Square-Tubing-Cutter-Small-Cold-Saw-Machine.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görüntüdeki makine, mengene mekanizması, mafsal sistemi ve açılı kesim özellikleriyle tam bir endüstriyel boru ve profil kesme makinesidir.
@@ -1862,7 +2258,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 86. [Home - Production Saw and Machine](https://productionsaw.com/)
+### 107. [Home - Production Saw and Machine](https://productionsaw.com/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görüntü, endüstriyel standartlara uygun, dişli testere bıçağına ve malzeme besleme/sabitleme mekanizmasına sahip bir boru ve profil kesme makinesini göstermektedir.
@@ -1873,7 +2269,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 87. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/vise-press-2)
+### 108. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/vise-press-2)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki parça, boru ve profil kesme makinelerinde kullanılan mekanik bir mengene (vices) sistemi olduğu için hedeflenen makinenin kritik bir alt bileşenidir.
@@ -1884,7 +2280,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 88. [Professional Dry Cut Metal Saw Plans | Cold Saw Technology | DXF & PDF ...](https://www.etsy.com/listing/4305310618/professional-dry-cut-metal-saw-plans)
+### 109. [Professional Dry Cut Metal Saw Plans | Cold Saw Technology | DXF & PDF ...](https://www.etsy.com/listing/4305310618/professional-dry-cut-metal-saw-plans)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, atölye tipi boru ve profil kesme makinesinin imalatına yönelik teknik çizim ve CAD model dosyalarını içeren bir dijital içerik sunmaktadır.
@@ -1895,7 +2291,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 89. [Cold Saw - Open Source Ecology](https://wiki.opensourceecology.org/wiki/Cold_Saw)
+### 110. [Cold Saw - Open Source Ecology](https://wiki.opensourceecology.org/wiki/Cold_Saw)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen mengene sabitleme, mafsal mekanizması ve dairesel testere özelliklerine sahip bir boru ve profil kesme makinesinin temel CAD modelini temsil etmektedir.
@@ -1906,7 +2302,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 90. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/compound-miter-saw-1)
+### 111. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/compound-miter-saw-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, talep edilen atölye tipi hassas boru ve profil kesme makinesinin mafsal mekanizmasına, mengene yapısına ve açı ayarlı tablasına sahip bir CAD modelidir.
@@ -1917,7 +2313,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 91. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/miter-saw-1/details?folder_id=2716827)
+### 112. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/miter-saw-1/details?folder_id=2716827)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, atölye tipi bir gönye testere mekanizmasının 3D CAD modelini içermekte olup, boru ve profil kesme gereksinimlerini teknik olarak karşılayan bir yapıdır.
@@ -1928,7 +2324,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 92. [Miter Saw | 3DMecWorks](https://www.3dmecworks.net/items/miter-saw/3791)
+### 113. [Miter Saw | 3DMecWorks](https://www.3dmecworks.net/items/miter-saw/3791)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, belirtilen endüstriyel standartlara uygun, hassas kesim yapabilen bir gönye testere (miter saw) mekanizmasının detaylı CAD modelini içermektedir.
@@ -1939,7 +2335,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 93. [Solidworks Technical Tutorial Miter saw project - YouTube](https://www.youtube.com/watch?v=mfsFhX4DRW8)
+### 114. [Solidworks Technical Tutorial Miter saw project - YouTube](https://www.youtube.com/watch?v=mfsFhX4DRW8)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen boru ve profil kesme makinesi kriterlerine uygun, mafsallı mekanizmaya sahip bir gönye kesme makinesinin CAD modelidir.
@@ -1950,7 +2346,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 94. [Cut off saw 3D model | CGTrader](https://www.cgtrader.com/3d-models/industrial/tool/cut-off-saw)
+### 115. [Cut off saw 3D model | CGTrader](https://www.cgtrader.com/3d-models/industrial/tool/cut-off-saw)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** Görsel, endüstriyel tip bir metal kesme makinesinin 3D CAD modelini temsil etmekte olup, istenen boru ve profil kesme mekanizması ile tam uyumludur.
@@ -1961,7 +2357,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 95. [Metal Cutting Saw 3D model - Download Tools on 3DModels.org](https://3dmodels.org/3d-models/metal-cutting-saw/)
+### 116. [Metal Cutting Saw 3D model - Download Tools on 3DModels.org](https://3dmodels.org/3d-models/metal-cutting-saw/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen boru ve profil kesme makinesinin temel mekanik bileşenlerini içeren detaylı bir CAD modelidir.
@@ -1972,7 +2368,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 96. [Metal Cut Saw Obj](https://www.turbosquid.com/3d-models/metal-cut-saw-obj/573429)
+### 117. [Metal Cut Saw Obj](https://www.turbosquid.com/3d-models/metal-cut-saw-obj/573429)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** Görsel, talep edilen atölye tipi boru ve profil kesme makinesinin detaylı bir 3D CAD modelidir ve mengene mekanizması ile kesici kafa yapısı teknik gereksinimlerle tam uyumludur.
@@ -1983,7 +2379,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 97. [CNC Plasma Machines: Bend-Tech Tube and Pipe Cutters](https://www.bend-tech.com/bend-tech-dragon/)
+### 118. [CNC Plasma Machines: Bend-Tech Tube and Pipe Cutters](https://www.bend-tech.com/bend-tech-dragon/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Image 2 is a high-fidelity CAD render of the specific industrial pipe and profile cutting machine referenced by the descriptive text in Image 1.
@@ -1994,7 +2390,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 98. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/pipe-cutter-virax)
+### 119. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/pipe-cutter-virax)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** The reference implies a device for cutting pipes and profiles, and the CAD model is a standard manual pipe cutter mechanism that serves the same functional purpose.
@@ -2005,7 +2401,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 99. [Version 10 Pipe Cutting CAD/CAM/CNC for Round Pipe, with Rotary Support ...](https://www.flashcutcnc.com/product/software/flashcut-cad-cam-cnc-for-round-pipe-v10-add-on/)
+### 120. [Version 10 Pipe Cutting CAD/CAM/CNC for Round Pipe, with Rotary Support ...](https://www.flashcutcnc.com/product/software/flashcut-cad-cam-cnc-for-round-pipe-v10-add-on/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image displays specialized CAD/CAM software used for programming pipe and profile cutting machines, which is directly relevant to the reference subject.
@@ -2016,7 +2412,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 100. [5 Essential Answers to Your Pipe Profile Cutting Machine Questions: The ...](https://www.qgweld.com/5-essential-answers-to-your-pipe-profile-cutting-machine-questions-the-2025-gui/)
+### 121. [5 Essential Answers to Your Pipe Profile Cutting Machine Questions: The ...](https://www.qgweld.com/5-essential-answers-to-your-pipe-profile-cutting-machine-questions-the-2025-gui/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (exact_match)
 - **AI Teknik İncelemesi:** The reference image contains text referencing an industrial pipe and profile machine, and the candidate image provides a high-fidelity 3D technical illustration of exactly such a machine.
@@ -2027,7 +2423,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 101. [CNC Plasma Large Diameter Pipe Cutter Beveling Machines and Industrial ...](https://www.watts-specialties.com/watts-pipe-cutting-beveling-machines.php)
+### 122. [CNC Plasma Large Diameter Pipe Cutter Beveling Machines and Industrial ...](https://www.watts-specialties.com/watts-pipe-cutting-beveling-machines.php)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** The candidate image depicts an industrial pipe and profile cutting machine, which directly corresponds to the reference product category.
@@ -2038,7 +2434,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 102. [🧞♂️ industrial 3D model Pipe cutting machine・ 3D File for ・Cults](https://cults3d.com/en/3d-model/tool/industrial-3d-model-pipe-cutting-machine-automaticmachinepro)
+### 123. [🧞♂️ industrial 3D model Pipe cutting machine・ 3D File for ・Cults](https://cults3d.com/en/3d-model/tool/industrial-3d-model-pipe-cutting-machine-automaticmachinepro)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image displays a detailed 3D CAD model of an automated industrial machine mechanism consistent with the structural components of pipe and profile processing equipment.
@@ -2049,7 +2445,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 103. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/4-axis-side-cutting-machine-1)
+### 124. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/4-axis-side-cutting-machine-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image provides a high-fidelity 3D CAD representation of the industrial pipe and profile processing equipment described in the reference text.
@@ -2060,7 +2456,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 104. [CNC pipe cutting machine 46529910 Vector Art at Vecteezy](https://www.vecteezy.com/vector-art/46529910-cnc-pipe-cutting-machine)
+### 125. [CNC pipe cutting machine 46529910 Vector Art at Vecteezy](https://www.vecteezy.com/vector-art/46529910-cnc-pipe-cutting-machine)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image displays a highly detailed CAD model of an industrial CNC pipe/profile cutting machine, matching the technical description of the reference object.
@@ -2071,7 +2467,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 105. [Zenith Electric CNC Pipe Profile Cutting Machine, 220 V, Automation ...](https://www.indiamart.com/proddetail/cnc-pipe-profile-cutting-machine-2853565481348.html)
+### 126. [Zenith Electric CNC Pipe Profile Cutting Machine, 220 V, Automation ...](https://www.indiamart.com/proddetail/cnc-pipe-profile-cutting-machine-2853565481348.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** The candidate image is a clear, professional visual representation of a CNC pipe and profile cutting machine, which matches the descriptive context provided in the reference image.
@@ -2082,7 +2478,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 106. [Xg-300j Pipe CNC Profiling Shape Cutting Machine - CNC and CNC Flame Cutter](https://huawei-sh.en.made-in-china.com/product/MKdmAFuGAZca/China-Xg-300j-Pipe-CNC-Profiling-Shape-Cutting-Machine.html)
+### 127. [Xg-300j Pipe CNC Profiling Shape Cutting Machine - CNC and CNC Flame Cutter](https://huawei-sh.en.made-in-china.com/product/MKdmAFuGAZca/China-Xg-300j-Pipe-CNC-Profiling-Shape-Cutting-Machine.html)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (exact_match)
 - **AI Teknik İncelemesi:** The reference text describes a pipe and profile cutting machine, which corresponds exactly to the industrial pipe-cutting mechanism shown in the candidate image.
@@ -2093,7 +2489,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 107. [Premium Vector | CNC pipe cutting machine blueprints](https://www.freepik.com/premium-vector/cnc-pipe-cutting-machine-blueprints_236615556.htm)
+### 128. [Premium Vector | CNC pipe cutting machine blueprints](https://www.freepik.com/premium-vector/cnc-pipe-cutting-machine-blueprints_236615556.htm)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image is a technical CAD drawing of an industrial pipe and profile cutting machine, perfectly aligning with the mechanical specifications described in the reference.
@@ -2104,7 +2500,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 108. [DIY 5 axis CNC with a double slide on the X axis. - DIY CNC - Maker Forums](https://forum.makerforums.info/t/diy-5-axis-cnc-with-a-double-slide-on-the-x-axis/21039)
+### 129. [DIY 5 axis CNC with a double slide on the X axis. - DIY CNC - Maker Forums](https://forum.makerforums.info/t/diy-5-axis-cnc-with-a-double-slide-on-the-x-axis/21039)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image shows a CAD model of a multi-axis CNC cutting assembly, which aligns with the functional requirements of a profile cutting machine.
@@ -2115,7 +2511,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 109. [Homemade Cnc Plasma Pipe Cutter - Homemade Ftempo](https://homemade.ftempo.com/homemade-cnc-plasma-pipe-cutter/)
+### 130. [Homemade Cnc Plasma Pipe Cutter - Homemade Ftempo](https://homemade.ftempo.com/homemade-cnc-plasma-pipe-cutter/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (exact_match)
 - **AI Teknik İncelemesi:** Image 2 is a high-fidelity 3D CAD render of the portable industrial pipe and profile cutting machine referenced by the descriptive text in Image 1.
@@ -2126,7 +2522,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 110. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/semi-automatic-pipe-and-profile-bending-machine-1)
+### 131. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/semi-automatic-pipe-and-profile-bending-machine-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (technical_drawing)
 - **AI Teknik İncelemesi:** Image 2 is a 3D CAD model of an industrial pipe and profile cutting/bending mechanism, which directly corresponds to the product category mentioned in the text of Image 1.
@@ -2137,7 +2533,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 111. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/angle-pipe-cutting-machine-1)
+### 132. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/angle-pipe-cutting-machine-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** The candidate image provides a high-fidelity 3D CAD representation of a pneumatic pipe and profile cutting/notching mechanism that aligns with the described function of the reference text.
@@ -2148,7 +2544,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 112. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/pipe-cuter-cnc-1)
+### 133. [Free CAD Designs, Files & 3D Models | The GrabCAD Community Library](https://grabcad.com/library/pipe-cuter-cnc-1)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** The image is a clear 3D CAD model representing an industrial pipe and profile cutting machine, which aligns with the text description in the reference.
@@ -2159,7 +2555,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 113. [3D file industrial 3D model Pipe cutting machine・3D printing template ...](https://cults3d.com/en/3d-model/tool/industrial-3d-model-pipe-cutting-machine)
+### 134. [3D file industrial 3D model Pipe cutting machine・3D printing template ...](https://cults3d.com/en/3d-model/tool/industrial-3d-model-pipe-cutting-machine)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (technical_drawing)
 - **AI Teknik İncelemesi:** The image is a detailed CAD representation of an industrial pipe or profile processing mechanism, matching the functional intent of the reference description.
@@ -2170,7 +2566,7 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-### 114. [High power laser automatic pipe cutting machine 3D model | CGTrader](https://www.cgtrader.com/3d-models/industrial/industrial-machine/high-power-laser-automatic-pipe-cutting-machine)
+### 135. [High power laser automatic pipe cutting machine 3D model | CGTrader](https://www.cgtrader.com/3d-models/industrial/industrial-machine/high-power-laser-automatic-pipe-cutting-machine)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (technical_drawing)
 - **AI Teknik İncelemesi:** The candidate image depicts a 3D CAD model of an industrial pipe and profile cutting machine, which functionally aligns with the machine type described in the reference text.
@@ -2181,10 +2577,54 @@ _İndirilebilir CAD modelleri, 3D baskı dosyaları ve katı modeller_
 
 ---
 
-## 🎥 DIY / Nasıl Yapılır & İmalat Videoları (1 adet)
+## 🎥 DIY / Nasıl Yapılır & İmalat Videoları (5 adet)
 _Adım adım montaj, torna, freze ve atölye yapım videoları_
 
-### 1. [Precision Steel Profile Cutting with BLT Cutting Head and BCW Scanner ...](https://www.youtube.com/watch?v=cVW1HAOpkBc)
+### 1. [Abrasive Cut Off Saw / Chop Saw - Electric • Wellers Hire](https://www.wellerhire.co.uk/tool-hire/electric-abrasive-cut-off-saw-chop-saw/)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (working_variation)
+- **AI Teknik İncelemesi:** Aday görsel, endüstriyel standartlara uygun, mengene mekanizmalı ve mafsallı bir taşınabilir profil kesme makinesini (abrasive cut-off saw) göstermektedir.
+- **Tarih:** 2027-01-01 23:23:20
+
+![Önizleme](https://www.wellerhire.co.uk/wp-content/uploads/Chop-Saw-In-Action-1-1024x1024.jpg)
+
+
+---
+
+### 2. [How To Build A DIY Chop Saw Station | Wilker Do's](https://wilkerdos.com/how-to-build-a-chop-saw-station/)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 90` (working_variation)
+- **AI Teknik İncelemesi:** Aday görsel, mengene sabitleme ve mafsal mekanizmasına sahip, boru ve profil kesme işleminde kullanılan endüstriyel tip bir metal kesme testeresini göstermektedir.
+- **Tarih:** 2027-01-01 23:23:15
+
+![Önizleme](https://wilkerdos.com/wp-content/uploads/2019/02/how-to-build-a-chop-saw-station-33-768x432.jpg)
+
+
+---
+
+### 3. [Master The Art Of Using A Steel Chop Saw At The Perfect Angle | ShunTool](https://shuntool.com/article/how-to-use-a-steel-chop-saw-angel)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (working_variation)
+- **AI Teknik İncelemesi:** İkinci görseldeki metal kesme miter testere sistemi, boru ve profil kesme makinesi gereksinimlerini ve mafsallı açılı kesim mekanizmasını başarıyla karşılamaktadır.
+- **Tarih:** 2027-01-01 23:23:14
+
+![Önizleme](https://shuntool.com/images/resources/how-to-use-a-steel-chop-saw-angel_20240303093455.webp)
+
+
+---
+
+### 4. [FROM SETUP TO CUT: LEARN HOW TO USE A COLDSAW PROPERLY - Sheet Metal ...](https://sheetmetalindustries.com/video/from-setup-to-cut-learn-how-to-use-a-coldsaw-properly/)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (working_variation)
+- **AI Teknik İncelemesi:** Görsel, atölye tipi endüstriyel soğuk testere makinesinin mengene mekanizmasını ve açı ayar skalasını net bir şekilde göstermektedir.
+- **Tarih:** 2027-01-01 23:16:19
+
+![Önizleme](https://sheetmetalindustries.com/app/uploads/2025/09/Screenshot-2025-08-26-at-14.40.20-2-1024x576.png)
+
+
+---
+
+### 5. [Precision Steel Profile Cutting with BLT Cutting Head and BCW Scanner ...](https://www.youtube.com/watch?v=cVW1HAOpkBc)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** Görsel Piksel Analizi (Görsel yapı ve kenar yoğunluğu doğrulandı (1280x720px)) + Teknik Kaynak Doğrulaması.
@@ -2195,10 +2635,131 @@ _Adım adım montaj, torna, freze ve atölye yapım videoları_
 
 ---
 
-## 💡 Proje Fikirleri & DIY Varyasyonları (17 adet)
+## 💡 Proje Fikirleri & DIY Varyasyonları (28 adet)
 _Topluluk projeleri, tasarım varyasyonları ve makaleler_
 
-### 1. [Cutting Chop Saw - Quick Release Vise Clamp; Chop Global | Ubuy](https://www.global.ubuy.com/product/BP40ZZ5MC-cutting-chop-saw-fixing-fixtures-metal-cutting-circular-saw-cable-chop-saw-type-fixing-fixture-cut-metal-saw-steel)
+### 1. [DIY Miter Saw,Sliding Circular Saw,Sliding Rail | Homemade Miter Saw ...](https://www.pinterest.com/pin/diy-miter-sawsliding-circular-sawsliding-rail--581949583122869734/)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (working_variation)
+- **AI Teknik İncelemesi:** Görsel 2, ahşap taban ve kızak mekanizmasıyla yapılmış, metal kesme testeresi içeren işlevsel bir DIY boru ve profil kesme makinesi varyasyonudur.
+- **Tarih:** 2027-01-01 23:23:31
+
+![Önizleme](https://i.pinimg.com/originals/8e/9b/0d/8e9b0d879336b16319b90fa9b6312f4d.jpg)
+
+
+---
+
+### 2. [Metal chop saw station | Chop saw table, Diy welding cart with tools ...](https://www.pinterest.com/pin/diy-ultimate-mobile-metal-saw-stand-with-90-45-degree-extensions-tool-box-hack--109423465941477482/)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 90` (working_variation)
+- **AI Teknik İncelemesi:** İkinci görsel, özel yapım bir tezgah üzerine monte edilmiş Evolution marka bir soğuk kesim testere ve mengene sistemi gösteriyor ki bu da boru ve profil kesme makinesi gereksinimlerini tam olarak karşılıyor.
+- **Tarih:** 2027-01-01 23:23:16
+
+![Önizleme](https://i.pinimg.com/736x/a0/db/8c/a0db8c22bbc794db7534b56cce4c0aee.jpg)
+
+
+---
+
+### 3. [Chop saw table | Welding table, Welding table diy, Welding projects](https://www.pinterest.com/pin/342836590359770694/)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (working_variation)
+- **AI Teknik İncelemesi:** İkinci görsel, özel yapım bir tezgah üzerine monte edilmiş aşındırıcı tip boru ve profil kesme makinesi (abrasive cut-off saw) göstermektedir; mengene ve mafsal mekanizması gereksinimleri karşılamaktadır.
+- **Tarih:** 2027-01-01 23:23:12
+
+![Önizleme](https://i.pinimg.com/736x/06/00/7f/06007f866b0d7372296e8ae55f2823c2--chop-saw-table-metal-fabrication.jpg)
+
+
+---
+
+### 4. [Miter Saw Station | Build Plans | Mitre saw station, Woodworking shop ...](https://www.pinterest.com/pin/338403359515944532/)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (working_variation)
+- **AI Teknik İncelemesi:** Görüntüdeki aday, ahşap tezgah üzerine monte edilmiş ve açı ayarlı kesme mekanizmasına sahip bir miter testere sistemidir, ancak esas olarak ahşap/profil kesimine uyarlanmış bir çalışma varyasyonudur.
+- **Tarih:** 2027-01-01 23:23:02
+
+![Önizleme](https://i.pinimg.com/736x/fa/50/75/fa5075ee484dfbff81e83d4022785d0b.jpg)
+
+
+---
+
+### 5. [Miter Saw Station | PDF Build Plans - Etsy | Mitre saw station, Miter ...](https://www.pinterest.com/pin/miter-saw-station--992480836610249404/)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (working_variation)
+- **AI Teknik İncelemesi:** Aday görsel, boru ve profil kesme makinesi gereksinimlerini karşılayan açılı kesim tablası ve mafsal mekanizmasına sahip atölye tipi bir mekanizma sunmaktadır.
+- **Tarih:** 2027-01-01 23:22:38
+
+![Önizleme](https://i.pinimg.com/736x/b4/75/74/b47574bcb18e7e7b43b2dc464a9f5d8a.jpg)
+
+
+---
+
+### 6. [Rigid abrasive cut off saw new arrivals](https://pediatrianorte.med.uchile.cl/?p=165949217)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (working_variation)
+- **AI Teknik İncelemesi:** İkinci görseldeki mengene mekanizması, boru ve profil kesme makinelerinde iş parçasını sabitlemek için kullanılan standart bir bileşeni göstermektedir.
+- **Tarih:** 2027-01-01 23:17:54
+
+![Önizleme](https://www.protoolreviews.com/wp-content/uploads/2016/04/Ridgid-14-Inch-Abrasive-Cut-Off-Machine-Quick-Release-650x488.jpg)
+
+
+---
+
+### 7. [Evolution S355MCS 355mm Mitre Chop Saw Heavy Duty Metal Cutting ...](https://shop.evolutionpowertools.com/products/evolution-s355mcs-mitre-cutting-chop-saw)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (exact_match)
+- **AI Teknik İncelemesi:** Görüntüdeki makine, boru ve profil kesme için özel olarak tasarlanmış mafsallı testere ve mengene sistemine sahip endüstriyel tip bir soğuk kesim testeresini tam olarak karşılamaktadır.
+- **Tarih:** 2027-01-01 23:16:57
+
+![Önizleme](https://shop.evolutionpowertools.com/cdn/shop/products/evolution-s355mcs-mitre-chop-saw-heavy-duty-metal-cutting-635369_1024x1024.jpg?v=1745419607)
+
+
+---
+
+### 8. [DIY Glide Mitre Saw / Rail Free Chop Saw / Axial System | Savvas Papasavva](https://miscpro.com/2015/03/28/diy-glide-mitre-saw-rail-free-chop-saw-axial-system/)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 75` (working_variation)
+- **AI Teknik İncelemesi:** Görüntülenen düzenek, atölye tipi bir boru ve profil kesme makinesinin temel mafsal ve kesme mekanizmasını ahşap yapıda taklit eden işlevsel bir DIY (kendin yap) projesidir.
+- **Tarih:** 2027-01-01 23:16:32
+
+![Önizleme](https://i0.wp.com/miscpro.com/wp-content/uploads/2015/03/glide-saw-3.jpg?fit=1200,675&ssl=1)
+
+
+---
+
+### 9. [Dave Lers : Workshop : Metalwork](http://davelers.com/Workshop/Metalwork/?image=3891_01.JPG)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 85` (working_variation)
+- **AI Teknik İncelemesi:** Görsel, atölye tipi bir boru ve profil kesme makinesinin mekanik prensiplerine (aşındırıcı kesici disk, mil düzeneği ve hassas kılavuzlu mengene yapısı) uygun olarak imal edilmiş bir DIY projesini temsil etmektedir.
+- **Tarih:** 2027-01-01 23:16:30
+
+![Önizleme](http://davelers.com/Workshop/Metalwork/images/5938.jpg)
+
+
+---
+
+### 10. [Cold saw for metal - Technical - Chief Delphi](https://www.chiefdelphi.com/t/cold-saw-for-metal/502856)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 95` (working_variation)
+- **AI Teknik İncelemesi:** Görseldeki Scotchman-Bewo marka makine, atölye tipi hassas soğuk testere (cold saw) kriterlerini tam olarak karşılamakta olup mengene sabitleme ve mafsal mekanizması ile sistemin endüstriyel karşılığıdır.
+- **Tarih:** 2027-01-01 23:16:16
+
+![Önizleme](https://www.chiefdelphi.com/uploads/default/original/4X/1/4/c/14cec1321bde40e27d91968ac141de5a32700dcb.jpeg)
+
+
+---
+
+### 11. [3500W Brushless Motor Cold Saw Machine Metal Cut for DIY Workshop - YouTube](https://www.youtube.com/watch?v=QGfZOmkQBuA)
+- **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
+- **Doğrulama Skoru:** `% 90` (working_variation)
+- **AI Teknik İncelemesi:** Görseldeki ürün, kullanıcının belirttiği mengene sabitleme ve motor/testere mafsal mekanizmasına sahip atölye tipi bir boru ve profil kesme makinesidir.
+- **Tarih:** 2027-01-01 23:16:14
+
+![Önizleme](https://i.ytimg.com/vi/QGfZOmkQBuA/maxresdefault.jpg)
+
+
+---
+
+### 12. [Cutting Chop Saw - Quick Release Vise Clamp; Chop Global | Ubuy](https://www.global.ubuy.com/product/BP40ZZ5MC-cutting-chop-saw-fixing-fixtures-metal-cutting-circular-saw-cable-chop-saw-type-fixing-fixture-cut-metal-saw-steel)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki parça, boru ve profil kesme makinelerinde kullanılan temel bir mengene sıkıştırma mekanizmasıdır ve talep edilen işlevsel gereksinimleri karşılamaktadır.
@@ -2209,7 +2770,7 @@ _Topluluk projeleri, tasarım varyasyonları ve makaleler_
 
 ---
 
-### 2. [Mastering The Art Of Cutting 45-Degree Angles With A Miter Saw | ShunTool](https://shuntool.com/article/how-to-use-miter-saw-to-cut-45)
+### 13. [Mastering The Art Of Cutting 45-Degree Angles With A Miter Saw | ShunTool](https://shuntool.com/article/how-to-use-miter-saw-to-cut-45)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, talep edilen açılı kesim ve mekanik özelliklere sahip bir gönye testere (miter saw) olup, endüstriyel boru ve profil kesim ihtiyaçlarını karşılayabilecek nitelikte bir çalışma düzeneğine sahiptir.
@@ -2220,7 +2781,7 @@ _Topluluk projeleri, tasarım varyasyonları ve makaleler_
 
 ---
 
-### 3. [DIY Folding Miter Saw Stand Plans](https://www.pinterest.com/pin/diy-folding-miter-saw-stand-plans--16818198598058943/)
+### 14. [DIY Folding Miter Saw Stand Plans](https://www.pinterest.com/pin/diy-folding-miter-saw-stand-plans--16818198598058943/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, ahşap işleri için tasarlanmış bir gönye testere tezgahıdır; endüstriyel metal boru/profil kesme makinesi ile çalışma prensibi ve mekanizması benzerlik gösterse de, yapısal olarak daha çok marangozluk işlerine yöneliktir.
@@ -2231,7 +2792,7 @@ _Topluluk projeleri, tasarım varyasyonları ve makaleler_
 
 ---
 
-### 4. [Homemade Miter Saw Build Part 1 // Gönye Testere Yapımı 1. Bölüm | Diy ...](https://in.pinterest.com/crafts-pin/homemade-miter-saw-build-part-1-gnye-testere-yapm-1-blm--361554676349597718/)
+### 15. [Homemade Miter Saw Build Part 1 // Gönye Testere Yapımı 1. Bölüm | Diy ...](https://in.pinterest.com/crafts-pin/homemade-miter-saw-build-part-1-gnye-testere-yapm-1-blm--361554676349597718/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, atölye tipi boru ve profil kesme mekanizmasının ahşap gövde ile oluşturulmuş işlevsel bir DIY versiyonunu temsil etmektedir.
@@ -2242,7 +2803,7 @@ _Topluluk projeleri, tasarım varyasyonları ve makaleler_
 
 ---
 
-### 5. [DIY Homemade Miter Saw Build | Diy miter saw plans, Miter saw jig, Diy ...](https://br.pinterest.com/pin/homemade-miter-saw-build-part-2-gnye-testere-yapm-2-blm--956663145827375357/)
+### 16. [DIY Homemade Miter Saw Build | Diy miter saw plans, Miter saw jig, Diy ...](https://br.pinterest.com/pin/homemade-miter-saw-build-part-2-gnye-testere-yapm-2-blm--956663145827375357/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, ahşap malzemeden üretilmiş bir DIY dairesel kesme düzeneği olup, talep edilen boru ve profil kesme makinesinin mekanik gereksinimlerini (açılı kesim, mafsal mekanizması) karşılamaktadır.
@@ -2253,7 +2814,7 @@ _Topluluk projeleri, tasarım varyasyonları ve makaleler_
 
 ---
 
-### 6. [DIY Chop Saw / Band Saw Vise Plans](https://www.pinterest.com/pin/diy-chop-saw-band-saw-vise-plans--711568809866184189/)
+### 17. [DIY Chop Saw / Band Saw Vise Plans](https://www.pinterest.com/pin/diy-chop-saw-band-saw-vise-plans--711568809866184189/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki parça, boru ve profil kesme makinelerinde kullanılan temel bir mengene sabitleme mekanizması olup, atölye tipi sistemin kritik bir bileşenidir.
@@ -2264,7 +2825,7 @@ _Topluluk projeleri, tasarım varyasyonları ve makaleler_
 
 ---
 
-### 7. [Build Your Own Abrasive Cutoff Wheel | PDF](https://www.scribd.com/doc/12773886/cutoffsaw)
+### 18. [Build Your Own Abrasive Cutoff Wheel | PDF](https://www.scribd.com/doc/12773886/cutoffsaw)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki doküman, talep edilen atölye tipi hassas kesim makinesinin temel çalışma prensiplerine uygun, motor/testere mafsal mekanizmasına sahip bir kendin yap (DIY) projesini temsil etmektedir.
@@ -2275,7 +2836,7 @@ _Topluluk projeleri, tasarım varyasyonları ve makaleler_
 
 ---
 
-### 8. [Homemade Miter Saw Build Part 2 // Gönye Testere Yapımı 2. Bölüm](https://in.pinterest.com/pin/homemade-miter-saw-build-part-2-gnye-testere-yapm-2-blm--101119954126211197/)
+### 19. [Homemade Miter Saw Build Part 2 // Gönye Testere Yapımı 2. Bölüm](https://in.pinterest.com/pin/homemade-miter-saw-build-part-2-gnye-testere-yapm-2-blm--101119954126211197/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki mekanizma, ahşap tabanlı bir DIY projesi olmasına rağmen, endüstriyel bir boru ve profil kesme makinesinin temel gereksinimleri olan mengene düzeneği, mafsallı kol ve açılı kesim tablası fonksiyonlarını başarıyla taklit etmektedir.
@@ -2286,7 +2847,7 @@ _Topluluk projeleri, tasarım varyasyonları ve makaleler_
 
 ---
 
-### 9. [DIY Mitre saw (part 2) | Diy miter saw build, Diy miter saw plans ...](https://www.pinterest.com/crafts-pin/diy-mitre-saw-part-2--831054937504950798/)
+### 20. [DIY Mitre saw (part 2) | Diy miter saw build, Diy miter saw plans ...](https://www.pinterest.com/crafts-pin/diy-mitre-saw-part-2--831054937504950798/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki cihaz, bir el dairesel testeresinin mafsal mekanizmasına monte edildiği ve kontrplak gövde üzerine inşa edilmiş bir DIY (kendin yap) boru ve profil kesme düzeneğidir.
@@ -2297,7 +2858,7 @@ _Topluluk projeleri, tasarım varyasyonları ve makaleler_
 
 ---
 
-### 10. [How to Make a Miter Saw // DIY Miter Saw | Miter saw, Mitered, Saw](https://www.pinterest.com/pin/how-to-make-a-miter-saw-diy-miter-saw--903886587712211008/)
+### 21. [How to Make a Miter Saw // DIY Miter Saw | Miter saw, Mitered, Saw](https://www.pinterest.com/pin/how-to-make-a-miter-saw-diy-miter-saw--903886587712211008/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki cihaz, kullanıcı gereksinimlerinde belirtilen mengene, kesici testere ve mafsal mekanizması prensiplerine uygun olarak üretilmiş bir hobi tipi DIY boru ve profil kesme makinesidir.
@@ -2308,7 +2869,7 @@ _Topluluk projeleri, tasarım varyasyonları ve makaleler_
 
 ---
 
-### 11. [Metal Chop Saw Clamp | Metal working | Diy metal cutting cart plans ...](https://www.pinterest.com/pin/metal-chop-saw-clamp--70437479813691/)
+### 22. [Metal Chop Saw Clamp | Metal working | Diy metal cutting cart plans ...](https://www.pinterest.com/pin/metal-chop-saw-clamp--70437479813691/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, referans edilen boru ve profil kesme makinesi mekanizmasına sahip bir abrasive cut-off saw (kesici taşlama) kullanılarak yapılmış, iş parçası destekli bir DIY uygulama örneğidir.
@@ -2319,7 +2880,7 @@ _Topluluk projeleri, tasarım varyasyonları ve makaleler_
 
 ---
 
-### 12. [Evolution S355MCS 14" Mitering Chop Saw / Heavy Duty / Metal Cutting ...](https://store.evolutionpowertools.com/products/evolution-s355mcs-mitre-chop-saw-heavy-duty-metal-cutting)
+### 23. [Evolution S355MCS 14" Mitering Chop Saw / Heavy Duty / Metal Cutting ...](https://store.evolutionpowertools.com/products/evolution-s355mcs-mitre-chop-saw-heavy-duty-metal-cutting)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 95` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, belirtilen atölye tipi boru ve profil kesme makinesi gereksinimlerini karşılayan, mengene sabitleme ve mafsallı kesim mekanizmasına sahip işlevsel bir metal kesme düzeneğidir.
@@ -2330,7 +2891,7 @@ _Topluluk projeleri, tasarım varyasyonları ve makaleler_
 
 ---
 
-### 13. [How to Adjust a Miter Saw for Accurate Cuts – Forestry.com](https://forestry.com/guides/how-to-adjust-a-miter-saw-for-accurate-cuts/)
+### 24. [How to Adjust a Miter Saw for Accurate Cuts – Forestry.com](https://forestry.com/guides/how-to-adjust-a-miter-saw-for-accurate-cuts/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** Görsel, tanımlanan atölye tipi boru ve profil kesme makinesinin mekanik özelliklerine sahip, ayarlanabilir gönye sistemli bir gönye testereyi (miter saw) temsil etmektedir.
@@ -2341,7 +2902,7 @@ _Topluluk projeleri, tasarım varyasyonları ve makaleler_
 
 ---
 
-### 14. [WEN 10-Inch Miter Saw Review — 731 Woodworks](https://www.731woodworks.com/731-blog/wen-10-inch-miter-saw-review)
+### 25. [WEN 10-Inch Miter Saw Review — 731 Woodworks](https://www.731woodworks.com/731-blog/wen-10-inch-miter-saw-review)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 85` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün, talep edilen açılı kesim ve mekanik sabitleme özelliklerini karşılayan bir gönye testere (miter saw) mekanizmasına sahiptir.
@@ -2352,7 +2913,7 @@ _Topluluk projeleri, tasarım varyasyonları ve makaleler_
 
 ---
 
-### 15. [Homemade Miter Saw Build Part 1 // Gönye Testere Yapımı 1. Bölüm ...](https://www.pinterest.com/pin/726557352365328740/)
+### 26. [Homemade Miter Saw Build Part 1 // Gönye Testere Yapımı 1. Bölüm ...](https://www.pinterest.com/pin/726557352365328740/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 75` (working_variation)
 - **AI Teknik İncelemesi:** Görseldeki ürün ahşap tabanlı bir DIY gönye kesme düzeneği olup, istenen mekanik mafsal ve açılı kesim özelliklerini karşılamaktadır.
@@ -2363,7 +2924,7 @@ _Topluluk projeleri, tasarım varyasyonları ve makaleler_
 
 ---
 
-### 16. [Rotary CNC Plasma Pipe Cutter - YouTube](https://www.youtube.com/watch?v=LE-0Ykj2yXE)
+### 27. [Rotary CNC Plasma Pipe Cutter - YouTube](https://www.youtube.com/watch?v=LE-0Ykj2yXE)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** The candidate image shows a functional industrial pipe and profile cutting machine that matches the functional description provided in the reference text.
@@ -2374,7 +2935,7 @@ _Topluluk projeleri, tasarım varyasyonları ve makaleler_
 
 ---
 
-### 17. [CNC Pipe and Tube Cutter for Ultra Systems - Arclight Dynamics](https://arclightcnc.com/product/cnc-pipe-tube-cutter/)
+### 28. [CNC Pipe and Tube Cutter for Ultra Systems - Arclight Dynamics](https://arclightcnc.com/product/cnc-pipe-tube-cutter/)
 - **Hedef Parça:** `Pipe and profile cutting machine / Boru ve profil kesme makinesi`
 - **Doğrulama Skoru:** `% 90` (working_variation)
 - **AI Teknik İncelemesi:** The reference image contains text identifying a portable industrial pipe and profile cutter, and the candidate image shows a functional CNC plasma cutting system performing that exact task.
