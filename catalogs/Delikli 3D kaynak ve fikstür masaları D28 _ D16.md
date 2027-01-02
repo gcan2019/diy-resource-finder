@@ -3,7 +3,7 @@
 
 **Hedef Ürün:** `Delikli 3D kaynak ve fikstür masaları (D28 / D16)`
 **Doğrulanmış Kaynak Sayısı:** 1371 adet
-**Son Güncelleme:** 2027-01-01 23:30:20
+**Son Güncelleme:** 2027-01-02 05:03:38
 > 💡 **Ürün Tanımı / Notlar:** D28 veya D16 lazer/CNC delik aralığı (50x50 veya 100x100 mm), hassas frezelenmiş düzlemsel yüzey ve yan yanaklar, ağır hizmet rijit şasi ve yükseklik ayarlı ayaklar.
 
 ---
